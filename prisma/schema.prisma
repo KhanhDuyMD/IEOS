@@ -1,0 +1,438 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:../data/ielts.db"
+}
+
+enum ExamType {
+  ACADEMIC
+  GENERAL_TRAINING
+}
+
+enum Skill {
+  LISTENING
+  READING
+  WRITING
+  SPEAKING
+  GRAMMAR
+  VOCABULARY
+}
+
+enum StudyPlanStatus {
+  ACTIVE
+  COMPLETED
+  SUPERSEDED
+}
+
+enum StudyMode {
+  LEARN
+  PRACTICE
+  DIAGNOSTIC
+  MOCK
+  REVIEW
+}
+
+enum SessionStatus {
+  CREATED
+  ACTIVE
+  WAITING_FOR_USER
+  ASSESSING
+  COMPLETED
+  ABANDONED
+  FAILED
+}
+
+enum ExerciseSource {
+  SYSTEM
+  AI_GENERATED
+  USER_IMPORTED
+}
+
+enum AssessmentType {
+  WRITING
+  SPEAKING
+  READING
+  LISTENING
+  GRAMMAR
+  VOCABULARY
+}
+
+enum ErrorSeverity {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum ErrorPatternStatus {
+  ACTIVE
+  IMPROVING
+  MASTERED
+  REGRESSED
+}
+
+enum VocabularyStatus {
+  RECOGNISED
+  UNDERSTOOD
+  RETRIEVABLE
+  USABLE
+  MASTERED
+}
+
+enum MemoryKind {
+  LEARNER_FACT
+  LEARNING_PREFERENCE
+  SESSION_SUMMARY
+  STRATEGY
+  LINGUISTIC_PATTERN
+  LONG_TERM_OBSERVATION
+}
+
+enum AgentRunStatus {
+  SUCCESS
+  FAILED
+  RETRIED
+  FALLBACK
+}
+
+enum ProviderType {
+  OPENAI_COMPATIBLE
+  OLLAMA
+  MOCK
+}
+
+model LearnerProfile {
+  id                  String    @id
+  displayName         String
+  examType            ExamType  @default(ACADEMIC)
+  nativeLanguage      String    @default("Vietnamese")
+  targetOverallBand   Float     @default(7.0)
+  targetListeningBand Float     @default(7.0)
+  targetReadingBand   Float     @default(7.0)
+  targetWritingBand   Float     @default(6.5)
+  targetSpeakingBand  Float     @default(6.5)
+  targetDate          DateTime?
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  skills        SkillState[]
+  skillHistory  SkillAssessmentHistory[]
+  plans         StudyPlan[]
+  sessions      StudySession[]
+  errorEvents   ErrorEvent[]
+  errorPatterns ErrorPattern[]
+  vocabulary    VocabularyItem[]
+  memories      MemoryItem[]
+  agentRuns     AgentRun[]
+  modelProfiles ModelProfile[]
+}
+
+model SkillState {
+  id              String    @id @default(cuid())
+  learnerId       String
+  skill           Skill
+  estimatedBand   Float     @default(5.0)
+  targetBand      Float     @default(7.0)
+  confidence      Float     @default(0.2)
+  evidenceCount   Int       @default(0)
+  lastPracticedAt DateTime?
+  lastAssessedAt  DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  learner LearnerProfile           @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  history SkillAssessmentHistory[]
+
+  @@unique([learnerId, skill])
+  @@index([learnerId])
+}
+
+model SkillAssessmentHistory {
+  id            String   @id @default(cuid())
+  learnerId     String
+  skillStateId  String
+  skill         Skill
+  band          Float
+  confidence    Float
+  evidenceCount Int
+  source        String
+  createdAt     DateTime @default(now())
+
+  learner    LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  skillState SkillState     @relation(fields: [skillStateId], references: [id], onDelete: Cascade)
+
+  @@index([learnerId, skill, createdAt])
+}
+
+model StudyPlan {
+  id             String          @id @default(cuid())
+  learnerId      String
+  status         StudyPlanStatus @default(ACTIVE)
+  startDate      DateTime
+  endDate        DateTime
+  rationaleJson  String
+  allocationJson String
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+
+  learner  LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  sessions StudySession[]
+
+  @@index([learnerId, status])
+}
+
+model StudySession {
+  id              String        @id @default(cuid())
+  learnerId       String
+  studyPlanId     String?
+  skill           Skill
+  mode            StudyMode
+  goal            String
+  status          SessionStatus @default(CREATED)
+  startedAt       DateTime?
+  completedAt     DateTime?
+  durationSeconds Int?
+  summary         String?
+  metadataJson    String        @default("{}")
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  learner            LearnerProfile      @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  studyPlan          StudyPlan?          @relation(fields: [studyPlanId], references: [id], onDelete: SetNull)
+  attempts           Attempt[]
+  assessments        Assessment[]
+  writingSubmissions WritingSubmission[]
+  recordings         SpeakingRecording[]
+  errorEvents        ErrorEvent[]
+  agentRuns          AgentRun[]
+
+  @@index([learnerId, createdAt])
+}
+
+model Exercise {
+  id             String         @id @default(cuid())
+  skill          Skill
+  exerciseType   String
+  title          String
+  promptMarkdown String
+  payloadJson    String         @default("{}")
+  answerKeyJson  String         @default("{}")
+  difficulty     Float          @default(5.0)
+  source         ExerciseSource @default(SYSTEM)
+  tagsJson       String         @default("[]")
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+
+  attempts Attempt[]
+}
+
+model Attempt {
+  id              String    @id @default(cuid())
+  sessionId       String
+  exerciseId      String
+  answerText      String?
+  answerJson      String    @default("{}")
+  isCorrect       Boolean?
+  rawScore        Float?
+  normalizedScore Float?
+  draftNumber    Int      @default(1)
+  startedAt       DateTime?
+  submittedAt     DateTime?
+  metadataJson    String    @default("{}")
+
+  session     StudySession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  exercise    Exercise     @relation(fields: [exerciseId], references: [id], onDelete: Restrict)
+  assessment  Assessment?
+  errorEvents ErrorEvent[]
+
+  @@unique([sessionId, draftNumber])
+}
+
+model Assessment {
+  id               String         @id @default(cuid())
+  sessionId        String
+  attemptId        String?        @unique
+  draftNumber      Int            @default(1)
+  assessmentType   AssessmentType
+  overallBand      Float?
+  confidence       Float          @default(0)
+  subscoresJson    String         @default("{}")
+  findingsJson     String         @default("[]")
+  feedbackMarkdown String         @default("")
+  modelProvider    String
+  modelName        String
+  promptVersion    String
+  createdAt        DateTime       @default(now())
+
+  session StudySession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  attempt Attempt?     @relation(fields: [attemptId], references: [id], onDelete: SetNull)
+
+  @@index([sessionId, createdAt])
+  @@unique([sessionId, draftNumber])
+}
+
+model WritingSubmission {
+  id          String   @id @default(cuid())
+  sessionId   String
+  taskType    String
+  prompt      String
+  response    String
+  wordCount   Int
+  draftNumber Int      @default(1)
+  createdAt   DateTime @default(now())
+
+  session StudySession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, draftNumber])
+  @@unique([sessionId, draftNumber])
+}
+
+model SpeakingRecording {
+  id           String   @id @default(cuid())
+  sessionId    String
+  part         String
+  audioPath    String
+  transcript   String?
+  durationMs   Int?
+  sttProvider  String?
+  sttModel     String?
+  metadataJson String   @default("{}")
+  createdAt    DateTime @default(now())
+
+  session StudySession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+}
+
+model ErrorEvent {
+  id            String        @id @default(cuid())
+  learnerId     String
+  sessionId     String
+  attemptId     String?
+  skill         Skill
+  category      String
+  subtype       String
+  severity      ErrorSeverity
+  fingerprint   String
+  sourceExcerpt String
+  correction    String
+  explanation   String
+  metadataJson  String        @default("{}")
+  createdAt     DateTime      @default(now())
+
+  learner LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  session StudySession   @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  attempt Attempt?       @relation(fields: [attemptId], references: [id], onDelete: SetNull)
+
+  @@index([learnerId, fingerprint, createdAt])
+}
+
+model ErrorPattern {
+  id              String             @id @default(cuid())
+  learnerId       String
+  fingerprint     String
+  skill           Skill
+  category        String
+  subtype         String
+  occurrenceCount Int                @default(0)
+  masteryScore    Float              @default(0)
+  status          ErrorPatternStatus @default(ACTIVE)
+  firstSeenAt     DateTime           @default(now())
+  lastSeenAt      DateTime           @default(now())
+  nextReviewAt    DateTime?
+  evidenceJson    String             @default("[]")
+  createdAt       DateTime           @default(now())
+  updatedAt       DateTime           @updatedAt
+
+  learner LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@unique([learnerId, fingerprint])
+  @@index([learnerId, status, nextReviewAt])
+}
+
+model VocabularyItem {
+  id                String           @id @default(cuid())
+  learnerId         String
+  lemma             String
+  partOfSpeech      String?
+  definition        String
+  status            VocabularyStatus @default(RECOGNISED)
+  masteryScore      Float            @default(0)
+  timesSeen         Int              @default(0)
+  timesRecalled     Int              @default(0)
+  timesUsedWriting  Int              @default(0)
+  timesUsedSpeaking Int              @default(0)
+  lastSeenAt        DateTime?
+  nextReviewAt      DateTime?
+  examplesJson      String           @default("[]")
+  metadataJson      String           @default("{}")
+  createdAt         DateTime         @default(now())
+  updatedAt         DateTime         @updatedAt
+
+  learner LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@unique([learnerId, lemma])
+}
+
+model MemoryItem {
+  id           String     @id @default(cuid())
+  learnerId    String
+  kind         MemoryKind
+  content      String
+  metadataJson String     @default("{}")
+  embeddingRef String?
+  active       Boolean    @default(true)
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+
+  learner LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@index([learnerId, kind, active])
+}
+
+model AgentRun {
+  id            String         @id @default(cuid())
+  runId         String
+  learnerId     String
+  sessionId     String?
+  agentRole     String
+  provider      String
+  model         String
+  promptVersion String
+  status        AgentRunStatus
+  inputSummary  String
+  outputSummary String
+  inputTokens   Int?
+  outputTokens  Int?
+  latencyMs     Int
+  errorMessage  String?
+  traceJson     String         @default("{}")
+  createdAt     DateTime       @default(now())
+
+  learner LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  session StudySession?  @relation(fields: [sessionId], references: [id], onDelete: SetNull)
+
+  @@index([learnerId, createdAt])
+}
+
+model ModelProfile {
+  id                String       @id @default(cuid())
+  learnerId         String?
+  name              String
+  providerType      ProviderType
+  baseUrl           String?
+  apiKey            String?
+  strongModel       String
+  fastModel         String
+  embeddingModel    String?
+  sttModel          String?
+  temperatureStrong Float        @default(0.2)
+  temperatureFast   Float        @default(0.2)
+  isActive          Boolean      @default(false)
+  createdAt         DateTime     @default(now())
+  updatedAt         DateTime     @updatedAt
+
+  learner LearnerProfile? @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@index([isActive])
+}

@@ -1,0 +1,34 @@
+{
+  "name": "ielts-agent",
+  "private": true,
+  "packageManager": "pnpm@11.11.0",
+  "scripts": {
+    "build:packages": "pnpm --filter @ielts/shared run build && pnpm --filter @ielts/core run build && pnpm --filter @ielts/ai-core run build",
+    "dev": "pnpm run db:setup && pnpm run build:packages && pnpm --parallel --filter @ielts/server --filter @ielts/web run dev",
+    "build": "pnpm run db:generate && pnpm run build:packages && pnpm --filter @ielts/server --filter @ielts/web run build",
+    "typecheck": "pnpm -r exec tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "db:generate": "pnpm --filter @ielts/server exec prisma generate --schema ../../prisma/schema.prisma",
+    "db:prepare": "node -e \"const fs=require('node:fs');fs.mkdirSync('data',{recursive:true});fs.closeSync(fs.openSync('data/ielts.db','a'))\"",
+    "db:push": "pnpm run db:prepare && pnpm --filter @ielts/server exec prisma db push --schema ../../prisma/schema.prisma",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:setup": "pnpm run db:generate && pnpm run db:push && pnpm run db:seed",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "@prisma/client": "^6.16.1",
+    "@types/node": "^24.3.0",
+    "eslint": "^9.35.0",
+    "prettier": "^3.6.2",
+    "prisma": "^6.16.1",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.42.0",
+    "vitest": "^3.2.4"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  }
+}
