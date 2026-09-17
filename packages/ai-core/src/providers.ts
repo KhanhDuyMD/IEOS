@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { writingAssessmentSchema, type WritingAssessment } from '@ielts/shared';
+import { speakingAssessmentSchema, writingAssessmentSchema, type SpeakingAssessment, type WritingAssessment } from '@ielts/shared';
 
 export type ProviderType = 'MOCK' | 'OPENAI_COMPATIBLE' | 'OLLAMA';
 export type ChatMessage = { role: 'system' | 'user' | 'assistant'; content: string };
@@ -71,6 +71,56 @@ function mockWritingAssessment(response: string): WritingAssessment {
   return writingAssessmentSchema.parse(assessment);
 }
 
+function mockTutorReply(messages: ChatMessage[]): string {
+  const system = messages.find((message) => message.role === 'system')?.content ?? '';
+  const skill = system.match(/Skill:\s*([A-Z]+)/)?.[1] ?? 'IELTS';
+  const question = [...messages].reverse().find((message) => message.role === 'user')?.content ?? '';
+  return `Tutor local · ${skill}\n\nMình sẽ hỗ trợ theo 3 bước: xác định điểm cần sửa, giải thích ngắn gọn và đưa một bài tập nhỏ.\n\nCâu hỏi hiện tại: ${question.slice(0, 240)}`;
+}
+
+function mockSpeakingAssessment(transcript: string): SpeakingAssessment {
+  const normalized = transcript.trim();
+  const words = wordCount(normalized);
+  const sentences = normalized.split(/[.!?]+/).filter((part) => part.trim()).length;
+  const hasLinker = /\b(because|however|for example|although|therefore|so)\b/i.test(normalized);
+  const base = clamp(5 + (words >= 60 ? 0.5 : -0.5) + (sentences >= 3 ? 0.25 : 0) + (hasLinker ? 0.25 : 0), 4, 7.5);
+  const fluencyCoherence = halfBand(clamp(base + (words >= 100 ? 0.5 : 0), 0, 9));
+  const lexicalResource = halfBand(clamp(base + (hasLinker ? 0.5 : 0), 0, 9));
+  const grammaticalRangeAccuracy = halfBand(clamp(base + (sentences >= 3 ? 0.25 : -0.25), 0, 9));
+  const pronunciation = halfBand(clamp(base + (words >= 40 ? 0.25 : -0.25), 0, 9));
+  return speakingAssessmentSchema.parse({
+    overallBand: halfBand((fluencyCoherence + lexicalResource + grammaticalRangeAccuracy + pronunciation + base) / 5),
+    fluencyCoherence,
+    lexicalResource,
+    grammaticalRangeAccuracy,
+    pronunciation,
+    confidence: words >= 60 ? 0.82 : 0.65,
+    strengths: [
+      words >= 60 ? 'The response develops a clear spoken idea.' : 'The response communicates a basic idea.',
+      hasLinker ? 'Linking language connects ideas.' : 'The main message is understandable.',
+    ],
+    priorityProblems: [
+      words < 60 ? 'Extend answers with reasons and examples.' : 'Add more precise supporting detail.',
+      sentences < 3 ? 'Use longer, connected sentences.' : 'Vary sentence structures while speaking.',
+    ],
+    evidence: [{
+      criterion: 'Fluency and Coherence',
+      excerpt: normalized.slice(0, 120),
+      explanation: words >= 60 ? 'The transcript contains enough language to show connected development.' : 'The short transcript gives limited evidence of extended speech.',
+    }],
+    recommendedFocus: [
+      words < 60 ? 'Answer with reason, example, and result.' : 'Practise precise collocations for common topics.',
+      'Record another response and compare pauses and sentence variety.',
+    ],
+  });
+}
+
+function speakingTranscript(context: Record<string, unknown> | undefined, messages: ChatMessage[]): string {
+  const value = context?.transcript ?? context?.response;
+  if (typeof value === 'string') return value;
+  return [...messages].reverse().find((message) => message.role === 'user')?.content ?? '';
+}
+
 export class MockProvider implements ModelProvider {
   readonly type = 'MOCK' as const;
   readonly model = 'mock-ielts-examiner';
@@ -80,6 +130,8 @@ export class MockProvider implements ModelProvider {
   }
 
   async structured<T>(input: StructuredInput<T>): Promise<T> {
+    if (input.schemaName === 'TutorReply') return input.schema.parse({ reply: mockTutorReply(input.messages) });
+    if (input.schemaName === 'SpeakingAssessment') return input.schema.parse(mockSpeakingAssessment(speakingTranscript(input.context, input.messages)));
     if (input.schemaName !== 'WritingAssessment') throw new Error(`Mock schema unsupported: ${input.schemaName}`);
     const response = String(input.context?.response ?? '');
     return input.schema.parse(mockWritingAssessment(response));

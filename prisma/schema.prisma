@@ -103,6 +103,20 @@ enum ProviderType {
   MOCK
 }
 
+enum ContentRightsStatus {
+  UNKNOWN
+  USER_OWNED
+  PUBLIC_DOMAIN
+  OPEN_LICENSE
+  LICENSED
+  RESTRICTED
+}
+
+enum ContentStoragePolicy {
+  DERIVED_ONLY
+  FULL_TEXT_ALLOWED
+}
+
 model LearnerProfile {
   id                  String    @id
   displayName         String
@@ -127,6 +141,8 @@ model LearnerProfile {
   memories      MemoryItem[]
   agentRuns     AgentRun[]
   modelProfiles ModelProfile[]
+  shadowingClips ShadowingClip[]
+  shadowingAttempts ShadowingAttempt[]
 }
 
 model SkillState {
@@ -213,6 +229,9 @@ model StudySession {
 
 model Exercise {
   id             String         @id @default(cuid())
+  externalId     String?        @unique
+  lessonId       String?
+  contentSourceId String?
   skill          Skill
   exerciseType   String
   title          String
@@ -222,10 +241,109 @@ model Exercise {
   difficulty     Float          @default(5.0)
   source         ExerciseSource @default(SYSTEM)
   tagsJson       String         @default("[]")
+  rubricJson     String         @default("{}")
+  provenanceJson String         @default("{}")
   createdAt      DateTime       @default(now())
   updatedAt      DateTime       @updatedAt
 
   attempts Attempt[]
+  lesson   Lesson?        @relation(fields: [lessonId], references: [id], onDelete: SetNull)
+  contentSource ContentSource? @relation(fields: [contentSourceId], references: [id], onDelete: SetNull)
+  citations ContentCitation[]
+
+  @@index([lessonId])
+  @@index([contentSourceId])
+}
+
+model ContentSource {
+  id             String               @id @default(cuid())
+  catalogSourceId String              @unique
+  title          String
+  author         String?
+  publisher      String?
+  edition        String?
+  sourceKind     String
+  sourcePath     String?
+  sha256         String?
+  rightsStatus   ContentRightsStatus  @default(UNKNOWN)
+  storagePolicy  ContentStoragePolicy @default(DERIVED_ONLY)
+  licenseName    String?
+  licenseUrl     String?
+  rightsNote     String?
+  metadataJson   String               @default("{}")
+  createdAt      DateTime             @default(now())
+  updatedAt      DateTime             @updatedAt
+
+  lessons   Lesson[]
+  exercises Exercise[]
+  citations ContentCitation[]
+  chunks ContentChunk[]
+}
+
+model Lesson {
+  id              String   @id
+  contentSourceId String?
+  title           String
+  skill           Skill?
+  lessonType      String
+  bodyMarkdown    String
+  objectivesJson  String   @default("[]")
+  provenanceJson  String   @default("{}")
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  contentSource ContentSource? @relation(fields: [contentSourceId], references: [id], onDelete: SetNull)
+  exercises     Exercise[]
+  citations     ContentCitation[]
+
+  @@index([contentSourceId])
+  @@index([skill, createdAt])
+}
+
+model ContentCitation {
+  id              String   @id @default(cuid())
+  contentSourceId String
+  lessonId        String?
+  exerciseId      String?
+  pageStart       Int?
+  pageEnd         Int?
+  locator         String?
+  note            String?
+  createdAt       DateTime @default(now())
+
+  contentSource ContentSource @relation(fields: [contentSourceId], references: [id], onDelete: Cascade)
+  lesson        Lesson?       @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  exercise      Exercise?     @relation(fields: [exerciseId], references: [id], onDelete: Cascade)
+
+  @@index([contentSourceId, pageStart])
+  @@index([lessonId])
+  @@index([exerciseId])
+}
+
+model ContentChunk {
+  id              String   @id
+  contentSourceId String?  @map("content_source_id")
+  originKind      String   @map("origin_kind")
+  originId        String   @map("origin_id")
+  ftsRowid        Int      @unique @map("fts_rowid")
+  skill           Skill?
+  ordinal         Int
+  title           String
+  locator         String?
+  textPath        String?  @map("text_path")
+  charStart       Int      @map("char_start")
+  charEnd         Int      @map("char_end")
+  textHash        String   @map("text_hash")
+  wordCount       Int      @map("word_count")
+  indexVersion    String   @map("index_version")
+  createdAt       String   @default(dbgenerated("CURRENT_TIMESTAMP")) @map("created_at")
+  updatedAt       String   @default(dbgenerated("CURRENT_TIMESTAMP")) @map("updated_at")
+
+  contentSource ContentSource? @relation(fields: [contentSourceId], references: [id], onDelete: Cascade)
+
+  @@unique([originKind, originId, ordinal])
+  @@index([contentSourceId], map: "ContentChunk_source_idx")
+  @@index([skill], map: "ContentChunk_skill_idx")
 }
 
 model Attempt {
@@ -302,6 +420,46 @@ model SpeakingRecording {
   createdAt    DateTime @default(now())
 
   session StudySession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+}
+
+model ShadowingClip {
+  id             String   @id @default(cuid())
+  learnerId      String
+  youtubeVideoId String
+  sourceUrl      String
+  title          String?
+  captionsJson   String
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  learner  LearnerProfile   @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  attempts ShadowingAttempt[]
+
+  @@unique([learnerId, youtubeVideoId])
+  @@index([learnerId, updatedAt])
+}
+
+model ShadowingAttempt {
+  id          String        @id @default(cuid())
+  learnerId   String
+  clipId      String
+  captionId   String
+  targetText  String
+  audioPath   String?
+  transcript  String?
+  durationMs  Int?
+  status      SessionStatus @default(ACTIVE)
+  sttProvider String?
+  sttModel    String?
+  metadataJson String       @default("{}")
+  createdAt   DateTime      @default(now())
+  completedAt DateTime?
+
+  learner LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+  clip    ShadowingClip  @relation(fields: [clipId], references: [id], onDelete: Cascade)
+
+  @@index([learnerId, clipId, createdAt])
+  @@index([clipId, captionId, createdAt])
 }
 
 model ErrorEvent {

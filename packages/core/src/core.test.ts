@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calculateOverallBand, compareWritingAssessments, detectWritingErrors, buildStudyAllocation, updateErrorMastery } from './index';
+import { calculateOverallBand, compareWritingAssessments, detectWritingErrors, buildStudyAllocation, updateErrorMastery, updateVocabularyProgress } from './index';
 
 describe('IELTS core', () => {
   it('rounds overall band to IELTS half bands', () => {
@@ -52,5 +52,10 @@ describe('IELTS core', () => {
     expect(comparison.improved).toContain('Grammatical Range and Accuracy');
     expect(comparison.persistent).toEqual(['grammar.article_usage']);
     expect(comparison.resolved).toEqual(['writing.missing_example']);
+  });
+
+  it('does not mark vocabulary mastered after one recall', () => {
+    expect((updateVocabularyProgress('RECOGNISED', 0, true, false)).status).toBe('UNDERSTOOD');
+    expect((updateVocabularyProgress('RECOGNISED', 0, true, true)).status).toBe('RETRIEVABLE');
   });
 });

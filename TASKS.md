@@ -9,15 +9,22 @@
 - [x] M6 Rewrite loop and draft comparison
 - [x] M7 Error memory
 - [x] M8 Adaptive planner
-- [ ] M9 Vocabulary memory
-- [ ] M10 Speaking Part 1
-- [ ] M11 Reading
-- [ ] M12 Listening
+- [x] M9 Vocabulary memory
+- [x] M10 Speaking Part 1 (text response + browser STT)
+- [x] M11 Reading imported exercise loop
+- [x] M12 Listening imported exercise loop
 - [x] M13 Basic progress history
-- [ ] M14 Diagnostic
-- [ ] M15 Mock test foundation
+- [x] M14 Diagnostic baseline flow
+- [x] M15 Mock test foundation (local verified form is READY; L/R raw scoring, W/S ungraded)
 - [ ] M16 Semantic memory
-- [ ] M17 Local production distribution
+- [x] M17 Local production distribution
+- [x] M18 Portable offline Whisper bundle (local-only validation complete)
+- [x] M19 Mock bank selection, leave-submit guard, sticky submit, and Speaking examiner path
+- [x] M20 Branded logo/favicon, unified bilingual font, and delayed Mock timer start
+- [x] M21 Vocabulary spaced review and Shadowing backend API/persistence
+- [x] M22 Mock expiry/leave guards, route breadcrumb fix, and Playwright QA
+- [x] M23 Backend request initialization and progress-query performance
+- [x] M24 Lesson-before-practice flow with local source fallback
 
 ## Current evidence
 
@@ -25,5 +32,29 @@
 - `pnpm run lint` passes.
 - `pnpm run typecheck` passes.
 - `pnpm run test` passes.
-- `pnpm run build` passes.
-- Browser/runtime smoke test remains required after starting `pnpm dev`.
+- `pnpm run build` passes after releasing the live Prisma engine lock.
+- Baseline migration exists at `prisma/migrations/0001_init`.
+- Browser/runtime smoke covers Learn routing, five imported skill queues, attempt persistence, tutor chat, and Speaking STT.
+- Mock API/UI smoke returns `READY` with zero blockers; start/submit result contract is available.
+- Cambridge 11/17 OCR pilot passes locally; Cambridge 17 remains excluded from Mock import where answer pairs are ambiguous.
+- Cambridge OCR pilot now passes locally with Tesseract `5.5.3.20260724`: Cambridge 11 `146/146`, Cambridge 17 `144/144`, zero/short/unverified `0`; source PDFs unchanged.
+- Local form candidates validated: Cambridge 11 Test 1 `40 Listening + 40 Reading`; Cambridge 17 Test 1 has ambiguous pair answers.
+- Edmicro candidates imported: `2` verified Task 2 prompts and `3` complete Speaking Part 3 sets (`11` questions); no guessed prompts imported.
+- Additive Mock import completed: `93` verified exercises (`40` Listening, `40` Reading, `2` Task 2, `11` Part 3), backup created, no reset; readiness is `READY`.
+- Local portable bundle refreshed with current DB/server dist; isolated local smoke reports health `200` and Mock `READY`.
+- Regression suite covers media security, durable Mock recordings, RAG retrieval, Mock ordering/expiry/scoring, Practice isolation, and tutor failures (`29` tests pass).
+- Portable bundle `D:\IELTSCompass-portable` local isolated-PATH smoke passes: health/web/Mock `200`, Whisper offline self-check, `0` junctions, `42,551` immutable manifest hashes pass; `data\ielts.db` is mutable; clean-machine testing intentionally skipped.
+- Cambridge 17 candidate is explicitly `EXCLUDED_FROM_IMPORT` because `IN EITHER ORDER` pairs remain unresolved; source PDF remains preserved.
+- Vite production chunks are split below warning threshold: React `429 KB`, charts `369 KB`, main `120 KB`, router `30 KB`; no chunk-size warning.
+- Portable staging includes `content/source_catalog.json` and `data/content/fulltext`; `pnpm deploy` restores workspace devDependencies after staging.
+- Local media route serves catalog-allowlisted audio/PDF with range support; missing/traversal refs return `404`.
+- Mock submit returns deterministic Listening/Reading results, Writing `UNGRADED`, and Speaking `ASSESSED` only after validated examiner output.
+- Practice writing submit rejects Diagnostic sessions; Tutor citations verify source hash before grounding.
+- Offline UI has no external font URL and Speaking uses local MediaRecorder/Whisper only.
+- Mock Speaking recordings persist under `data/recordings` with `SpeakingRecording`, owner/session guards, playback, and HTTP range support; Writing remains `UNGRADED` while Speaking assessment is persisted when transcript scoring succeeds.
+- Vocabulary review orders due/low-mastery items, validates cloze answers, and schedules the next review deterministically.
+- Shadowing stores sentence-level captions and local attempts with replay paths; additive migration keeps existing `ContentChunkFts` tables intact.
+- Shadowing YouTube caption retrieval uses IOS Innertube fallback; Playwright verified `ZlMvbjknrIg` with `190` English sentences.
+- Playwright `1.61.0` is a root dev dependency; final Chromium smoke covers all routes, mobile overflow, Mock expiry/leave, Vocabulary focus, Shadowing controls, console errors, and local HTTP failures.
+- Performance baseline/after: `/api/v1/progress` median `34.9ms` to `6.6ms`; `/api/v1/dashboard` current median `4.9ms`; initialization no longer repeats 8 upserts per request.
+- Practice lesson flow: linked lessons open before Task; missing lessons query verified local FTS/content sources lazily; no-source state stays explicit and non-hallucinated.

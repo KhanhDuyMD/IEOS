@@ -15,4 +15,14 @@ Setup:
 pnpm run db:setup
 ```
 
+Fresh database migration path:
+
+```powershell
+pnpm run db:generate
+pnpm run db:migrate
+pnpm run db:seed
+```
+
+`prisma/migrations/0001_init` is the baseline migration. Existing databases created with `db:push` must be baselined before switching to `db:migrate`.
+
 `db:prepare` creates an empty SQLite file first because Prisma's Windows schema engine does not create this relative-path file reliably in a fresh directory.

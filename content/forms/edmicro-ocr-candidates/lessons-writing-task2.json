@@ -1,0 +1,312 @@
+{
+  "schemaVersion": "edmicro-ocr-candidates-v1",
+  "status": "CANDIDATE",
+  "readyForImport": false,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "source": {
+    "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+    "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+    "pages": 212,
+    "pageNumbering": "1-based PDF page"
+  },
+  "extraction": {
+    "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+    "tool": "Poppler pdftoppm + Tesseract",
+    "poppler": "pdftoppm 26.07.0",
+    "tesseract": "5.5.3.20260724",
+    "language": "eng",
+    "renderDpi": 300,
+    "psm": 6,
+    "exactOcrPreserved": true
+  },
+  "candidates": [
+    {
+      "id": "edmicro-writing-task2-pdf-page-026",
+      "promptText": "Some people say that doing a team sport, such as soccer or basketball, is very\npopular because it has many benefits. What are the advantages of doing a team\nsport?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS In Task 2 of the IELTS Writing test, you are asked to write\na 250-word essay. This type of essay consists of an\nintroduction, two or three body paragraphs, and a conclusion. in this unit, you will learn\nhow to write the first body paragraph of an essay which describes the benefits, or\nadvantages, of something.\nThe topic for the first model essay is:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 26,
+        "printedPage": 24
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.861,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": false,
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-042",
+      "promptText": "Some teenagers spend a lot of time playing computer games, and this can cause\nboth social and health problems for them. What are some of the problems caused by\nplaying computer games?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS In this unit, you will learn how to write a body paragraph of a\nTask 2 essay which asks you to describe a problem or an\nissue.\nThe topic for the first model essay is:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 42,
+        "printedPage": 40
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.945,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": false,
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-048",
+      "promptText": "Some teenagers spend a lot of time on social networking sites, such as\nFacebook or MySpace, and this can cause problems for them. What are some\nof the problems caused by putting personal information onto the Internet?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "15 Look at this essay topic and then put the jumbled sentences which follow into the right order to\nmake a paragraph.",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 48,
+        "printedPage": 46
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.952,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": false,
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-066",
+      "promptText": "Some people think that single-sex schools are better for students than co-ed schools.\nTo what extent do you agree with this opinion?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS In this unit, you will learn how to write two body paragraphs of\na Task 2 essay which asks you to give your opinion on an issue.\nModel 1 discusses one side of the issue, and Model 2 discusses the other side. You will\nbe asked to write your own paragraph discussing a third opinion on the same topic.\nThe topic for the model essay is:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 66,
+        "printedPage": 64
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.942,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": false,
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-082",
+      "promptText": "In the world today, there is a problem with food production. As a result, some people\ndo not have enough to eat. Suggest some ways that farmers can solve this problem.",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS In this unit, you will learn how to write two body paragraphs\nof a Task 2 essay which asks you to describe solutions to a\nproblem or an issue.\nThe topic for the first model essay is:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 82,
+        "printedPage": 80
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.926,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": false,
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-090",
+      "promptText": "Some parents believe that there is no harm in allowing their children to watch TV\nprogrammes and movies that contain a lot of violence. To what extent do you agree\nwith this opinion?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS In many IELTS Task 2 essays, you are asked to write about\ntwo sides of an issue and give your opinion. In this unit,\nyou will learn how to write the body paragraphs of an essay giving your opinion on\ncensorship.\nHere is the topic for the first model essay:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 90,
+        "printedPage": 88
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.95,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": false,
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-098",
+      "promptText": "Some countries attempt to solve the problem of traffic congestion by limiting the\nuse of cars in inner-city areas. What are the advantages and disadvantages of this\napproach to urban planning?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS Some Task 2 essays ask the writer to discuss the\nadvantages or disadvantages of something. In this unit,\nyou will learn how to write an introduction and two body paragraphs of an essay\nwhich discusses advantages and disadvantages.\nHere is the topic for the first model essay:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 98,
+        "printedPage": 96
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.84,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": true,
+        "uncertainties": [
+          "Non-prompt page OCR is noisy; prompt text retained without correction."
+        ]
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-130",
+      "promptText": "Young people who are still at school often feel just as much stress as working\nadults. What are some of the causes of this stress, and how does it affect individual\nstudents?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS Some IELTS Task 2 essays ask the writer to describe the\ncauses and effects of an issue. In this unit, you will write an\nintroduction and two body paragraphs for an essay which discusses causes and effects.\nThe topic for the first model essay is:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 130,
+        "printedPage": 128
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.939,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": false,
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-136",
+      "promptText": "In some countries in the world, youths commonly commit crimes such as\ntheft or even violence. What are some of the causes of youth crime, and how\ndoes this affect the youths themselves and society as a whole?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "Guided Writing\nHere is the topic for Model 2:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 136,
+        "printedPage": 134
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.925,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": false,
+        "uncertainties": []
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-137",
+      "promptText": "Hamework is part of high school students� life. Some people think that\nstudents get too much homework nowadays. Why do you think students get\nmore hamework now than before, and what are the possible results of this?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "Writing Practice\n25 Write your own introduction and two body paragraphs for an essay on the following topic:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 137,
+        "printedPage": 135
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.918,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": true,
+        "uncertainties": [
+          "OCR emitted Hamework and hamework; U+FFFD in students� life. Text preserved; no correction applied."
+        ]
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-154",
+      "promptText": "The Olympic Games is a major international sporting event, and the opportunity to host\nthis event is keenly contested by many countries. In your opinion, what are the major\nbenefits and drawbacks of hosting an international sporting event such as the Olympic\nGames?",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS ae . . we . .\nIn this unit, you will practise writing an introduction and two\nbody paragraphs for a Task 2 essay. This essay asks you to\nwrite about advantages and disadvantages, and then to give your opinion.\nHere is the topic for the first model:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 154,
+        "printedPage": 152
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.785,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": true,
+        "uncertainties": [
+          "Page mean confidence is 0.785; surrounding OCR is noisy. Prompt retained as OCR output, including Olympic Games is."
+        ]
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-162",
+      "promptText": "Some people say that mobile phones represent a danger to users because of the\npossible health issues, such as cancer or brain damage, associated with them. Others\nsay that mobile phones are a great benefit to mankind.\nEvaluate these two viewpoints and give your own opinion.",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS a . . i . .\nin this unit, you will practise writing an introduction, two body\nparagraphs, and a conclusion for a Task 2 essay. In this essay,\nyou are asked to evaluate two points of view and say which one you agree with.\nHere is the topic for the first model essay:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 162,
+        "printedPage": 160
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.918,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": true,
+        "uncertainties": [
+          "OCR artifacts appear in surrounding header text; prompt retained without correction."
+        ]
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-167",
+      "promptText": "Some people say that it is dangerous to use cell phones in cars because of the risk of accidents. Others\nbelieve that having a cell phone in your car is better for safety. Evaluate these two viewpoints and give\nyour own opinion.",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "Writing conclusions (1): Identify parts of a conclusion\nConclusions go at the end of the essay. In IELTS Task 2 writing, they should be short,\nonly one or two sentences. You need to:\n* � briefly summarise your ideas\n* give your opinion\n12 Look at the conclusion in Model 1. Find the summarising part and the opinion part.\nGuided Writing\nHere is the topic for Model 2:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 167,
+        "printedPage": 165
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.952,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": true,
+        "uncertainties": [
+          "Surrounding bullet marker was emitted as U+FFFD; prompt text retained."
+        ]
+      }
+    },
+    {
+      "id": "edmicro-writing-task2-pdf-page-170",
+      "promptText": "The increase in tourist numbers is causing damage to famous places, such as the\nSistine Chapel and the Great Wall of China. Describe some of the causes of these\nproblems and suggest some solutions for them.",
+      "taskType": "TASK_2",
+      "surroundingTaskInstructions": "This Unit and IELTS In this unit, you will practise writing an introduction, two body\n- paragraphs, and a conclusion for a Task 2 essay. This essay\nis asking you to write about problems and solutions.\nHere is the topic for the first model essay:",
+      "source": {
+        "path": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách IELTS\\Lessons for IELTS\\IELTS Lessons for Writing.pdf",
+        "sha256": "adc2e813bc26da6188dbccd126c13769ff951392296f529af30ddf2861439753",
+        "page": 170,
+        "printedPage": 168
+      },
+      "extraction": {
+        "method": "local Poppler pdftoppm -r 300 -png + local Tesseract -l eng --psm 6",
+        "confidence": 0.723,
+        "confidenceBasis": "Mean full-page Tesseract TSV word confidence, 0-1; prompt boundary reviewed from rendered page.",
+        "uncertain": true,
+        "uncertainties": [
+          "Page mean confidence is 0.723; surrounding header/image OCR is noisy. Prompt retained as OCR output."
+        ]
+      }
+    }
+  ],
+  "blockers": [
+    "OCR candidates only; no SQLite/import attempted.",
+    "OCR uncertainty is preserved in each record; no text was silently corrected."
+  ],
+  "validation": {
+    "sourceHash": "PASS",
+    "pdfPageCount": "PASS",
+    "selfCheck": "PASS"
+  }
+}

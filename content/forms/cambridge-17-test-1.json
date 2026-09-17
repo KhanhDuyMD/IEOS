@@ -1,0 +1,2719 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-17-test-1",
+  "status": "EXCLUDED_FROM_IMPORT",
+  "scope": [
+    "LISTENING",
+    "READING"
+  ],
+  "readyForImport": false,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 17/Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "bytes": 2950946,
+      "catalogSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": 144
+    },
+    "audioArchive": {
+      "sourceId": "src-f5326dacfe673023",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 17/Audio cam 17.zip",
+      "sha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+      "bytes": 113006798,
+      "catalogSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+      "memberCountForTest1": 4,
+      "members": {
+        "1": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "2": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "3": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "4": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        }
+      }
+    }
+  },
+  "answerKey": {
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+    "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+    "listeningLocator": "pdf-page=119;test=1;skill=LISTENING",
+    "readingLocator": "pdf-page=120;test=1;skill=READING"
+  },
+  "sections": {
+    "LISTENING": [
+      {
+        "id": "L01",
+        "number": 1,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=1",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=1",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=1",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=1"
+        },
+        "answer": "litter",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "1 litter"
+      },
+      {
+        "id": "L02",
+        "number": 2,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=2",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=2",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=2",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=2"
+        },
+        "answer": "dogs",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "2 dogs"
+      },
+      {
+        "id": "L03",
+        "number": 3,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=3",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=3",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=3",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=3"
+        },
+        "answer": "insects",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "3 insects"
+      },
+      {
+        "id": "L04",
+        "number": 4,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=4",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=4",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=4",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=4"
+        },
+        "answer": "butterflies",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "4 butterflies"
+      },
+      {
+        "id": "L05",
+        "number": 5,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=5",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=5",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=5",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=5"
+        },
+        "answer": "wall",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "5 wall"
+      },
+      {
+        "id": "L06",
+        "number": 6,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=6",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=6",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=6",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=6"
+        },
+        "answer": "island",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "6 island"
+      },
+      {
+        "id": "L07",
+        "number": 7,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=7",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=7",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=7",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=7"
+        },
+        "answer": "boots",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "7 boots"
+      },
+      {
+        "id": "L08",
+        "number": 8,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=8",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=8",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=8",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=8"
+        },
+        "answer": "beginners",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "8 beginners"
+      },
+      {
+        "id": "L09",
+        "number": 9,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=9",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=9",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=9",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=9"
+        },
+        "answer": "spoons",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "9 spoons"
+      },
+      {
+        "id": "L10",
+        "number": 10,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=10",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=10",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=10",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=10"
+        },
+        "answer": [
+          "35",
+          "thirty five"
+        ],
+        "answerMode": "ALTERNATIVES",
+        "answerKeyRaw": "10 35 / thirty five"
+      },
+      {
+        "id": "L11",
+        "number": 11,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=11",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=11",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=11",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=11"
+        },
+        "answer": "A",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "11 A"
+      },
+      {
+        "id": "L12",
+        "number": 12,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=12",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=12",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=12",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=12"
+        },
+        "answer": "C",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "12 C"
+      },
+      {
+        "id": "L13",
+        "number": 13,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=13",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=13",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=13",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=13"
+        },
+        "answer": "B",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "13 B"
+      },
+      {
+        "id": "L14",
+        "number": 14,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=14",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=14",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=14",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=14"
+        },
+        "answer": "B",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "14 B"
+      },
+      {
+        "id": "L15",
+        "number": 15,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=15",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=15-16",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=15",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=15-16"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "A",
+          "D"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "15&16 IN EITHER ORDER: A, D",
+        "answerConstraint": {
+          "questions": [
+            "L15",
+            "L16"
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=15-16"
+        }
+      },
+      {
+        "id": "L16",
+        "number": 16,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=16",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=15-16",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=16",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=15-16"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "A",
+          "D"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "15&16 IN EITHER ORDER: A, D",
+        "answerConstraint": {
+          "questions": [
+            "L15",
+            "L16"
+          ],
+          "answers": [
+            "A",
+            "D"
+          ],
+          "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=15-16"
+        }
+      },
+      {
+        "id": "L17",
+        "number": 17,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=17",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=17-18",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=17",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=17-18"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "B",
+          "C"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "17&18 IN EITHER ORDER: B, C",
+        "answerConstraint": {
+          "questions": [
+            "L17",
+            "L18"
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=17-18"
+        }
+      },
+      {
+        "id": "L18",
+        "number": 18,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=18",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=17-18",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=18",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=17-18"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "B",
+          "C"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "17&18 IN EITHER ORDER: B, C",
+        "answerConstraint": {
+          "questions": [
+            "L17",
+            "L18"
+          ],
+          "answers": [
+            "B",
+            "C"
+          ],
+          "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=17-18"
+        }
+      },
+      {
+        "id": "L19",
+        "number": 19,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=19",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=19-20",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=19",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=19-20"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "D",
+          "E"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "19&20 IN EITHER ORDER: D, E",
+        "answerConstraint": {
+          "questions": [
+            "L19",
+            "L20"
+          ],
+          "answers": [
+            "D",
+            "E"
+          ],
+          "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=19-20"
+        }
+      },
+      {
+        "id": "L20",
+        "number": 20,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=20",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=19-20",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=20",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=19-20"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "D",
+          "E"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "19&20 IN EITHER ORDER: D, E",
+        "answerConstraint": {
+          "questions": [
+            "L19",
+            "L20"
+          ],
+          "answers": [
+            "D",
+            "E"
+          ],
+          "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=19-20"
+        }
+      },
+      {
+        "id": "L21",
+        "number": 21,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=21",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=21",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=21",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=21"
+        },
+        "answer": "A",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "21 A"
+      },
+      {
+        "id": "L22",
+        "number": 22,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=22",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=22",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=22",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=22"
+        },
+        "answer": "B",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "22 B"
+      },
+      {
+        "id": "L23",
+        "number": 23,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=23",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=23",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=23",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=23"
+        },
+        "answer": "B",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "23 B"
+      },
+      {
+        "id": "L24",
+        "number": 24,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=24",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=24",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=24",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=24"
+        },
+        "answer": "A",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "24 A"
+      },
+      {
+        "id": "L25",
+        "number": 25,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=25",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=25",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=25",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=25"
+        },
+        "answer": "C",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "25 C"
+      },
+      {
+        "id": "L26",
+        "number": 26,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=26",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=26",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=26",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=26"
+        },
+        "answer": "C",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "26 C"
+      },
+      {
+        "id": "L27",
+        "number": 27,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=27",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=27",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=27",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=27"
+        },
+        "answer": "A",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "27 A"
+      },
+      {
+        "id": "L28",
+        "number": 28,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=28",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=28",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=28",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=28"
+        },
+        "answer": "E",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "28 E"
+      },
+      {
+        "id": "L29",
+        "number": 29,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=29",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=29",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=29",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=29"
+        },
+        "answer": "F",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "29 F"
+      },
+      {
+        "id": "L30",
+        "number": 30,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=30",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=30",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=30",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=30"
+        },
+        "answer": "C",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "30 C"
+      },
+      {
+        "id": "L31",
+        "number": 31,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=31",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=31",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=31",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=31"
+        },
+        "answer": "puzzle",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "31 puzzle"
+      },
+      {
+        "id": "L32",
+        "number": 32,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=32",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=32",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=32",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=32"
+        },
+        "answer": "logic",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "32 logic"
+      },
+      {
+        "id": "L33",
+        "number": 33,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=33",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=33",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=33",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=33"
+        },
+        "answer": "confusion",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "33 confusion"
+      },
+      {
+        "id": "L34",
+        "number": 34,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=34",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=34",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=34",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=34"
+        },
+        "answer": "meditation",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "34 meditation"
+      },
+      {
+        "id": "L35",
+        "number": 35,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=35",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=35",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=35",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=35"
+        },
+        "answer": "stone",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "35 stone"
+      },
+      {
+        "id": "L36",
+        "number": 36,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=36",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=36",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=36",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=36"
+        },
+        "answer": "coins",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "36 coins"
+      },
+      {
+        "id": "L37",
+        "number": 37,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=37",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=37",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=37",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=37"
+        },
+        "answer": "tree",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "37 tree"
+      },
+      {
+        "id": "L38",
+        "number": 38,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=38",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=38",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=38",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=38"
+        },
+        "answer": "breathing",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "38 breathing"
+      },
+      {
+        "id": "L39",
+        "number": 39,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=39",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=39",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=39",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=39"
+        },
+        "answer": "paper",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "39 paper"
+      },
+      {
+        "id": "L40",
+        "number": 40,
+        "skill": "LISTENING",
+        "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=40",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "audioRef": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3"
+        },
+        "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=40",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=40",
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=40"
+        },
+        "answer": "anxiety",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "40 anxiety"
+      }
+    ],
+    "READING": [
+      {
+        "id": "R01",
+        "number": 1,
+        "skill": "READING",
+        "questionLocator": "pdf-page=18;test=1;skill=READING;question=1",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=1",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=1",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=1"
+        },
+        "answer": "population",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "1 population"
+      },
+      {
+        "id": "R02",
+        "number": 2,
+        "skill": "READING",
+        "questionLocator": "pdf-page=18;test=1;skill=READING;question=2",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=2",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=2",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=2"
+        },
+        "answer": "suburbs",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "2 suburbs"
+      },
+      {
+        "id": "R03",
+        "number": 3,
+        "skill": "READING",
+        "questionLocator": "pdf-page=18;test=1;skill=READING;question=3",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=3",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=3",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=3"
+        },
+        "answer": "businessmen",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "3 businessmen"
+      },
+      {
+        "id": "R04",
+        "number": 4,
+        "skill": "READING",
+        "questionLocator": "pdf-page=18;test=1;skill=READING;question=4",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=4",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=4",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=4"
+        },
+        "answer": "funding",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "4 funding"
+      },
+      {
+        "id": "R05",
+        "number": 5,
+        "skill": "READING",
+        "questionLocator": "pdf-page=18;test=1;skill=READING;question=5",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=5",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=5",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=5"
+        },
+        "answer": "press",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "5 press"
+      },
+      {
+        "id": "R06",
+        "number": 6,
+        "skill": "READING",
+        "questionLocator": "pdf-page=18;test=1;skill=READING;question=6",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=6",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=6",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=6"
+        },
+        "answer": "soil",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "6 soil"
+      },
+      {
+        "id": "R07",
+        "number": 7,
+        "skill": "READING",
+        "questionLocator": "pdf-page=19;test=1;skill=READING;question=7",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=7",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=7",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=7"
+        },
+        "answer": "FALSE",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "7 FALSE"
+      },
+      {
+        "id": "R08",
+        "number": 8,
+        "skill": "READING",
+        "questionLocator": "pdf-page=19;test=1;skill=READING;question=8",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=8",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=8",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=8"
+        },
+        "answer": "NOT GIVEN",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "8 NOT GIVEN"
+      },
+      {
+        "id": "R09",
+        "number": 9,
+        "skill": "READING",
+        "questionLocator": "pdf-page=19;test=1;skill=READING;question=9",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=9",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=9",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=9"
+        },
+        "answer": "TRUE",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "9 TRUE"
+      },
+      {
+        "id": "R10",
+        "number": 10,
+        "skill": "READING",
+        "questionLocator": "pdf-page=19;test=1;skill=READING;question=10",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=10",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=10",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=10"
+        },
+        "answer": "TRUE",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "10 TRUE"
+      },
+      {
+        "id": "R11",
+        "number": 11,
+        "skill": "READING",
+        "questionLocator": "pdf-page=19;test=1;skill=READING;question=11",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=11",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=11",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=11"
+        },
+        "answer": "FALSE",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "11 FALSE"
+      },
+      {
+        "id": "R12",
+        "number": 12,
+        "skill": "READING",
+        "questionLocator": "pdf-page=19;test=1;skill=READING;question=12",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=12",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=12",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=12"
+        },
+        "answer": "FALSE",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "12 FALSE"
+      },
+      {
+        "id": "R13",
+        "number": 13,
+        "skill": "READING",
+        "questionLocator": "pdf-page=19;test=1;skill=READING;question=13",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=16-17;test=1;reading-passage=1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            16,
+            17
+          ],
+          "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=13",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=13",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=13"
+        },
+        "answer": "NOT GIVEN",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "13 NOT GIVEN"
+      },
+      {
+        "id": "R14",
+        "number": 14,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=14",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=14",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=14",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=14"
+        },
+        "answer": "A",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "14 A"
+      },
+      {
+        "id": "R15",
+        "number": 15,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=15",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=15",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=15",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=15"
+        },
+        "answer": "F",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "15 F"
+      },
+      {
+        "id": "R16",
+        "number": 16,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=16",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=16",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=16",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=16"
+        },
+        "answer": "E",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "16 E"
+      },
+      {
+        "id": "R17",
+        "number": 17,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=17",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=17",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=17",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=17"
+        },
+        "answer": "D",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "17 D"
+      },
+      {
+        "id": "R18",
+        "number": 18,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=18",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=18",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=18",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=18"
+        },
+        "answer": "fortress",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "18 fortress"
+      },
+      {
+        "id": "R19",
+        "number": 19,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=19",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=19",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=19",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=19"
+        },
+        "answer": "bullfights",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "19 bullfights"
+      },
+      {
+        "id": "R20",
+        "number": 20,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=20",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=20",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=20",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=20"
+        },
+        "answer": "opera",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "20 opera"
+      },
+      {
+        "id": "R21",
+        "number": 21,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=21",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=21",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=21",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=21"
+        },
+        "answer": "salt",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "21 salt"
+      },
+      {
+        "id": "R22",
+        "number": 22,
+        "skill": "READING",
+        "questionLocator": "pdf-page=22;test=1;skill=READING;question=22",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=22",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=22",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=22"
+        },
+        "answer": "shops",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "22 shops"
+      },
+      {
+        "id": "R23",
+        "number": 23,
+        "skill": "READING",
+        "questionLocator": "pdf-page=23;test=1;skill=READING;question=23",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=23-24",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=23",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=23-24"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "C",
+          "D"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "23&24 IN EITHER ORDER: C, D",
+        "answerConstraint": {
+          "questions": [
+            "R23",
+            "R24"
+          ],
+          "answers": [
+            "C",
+            "D"
+          ],
+          "sourceLocator": "pdf-page=120;test=1;skill=READING;questions=23-24"
+        }
+      },
+      {
+        "id": "R24",
+        "number": 24,
+        "skill": "READING",
+        "questionLocator": "pdf-page=23;test=1;skill=READING;question=24",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=23-24",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=24",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=23-24"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "C",
+          "D"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "23&24 IN EITHER ORDER: C, D",
+        "answerConstraint": {
+          "questions": [
+            "R23",
+            "R24"
+          ],
+          "answers": [
+            "C",
+            "D"
+          ],
+          "sourceLocator": "pdf-page=120;test=1;skill=READING;questions=23-24"
+        }
+      },
+      {
+        "id": "R25",
+        "number": 25,
+        "skill": "READING",
+        "questionLocator": "pdf-page=23;test=1;skill=READING;question=25",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=25-26",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=25",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=25-26"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "B",
+          "E"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "25&26 IN EITHER ORDER: B, E",
+        "answerConstraint": {
+          "questions": [
+            "R25",
+            "R26"
+          ],
+          "answers": [
+            "B",
+            "E"
+          ],
+          "sourceLocator": "pdf-page=120;test=1;skill=READING;questions=25-26"
+        }
+      },
+      {
+        "id": "R26",
+        "number": 26,
+        "skill": "READING",
+        "questionLocator": "pdf-page=23;test=1;skill=READING;question=26",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=20-21;test=1;reading-passage=2",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            20,
+            21
+          ],
+          "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=25-26",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=26",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=25-26"
+        },
+        "answer": null,
+        "answerCandidates": [
+          "B",
+          "E"
+        ],
+        "answerMode": "PAIR_IN_EITHER_ORDER",
+        "answerKeyRaw": "25&26 IN EITHER ORDER: B, E",
+        "answerConstraint": {
+          "questions": [
+            "R25",
+            "R26"
+          ],
+          "answers": [
+            "B",
+            "E"
+          ],
+          "sourceLocator": "pdf-page=120;test=1;skill=READING;questions=25-26"
+        }
+      },
+      {
+        "id": "R27",
+        "number": 27,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=27",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=27",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=27",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=27"
+        },
+        "answer": "H",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "27 H"
+      },
+      {
+        "id": "R28",
+        "number": 28,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=28",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=28",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=28",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=28"
+        },
+        "answer": "J",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "28 J"
+      },
+      {
+        "id": "R29",
+        "number": 29,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=29",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=29",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=29",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=29"
+        },
+        "answer": "F",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "29 F"
+      },
+      {
+        "id": "R30",
+        "number": 30,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=30",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=30",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=30",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=30"
+        },
+        "answer": "B",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "30 B"
+      },
+      {
+        "id": "R31",
+        "number": 31,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=31",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=31",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=31",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=31"
+        },
+        "answer": "D",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "31 D"
+      },
+      {
+        "id": "R32",
+        "number": 32,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=32",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=32",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=32",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=32"
+        },
+        "answer": "NOT GIVEN",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "32 NOT GIVEN"
+      },
+      {
+        "id": "R33",
+        "number": 33,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=33",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=33",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=33",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=33"
+        },
+        "answer": "NO",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "33 NO"
+      },
+      {
+        "id": "R34",
+        "number": 34,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=34",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=34",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=34",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=34"
+        },
+        "answer": "NO",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "34 NO"
+      },
+      {
+        "id": "R35",
+        "number": 35,
+        "skill": "READING",
+        "questionLocator": "pdf-page=26;test=1;skill=READING;question=35",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=35",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=35",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=35"
+        },
+        "answer": "YES",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "35 YES"
+      },
+      {
+        "id": "R36",
+        "number": 36,
+        "skill": "READING",
+        "questionLocator": "pdf-page=27;test=1;skill=READING;question=36",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=36",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=36",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=36"
+        },
+        "answer": "B",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "36 B"
+      },
+      {
+        "id": "R37",
+        "number": 37,
+        "skill": "READING",
+        "questionLocator": "pdf-page=27;test=1;skill=READING;question=37",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=37",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=37",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=37"
+        },
+        "answer": "C",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "37 C"
+      },
+      {
+        "id": "R38",
+        "number": 38,
+        "skill": "READING",
+        "questionLocator": "pdf-page=27;test=1;skill=READING;question=38",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=38",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=38",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=38"
+        },
+        "answer": "A",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "38 A"
+      },
+      {
+        "id": "R39",
+        "number": 39,
+        "skill": "READING",
+        "questionLocator": "pdf-page=27;test=1;skill=READING;question=39",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=39",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=39",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=39"
+        },
+        "answer": "B",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "39 B"
+      },
+      {
+        "id": "R40",
+        "number": 40,
+        "skill": "READING",
+        "questionLocator": "pdf-page=27;test=1;skill=READING;question=40",
+        "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+        "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+        "passageRef": {
+          "kind": "PASSAGE",
+          "ref": "pdf-pages=24-25;test=1;reading-passage=3",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "pages": [
+            24,
+            25
+          ],
+          "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+        },
+        "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=40",
+        "provenance": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=40",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=40"
+        },
+        "answer": "D",
+        "answerMode": "SINGLE",
+        "answerKeyRaw": "40 D"
+      }
+    ]
+  },
+  "validation": {
+    "status": "PASS_WITH_BLOCKERS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "locators": "PASS",
+      "audioRefs": "PASS",
+      "passageRefs": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [
+      "LISTENING questions 15-16, 17-18, and 19-20 use IN EITHER ORDER answer keys; per-question assignment intentionally omitted.",
+      "READING questions 23-24 and 25-26 use IN EITHER ORDER answer keys; per-question assignment intentionally omitted.",
+      "Candidate scope contains LISTENING and READING only; it is not a complete four-skill Mock form."
+    ]
+  },
+  "blockers": [
+    "LISTENING questions 15-16, 17-18, and 19-20 use IN EITHER ORDER answer keys; per-question assignment intentionally omitted.",
+    "READING questions 23-24 and 25-26 use IN EITHER ORDER answer keys; per-question assignment intentionally omitted.",
+    "Candidate scope contains LISTENING and READING only; it is not a complete four-skill Mock form."
+  ],
+  "exclusionReason": "IN EITHER ORDER answer pairs remain unresolved; source retained for manual review only."
+}

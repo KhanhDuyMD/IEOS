@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "mock-content-pilot-v1",
+  "generatedAt": "2026-09-14T14:42:10.063514+00:00",
+  "mode": "DRY-RUN",
+  "root": "D:\\IEOS",
+  "catalogPath": "D:\\IEOS\\content\\source_catalog.json",
+  "rights": {
+    "path": "D:\\IEOS\\content\\rights_override.json",
+    "rightsStatus": "LICENSED",
+    "storagePolicy": "FULL_TEXT_ALLOWED"
+  },
+  "catalog": {
+    "files": 855,
+    "existingFiles": 855,
+    "audioAssets": 653,
+    "audioAssetsWithoutSha256": 653,
+    "passageSources": 13,
+    "answerKeyFiles": 7,
+    "filesWithSha256": 202
+  },
+  "contentRoot": "D:\\IEOS\\content",
+  "manifest": null,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "importPerformed": false,
+  "resetPerformed": false,
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40
+  },
+  "candidateFormCount": 0,
+  "selectedForm": null,
+  "candidateForms": [],
+  "formInvariants": {
+    "requiredCounts": {
+      "status": "FAIL",
+      "detail": "No candidate form mapping exists."
+    },
+    "questionIds": {
+      "status": "FAIL",
+      "detail": "No candidate form mapping exists."
+    },
+    "answerKeys": {
+      "status": "FAIL",
+      "detail": "No candidate form mapping exists."
+    },
+    "audioRefs": {
+      "status": "FAIL",
+      "detail": "No candidate form mapping exists."
+    },
+    "passageRefs": {
+      "status": "FAIL",
+      "detail": "No candidate form mapping exists."
+    },
+    "sourceHashProvenance": {
+      "status": "FAIL",
+      "detail": "No candidate form mapping exists."
+    }
+  },
+  "observedDerived": {
+    "files": 18,
+    "lessons": 18,
+    "exerciseCounts": {
+      "LISTENING": 94,
+      "READING": 96
+    },
+    "questionIdCounts": {
+      "LISTENING": 94,
+      "READING": 96
+    },
+    "uniqueQuestionIdCounts": {
+      "LISTENING": 94,
+      "READING": 96
+    },
+    "answerCounts": {
+      "LISTENING": 94,
+      "READING": 96
+    },
+    "audioRefs": 0,
+    "passageRefs": 0,
+    "questionIds": 104,
+    "provenanceSourceIds": 20,
+    "provenanceLocators": 100
+  },
+  "blockers": [
+    "No Mock form mapping found in content JSON; derived lessons are not form mappings.",
+    "Listening and Reading question IDs, answer keys, audio/passage refs, source hashes, and provenance are not mapped to one form.",
+    "Catalog answer-key files and media assets have no question-level form mapping.",
+    "No audio reference exists in derived Listening exercises.",
+    "No passage reference exists in derived Reading exercises."
+  ],
+  "readyForImport": false,
+  "gateRule": "readyForImport=true only when one form has exact counts, unique question IDs, answer keys, stimulus refs, catalog-backed source/hash, and provenance for every question."
+}

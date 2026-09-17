@@ -1,7 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import type { PrismaClient } from '@prisma/client';
+import { ZodError } from 'zod';
 import { createProvider, type ModelProvider } from '@ielts/ai-core';
-import { writingAssessmentSchema, type WritingAssessment, type WritingComparison } from '@ielts/shared';
+import { speakingAssessmentSchema, writingAssessmentSchema, type SpeakingAssessment, type WritingAssessment, type WritingComparison } from '@ielts/shared';
 import { compareWritingAssessments, detectWritingErrors, updateErrorMastery, updateEstimatedBand } from '@ielts/core';
 import { config } from './config';
 import { recordAgentRun } from './agent-log';
@@ -10,6 +11,29 @@ import { getProviderConfig, getWritingExercise } from './repositories';
 import { refreshStudyPlan } from './planner-service';
 
 const promptVersion = 'writing-examiner-v1';
+const speakingPromptVersion = 'speaking-examiner-v1';
+
+export type SpeakingAssessmentInput = {
+  transcript: string;
+  prompt?: string;
+  sessionId?: string;
+  context?: Record<string, unknown>;
+};
+
+export type SpeakingAssessmentResult = {
+  assessment: SpeakingAssessment;
+  provider: {
+    type: ModelProvider['type'];
+    model: string;
+    promptVersion: string;
+  };
+};
+
+function retryableProviderError(error: unknown): boolean {
+  if (error instanceof ZodError) return true;
+  const message = error instanceof Error ? error.message : '';
+  return /invalid JSON|structured output|fetch failed|timeout|aborted|(?:request failed): (408|429|5\d\d)/i.test(message);
+}
 
 function countWords(value: string): number {
   return value.trim().split(/\s+/).filter(Boolean).length;
@@ -65,7 +89,7 @@ async function assessWithRetry(prisma: PrismaClient, provider: ModelProvider, se
         schemaName: 'WritingAssessment',
         schema: writingAssessmentSchema,
         messages: [
-          { role: 'system', content: 'Act as an IELTS Writing Task 2 examiner. Return JSON matching the requested schema.' },
+          { role: 'system', content: `Act as an IELTS Writing Task 2 examiner. Return JSON matching the requested schema.${attempt ? ' Previous output failed validation; return only corrected JSON.' : ''}` },
           { role: 'user', content: `Prompt:\n${prompt}\n\nLearner response:\n${response}` },
         ],
         context: { prompt, response },
@@ -87,6 +111,7 @@ async function assessWithRetry(prisma: PrismaClient, provider: ModelProvider, se
       return result;
     } catch (error) {
       lastError = error;
+      const shouldRetry = attempt === 0 && retryableProviderError(error);
       await recordAgentRun(prisma, {
         runId,
         learnerId: config.learnerId,
@@ -95,20 +120,94 @@ async function assessWithRetry(prisma: PrismaClient, provider: ModelProvider, se
         provider: provider.type,
         model: provider.model,
         promptVersion,
-        status: attempt === 0 ? 'RETRIED' : 'FAILED',
+        status: shouldRetry ? 'RETRIED' : 'FAILED',
         inputSummary: `Task 2 response, ${countWords(response)} words`,
         outputSummary: '',
         latencyMs: Date.now() - started,
         errorMessage: error instanceof Error ? error.message : 'Unknown provider error',
         trace: { attempt: attempt + 1, isolatedFromTutor: true },
       });
+      if (!shouldRetry) break;
     }
   }
   throw lastError instanceof Error ? lastError : new Error('Writing assessment failed');
 }
 
+function speakingLogError(error: unknown): string {
+  return error instanceof ZodError ? 'Speaking assessment schema validation failed' : 'Speaking assessment provider failed';
+}
+
+export async function assessSpeakingTranscript(prisma: PrismaClient, input: SpeakingAssessmentInput): Promise<SpeakingAssessmentResult> {
+  const provider = await providerFor(prisma);
+  const context = {
+    ...input.context,
+    transcript: input.transcript,
+    ...(input.prompt === undefined ? {} : { prompt: input.prompt }),
+  };
+  let lastError: unknown;
+
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    const started = Date.now();
+    let assessment: SpeakingAssessment;
+    try {
+      assessment = speakingAssessmentSchema.parse(await provider.structured({
+        schemaName: 'SpeakingAssessment',
+        schema: speakingAssessmentSchema,
+        messages: [
+          { role: 'system', content: 'Act as an IELTS Speaking examiner. Return JSON matching the requested schema.' },
+          { role: 'user', content: `${input.prompt ? `Prompt:\n${input.prompt}\n\n` : ''}Learner transcript:\n${input.transcript}` },
+        ],
+        context,
+      }));
+    } catch (error) {
+      lastError = error;
+      await recordAgentRun(prisma, {
+        runId: randomUUID(),
+        learnerId: config.learnerId,
+        sessionId: input.sessionId,
+        agentRole: 'Speaking Examiner',
+        provider: provider.type,
+        model: provider.model,
+        promptVersion: speakingPromptVersion,
+        status: attempt === 0 ? 'RETRIED' : 'FAILED',
+        inputSummary: `Speaking transcript, ${countWords(input.transcript)} words`,
+        outputSummary: '',
+        latencyMs: Date.now() - started,
+        errorMessage: speakingLogError(error),
+        trace: { attempt: attempt + 1, schemaValidated: false },
+      });
+      continue;
+    }
+    await recordAgentRun(prisma, {
+      runId: randomUUID(),
+      learnerId: config.learnerId,
+      sessionId: input.sessionId,
+      agentRole: 'Speaking Examiner',
+      provider: provider.type,
+      model: provider.model,
+      promptVersion: speakingPromptVersion,
+      status: attempt === 0 ? 'SUCCESS' : 'RETRIED',
+      inputSummary: `Speaking transcript, ${countWords(input.transcript)} words`,
+      outputSummary: `Band ${assessment.overallBand}; confidence ${assessment.confidence}`,
+      latencyMs: Date.now() - started,
+      trace: { attempt: attempt + 1, schemaValidated: true },
+    });
+    return { assessment, provider: { type: provider.type, model: provider.model, promptVersion: speakingPromptVersion } };
+  }
+
+  throw lastError instanceof Error ? lastError : new Error('Speaking assessment failed');
+}
+
 export async function completeWritingSubmission(prisma: PrismaClient, sessionId: string, response: string, draftNumber: number) {
-  const session = await prisma.studySession.findFirst({ where: { id: sessionId, learnerId: config.learnerId, skill: 'WRITING' } });
+  const session = await prisma.studySession.findFirst({
+    where: {
+      id: sessionId,
+      learnerId: config.learnerId,
+      skill: 'WRITING',
+      mode: 'PRACTICE',
+      status: { in: ['CREATED', 'ACTIVE', 'WAITING_FOR_USER'] },
+    },
+  });
   if (!session) throw new Error('Writing session not found');
   if (draftNumber === 2 && !(await prisma.assessment.findFirst({ where: { sessionId, assessmentType: 'WRITING', draftNumber: 1 } }))) {
     throw new Error('Draft 1 must be assessed before Draft 2');

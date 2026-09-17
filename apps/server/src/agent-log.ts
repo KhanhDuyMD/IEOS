@@ -43,6 +43,6 @@ export async function recordAgentRun(prisma: PrismaClient, input: AgentRunInput)
     await mkdir(path.dirname(logPath), { recursive: true });
     await appendFile(logPath, `${JSON.stringify({ ...input, trace: input.trace ?? {} })}\n`, 'utf8');
   } catch (error) {
-    logger.warn({ error }, 'Could not append agent JSONL log');
+    logger.warn({ err: error }, 'Could not append agent JSONL log');
   }
 }

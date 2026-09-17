@@ -7,7 +7,7 @@ React/Vite -> Express API -> services -> repositories -> Prisma -> SQLite
 
 `packages/core` owns IELTS domain logic. `packages/shared` owns API DTOs and Zod schemas. `packages/ai-core` owns provider-specific calls. `apps/server` owns persistence and workflow orchestration. `apps/web` never calls a model directly.
 
-SQLite remains authoritative. Agent output is validated before persistence. Semantic retrieval is deferred.
+SQLite remains authoritative. Agent output is validated before persistence. Local lexical retrieval uses SQLite FTS5; semantic embeddings remain deferred.
 
 Writing submission flow:
 

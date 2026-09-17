@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type { DashboardSnapshot, ErrorPatternSnapshot, ProfileUpdate, ProviderConfigInput, WritingAssessment, WritingComparison } from '@ielts/shared';
+import type { DashboardSnapshot, DiagnosticResultSnapshot, DiagnosticStartSnapshot, DiagnosticSubmitInput, ErrorPatternSnapshot, MockReadinessSnapshot, MockResponse, MockSessionOptions, MockSessionSnapshot, PracticeAnswerInput, PracticeAttemptSnapshot, PracticeExerciseSnapshot, ProfileUpdate, ProviderConfigInput, ShadowingAttemptSnapshot, ShadowingClipCreateInput, ShadowingClipSnapshot, Skill, TutorMessage, TutorReply, VocabularyItemSnapshot, VocabularyReviewResult, VocabularyReviewSnapshot, WritingAssessment, WritingComparison } from '@ielts/shared';
 
 type PracticeResult = {
   sessionId: string;
@@ -19,41 +19,158 @@ type ProgressSnapshot = {
 
 type ProviderView = ProviderConfigInput & { apiKeyConfigured: boolean };
 type WritingExercise = { id: string; title: string; promptMarkdown: string; skill: string; exerciseType: string };
+type WritingSession = { id: string; status: string; goal: string; startedAt: string | null; exercise: WritingExercise | null; draftNumber: number; response: string; wordCount: number; assessment: WritingAssessment | null; findings: Array<Record<string, unknown>>; feedback: string; comparison: WritingComparison | null };
+class ApiRequestError extends Error {
+  constructor(readonly status: number, readonly code: string, message: string) {
+    super(message);
+  }
+}
+
+type ApiErrorBody = { error?: { code?: unknown; message?: unknown } };
+
+async function parseApiResponse<T>(response: Response, fallback: string): Promise<T> {
+  const text = await response.text();
+  let body: unknown = null;
+  try {
+    body = text ? JSON.parse(text) : null;
+  } catch {
+    // Keep HTTP status when an upstream returns non-JSON.
+  }
+  if (!response.ok) {
+    const error = body && typeof body === 'object' ? (body as ApiErrorBody).error : undefined;
+    const code = typeof error?.code === 'string' ? error.code : 'API_ERROR';
+    const message = typeof error?.message === 'string' && error.message.trim() ? error.message : `${fallback} (HTTP ${response.status})`;
+    throw new ApiRequestError(response.status, code, message);
+  }
+  return body as T;
+}
+
+function apiErrorMessage(error: unknown, fallback: string): string {
+  return error instanceof Error ? error.message : fallback;
+}
+
+const mockSessionStorageKey = 'ieos.mock.sessionId';
+const mockSaveQueues = new Map<string, Promise<MockSessionSnapshot>>();
+
+function shouldPersistMockSession(session: MockSessionSnapshot): boolean {
+  return session.status === 'CREATED' || session.status === 'ACTIVE' || session.status === 'SUBMITTED';
+}
+
+function persistMockSessionId(sessionId: string | null): void {
+  if (typeof window === 'undefined') return;
+  try {
+    if (sessionId) window.localStorage.setItem(mockSessionStorageKey, sessionId);
+    else window.localStorage.removeItem(mockSessionStorageKey);
+  } catch {
+    // Local storage can be unavailable in private or restricted browser contexts.
+  }
+}
+
+export function getPersistedMockSessionId(): string | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    return window.localStorage.getItem(mockSessionStorageKey);
+  } catch {
+    return null;
+  }
+}
 
 type AppState = {
   dashboard: DashboardSnapshot | null;
+  mockReadiness: MockReadinessSnapshot | null;
+  mockReadinessLoading: boolean;
+  mockReadinessError: string | null;
+  mockSession: MockSessionSnapshot | null;
+  mockSessionLoading: boolean;
+  mockSessionError: string | null;
   progress: ProgressSnapshot | null;
   errors: ErrorPatternSnapshot[];
+  vocabulary: VocabularyItemSnapshot[];
+  vocabularyReview: VocabularyReviewSnapshot | null;
+  vocabularyReviewLoading: boolean;
+  vocabularyReviewError: string | null;
+  shadowingClips: ShadowingClipSnapshot[];
+  shadowingClip: ShadowingClipSnapshot | null;
+  shadowingLoading: boolean;
+  shadowingError: string | null;
   provider: ProviderView | null;
   writingExercise: WritingExercise | null;
+  writingSession: WritingSession | null;
+  practiceExercise: PracticeExerciseSnapshot | null;
+  practiceExercises: PracticeExerciseSnapshot[];
+  practiceLoading: boolean;
+  practiceError: string | null;
   loading: boolean;
   error: string | null;
   loadDashboard: () => Promise<void>;
+  loadMockReadiness: () => Promise<void>;
+  prepareMockSession: (options?: MockSessionOptions) => Promise<MockSessionSnapshot>;
+  startMockSession: (sessionId: string) => Promise<MockSessionSnapshot>;
+  loadMockSession: (sessionId: string) => Promise<MockSessionSnapshot>;
+  saveMockResponses: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
+  submitMockSession: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
   loadProgress: () => Promise<void>;
   loadErrors: () => Promise<void>;
   loadProvider: () => Promise<void>;
   loadWritingExercise: () => Promise<void>;
+  loadWritingSession: () => Promise<void>;
+  loadPracticeExercise: (skill: Skill) => Promise<void>;
+  loadPracticeExercises: (skill: Skill) => Promise<void>;
+  loadPracticeLesson: (skill: Skill, exerciseId: string) => Promise<void>;
+  submitPracticeAnswer: (skill: Skill, exerciseId: string, input: PracticeAnswerInput) => Promise<PracticeAttemptSnapshot>;
+  startDiagnostic: () => Promise<DiagnosticStartSnapshot>;
+  completeDiagnostic: (diagnosticId: string, input: DiagnosticSubmitInput) => Promise<DiagnosticResultSnapshot>;
+  clearWritingSession: () => void;
+  loadVocabulary: () => Promise<void>;
+  loadVocabularyReview: () => Promise<void>;
+  submitVocabularyCloze: (id: string, answer: string) => Promise<VocabularyReviewResult>;
+  extractVocabulary: (text: string) => Promise<void>;
+  reviewVocabulary: (id: string, recalled: boolean, used: boolean) => Promise<void>;
+  loadShadowingClips: () => Promise<void>;
+  createShadowingClip: (input: ShadowingClipCreateInput) => Promise<ShadowingClipSnapshot>;
+  submitShadowingAttempt: (clipId: string, captionId: string, audio: Blob, transcribe?: boolean) => Promise<ShadowingAttemptSnapshot>;
   reviewError: (id: string, correct: boolean) => Promise<void>;
   updateProfile: (input: ProfileUpdate) => Promise<void>;
   saveProvider: (input: ProviderConfigInput) => Promise<void>;
   testProvider: (input: ProviderConfigInput) => Promise<{ ok: boolean; message: string }>;
   startWriting: () => Promise<{ id: string }>;
   submitWriting: (sessionId: string, response: string, draftNumber: number) => Promise<PracticeResult>;
+  sendTutorMessage: (skill: Skill, messages: TutorMessage[]) => Promise<TutorReply>;
 };
 
 async function api<T>(url: string, init?: RequestInit): Promise<T> {
-  const response = await fetch(url, { headers: { 'content-type': 'application/json' }, ...init });
-  const body = (await response.json()) as T & { error?: { message?: string } };
-  if (!response.ok) throw new Error(body.error?.message ?? 'API request failed');
-  return body;
+  return parseApiResponse<T>(await fetch(url, { headers: { 'content-type': 'application/json' }, ...init }), 'API request failed');
+}
+
+async function uploadAudio<T>(url: string, blob: Blob): Promise<T> {
+  return parseApiResponse<T>(await fetch(url, { method: 'POST', headers: { 'content-type': blob.type || 'audio/webm' }, body: blob }), 'Audio upload failed');
 }
 
 export const useAppStore = create<AppState>((set) => ({
   dashboard: null,
+  mockReadiness: null,
+  mockReadinessLoading: false,
+  mockReadinessError: null,
+  mockSession: null,
+  mockSessionLoading: false,
+  mockSessionError: null,
   progress: null,
   errors: [],
+  vocabulary: [],
+  vocabularyReview: null,
+  vocabularyReviewLoading: false,
+  vocabularyReviewError: null,
+  shadowingClips: [],
+  shadowingClip: null,
+  shadowingLoading: false,
+  shadowingError: null,
   provider: null,
   writingExercise: null,
+  writingSession: null,
+  practiceExercise: null,
+  practiceExercises: [],
+  practiceLoading: false,
+  practiceError: null,
   loading: false,
   error: null,
   loadDashboard: async () => {
@@ -62,6 +179,87 @@ export const useAppStore = create<AppState>((set) => ({
       set({ dashboard: await api<DashboardSnapshot>('/api/v1/dashboard'), loading: false });
     } catch (error) {
       set({ loading: false, error: error instanceof Error ? error.message : 'Không tải được dữ liệu.' });
+    }
+  },
+  loadMockReadiness: async () => {
+    set({ mockReadinessLoading: true, mockReadinessError: null });
+    try {
+      set({ mockReadiness: await api<MockReadinessSnapshot>('/api/v1/mock/readiness'), mockReadinessLoading: false, mockReadinessError: null, error: null });
+    } catch (error) {
+      set({ mockReadinessLoading: false, mockReadinessError: apiErrorMessage(error, 'Không tải được readiness của Mock Test.') });
+    }
+  },
+  prepareMockSession: async (options = {}) => {
+    try {
+      const session = await api<MockSessionSnapshot>('/api/v1/mock/sessions', { method: 'POST', body: JSON.stringify({ options, start: false }) });
+      persistMockSessionId(session.id);
+      set({ mockSession: session, error: null });
+      return session;
+    } catch (error) {
+      if (error instanceof ApiRequestError && error.status === 409 && error.code === 'MOCK_NOT_READY') {
+        const message = 'Mock Test đang ở trạng thái DRAFT; chưa thể bắt đầu.';
+        persistMockSessionId(null);
+        set({ mockSession: null, error: message });
+        throw new ApiRequestError(error.status, error.code, message);
+      }
+      throw error;
+    }
+  },
+  startMockSession: async (sessionId) => {
+    const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/start`, { method: 'POST', body: '{}' });
+    persistMockSessionId(session.id);
+    set({ mockSession: session, error: null });
+    return session;
+  },
+  loadMockSession: async (sessionId) => {
+    set({ mockSessionLoading: true, mockSessionError: null });
+    try {
+      const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}`);
+      persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
+      set({ mockSession: session, mockSessionLoading: false, mockSessionError: null });
+      return session;
+    } catch (error) {
+      if (error instanceof ApiRequestError && (error.status === 404 || error.status === 410)) {
+        persistMockSessionId(null);
+        set({ mockSession: null, mockSessionLoading: false, mockSessionError: null });
+      } else {
+        set({ mockSessionLoading: false, mockSessionError: apiErrorMessage(error, 'Không tải được trạng thái Mock Test.') });
+      }
+      throw error;
+    }
+  },
+  saveMockResponses: (sessionId, response, keepalive = false) => {
+    const previous = mockSaveQueues.get(sessionId) ?? Promise.resolve();
+    const request = previous.catch(() => undefined).then(() => api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/responses`, {
+      method: 'PUT',
+      body: JSON.stringify({ response }),
+      keepalive,
+    }));
+    mockSaveQueues.set(sessionId, request);
+    return request
+      .then((session) => {
+        persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
+        set({ mockSession: session, mockSessionError: null });
+        return session;
+      })
+      .catch((error) => {
+        set({ mockSessionError: apiErrorMessage(error, 'Không tự động lưu được câu trả lời.') });
+        throw error;
+      })
+      .finally(() => {
+        if (mockSaveQueues.get(sessionId) === request) mockSaveQueues.delete(sessionId);
+      });
+  },
+  submitMockSession: async (sessionId, response, keepalive = false) => {
+    try {
+      if (!keepalive) await mockSaveQueues.get(sessionId)?.catch(() => undefined);
+      const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/submit`, { method: 'POST', body: JSON.stringify({ response }), keepalive });
+      persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
+      set({ mockSession: session, mockSessionError: null });
+      return session;
+    } catch (error) {
+      set({ mockSessionError: apiErrorMessage(error, 'Không nộp được Mock Test.') });
+      throw error;
     }
   },
   loadProgress: async () => {
@@ -94,6 +292,97 @@ export const useAppStore = create<AppState>((set) => ({
       set({ error: error instanceof Error ? error.message : 'Không tải được đề Writing.' });
     }
   },
+  loadPracticeExercise: async (skill) => {
+    set({ practiceLoading: true, practiceError: null, practiceExercise: null });
+    try {
+      set({ practiceExercise: await api<PracticeExerciseSnapshot>(`/api/v1/practice/skills/${skill}`), practiceLoading: false });
+    } catch (error) {
+      set({ practiceLoading: false, practiceError: error instanceof Error ? error.message : 'Không tải được bài luyện.' });
+    }
+  },
+  loadPracticeExercises: async (skill) => {
+    set({ practiceLoading: true, practiceError: null, practiceExercise: null, practiceExercises: [] });
+    try {
+      const result = await api<{ exercises: PracticeExerciseSnapshot[] }>(`/api/v1/practice/skills/${skill}/exercises`);
+      set({ practiceExercises: result.exercises, practiceExercise: result.exercises[0] ?? null, practiceLoading: false });
+    } catch (error) {
+      set({ practiceLoading: false, practiceError: error instanceof Error ? error.message : 'Không tải được danh sách bài luyện.' });
+    }
+  },
+  loadPracticeLesson: async (skill, exerciseId) => {
+    try {
+      const result = await api<{ lesson: PracticeExerciseSnapshot['lesson'] }>(`/api/v1/practice/skills/${skill}/exercises/${encodeURIComponent(exerciseId)}/lesson`);
+      set((state) => ({
+        practiceExercise: state.practiceExercise?.id === exerciseId ? { ...state.practiceExercise, lesson: result.lesson } : state.practiceExercise,
+        practiceExercises: state.practiceExercises.map((item) => item.id === exerciseId ? { ...item, lesson: result.lesson } : item),
+      }));
+    } catch (error) {
+      set({ practiceError: error instanceof Error ? error.message : 'Không tải được phần học trước.' });
+    }
+  },
+  submitPracticeAnswer: (skill, exerciseId, input) =>
+    api<PracticeAttemptSnapshot>(`/api/v1/practice/skills/${skill}/exercises/${exerciseId}/attempts`, { method: 'POST', body: JSON.stringify(input) }),
+  loadWritingSession: async () => {
+    try {
+      set({ writingSession: await api<WritingSession | null>('/api/v1/practice/writing/sessions/latest') });
+    } catch (error) {
+      set({ error: error instanceof Error ? error.message : 'Không tải được phiên Writing.' });
+    }
+  },
+  clearWritingSession: () => set({ writingSession: null }),
+  loadVocabulary: async () => {
+    try {
+      const result = await api<{ items: VocabularyItemSnapshot[] }>('/api/v1/vocabulary');
+      set({ vocabulary: result.items });
+    } catch (error) {
+      set({ error: error instanceof Error ? error.message : 'Không tải được vocabulary.' });
+    }
+  },
+  loadVocabularyReview: async () => {
+    set({ vocabularyReviewLoading: true, vocabularyReviewError: null });
+    try {
+      set({ vocabularyReview: await api<VocabularyReviewSnapshot>('/api/v1/vocabulary/review'), vocabularyReviewLoading: false });
+    } catch (error) {
+      set({ vocabularyReviewLoading: false, vocabularyReviewError: apiErrorMessage(error, 'Không tải được hàng đợi ôn vocabulary.') });
+    }
+  },
+  submitVocabularyCloze: async (id, answer) => {
+    const result = await api<VocabularyReviewResult>(`/api/v1/vocabulary/${encodeURIComponent(id)}/cloze-review`, { method: 'POST', body: JSON.stringify({ answer }) });
+    await useAppStore.getState().loadVocabularyReview();
+    return result;
+  },
+  extractVocabulary: async (text) => {
+    const result = await api<{ items: VocabularyItemSnapshot[] }>('/api/v1/vocabulary/extract', { method: 'POST', body: JSON.stringify({ text }) });
+    set({ vocabulary: result.items });
+  },
+  reviewVocabulary: async (id, recalled, used) => {
+    await api(`/api/v1/vocabulary/${id}/review`, { method: 'POST', body: JSON.stringify({ recalled, used }) });
+    await useAppStore.getState().loadVocabulary();
+  },
+  loadShadowingClips: async () => {
+    set({ shadowingLoading: true, shadowingError: null });
+    try {
+      const result = await api<{ items: ShadowingClipSnapshot[] }>('/api/v1/shadowing/clips');
+      set({ shadowingClips: result.items, shadowingLoading: false, shadowingError: null });
+    } catch (error) {
+      set({ shadowingLoading: false, shadowingError: apiErrorMessage(error, 'Không tải được danh sách Shadowing.') });
+    }
+  },
+  createShadowingClip: async (input) => {
+    set({ shadowingLoading: true, shadowingError: null });
+    try {
+      const clip = await api<ShadowingClipSnapshot>('/api/v1/shadowing/clips', { method: 'POST', body: JSON.stringify(input) });
+      set((state) => ({ shadowingClip: clip, shadowingClips: [clip, ...state.shadowingClips.filter((item) => item.id !== clip.id)], shadowingLoading: false, shadowingError: null }));
+      return clip;
+    } catch (error) {
+      set({ shadowingLoading: false, shadowingError: apiErrorMessage(error, 'Không tải được phụ đề Shadowing.') });
+      throw error;
+    }
+  },
+  submitShadowingAttempt: async (clipId, captionId, audio, transcribe = true) => {
+    const query = new URLSearchParams({ captionId, transcribe: String(transcribe) });
+    return uploadAudio<ShadowingAttemptSnapshot>(`/api/v1/shadowing/clips/${encodeURIComponent(clipId)}/attempts?${query.toString()}`, audio);
+  },
   reviewError: async (id, correct) => {
     await api(`/api/v1/errors/${id}/review`, { method: 'POST', body: JSON.stringify({ correct }) });
     await useAppStore.getState().loadErrors();
@@ -110,4 +399,8 @@ export const useAppStore = create<AppState>((set) => ({
   startWriting: () => api<{ id: string }>('/api/v1/practice/writing/sessions', { method: 'POST', body: '{}' }),
   submitWriting: (sessionId, response, draftNumber) =>
     api<PracticeResult>(`/api/v1/practice/writing/sessions/${sessionId}/submit`, { method: 'POST', body: JSON.stringify({ response, draftNumber }) }),
+  sendTutorMessage: (skill, messages) =>
+    api<TutorReply>('/api/v1/tutor/chat', { method: 'POST', body: JSON.stringify({ skill, messages }) }),
+  startDiagnostic: () => api<DiagnosticStartSnapshot>('/api/v1/diagnostic/sessions', { method: 'POST', body: '{}' }),
+  completeDiagnostic: (diagnosticId, input) => api<DiagnosticResultSnapshot>(`/api/v1/diagnostic/sessions/${diagnosticId}/complete`, { method: 'POST', body: JSON.stringify(input) }),
 }));

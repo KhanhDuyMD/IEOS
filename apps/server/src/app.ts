@@ -2,16 +2,21 @@ import express from 'express';
 import pinoHttp from 'pino-http';
 import { z } from 'zod';
 import { createProvider } from '@ielts/ai-core';
-import { profileUpdateSchema, providerConfigSchema, vocabularyInputSchema } from '@ielts/shared';
+import { diagnosticSubmitSchema, mockLeaveRequestSchema, mockResponseRequestSchema, mockSessionCreateRequestSchema, mockSessionSnapshotSchema, practiceAnswerSchema, profileUpdateSchema, providerConfigSchema, shadowingClipCreateSchema, skills, tutorChatRequestSchema, vocabularyInputSchema } from '@ielts/shared';
 import { completeWritingSubmission } from './assessment-service';
 import { logger } from './logger';
 import {
   ensureLocalData,
+  exportBackup,
   getDashboard,
   getErrorPatterns,
   getProgress,
   getProfile,
+  getLatestWritingSession,
   getProviderConfig,
+  getPracticeExercise,
+  getPracticeExercises,
+  getPracticeExerciseLesson,
   getWritingExercise,
   addVocabulary,
   extractVocabulary,
@@ -20,9 +25,16 @@ import {
   reviewVocabulary,
   saveProviderConfig,
   startWritingSession,
+  submitPracticeAttempt,
   updateProfile,
 } from './repositories';
 import { ensureStudyPlan, refreshStudyPlan } from './planner-service';
+import { answerTutorChat } from './tutor-service';
+import { completeDiagnostic, startDiagnostic } from './diagnostic-service';
+import { mockRecordingMaxBytes, mockRecordingMimeTypes, transcribeLocalAudio } from './stt-service';
+import { getMockReadiness, getMockRecording, getMockSession, leaveMockSession, MockServiceError, prepareMockSession, saveMockRecording, saveMockResponses, startMockSession, startPreparedMockSession, submitMockSession } from './mock-service';
+import { createShadowingClip, getShadowingAttemptAudio, getShadowingClip, getShadowingClips, saveShadowingAttempt, ShadowingServiceError } from './shadowing-service';
+import { getVocabularyReview, submitVocabularyReview } from './vocabulary-review';
 import type { PrismaClient } from '@prisma/client';
 
 const writingSubmissionRequestSchema = z.object({
@@ -32,6 +44,25 @@ const writingSubmissionRequestSchema = z.object({
 const errorReviewSchema = z.object({ correct: z.boolean() });
 const vocabularyReviewSchema = z.object({ recalled: z.boolean(), used: z.boolean().default(false) });
 const vocabularyExtractSchema = z.object({ text: z.string().trim().min(10).max(20000) });
+const practiceSkillSchema = z.enum(skills);
+const mockRecordingQuerySchema = z.object({
+  exerciseId: z.string().trim().min(1).max(120),
+  part: z.enum(['PART_1', 'PART_2', 'PART_3']),
+  transcribe: z.enum(['true', 'false']).default('false').transform((value) => value === 'true'),
+}).strict();
+const shadowingAttemptQuerySchema = z.object({
+  captionId: z.string().trim().min(1).max(120),
+  transcribe: z.enum(['true', 'false']).default('true').transform((value) => value === 'true'),
+}).strict();
+const vocabularyReviewQuerySchema = z.object({
+  limit: z.coerce.number().int().min(1).max(20).default(10),
+}).strict();
+
+function sendMockSession(res: express.Response, snapshot: unknown, status = 200): void {
+  const parsed = mockSessionSnapshotSchema.safeParse(snapshot);
+  if (!parsed.success) throw new MockServiceError(500, 'MOCK_RESPONSE_INVALID', 'Mock API response failed schema validation.');
+  res.status(status).json(parsed.data);
+}
 
 export function createApp(prisma: PrismaClient): express.Express {
   const app = express();
@@ -69,16 +100,136 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json({ id: exercise.id, title: exercise.title, promptMarkdown: exercise.promptMarkdown, skill: exercise.skill, exerciseType: exercise.exerciseType });
   });
 
+  app.post('/api/v1/diagnostic/sessions', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.status(201).json(await startDiagnostic(prisma));
+  });
+
+  app.post('/api/v1/diagnostic/sessions/:diagnosticId/complete', async (req, res) => {
+    const input = diagnosticSubmitSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await completeDiagnostic(prisma, req.params.diagnosticId, input));
+  });
+
+  app.get('/api/v1/mock/readiness', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getMockReadiness(prisma));
+  });
+
+  app.post('/api/v1/mock/sessions', async (req, res) => {
+    const input = mockSessionCreateRequestSchema.parse(req.body ?? {});
+    await ensureLocalData(prisma);
+    sendMockSession(res, input.start ? await startMockSession(prisma, input.options) : await prepareMockSession(prisma, input.options), 201);
+  });
+
+  app.get('/api/v1/mock/sessions/:sessionId', async (req, res) => {
+    await ensureLocalData(prisma);
+    sendMockSession(res, await getMockSession(prisma, req.params.sessionId));
+  });
+
+  app.post('/api/v1/mock/sessions/:sessionId/start', async (req, res) => {
+    await ensureLocalData(prisma);
+    sendMockSession(res, await startPreparedMockSession(prisma, req.params.sessionId));
+  });
+
+  app.post('/api/v1/mock/sessions/:sessionId/recordings', express.raw({ type: [...mockRecordingMimeTypes], limit: mockRecordingMaxBytes }), async (req, res) => {
+    const input = mockRecordingQuerySchema.parse(req.query);
+    const mimeType = req.headers['content-type'];
+    if (typeof mimeType !== 'string') throw new MockServiceError(415, 'UNSUPPORTED_AUDIO_TYPE', 'Audio content type is required.');
+    await ensureLocalData(prisma);
+    res.status(201).json(await saveMockRecording(prisma, { sessionId: req.params.sessionId, exerciseId: input.exerciseId, part: input.part, audio: req.body, mimeType, transcribe: input.transcribe }));
+  });
+
+  app.get('/api/v1/mock/sessions/:sessionId/recordings/:recordingId', async (req, res) => {
+    const recording = await getMockRecording(prisma, req.params.sessionId, req.params.recordingId);
+    res.sendFile(recording.filePath, {
+      acceptRanges: true,
+      cacheControl: false,
+      dotfiles: 'deny',
+      headers: { 'Content-Type': recording.contentType, 'X-Content-Type-Options': 'nosniff' },
+    }, (error: unknown) => {
+      if (!error || res.headersSent) return;
+      const status = error instanceof Error && typeof (error as Error & { status?: unknown }).status === 'number'
+        ? (error as Error & { status: number }).status
+        : null;
+      if (status === 416) {
+        res.status(416).end();
+        return;
+      }
+      res.status(status === 404 ? 404 : 500).json({ error: { code: status === 404 ? 'MOCK_RECORDING_NOT_FOUND' : 'MOCK_RECORDING_READ_FAILED', message: status === 404 ? 'Mock recording not found.' : 'Mock recording could not be read.' } });
+    });
+  });
+
+  app.put('/api/v1/mock/sessions/:sessionId/responses', async (req, res) => {
+    const input = mockResponseRequestSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    sendMockSession(res, await saveMockResponses(prisma, req.params.sessionId, input.response));
+  });
+
+  app.post('/api/v1/mock/sessions/:sessionId/submit', async (req, res) => {
+    const input = mockResponseRequestSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    sendMockSession(res, await submitMockSession(prisma, req.params.sessionId, input.response));
+  });
+
+  app.post('/api/v1/mock/sessions/:sessionId/leave', async (req, res) => {
+    const input = mockLeaveRequestSchema.parse(req.body ?? {});
+    await ensureLocalData(prisma);
+    sendMockSession(res, await leaveMockSession(prisma, req.params.sessionId, input.response));
+  });
+
+  app.get('/api/v1/practice/skills/:skill', async (req, res) => {
+    const skill = practiceSkillSchema.parse(req.params.skill);
+    await ensureLocalData(prisma);
+    res.json(await getPracticeExercise(prisma, skill));
+  });
+
+  app.get('/api/v1/practice/skills/:skill/exercises', async (req, res) => {
+    const skill = practiceSkillSchema.parse(req.params.skill);
+    await ensureLocalData(prisma);
+    res.json({ exercises: await getPracticeExercises(prisma, skill) });
+  });
+
+  app.get('/api/v1/practice/skills/:skill/exercises/:exerciseId/lesson', async (req, res) => {
+    const skill = practiceSkillSchema.parse(req.params.skill);
+    const exerciseId = z.string().trim().min(1).max(120).parse(req.params.exerciseId);
+    await ensureLocalData(prisma);
+    res.json({ lesson: await getPracticeExerciseLesson(prisma, skill, exerciseId) });
+  });
+
+  app.post('/api/v1/practice/skills/:skill/exercises/:exerciseId/attempts', async (req, res) => {
+    const skill = practiceSkillSchema.parse(req.params.skill);
+    const input = practiceAnswerSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.status(201).json(await submitPracticeAttempt(prisma, skill, req.params.exerciseId, input.answer));
+  });
+
   app.post('/api/v1/practice/writing/sessions', async (_req, res) => {
     await ensureLocalData(prisma);
     const session = await startWritingSession(prisma);
     res.status(201).json(session);
   });
 
+  app.get('/api/v1/practice/writing/sessions/latest', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getLatestWritingSession(prisma));
+  });
+
   app.post('/api/v1/practice/writing/sessions/:sessionId/submit', async (req, res) => {
     const input = writingSubmissionRequestSchema.parse(req.body);
     await ensureLocalData(prisma);
     res.status(201).json(await completeWritingSubmission(prisma, req.params.sessionId, input.response, input.draftNumber));
+  });
+
+  app.post('/api/v1/tutor/chat', async (req, res) => {
+    const input = tutorChatRequestSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await answerTutorChat(prisma, input));
+  });
+
+  app.post('/api/v1/stt/transcribe', express.raw({ type: ['audio/webm', 'audio/wav', 'audio/ogg', 'application/octet-stream'], limit: '25mb' }), async (req, res) => {
+    if (!Buffer.isBuffer(req.body) || req.body.length === 0) return res.status(400).json({ error: { code: 'EMPTY_AUDIO', message: 'Audio is empty.' } });
+    res.json(await transcribeLocalAudio(req.body, req.headers['content-type'] ?? 'audio/webm'));
   });
 
   app.get('/api/v1/errors', async (_req, res) => {
@@ -115,9 +266,69 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json(await reviewVocabulary(prisma, req.params.id, input.recalled, input.used));
   });
 
+  app.get('/api/v1/vocabulary/review', async (req, res) => {
+    const input = vocabularyReviewQuerySchema.parse(req.query);
+    await ensureLocalData(prisma);
+    res.json(await getVocabularyReview(prisma, input.limit));
+  });
+
+  app.post('/api/v1/vocabulary/:id/cloze-review', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await submitVocabularyReview(prisma, req.params.id, req.body));
+  });
+
+  app.post('/api/v1/shadowing/clips', async (req, res) => {
+    const input = shadowingClipCreateSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.status(201).json(await createShadowingClip(prisma, input));
+  });
+
+  app.get('/api/v1/shadowing/clips', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json({ items: await getShadowingClips(prisma) });
+  });
+
+  app.get('/api/v1/shadowing/clips/:clipId', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getShadowingClip(prisma, req.params.clipId));
+  });
+
+  app.post('/api/v1/shadowing/clips/:clipId/attempts', express.raw({ type: [...mockRecordingMimeTypes], limit: mockRecordingMaxBytes }), async (req, res) => {
+    const input = shadowingAttemptQuerySchema.parse(req.query);
+    const mimeType = req.headers['content-type'];
+    if (typeof mimeType !== 'string') throw new ShadowingServiceError(415, 'SHADOWING_AUDIO_TYPE_UNSUPPORTED', 'Audio content type is required.');
+    await ensureLocalData(prisma);
+    res.status(201).json(await saveShadowingAttempt(prisma, { clipId: req.params.clipId, captionId: input.captionId, audio: req.body, mimeType, transcribe: input.transcribe }));
+  });
+
+  app.get('/api/v1/shadowing/attempts/:attemptId/audio', async (req, res) => {
+    const recording = await getShadowingAttemptAudio(prisma, req.params.attemptId);
+    res.sendFile(recording.filePath, {
+      acceptRanges: true,
+      cacheControl: false,
+      dotfiles: 'deny',
+      headers: { 'Content-Type': recording.contentType, 'X-Content-Type-Options': 'nosniff' },
+    }, (error: unknown) => {
+      if (!error || res.headersSent) return;
+      const status = error instanceof Error && typeof (error as Error & { status?: unknown }).status === 'number'
+        ? (error as Error & { status: number }).status
+        : null;
+      if (status === 416) {
+        res.status(416).end();
+        return;
+      }
+      res.status(status === 404 ? 404 : 500).json({ error: { code: status === 404 ? 'SHADOWING_AUDIO_NOT_FOUND' : 'SHADOWING_AUDIO_READ_FAILED', message: status === 404 ? 'Shadowing recording not found.' : 'Shadowing recording could not be read.' } });
+    });
+  });
+
   app.get('/api/v1/progress', async (_req, res) => {
     await ensureLocalData(prisma);
     res.json(await getProgress(prisma));
+  });
+
+  app.get('/api/v1/backup', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.attachment('ielts-backup.json').json(await exportBackup(prisma));
   });
 
   app.get('/api/v1/settings/provider', async (_req, res) => {
@@ -150,11 +361,20 @@ export function createApp(prisma: PrismaClient): express.Express {
 
   app.use((error: unknown, _req: express.Request, res: express.Response, next: express.NextFunction) => {
     void next;
+    if (error instanceof Error && (error as Error & { type?: unknown }).type === 'entity.too.large') {
+      return res.status(413).json({ error: { code: 'AUDIO_TOO_LARGE', message: 'Audio exceeds the 25 MB limit.' } });
+    }
+    if (error instanceof MockServiceError) {
+      return res.status(error.status).json({ error: { code: error.code, message: error.message } });
+    }
+    if (error instanceof ShadowingServiceError) {
+      return res.status(error.status).json({ error: { code: error.code, message: error.message } });
+    }
     if (error instanceof z.ZodError) {
       return res.status(400).json({ error: { code: 'VALIDATION_ERROR', message: error.issues[0]?.message ?? 'Invalid request.' } });
     }
     const message = error instanceof Error ? error.message : 'Unexpected server error.';
-    logger.error({ error }, 'Request failed');
+    logger.error({ err: error }, 'Request failed');
     return res.status(500).json({ error: { code: 'INTERNAL_ERROR', message } });
   });
 

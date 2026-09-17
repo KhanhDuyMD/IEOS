@@ -6,6 +6,8 @@
     "build:packages": "pnpm --filter @ielts/shared run build && pnpm --filter @ielts/core run build && pnpm --filter @ielts/ai-core run build",
     "dev": "pnpm run db:setup && pnpm run build:packages && pnpm --parallel --filter @ielts/server --filter @ielts/web run dev",
     "build": "pnpm run db:generate && pnpm run build:packages && pnpm --filter @ielts/server --filter @ielts/web run build",
+    "start": "pnpm --filter @ielts/server run start",
+    "package:exe": "python scripts/build_brand_assets.py && pnpm run build && powershell -NoProfile -ExecutionPolicy Bypass -File packaging/build-exe.ps1",
     "typecheck": "pnpm -r exec tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
@@ -13,7 +15,10 @@
     "db:prepare": "node -e \"const fs=require('node:fs');fs.mkdirSync('data',{recursive:true});fs.closeSync(fs.openSync('data/ielts.db','a'))\"",
     "db:push": "pnpm run db:prepare && pnpm --filter @ielts/server exec prisma db push --schema ../../prisma/schema.prisma",
     "db:seed": "tsx prisma/seed.ts",
+    "db:migrate": "pnpm run db:prepare && pnpm --filter @ielts/server exec prisma migrate deploy --schema ../../prisma/schema.prisma",
     "db:setup": "pnpm run db:generate && pnpm run db:push && pnpm run db:seed",
+    "content:import": "tsx scripts/import_derived_content.ts",
+    "content:index": "tsx scripts/index_content.ts",
     "format": "prettier --write ."
   },
   "devDependencies": {
@@ -21,6 +26,7 @@
     "@prisma/client": "^6.16.1",
     "@types/node": "^24.3.0",
     "eslint": "^9.35.0",
+    "playwright": "1.61.0",
     "prettier": "^3.6.2",
     "prisma": "^6.16.1",
     "tsx": "^4.20.5",

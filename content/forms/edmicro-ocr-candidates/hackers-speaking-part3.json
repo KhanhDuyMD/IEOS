@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "edmicro-speaking-part3-ocr-candidates-v1",
+  "status": "CANDIDATE",
+  "readyForImport": false,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "source": {
+    "sourceId": "src-fb2eedfd861a40a1",
+    "absolutePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\4. Khóa Đột phá IELTS 5.5-6.5+\\Hackers-IELTS-Speaking.pdf",
+    "relativePath": "Edmicro IELTS - Tài liệu học viên\\4. Khóa Đột phá IELTS 5.5-6.5+\\Hackers-IELTS-Speaking.pdf",
+    "sha256": "d5563c7fde4be263c86f120f20fd39db807a5c38553f0dcf00f610a1a918fa53",
+    "bytes": 2192763,
+    "pdfPages": 20
+  },
+  "speakingPart3PromptSets": {
+    "complete": [
+      {
+        "id": "edmicro-hackers-speaking-part3-job-income",
+        "exerciseType": "PART_3",
+        "status": "COMPLETE_SET",
+        "topic": "Nghề nghiệp",
+        "questions": [
+          {
+            "number": 1,
+            "promptText": "What kinds of jobs make lots of money?",
+            "annotation": "Đề mới"
+          },
+          {
+            "number": 2,
+            "promptText": "What kinds of jobs make little money?"
+          }
+        ],
+        "provenance": {
+          "sourceId": "src-fb2eedfd861a40a1",
+          "absolutePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\4. Khóa Đột phá IELTS 5.5-6.5+\\Hackers-IELTS-Speaking.pdf",
+          "relativePath": "Edmicro IELTS - Tài liệu học viên\\4. Khóa Đột phá IELTS 5.5-6.5+\\Hackers-IELTS-Speaking.pdf",
+          "pdfSha256": "d5563c7fde4be263c86f120f20fd39db807a5c38553f0dcf00f610a1a918fa53",
+          "pdfPage": 5,
+          "printedPage": 51,
+          "locator": "pdf-page=5;printed-page=51;embedded-preview=unit-01-part2-3;part=3;topic=job",
+          "extractionMethod": "pdf-text-layer",
+          "verification": "Exact English prompts extracted from the embedded PART 2&3 preview and checked against the rendered page."
+        }
+      },
+      {
+        "id": "edmicro-hackers-speaking-part3-companies",
+        "exerciseType": "PART_3",
+        "status": "COMPLETE_SET",
+        "topic": "Công ty",
+        "questions": [
+          {
+            "number": 1,
+            "promptText": "What are the differences between big and small companies?",
+            "annotation": "Đề mới"
+          },
+          {
+            "number": 2,
+            "promptText": "Why do some people choose to work at small companies?"
+          }
+        ],
+        "provenance": {
+          "sourceId": "src-fb2eedfd861a40a1",
+          "absolutePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\4. Khóa Đột phá IELTS 5.5-6.5+\\Hackers-IELTS-Speaking.pdf",
+          "relativePath": "Edmicro IELTS - Tài liệu học viên\\4. Khóa Đột phá IELTS 5.5-6.5+\\Hackers-IELTS-Speaking.pdf",
+          "pdfSha256": "d5563c7fde4be263c86f120f20fd39db807a5c38553f0dcf00f610a1a918fa53",
+          "pdfPage": 5,
+          "printedPage": 51,
+          "locator": "pdf-page=5;printed-page=51;embedded-preview=unit-01-part2-3;part=3;topic=company",
+          "extractionMethod": "pdf-text-layer",
+          "verification": "Exact English prompts extracted from the embedded PART 2&3 preview and checked against the rendered page."
+        }
+      }
+    ],
+    "isolated": [
+      {
+        "id": "edmicro-hackers-speaking-part3-example-02",
+        "exerciseType": "PART_3",
+        "status": "ISOLATED_PROMPT",
+        "topic": null,
+        "topicStatus": "NOT_STATED",
+        "promptText": "What can old and young people learn from one another?",
+        "provenance": {
+          "sourceId": "src-fb2eedfd861a40a1",
+          "absolutePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\4. Khóa Đột phá IELTS 5.5-6.5+\\Hackers-IELTS-Speaking.pdf",
+          "relativePath": "Edmicro IELTS - Tài liệu học viên\\4. Khóa Đột phá IELTS 5.5-6.5+\\Hackers-IELTS-Speaking.pdf",
+          "pdfSha256": "d5563c7fde4be263c86f120f20fd39db807a5c38553f0dcf00f610a1a918fa53",
+          "pdfPage": 13,
+          "printedPage": 43,
+          "locator": "pdf-page=13;printed-page=43;part=3;example=2",
+          "extractionMethod": "pdf-text-layer",
+          "verification": "Exact prompt extracted from the PART 3 example and checked against the rendered page."
+        },
+        "blocker": "Source shows one example question only; no complete sibling prompt set is present."
+      }
+    ]
+  },
+  "verifiedCounts": {
+    "completeSets": 2,
+    "completeQuestions": 4,
+    "isolatedPrompts": 1
+  },
+  "notes": [
+    "Only Hackers-IELTS-Speaking.pdf was processed.",
+    "No questions were inferred from explanatory text, Part 2 prompts, or unrelated Part 1 content."
+  ],
+  "validation": {
+    "status": "PASS_WITH_ISOLATED_PROMPT",
+    "sourceHash": "PASS",
+    "pdfPageCount": "PASS",
+    "completeSetBoundaries": "PASS",
+    "exactPromptText": "PASS",
+    "selfCheck": "PASS"
+  }
+}
