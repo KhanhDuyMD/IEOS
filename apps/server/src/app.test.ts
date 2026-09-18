@@ -3,7 +3,7 @@ import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { tmpdir } from 'node:os';
 import request from 'supertest';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { createApp } from './app';
 import { attachLocalContentRoutes, attachWebRoutes } from './main';
 
@@ -12,6 +12,41 @@ describe('health endpoint', () => {
     const response = await request(createApp({} as never)).get('/api/v1/health');
     expect(response.status).toBe(200);
     expect(response.body).toEqual({ status: 'ok' });
+  });
+});
+
+describe('learning progress reset', () => {
+  it('requires exact confirmation before touching the database', async () => {
+    const response = await request(createApp({} as never))
+      .post('/api/v1/profile/reset')
+      .send({ confirmation: 'RESET_PROFILE' });
+    expect(response.status).toBe(400);
+    expect(response.body.error.code).toBe('VALIDATION_ERROR');
+  });
+});
+
+describe('latest Diagnostic endpoint', () => {
+  it('keeps the result envelope consumed by the web store', async () => {
+    const diagnosticId = 'diagnostic-fixture';
+    const prisma = {
+      learnerProfile: { upsert: vi.fn().mockResolvedValue({ targetListeningBand: 6.5, targetReadingBand: 6.5, targetWritingBand: 6.5, targetSpeakingBand: 6.5 }) },
+      skillState: { upsert: vi.fn().mockResolvedValue({}) },
+      modelProfile: { upsert: vi.fn().mockResolvedValue({}) },
+      studySession: {
+        findMany: vi.fn().mockResolvedValue([{
+          skill: 'LISTENING',
+          completedAt: new Date('2026-09-18T00:00:00.000Z'),
+          metadataJson: JSON.stringify({ diagnosticId }),
+          attempts: [{ isCorrect: true, draftNumber: 1 }],
+        }]),
+      },
+    };
+
+    const response = await request(createApp(prisma as never)).get('/api/v1/diagnostic/latest');
+
+    expect(response.status).toBe(200);
+    expect(response.body.result).toMatchObject({ groupId: diagnosticId, status: 'COMPLETED', scored: 1, total: 1 });
+    expect(response.body.result.items).toEqual([{ skill: 'LISTENING', isCorrect: true, feedback: 'Đúng.' }]);
   });
 });
 

@@ -9,12 +9,13 @@ import { sttTranscriptSchema, type SttTranscript } from '@ielts/shared';
 
 const execFileAsync = promisify(execFile);
 export const mockRecordingMaxBytes = 25 * 1024 * 1024;
-export const mockRecordingMimeTypes = ['audio/webm', 'audio/wav', 'audio/ogg'] as const;
+export const mockRecordingMimeTypes = ['audio/webm', 'audio/wav', 'audio/ogg', 'audio/mp4'] as const;
 
 const recordingFormats = {
   'audio/webm': { extension: '.webm', contentType: 'audio/webm' },
   'audio/wav': { extension: '.wav', contentType: 'audio/wav' },
   'audio/ogg': { extension: '.ogg', contentType: 'audio/ogg' },
+  'audio/mp4': { extension: '.m4a', contentType: 'audio/mp4' },
 } as const;
 
 export type StoredMockRecording = {
@@ -46,6 +47,7 @@ export function recordingFormatFor(mimeType: string): (typeof recordingFormats)[
 function extensionFor(mimeType: string): string {
   if (mimeType.includes('wav')) return '.wav';
   if (mimeType.includes('ogg')) return '.ogg';
+  if (mimeType.includes('mp4') || mimeType.includes('m4a')) return '.m4a';
   return '.webm';
 }
 
@@ -103,10 +105,10 @@ export async function removeMockRecordingFile(filePath: string): Promise<void> {
 
 export function resolveMockRecordingFile(sessionId: string, recordingId: string, relativePath: string): { filePath: string; contentType: string } | null {
   const normalized = relativePath.replaceAll('\\', '/');
-  const match = /^recordings\/([A-Za-z0-9_-]{1,120})\/([A-Za-z0-9_-]{1,120})\.(webm|wav|ogg)$/i.exec(normalized);
+  const match = /^recordings\/([A-Za-z0-9_-]{1,120})\/([A-Za-z0-9_-]{1,120})\.(webm|wav|ogg|m4a)$/i.exec(normalized);
   if (!match || match[1] !== sessionId || match[2] !== recordingId || !safePathSegment(sessionId) || !safePathSegment(recordingId)) return null;
   const extension = match[3]?.toLowerCase();
-  const format = extension === 'webm' ? recordingFormats['audio/webm'] : extension === 'wav' ? recordingFormats['audio/wav'] : extension === 'ogg' ? recordingFormats['audio/ogg'] : null;
+  const format = extension === 'webm' ? recordingFormats['audio/webm'] : extension === 'wav' ? recordingFormats['audio/wav'] : extension === 'ogg' ? recordingFormats['audio/ogg'] : extension === 'm4a' ? recordingFormats['audio/mp4'] : null;
   if (!format) return null;
   const recordingsRoot = path.resolve(resolveRoot(), 'data', 'recordings');
   const filePath = path.resolve(resolveRoot(), 'data', normalized);

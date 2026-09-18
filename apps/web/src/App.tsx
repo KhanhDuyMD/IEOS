@@ -84,7 +84,6 @@ const mockDifficultyOptions = [
 
 const mockFormOptions = [
   { value: 'ACADEMIC', label: 'IELTS Academic', enabled: true },
-  { value: 'GENERAL_TRAINING', label: 'General Training · chưa có form', enabled: false },
 ] as const;
 
 type MockDifficulty = (typeof mockDifficultyOptions)[number]['value'];
@@ -108,6 +107,8 @@ const learningSteps = [
 type LearningStepId = (typeof learningSteps)[number]['id'];
 
 type PracticeMode = Exclude<LearningStepId, 'recall' | 'feedback'>;
+
+type DiagnosticSttPhase = 'idle' | 'permission' | 'recording' | 'transcribing' | 'error';
 
 const practiceModeMeta: Record<PracticeMode, { label: string; description: string; instruction: string }> = {
   lesson: {
@@ -508,7 +509,7 @@ function DashboardPage() {
       <PageHeader
         eyebrow={today}
         title={`Chào ${dashboard.profile.displayName}`}
-        description="Một phiên đúng trọng tâm hôm nay tốt hơn mười tab đang mở."
+        description="Xem năng lực hiện tại, ưu tiên cần học và kế hoạch hôm nay trong một màn hình."
         action={
           <button className="button button-primary" onClick={() => navigate('/practice')}>
             <NotebookPen size={17} /> Bắt đầu viết <ChevronRight size={16} />
@@ -520,7 +521,7 @@ function DashboardPage() {
           <div>
             <p className="eyebrow light">Mục tiêu Overall</p>
             <div className="hero-number">{dashboard.profile.targetOverallBand.toFixed(1)}</div>
-            <p className="hero-note">Academic IELTS · đích mặc định</p>
+            <p className="hero-note">Academic IELTS · Mục tiêu mặc định</p>
           </div>
           <div className="score-ring">
             <span>{overall.toFixed(1)}</span>
@@ -615,7 +616,6 @@ function DashboardPage() {
 }
 
 function SkillCard({ skill }: { skill: DashboardSnapshot['skills'][number] }) {
-  const gap = Math.max(0, skill.targetBand - skill.estimatedBand);
   return (
     <div className="skill-card">
       <div className="skill-card-top">
@@ -627,8 +627,8 @@ function SkillCard({ skill }: { skill: DashboardSnapshot['skills'][number] }) {
         <span style={{ width: `${Math.min(100, (skill.estimatedBand / 9) * 100)}%` }} />
       </div>
       <div className="skill-meta">
-        <span>đích {skill.targetBand.toFixed(1)}</span>
-        <span>{gap > 0 ? `gap ${gap.toFixed(1)}` : 'đạt đích'}</span>
+        <span>Mục tiêu {skill.targetBand.toFixed(1)}</span>
+        <span>{skill.estimatedBand >= skill.targetBand ? 'Đạt mục tiêu' : 'Đang tiến tới'}</span>
       </div>
     </div>
   );
@@ -724,7 +724,7 @@ function LearnPage() {
       <PageHeader
         eyebrow="Learn mode"
         title="Học có chủ đích"
-        description="Kế hoạch sinh từ khoảng cách band, độ tin cậy và lỗi lặp lại."
+        description="Chọn lộ trình học, bắt đầu đúng phần cần cải thiện và theo dõi từng bước."
       />
       <section className="panel learn-options" aria-labelledby="learn-options-title">
         <div className="learn-options-head">
@@ -797,7 +797,7 @@ function LearnPage() {
           Bắt đầu phần này <ChevronRight size={16} />
         </button>
       </section>
-      <section className="learn-layout">
+      <section className="learn-layout learn-layout-single">
         <div className="panel plan-large">
           <div className="panel-heading">
             <span className="section-label">50 phút hôm nay</span>
@@ -810,15 +810,6 @@ function LearnPage() {
           {allocations.map((allocation) => (
             <PlanRow key={allocation.skill} allocation={allocation} />
           ))}
-        </div>
-        <div className="panel principle-card">
-          <p className="eyebrow">Nguyên tắc</p>
-          <h2>Chat không phải source of truth.</h2>
-          <p>
-            Tiến bộ, lỗi và kế hoạch nằm trong state có cấu trúc. Mỗi assessment thêm bằng chứng;
-            không xóa lịch sử.
-          </p>
-          <div className="quote-mark">“</div>
         </div>
       </section>
     </div>
@@ -1216,7 +1207,7 @@ function MockPage() {
       <PageHeader
         eyebrow="Mock test"
         title="IELTS Academic Mock Test"
-        description="Form readiness gate trước khi mở timer, autosave và submit chính thức."
+        description="Tạo một đề IELTS Academic hoàn chỉnh, làm bài theo thời gian và nộp khi kết thúc."
       />
       {readiness ? (
         <section className="panel mock-readiness" aria-labelledby="mock-readiness-title">
@@ -1391,11 +1382,44 @@ function MockPage() {
 function DiagnosticPage() {
   const startDiagnostic = useAppStore((state) => state.startDiagnostic);
   const completeDiagnostic = useAppStore((state) => state.completeDiagnostic);
+  const latestDiagnostic = useAppStore((state) => state.diagnosticLatest);
+  const loadLatestDiagnostic = useAppStore((state) => state.loadLatestDiagnostic);
   const [snapshot, setSnapshot] = useState<DiagnosticStartSnapshot | null>(null);
   const [result, setResult] = useState<DiagnosticResultSnapshot | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
+  const [diagnosticSttQuestionId, setDiagnosticSttQuestionId] = useState<string | null>(null);
+  const [diagnosticRecordingQuestionId, setDiagnosticRecordingQuestionId] = useState<string | null>(null);
+  const [diagnosticTranscribingQuestionId, setDiagnosticTranscribingQuestionId] = useState<string | null>(null);
+  const [diagnosticSttPhase, setDiagnosticSttPhase] = useState<DiagnosticSttPhase>('idle');
+  const [diagnosticSttMessage, setDiagnosticSttMessage] = useState('');
+  const diagnosticRecorderRef = useRef<MediaRecorder | null>(null);
+  const diagnosticStreamRef = useRef<MediaStream | null>(null);
+  const diagnosticAudioChunksRef = useRef<Blob[]>([]);
+  const diagnosticDisposedRef = useRef(false);
+
+  useEffect(() => {
+    diagnosticDisposedRef.current = false;
+    return () => {
+      diagnosticDisposedRef.current = true;
+      const recorder = diagnosticRecorderRef.current;
+      if (recorder) {
+        recorder.ondataavailable = null;
+        recorder.onstop = null;
+        recorder.onerror = null;
+        if (recorder.state !== 'inactive') recorder.stop();
+      }
+      diagnosticStreamRef.current?.getTracks().forEach((track) => track.stop());
+      diagnosticRecorderRef.current = null;
+      diagnosticStreamRef.current = null;
+      diagnosticAudioChunksRef.current = [];
+    };
+  }, [snapshot?.groupId]);
+
+  useEffect(() => {
+    void loadLatestDiagnostic();
+  }, [loadLatestDiagnostic]);
 
   async function start() {
     setBusy(true);
@@ -1404,12 +1428,120 @@ function DiagnosticPage() {
       setSnapshot(await startDiagnostic());
       setResult(null);
       setAnswers({});
+      setDiagnosticSttQuestionId(null);
+      setDiagnosticRecordingQuestionId(null);
+      setDiagnosticTranscribingQuestionId(null);
+      setDiagnosticSttPhase('idle');
+      setDiagnosticSttMessage('');
     } catch (error) {
       setMessage(error instanceof Error ? error.message : 'Không mở được Diagnostic.');
     } finally {
       setBusy(false);
     }
   }
+
+  async function toggleDiagnosticRecording(questionId: string) {
+    if (diagnosticRecordingQuestionId === questionId) {
+      diagnosticRecorderRef.current?.stop();
+      return;
+    }
+    if (diagnosticRecordingQuestionId || diagnosticTranscribingQuestionId) return;
+    if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
+      setDiagnosticSttQuestionId(questionId);
+      setDiagnosticSttPhase('error');
+      setDiagnosticSttMessage('Trình duyệt chưa hỗ trợ ghi âm.');
+      return;
+    }
+    const mimeCandidates = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg;codecs=opus', 'audio/ogg'];
+    const supportedMimeType = typeof MediaRecorder.isTypeSupported === 'function'
+      ? mimeCandidates.find((type) => MediaRecorder.isTypeSupported(type))
+      : undefined;
+    let stream: MediaStream | null = null;
+    try {
+      setDiagnosticSttQuestionId(questionId);
+      setDiagnosticSttPhase('permission');
+      setDiagnosticSttMessage('Đang xin quyền microphone…');
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (diagnosticDisposedRef.current) {
+        stream.getTracks().forEach((track) => track.stop());
+        return;
+      }
+      const recorder = supportedMimeType ? new MediaRecorder(stream, { mimeType: supportedMimeType }) : new MediaRecorder(stream);
+      diagnosticAudioChunksRef.current = [];
+      diagnosticStreamRef.current = stream;
+      diagnosticRecorderRef.current = recorder;
+      recorder.ondataavailable = (event) => {
+        if (event.data.size) diagnosticAudioChunksRef.current.push(event.data);
+      };
+      recorder.onerror = () => {
+        stream?.getTracks().forEach((track) => track.stop());
+        diagnosticStreamRef.current = null;
+        diagnosticRecorderRef.current = null;
+        setDiagnosticRecordingQuestionId(null);
+        setDiagnosticSttPhase('error');
+        setDiagnosticSttMessage('Không ghi được audio.');
+      };
+      recorder.onstop = async () => {
+        setDiagnosticRecordingQuestionId(null);
+        stream?.getTracks().forEach((track) => track.stop());
+        diagnosticStreamRef.current = null;
+        diagnosticRecorderRef.current = null;
+        const blob = new Blob(diagnosticAudioChunksRef.current, { type: recorder.mimeType || supportedMimeType || 'audio/webm' });
+        diagnosticAudioChunksRef.current = [];
+        if (!blob.size || diagnosticDisposedRef.current) return;
+        setDiagnosticTranscribingQuestionId(questionId);
+        setDiagnosticSttPhase('transcribing');
+        setDiagnosticSttMessage('Đang chuyển giọng nói thành transcript…');
+        try {
+          const contentType = (blob.type || supportedMimeType || 'audio/webm').split(';')[0]?.trim() || 'audio/webm';
+          const response = await fetch('/api/v1/stt/transcribe', {
+            method: 'POST',
+            headers: { 'content-type': contentType },
+            body: blob,
+          });
+          const body = (await response.json().catch(() => ({}))) as { text?: unknown; error?: { message?: unknown } };
+          if (!response.ok) {
+            const errorMessage = typeof body.error?.message === 'string' ? body.error.message : 'STT thất bại.';
+            throw new Error(errorMessage);
+          }
+          const transcript = typeof body.text === 'string' ? body.text.trim() : '';
+          if (!transcript) throw new Error('STT không trả transcript.');
+          if (diagnosticDisposedRef.current) return;
+          setAnswers((current) => ({ ...current, [questionId]: transcript }));
+          setDiagnosticSttPhase('idle');
+          setDiagnosticSttMessage('Đã điền transcript vào câu trả lời.');
+        } catch (error) {
+          if (diagnosticDisposedRef.current) return;
+          setDiagnosticSttPhase('error');
+          setDiagnosticSttMessage(error instanceof Error ? error.message : 'STT thất bại.');
+        } finally {
+          if (!diagnosticDisposedRef.current) setDiagnosticTranscribingQuestionId(null);
+        }
+      };
+      recorder.start();
+      setDiagnosticRecordingQuestionId(questionId);
+      setDiagnosticSttPhase('recording');
+      setDiagnosticSttMessage('Đang ghi âm… Bấm Dừng để chuyển thành transcript.');
+    } catch (error) {
+      stream?.getTracks().forEach((track) => track.stop());
+      diagnosticStreamRef.current = null;
+      diagnosticRecorderRef.current = null;
+      setDiagnosticRecordingQuestionId(null);
+      setDiagnosticSttPhase('error');
+      setDiagnosticSttMessage(error instanceof Error ? error.message : 'Không được cấp quyền microphone.');
+    }
+  }
+
+  const diagnosticGroups = useMemo(() => {
+    if (!snapshot) return [];
+    return practiceSkills
+      .map((skill) => ({ skill, items: snapshot.items.filter((item) => item.skill === skill) }))
+      .filter((group) => group.items.length > 0);
+  }, [snapshot]);
+  const diagnosticTotal = snapshot?.items.length ?? 0;
+  const diagnosticAnswered = snapshot?.items.filter((item) => Boolean(answers[item.exercise.id]?.trim())).length ?? 0;
+  const diagnosticProgress = diagnosticTotal ? Math.round((diagnosticAnswered / diagnosticTotal) * 100) : 0;
+  const diagnosticUnanswered = diagnosticTotal - diagnosticAnswered;
 
   async function complete() {
     if (!snapshot || snapshot.items.some((item) => !answers[item.exercise.id]?.trim())) return;
@@ -1419,6 +1551,7 @@ function DiagnosticPage() {
       setResult(await completeDiagnostic(snapshot.groupId, {
         answers: snapshot.items.map((item) => ({ skill: item.skill, exerciseId: item.exercise.id, answer: answers[item.exercise.id] ?? '' })),
       }));
+      void loadLatestDiagnostic();
       setMessage('Diagnostic đã lưu vào SQLite.');
     } catch (error) {
       setMessage(error instanceof Error ? error.message : 'Diagnostic thất bại.');
@@ -1432,62 +1565,122 @@ function DiagnosticPage() {
       <PageHeader
         eyebrow="Baseline"
         title="Diagnostic 6 kỹ năng"
-        description="Đo baseline từ bài đã nhập. Câu hỏi mở được lưu để tutor đánh giá tiếp; không tự bịa Overall band."
-        action={!snapshot && <button className="button button-primary" onClick={() => void start()} disabled={busy}>{busy ? 'Đang mở…' : 'Bắt đầu Diagnostic'}</button>}
+        description="Đo điểm xuất phát của sáu kỹ năng để kế hoạch học bám sát năng lực thật; Speaking được chuyển giọng nói thành transcript để lưu và đánh giá."
+        action={!snapshot && !latestDiagnostic && <button className="button button-primary" onClick={() => void start()} disabled={busy}>{busy ? 'Đang mở…' : 'Bắt đầu Diagnostic'}</button>}
       />
       {message && <p className="live-message" role="status" aria-live="polite">{message}</p>}
-      {!snapshot && !result && (
+      {!snapshot && !result && !latestDiagnostic && (
         <section className="panel diagnostic-intro">
           <h2>Baseline trước khi học</h2>
-          <p>Diagnostic chọn một bài thật cho từng skill, lưu từng câu trả lời và cập nhật evidence count cho câu objective.</p>
+          <p>Diagnostic chọn bộ câu hỏi đã xác minh cho từng skill, lưu từng câu trả lời và cập nhật evidence count cho câu objective.</p>
           <ul>
             <li>Listening, Reading, Grammar, Vocabulary: chấm objective.</li>
-            <li>Writing, Speaking: lưu câu trả lời, chờ đánh giá mở rộng.</li>
+            <li>Writing: lưu câu trả lời, chờ đánh giá mở rộng.</li>
+            <li>Speaking: ghi âm, chuyển thành transcript rồi lưu câu trả lời; chưa tự kết luận band.</li>
             <li>Không xóa lịch sử Practice.</li>
           </ul>
         </section>
       )}
-      {snapshot && !result && (
-        <section className="diagnostic-list" aria-label="Diagnostic questions">
-          {snapshot.items.map((item, index) => {
-            const questionLabelId = `diagnostic-question-${item.exercise.id}`;
-            const answerId = `diagnostic-answer-${item.exercise.id}`;
-            return (
-              <section className="panel diagnostic-item" key={item.exercise.id}>
-                <div className="panel-heading">
-                  <span className="section-label">{index + 1}/{snapshot.items.length} · {skillLabel[item.skill]}</span>
-                  <span className="tag tag-green">{item.exercise.exerciseType}</span>
-                </div>
-                <h2 id={questionLabelId}>{item.exercise.promptMarkdown}</h2>
-                {item.exercise.options.length ? (
-                  <fieldset className="skill-demo-options" aria-labelledby={questionLabelId}>
-                    <legend className="sr-only">Chọn đáp án</legend>
-                    {item.exercise.options.map((option) => (
-                      <label key={option}>
-                        <input type="radio" name={`diagnostic-${item.exercise.id}`} value={option} checked={answers[item.exercise.id] === option} onChange={(event) => setAnswers({ ...answers, [item.exercise.id]: event.target.value })} />
-                        <span>{option}</span>
-                      </label>
-                    ))}
-                  </fieldset>
-                ) : (
-                  <>
-                    <label className="sr-only" htmlFor={answerId}>Câu trả lời {skillLabel[item.skill]}</label>
-                    <textarea id={answerId} className="diagnostic-answer" aria-labelledby={questionLabelId} value={answers[item.exercise.id] ?? ''} onChange={(event) => setAnswers({ ...answers, [item.exercise.id]: event.target.value })} placeholder={item.exercise.placeholder} rows={4} />
-                  </>
-                )}
-              </section>
-            );
-          })}
-          <button className="button button-primary diagnostic-submit" onClick={() => void complete()} disabled={busy || snapshot.items.some((item) => !answers[item.exercise.id]?.trim())}>
-            {busy ? 'Đang lưu…' : 'Hoàn tất Diagnostic'}
-          </button>
+      {!snapshot && !result && latestDiagnostic && (
+        <section className="panel diagnostic-result" aria-live="polite">
+          <div className="panel-heading"><span className="section-label">Kết quả gần nhất</span><span className="mono">{latestDiagnostic.scored}/{latestDiagnostic.total} objective</span></div>
+          <h2>Baseline đã lưu</h2>
+          {latestDiagnostic.items.map((item, index) => <p key={`${item.skill}-${index}`}><strong>{skillLabel[item.skill]}:</strong> {item.feedback}</p>)}
+          <button className="button button-secondary" onClick={() => void start()} disabled={busy}>Chạy lại Diagnostic</button>
         </section>
+      )}
+      {snapshot && !result && (
+        <>
+          <section className="panel diagnostic-progress" aria-label="Tiến độ Diagnostic">
+            <div className="diagnostic-progress-head">
+              <div>
+                <span className="section-label">Tiến độ trả lời</span>
+                <strong>{diagnosticAnswered}/{diagnosticTotal} câu</strong>
+              </div>
+              <span className="diagnostic-progress-percent">{diagnosticProgress}%</span>
+            </div>
+            <div className="diagnostic-progress-track" role="progressbar" aria-label="Tiến độ trả lời Diagnostic" aria-valuemin={0} aria-valuemax={diagnosticTotal} aria-valuenow={diagnosticAnswered}>
+              <span style={{ width: `${diagnosticProgress}%` }} />
+            </div>
+            <p className="diagnostic-progress-note">{diagnosticTotal} câu thuộc {diagnosticGroups.length} kỹ năng. {diagnosticUnanswered ? `Còn ${diagnosticUnanswered} câu chưa trả lời.` : 'Đã trả lời đủ, có thể hoàn tất.'}</p>
+          </section>
+          <section className="diagnostic-groups" aria-label="Câu hỏi Diagnostic theo kỹ năng">
+            {diagnosticGroups.map((group) => (
+              <section className="panel diagnostic-skill-group" key={group.skill}>
+                <div className="panel-heading">
+                  <div>
+                    <span className="section-label">Kỹ năng</span>
+                    <h2>{skillLabel[group.skill]}</h2>
+                  </div>
+                  <span className="tag tag-green">{group.items.filter((item) => Boolean(answers[item.exercise.id]?.trim())).length}/{group.items.length} câu</span>
+                </div>
+                {group.items.map((item, index) => {
+                  const questionLabelId = `diagnostic-question-${item.skill}-${item.exercise.id}`;
+                  const answerId = `diagnostic-answer-${item.skill}-${item.exercise.id}`;
+                  const isSpeaking = item.skill === 'SPEAKING';
+                  const isRecording = diagnosticRecordingQuestionId === item.exercise.id;
+                  const isTranscribing = diagnosticTranscribingQuestionId === item.exercise.id;
+                  const hasOtherStt = Boolean((diagnosticRecordingQuestionId && !isRecording) || (diagnosticTranscribingQuestionId && !isTranscribing));
+                  return (
+                    <article className="diagnostic-question" key={`${item.skill}-${item.exercise.id}`}>
+                      <div className="diagnostic-question-heading">
+                        <span className="section-label">Câu {index + 1}/{group.items.length}</span>
+                        <span className="tag tag-green">{item.exercise.exerciseType}</span>
+                      </div>
+                      <h3 id={questionLabelId}>{item.exercise.promptMarkdown}</h3>
+                      {isSpeaking && (
+                        <div className="diagnostic-speaking-guide">
+                          <Mic size={16} aria-hidden="true" />
+                          <span>Ghi âm câu trả lời. Hệ thống sẽ chuyển giọng nói thành transcript để lưu và phục vụ đánh giá; không tự suy ra band.</span>
+                        </div>
+                      )}
+                      {isSpeaking && (
+                        <div className={`diagnostic-stt ${diagnosticSttPhase === 'error' && diagnosticSttQuestionId === item.exercise.id ? 'diagnostic-stt-error' : ''}`}>
+                          <div className="diagnostic-stt-copy">
+                            <strong>{isRecording ? 'Đang ghi âm' : isTranscribing ? 'Đang chuyển giọng nói' : 'Ghi âm Speaking'}</strong>
+                            {diagnosticSttQuestionId === item.exercise.id && diagnosticSttMessage && <p role="status" aria-live="polite">{diagnosticSttMessage}</p>}
+                          </div>
+                          <button className={`button ${isRecording ? 'button-danger' : 'button-secondary'}`} type="button" onClick={() => void toggleDiagnosticRecording(item.exercise.id)} disabled={busy || hasOtherStt} aria-pressed={isRecording}>
+                            {isRecording ? <Square size={16} /> : <Mic size={16} />}
+                            {isRecording ? 'Dừng ghi' : isTranscribing ? 'Đang chuyển…' : 'Ghi âm câu trả lời'}
+                          </button>
+                        </div>
+                      )}
+                      {item.exercise.options.length ? (
+                        <fieldset className="skill-demo-options" aria-labelledby={questionLabelId}>
+                          <legend className="sr-only">Chọn đáp án</legend>
+                          {item.exercise.options.map((option) => (
+                            <label key={option}>
+                              <input type="radio" name={`diagnostic-${item.exercise.id}`} value={option} checked={answers[item.exercise.id] === option} onChange={(event) => setAnswers((current) => ({ ...current, [item.exercise.id]: event.target.value }))} />
+                              <span>{option}</span>
+                            </label>
+                          ))}
+                        </fieldset>
+                      ) : (
+                        <>
+                          <label className="sr-only" htmlFor={answerId}>Câu trả lời {skillLabel[item.skill]}</label>
+                          <textarea id={answerId} className="diagnostic-answer" aria-labelledby={questionLabelId} value={answers[item.exercise.id] ?? ''} onChange={(event) => setAnswers((current) => ({ ...current, [item.exercise.id]: event.target.value }))} placeholder={item.exercise.placeholder} rows={item.skill === 'WRITING' ? 6 : 4} />
+                        </>
+                      )}
+                    </article>
+                  );
+                })}
+              </section>
+            ))}
+          </section>
+          <div className="diagnostic-submit-row">
+            <p className="diagnostic-submit-note">{diagnosticUnanswered ? `Cần trả lời đủ ${diagnosticUnanswered} câu còn lại trước khi nộp.` : 'Đã đủ câu trả lời để lưu baseline.'}</p>
+            <button className="button button-primary diagnostic-submit" onClick={() => void complete()} disabled={busy || diagnosticUnanswered > 0 || Boolean(diagnosticRecordingQuestionId) || Boolean(diagnosticTranscribingQuestionId)}>
+              {busy ? 'Đang lưu…' : 'Hoàn tất Diagnostic'}
+            </button>
+          </div>
+        </>
       )}
       {result && (
         <section className="panel diagnostic-result" aria-live="polite">
           <div className="panel-heading"><span className="section-label">Kết quả</span><span className="mono">{result.scored}/{result.total} objective</span></div>
           <h2>Baseline đã lưu</h2>
-          {result.items.map((item) => <p key={item.skill}><strong>{skillLabel[item.skill]}:</strong> {item.feedback}</p>)}
+          {result.items.map((item, index) => <p key={`${item.skill}-${index}`}><strong>{skillLabel[item.skill]}:</strong> {item.feedback}</p>)}
           <button className="button button-secondary" onClick={() => { setSnapshot(null); setResult(null); setMessage(''); }}>Chạy lại Diagnostic</button>
         </section>
       )}
@@ -1605,7 +1798,7 @@ function PracticePage() {
       <PageHeader
         eyebrow={`Practice · ${skillLabel[selectedSkill]}${learningMode ? ` · ${practiceModeMeta[learningMode].label}` : ''}`}
         title={`Luyện ${skillLabel[selectedSkill]}`}
-        description={showWritingAssessment ? 'Bài viết được lưu trước khi chấm. Examiner không nhận tutor feedback của cùng draft.' : practiceModeMeta[practiceMode].description}
+        description={showWritingAssessment ? 'Viết, lưu và nhận phản hồi cho từng bản nháp Writing Task 2.' : 'Học kiến thức cần thiết trước, sau đó luyện từng bài và nhận feedback ngay.'}
         action={
           <span className="provider-pill">
             <span className="status-dot" /> {provider?.name ?? 'Mock Examiner'}
@@ -1893,7 +2086,7 @@ function PracticeExercisePanel({
         {lesson ? (
           <>
             {lesson.objectives.length > 0 && <p className="muted small">Mục tiêu: {lesson.objectives.join(' · ')}</p>}
-            <MarkdownFeedback value={lesson.bodyMarkdown} labelledBy="practice-lesson-title" />
+            <MarkdownFeedback value={lessonBodyWithoutDuplicateTitle(lesson.bodyMarkdown, lesson.title)} labelledBy="practice-lesson-title" />
             {lesson.referenceOnly && <p className="muted small">Nội dung lấy từ kho local theo nguồn và vị trí hiển thị; không tự tạo kiến thức.</p>}
             <button className="button button-primary" type="button" onClick={() => setLessonRead(true)} disabled={lessonRead}>
               {lessonRead ? 'Đã học · Làm bài' : 'Đã học, bắt đầu bài tập'}
@@ -2122,6 +2315,17 @@ function renderMarkdownInline(value: string): ReactNode[] {
   });
 }
 
+function lessonBodyWithoutDuplicateTitle(body: string, title: string): string {
+  const lines = body.replaceAll('\r\n', '\n').split('\n');
+  const first = lines.findIndex((line) => line.trim().length > 0);
+  if (first < 0) return body;
+  const heading = lines[first]!.trim().match(/^#{1,6}\s+(.+)$/)?.[1]?.trim();
+  if (heading && heading.localeCompare(title.trim(), undefined, { sensitivity: 'accent' }) === 0) {
+    return lines.slice(first + 1).join('\n').trimStart();
+  }
+  return body;
+}
+
 function MarkdownFeedback({ value, labelledBy }: { value: string; labelledBy: string }) {
   const nodes: ReactNode[] = [];
   const listItems: string[] = [];
@@ -2181,7 +2385,7 @@ function ProgressPage() {
       <PageHeader
         eyebrow="Progress"
         title="Đường đi tới 7.0"
-        description="Chỉ số lấy từ assessment và session đã lưu, không phải số liệu mẫu."
+        description="Theo dõi tiến bộ theo phần trăm hoàn thành và khoảng cách đến mục tiêu từng kỹ năng."
       />
       {progress ? (
         <>
@@ -2204,7 +2408,7 @@ function ProgressPage() {
                   aria-labelledby="band-history-title"
                   aria-describedby="band-history-summary"
                 >
-                  <ResponsiveContainer width="100%" height={280}>
+                  <ResponsiveContainer width="100%" height={240}>
                     <LineChart data={chartData}>
                       <XAxis dataKey="date" stroke="#8b9388" />
                       <YAxis domain={[0, 9]} stroke="#8b9388" />
@@ -2246,16 +2450,16 @@ function ProgressPage() {
               <EmptyState text="Chưa có assessment. Hoàn thành Writing Task 2 để bắt đầu lịch sử." />
             )}
           </section>
-          <div className="skill-grid progress-skill-grid">
+          <div className="progress-goal-grid" aria-label="Tiến độ tới mục tiêu">
             {progress.skills.map((skill) => (
-              <div className="skill-card" key={skill.skill}>
-                <div className="skill-card-top">
+              <div className="progress-goal-card" key={skill.skill}>
+                <div className="progress-goal-head">
                   <span>{skillLabel[skill.skill as Skill]}</span>
-                  <span className="mono band-value">{skill.band.toFixed(1)}</span>
+                  <strong>{Math.min(100, Math.round((skill.band / Math.max(skill.target, 0.1)) * 100))}%</strong>
                 </div>
-                <p className="muted small">
-                  đích {skill.target.toFixed(1)} · tin cậy {Math.round(skill.confidence * 100)}%
-                </p>
+                <div className="progress-goal-track" aria-hidden="true"><span style={{ width: `${Math.min(100, Math.max(0, (skill.band / Math.max(skill.target, 0.1)) * 100))}%` }} /></div>
+                <div className="progress-goal-meta"><span>Hiện tại {skill.band.toFixed(1)}</span><span>Mục tiêu {skill.target.toFixed(1)}</span></div>
+                <p className="muted small">Độ tin cậy {Math.round(skill.confidence * 100)}%</p>
               </div>
             ))}
           </div>
@@ -2291,7 +2495,7 @@ function ErrorsPage() {
       <PageHeader
         eyebrow="Memory"
         title="Error notebook"
-        description="Canonical fingerprints gom lỗi lặp lại thành ưu tiên ôn tập."
+        description="Xem các lỗi lặp lại, hiểu nguyên nhân và đánh dấu điều đã sửa."
       />
       {error && !errors.length ? (
         <ErrorState message={error} onRetry={() => void loadErrors()} />
@@ -2396,7 +2600,7 @@ function VocabularyPage() {
       <PageHeader
         eyebrow="Memory"
         title="Vocabulary in context"
-        description="Từ mới đi qua recall, hiểu, dùng và master; một câu trả lời đúng không đủ để đánh dấu mastered."
+        description="Lưu từ mới trong ngữ cảnh, ôn theo mức độ nhớ và đưa từ vào bài viết."
         action={<button className="button button-primary" type="button" onClick={() => navigate('/vocabulary/review')}>Ôn tập cloze <ChevronRight size={16} /></button>}
       />
       {notice && (
@@ -2553,7 +2757,7 @@ function VocabularyReviewPage() {
       <PageHeader
         eyebrow="Memory · spaced recall"
         title="Ôn tập từ vựng"
-        description="Từ đến hạn và có mastery thấp được đưa lên trước. Mỗi lần trả lời cập nhật lịch ôn trong SQLite."
+        description="Ôn những từ cần nhớ nhất hôm nay bằng bài điền chữ theo nghĩa và lịch nhắc thông minh."
         action={<NavLink className="button button-secondary" to="/vocabulary"><ChevronLeft size={16} /> Vocabulary</NavLink>}
       />
       <section className="panel vocabulary-review-summary" aria-live="polite">
@@ -2665,7 +2869,6 @@ function ShadowingPage() {
   const [selectedClip, setSelectedClip] = useState<ShadowingClipSnapshot | null>(null);
   const [captionIndex, setCaptionIndex] = useState(0);
   const [playerNonce, setPlayerNonce] = useState(0);
-  const [autoplay, setAutoplay] = useState(false);
   const [loop, setLoop] = useState(false);
   const [recording, setRecording] = useState(false);
   const [uploading, setUploading] = useState(false);
@@ -2678,6 +2881,7 @@ function ShadowingPage() {
   const streamRef = useRef<MediaStream | null>(null);
   const chunksRef = useRef<BlobPart[]>([]);
   const recordingCaptionRef = useRef<{ clipId: string; captionId: string } | null>(null);
+  const playerRef = useRef<HTMLIFrameElement | null>(null);
   const currentCaption: ShadowingCaption | null = selectedClip?.captions[captionIndex] ?? null;
 
   useEffect(() => {
@@ -2704,9 +2908,12 @@ function ShadowingPage() {
 
   useEffect(() => {
     if (!loop || !currentCaption) return;
-    const timeout = window.setTimeout(() => setPlayerNonce((value) => value + 1), Math.max(1000, currentCaption.endMs - currentCaption.startMs + 700));
+    const timeout = window.setTimeout(() => {
+      seekPlayer();
+      playPlayer();
+    }, Math.max(1000, currentCaption.endMs - currentCaption.startMs + 700));
     return () => window.clearTimeout(timeout);
-  }, [currentCaption?.id, currentCaption?.startMs, currentCaption?.endMs, loop, playerNonce]);
+  }, [currentCaption?.id, currentCaption?.startMs, currentCaption?.endMs, loop]);
 
   useEffect(() => () => {
     const recorder = recorderRef.current;
@@ -2717,7 +2924,6 @@ function ShadowingPage() {
   function selectCaption(index: number) {
     if (recording || uploading) return;
     setCaptionIndex(index);
-    setAutoplay(false);
     setPlayerNonce((value) => value + 1);
     setAttempt(null);
     setRecordingBlob(null);
@@ -2725,8 +2931,17 @@ function ShadowingPage() {
   }
 
   function playSentence() {
-    setAutoplay(true);
-    setPlayerNonce((value) => value + 1);
+    seekPlayer();
+    playPlayer();
+  }
+
+  function seekPlayer(): void {
+    if (!currentCaption || !playerRef.current?.contentWindow) return;
+    playerRef.current.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'seekTo', args: [currentCaption.startMs / 1000, true] }), 'https://www.youtube.com');
+  }
+
+  function playPlayer(): void {
+    playerRef.current?.contentWindow?.postMessage(JSON.stringify({ event: 'command', func: 'playVideo', args: [] }), 'https://www.youtube.com');
   }
 
   async function addClip(event: FormEvent<HTMLFormElement>) {
@@ -2738,7 +2953,6 @@ function ShadowingPage() {
       const clip = await createShadowingClip({ youtubeUrl: url, captionsText: captionsText.trim() || undefined });
       setSelectedClip(clip);
       setCaptionIndex(0);
-      setAutoplay(false);
       setPlayerNonce((value) => value + 1);
       setCaptionsText('');
       setImportState({ phase: 'success', message: `Đã tải ${clip.captions.length} câu. Chọn từng câu để luyện.` });
@@ -2749,16 +2963,23 @@ function ShadowingPage() {
 
   async function startRecording() {
     if (!selectedClip || !currentCaption || recording || uploading) return;
+    if (!window.isSecureContext) {
+      setRecordingStatus('iPhone Safari cần HTTPS để dùng microphone. Mở URL HTTPS của laptop và cấp quyền Microphone.');
+      return;
+    }
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') {
-      setRecordingStatus('Browser không hỗ trợ MediaRecorder hoặc microphone. STT unavailable.');
+      setRecordingStatus('Safari chưa cấp microphone hoặc không hỗ trợ MediaRecorder. Kiểm tra Settings > Safari > Microphone.');
       return;
     }
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const preferredMimeType = ['audio/webm', 'audio/ogg', 'audio/wav'].find((type) => MediaRecorder.isTypeSupported(type));
+      streamRef.current = stream;
+      const mimeCandidates = ['audio/mp4;codecs=mp4a.40.2', 'audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/ogg', 'audio/wav'];
+      const preferredMimeType = typeof MediaRecorder.isTypeSupported === 'function'
+        ? mimeCandidates.find((type) => MediaRecorder.isTypeSupported(type))
+        : undefined;
       const recorder = preferredMimeType ? new MediaRecorder(stream, { mimeType: preferredMimeType }) : new MediaRecorder(stream);
       const target = { clipId: selectedClip.id, captionId: currentCaption.id };
-      streamRef.current = stream;
       recorderRef.current = recorder;
       recordingCaptionRef.current = target;
       chunksRef.current = [];
@@ -2791,7 +3012,7 @@ function ShadowingPage() {
     } catch (error) {
       streamRef.current?.getTracks().forEach((track) => track.stop());
       streamRef.current = null;
-      setRecordingStatus(error instanceof Error ? error.message : 'Microphone chưa được cấp quyền. STT unavailable.');
+      setRecordingStatus(error instanceof Error ? error.message : 'Không mở được microphone trên Safari. Kiểm tra HTTPS và quyền Microphone.');
     }
   }
 
@@ -2802,7 +3023,7 @@ function ShadowingPage() {
   }
 
   const playerUrl = selectedClip && currentCaption
-    ? `https://www.youtube.com/embed/${selectedClip.youtubeVideoId}?${new URLSearchParams({ autoplay: autoplay ? '1' : '0', start: String(Math.floor(currentCaption.startMs / 1000)), end: String(Math.max(Math.floor(currentCaption.startMs / 1000) + 1, Math.ceil(currentCaption.endMs / 1000))), rel: '0', modestbranding: '1' }).toString()}`
+    ? `https://www.youtube.com/embed/${selectedClip.youtubeVideoId}?${new URLSearchParams({ autoplay: '0', enablejsapi: '1', playsinline: '1', origin: window.location.origin, start: String(Math.floor(currentCaption.startMs / 1000)), end: String(Math.max(Math.floor(currentCaption.startMs / 1000) + 1, Math.ceil(currentCaption.endMs / 1000))), rel: '0', modestbranding: '1' }).toString()}`
     : '';
   const importMessage = importState.phase === 'idle' ? shadowingError : importState.message;
   const importIsError = importState.phase === 'error' || (importState.phase === 'idle' && Boolean(shadowingError));
@@ -2812,7 +3033,7 @@ function ShadowingPage() {
       <PageHeader
         eyebrow="Speaking · sentence practice"
         title="Shadowing"
-        description="Dán YouTube để lấy phụ đề tiếng Anh, tách thành câu, nghe từng câu, ghi âm và xem lại. Waveform chỉ biểu diễn biên độ; không phải điểm phát âm."
+        description="Luyện nói từng câu từ video YouTube bằng cách nghe, ghi âm và xem transcript."
       />
       <form className="panel shadowing-import" onSubmit={(event) => void addClip(event)}>
         <div className="panel-heading">
@@ -2840,7 +3061,7 @@ function ShadowingPage() {
             <div className="panel-heading"><h2>Video đã lưu</h2><span className="mono">{shadowingClips.length}</span></div>
             <div className="shadowing-clip-list">
               {shadowingClips.map((clip) => (
-                <button key={clip.id} className={`shadowing-clip-button ${selectedClip?.id === clip.id ? 'active' : ''}`} type="button" onClick={() => { setSelectedClip(clip); setCaptionIndex(0); setAutoplay(false); setPlayerNonce((value) => value + 1); setAttempt(null); }}>
+                <button key={clip.id} className={`shadowing-clip-button ${selectedClip?.id === clip.id ? 'active' : ''}`} type="button" onClick={() => { setSelectedClip(clip); setCaptionIndex(0); setPlayerNonce((value) => value + 1); setAttempt(null); }}>
                   <strong>{clip.title || `YouTube · ${clip.youtubeVideoId}`}</strong>
                   <span>{clip.captions.length} câu</span>
                 </button>
@@ -2855,14 +3076,14 @@ function ShadowingPage() {
                   <span className="mono">{formatCaptionTime(currentCaption.startMs)}–{formatCaptionTime(currentCaption.endMs)}</span>
                 </div>
                 <div className="shadowing-video-frame">
-                  <iframe key={`${currentCaption.id}-${playerNonce}`} src={playerUrl} title={`YouTube Shadowing: ${currentCaption.text}`} allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen />
+                  <iframe key={`${currentCaption.id}-${playerNonce}`} ref={playerRef} src={playerUrl} title={`YouTube Shadowing: ${currentCaption.text}`} allow="encrypted-media; picture-in-picture" allowFullScreen onLoad={() => { seekPlayer(); window.setTimeout(seekPlayer, 250); }} />
                 </div>
                 <div className="shadowing-player-actions">
-                  <button className="button button-secondary" type="button" onClick={() => { setCaptionIndex((index) => Math.max(0, index - 1)); setAutoplay(false); setPlayerNonce((value) => value + 1); setAttempt(null); }} disabled={captionIndex === 0 || recording || uploading}><ChevronLeft size={16} /> Câu trước</button>
+                  <button className="button button-secondary" type="button" onClick={() => { setCaptionIndex((index) => Math.max(0, index - 1)); setPlayerNonce((value) => value + 1); setAttempt(null); }} disabled={captionIndex === 0 || recording || uploading}><ChevronLeft size={16} /> Câu trước</button>
                   <button className="button button-primary" type="button" onClick={playSentence} disabled={recording || uploading}><Play size={16} /> Nghe câu</button>
-                  <button className="button button-secondary" type="button" onClick={() => { setAutoplay(true); setPlayerNonce((value) => value + 1); }} disabled={recording || uploading}><RotateCcw size={16} /> Nghe lại</button>
+                  <button className="button button-secondary" type="button" onClick={playSentence} disabled={recording || uploading}><RotateCcw size={16} /> Nghe lại</button>
                   <button className={`button ${loop ? 'button-primary' : 'button-secondary'}`} type="button" onClick={() => setLoop((value) => !value)} aria-pressed={loop}>Lặp câu: {loop ? 'Bật' : 'Tắt'}</button>
-                  <button className="button button-secondary" type="button" onClick={() => { setCaptionIndex((index) => Math.min(selectedClip.captions.length - 1, index + 1)); setAutoplay(false); setPlayerNonce((value) => value + 1); setAttempt(null); }} disabled={captionIndex >= selectedClip.captions.length - 1 || recording || uploading}>Câu sau <ChevronRight size={16} /></button>
+                  <button className="button button-secondary" type="button" onClick={() => { setCaptionIndex((index) => Math.min(selectedClip.captions.length - 1, index + 1)); setPlayerNonce((value) => value + 1); setAttempt(null); }} disabled={captionIndex >= selectedClip.captions.length - 1 || recording || uploading}>Câu sau <ChevronRight size={16} /></button>
                 </div>
               </div>
               <div className="panel shadowing-recorder">
@@ -2906,6 +3127,7 @@ function SettingsPage() {
     saveProvider,
     testProvider,
     updateProfile,
+    resetLearningProgress,
     dashboard,
     loadDashboard,
   } = useAppStore();
@@ -2924,6 +3146,10 @@ function SettingsPage() {
   const [profileNotice, setProfileNotice] = useState('');
   const [profileNoticeIsError, setProfileNoticeIsError] = useState(false);
   const [profileRetry, setProfileRetry] = useState<ProfileUpdate | null>(null);
+  const [resetPhrase, setResetPhrase] = useState('');
+  const [resetBusy, setResetBusy] = useState(false);
+  const [resetNotice, setResetNotice] = useState('');
+  const [resetNoticeIsError, setResetNoticeIsError] = useState(false);
   useEffect(() => {
     void loadProvider();
   }, [loadProvider]);
@@ -2992,12 +3218,29 @@ function SettingsPage() {
       setProfileBusy(false);
     }
   }
+  async function resetProgress() {
+    if (resetPhrase !== 'RESET_LEARNING_PROGRESS' || resetBusy) return;
+    if (!window.confirm('Xóa toàn bộ tiến độ và các phiên học gần đây để bắt đầu lại? Profile mục tiêu, provider, kho bài và Shadowing sẽ được giữ.')) return;
+    setResetBusy(true);
+    setResetNotice('Đang backup và reset tiến độ…');
+    setResetNoticeIsError(false);
+    try {
+      const result = await resetLearningProgress();
+      setResetPhrase('');
+      setResetNotice(`Đã reset. Backup: ${result.backupPath}`);
+    } catch (error) {
+      setResetNotice(error instanceof Error ? error.message : 'Reset tiến độ thất bại.');
+      setResetNoticeIsError(true);
+    } finally {
+      setResetBusy(false);
+    }
+  }
   return (
     <div className="page">
       <PageHeader
         eyebrow="Settings"
         title="Cấu hình local"
-        description="Mock Provider chạy offline. API key chỉ nằm trong SQLite local và không ghi vào log."
+        description="Quản lý provider AI, mục tiêu học và reset tiến độ trong phạm vi local an toàn."
       />
       <div className="settings-grid">
         <section className="panel form-panel" aria-labelledby="model-provider-title">
@@ -3214,6 +3457,22 @@ function SettingsPage() {
               <p>Không có provider vẫn xem được dashboard, lịch sử và error notebook.</p>
             </div>
           </div>
+        </section>
+        <section className="panel form-panel reset-panel" aria-labelledby="reset-learning-title">
+          <h2 id="reset-learning-title" className="section-label">Reset hồ sơ học</h2>
+          <p className="muted">Xóa skill history, study plans, error patterns, vocabulary, memories và toàn bộ phiên học gần đây, gồm cả Diagnostic. Giữ profile mục tiêu, provider, kho bài và dữ liệu Shadowing.</p>
+          <label htmlFor="reset-learning-confirmation">Nhập chính xác `RESET_LEARNING_PROGRESS`</label>
+          <input
+            id="reset-learning-confirmation"
+            value={resetPhrase}
+            onChange={(event) => setResetPhrase(event.target.value)}
+            placeholder="RESET_LEARNING_PROGRESS"
+            autoComplete="off"
+          />
+          <button className="button button-danger" type="button" onClick={() => void resetProgress()} disabled={resetBusy || resetPhrase !== 'RESET_LEARNING_PROGRESS'}>
+            {resetBusy ? 'Đang reset…' : 'Reset tiến độ học'}
+          </button>
+          {resetNotice && <p className="live-message" role={resetNoticeIsError ? 'alert' : 'status'} aria-live="polite">{resetNotice}</p>}
         </section>
       </div>
     </div>

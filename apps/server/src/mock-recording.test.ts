@@ -81,6 +81,23 @@ async function withRoot<T>(callback: (root: string) => Promise<T>): Promise<T> {
 }
 
 describe('durable Mock Speaking recordings', () => {
+  it('accepts Safari iOS audio/mp4 recordings', async () => {
+    await withRoot(async (root) => {
+      const fixture = makePrisma();
+      const audio = Buffer.from('mock-m4a-audio');
+      const response = await request(createApp(fixture.prisma))
+        .post('/api/v1/mock/sessions/mock-session/recordings')
+        .query({ exerciseId: 's1', part: 'PART_1', transcribe: 'false' })
+        .set('Content-Type', 'audio/mp4')
+        .send(audio);
+
+      expect(response.status).toBe(201);
+      expect(response.body.contentType).toBe('audio/mp4');
+      expect(fixture.getRecording()?.audioPath).toMatch(/\.m4a$/);
+      expect(await readFile(path.join(root, 'data', fixture.getRecording()?.audioPath ?? ''))).toEqual(audio);
+    });
+  });
+
   it('uploads raw audio, persists metadata, and serves owner-scoped ranges', async () => {
     await withRoot(async (root) => {
       const fixture = makePrisma();

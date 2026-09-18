@@ -1,4 +1,5 @@
 import express from 'express';
+import { createServer as createHttpsServer } from 'node:https';
 import { existsSync, readFileSync, realpathSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { z } from 'zod';
@@ -219,9 +220,14 @@ async function main(): Promise<void> {
   attachLocalContentRoutes(app, path.join(root, 'content', 'source_catalog.json'));
   const webRoot = path.resolve(__dirname, '../../web/dist');
   attachWebRoutes(app, webRoot);
-  const server = app.listen(config.port, config.host, () => {
-    console.log(`IELTS server listening at http://${config.host}:${config.port}`);
-  });
+  const tlsEnabled = Boolean(config.tlsKeyPath && config.tlsCertPath);
+  const server = tlsEnabled
+    ? createHttpsServer({ key: readFileSync(config.tlsKeyPath!), cert: readFileSync(config.tlsCertPath!) }, app).listen(config.port, config.host, () => {
+      console.log(`IELTS server listening at https://${config.host}:${config.port}`);
+    })
+    : app.listen(config.port, config.host, () => {
+      console.log(`IELTS server listening at http://${config.host}:${config.port}`);
+    });
   const shutdown = async (): Promise<void> => {
     server.close();
     await prisma.$disconnect();

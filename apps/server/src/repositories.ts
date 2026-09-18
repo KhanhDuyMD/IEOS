@@ -1,4 +1,6 @@
-import type { PrismaClient, Skill as PrismaSkill } from '@prisma/client';
+import type { Prisma, PrismaClient, Skill as PrismaSkill } from '@prisma/client';
+import { mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
 import type {
   DashboardSnapshot,
   ErrorPatternSnapshot,
@@ -18,6 +20,7 @@ import { searchTutorContext } from './retrieval-service';
 
 const allSkills: PrismaSkill[] = ['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'GRAMMAR', 'VOCABULARY'];
 const localDataInitialization = new WeakMap<PrismaClient, Promise<void>>();
+const workspaceRoot = process.env.IEOS_ROOT ? path.resolve(process.env.IEOS_ROOT) : path.resolve(__dirname, '../../..');
 
 function parseJson<T>(value: string, fallback: T): T {
   try {
@@ -540,16 +543,45 @@ export async function getProgress(prisma: PrismaClient) {
 }
 
 export async function exportBackup(prisma: PrismaClient) {
-  const [profile, skills, history, plans, sessions, errorEvents, errorPatterns, vocabulary, memories] = await Promise.all([
+  const [profile, skills, history, plans, sessions, attempts, recordings, errorEvents, errorPatterns, vocabulary, memories] = await Promise.all([
     prisma.learnerProfile.findUniqueOrThrow({ where: { id: config.learnerId }, select: { id: true, displayName: true, examType: true, nativeLanguage: true, targetOverallBand: true, targetListeningBand: true, targetReadingBand: true, targetWritingBand: true, targetSpeakingBand: true, targetDate: true } }),
     prisma.skillState.findMany({ where: { learnerId: config.learnerId } }),
     prisma.skillAssessmentHistory.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
     prisma.studyPlan.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
-    prisma.studySession.findMany({ where: { learnerId: config.learnerId }, include: { writingSubmissions: true, assessments: true }, orderBy: { createdAt: 'asc' } }),
+    prisma.studySession.findMany({ where: { learnerId: config.learnerId }, include: { writingSubmissions: true, assessments: true, attempts: true, recordings: true }, orderBy: { createdAt: 'asc' } }),
+    prisma.attempt.findMany({ where: { session: { learnerId: config.learnerId } }, orderBy: { submittedAt: 'asc' } }),
+    prisma.speakingRecording.findMany({ where: { session: { learnerId: config.learnerId } }, orderBy: { createdAt: 'asc' } }),
     prisma.errorEvent.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
     prisma.errorPattern.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
     prisma.vocabularyItem.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
     prisma.memoryItem.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
   ]);
-  return { exportedAt: new Date().toISOString(), profile, skills, history, plans, sessions, errorEvents, errorPatterns, vocabulary, memories };
+  return { exportedAt: new Date().toISOString(), profile, skills, history, plans, sessions, attempts, recordings, errorEvents, errorPatterns, vocabulary, memories };
+}
+
+export async function resetLearningProgressData(tx: Prisma.TransactionClient) {
+  const plans = await tx.studyPlan.deleteMany({ where: { learnerId: config.learnerId } });
+  const sessions = await tx.studySession.deleteMany({ where: { learnerId: config.learnerId } });
+  const [histories, errorPatterns, vocabulary, memories] = await Promise.all([
+    tx.skillAssessmentHistory.deleteMany({ where: { learnerId: config.learnerId } }),
+    tx.errorPattern.deleteMany({ where: { learnerId: config.learnerId } }),
+    tx.vocabularyItem.deleteMany({ where: { learnerId: config.learnerId } }),
+    tx.memoryItem.deleteMany({ where: { learnerId: config.learnerId } }),
+  ]);
+  const skills = await tx.skillState.updateMany({
+    where: { learnerId: config.learnerId },
+    data: { estimatedBand: 5, confidence: 0.2, evidenceCount: 0, lastPracticedAt: null, lastAssessedAt: null },
+  });
+  return { plans: plans.count, sessions: sessions.count, histories: histories.count, errorPatterns: errorPatterns.count, vocabulary: vocabulary.count, memories: memories.count, skills: skills.count };
+}
+
+export async function resetLearningProgress(prisma: PrismaClient) {
+  const backup = await exportBackup(prisma);
+  const timestamp = new Date().toISOString().replaceAll(':', '-').replaceAll('.', '-');
+  const backupPath = path.join('data', 'backups', `learning-reset-${timestamp}.json`);
+  const absoluteBackupPath = path.join(workspaceRoot, backupPath);
+  await mkdir(path.dirname(absoluteBackupPath), { recursive: true });
+  await writeFile(absoluteBackupPath, JSON.stringify(backup, null, 2), 'utf8');
+  const deleted = await prisma.$transaction(resetLearningProgressData);
+  return { resetAt: new Date().toISOString(), backupPath, deleted };
 }

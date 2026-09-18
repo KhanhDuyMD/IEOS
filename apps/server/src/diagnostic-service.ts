@@ -9,10 +9,18 @@ import type {
   Skill,
 } from '@ielts/shared';
 import { config } from './config';
-import { getPracticeExercises, getWritingExercise } from './repositories';
+import { getPracticeExercises } from './repositories';
 
 const diagnosticSkills: PrismaSkill[] = ['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'GRAMMAR', 'VOCABULARY'];
 const objectiveTypes = new Set(['mcq', 'short-answer', 'error-correction']);
+const diagnosticQuestionCounts: Record<Skill, number> = {
+  LISTENING: 3,
+  READING: 3,
+  WRITING: 1,
+  SPEAKING: 3,
+  GRAMMAR: 3,
+  VOCABULARY: 3,
+};
 
 function parseJson<T>(value: string, fallback: T): T {
   try {
@@ -22,34 +30,21 @@ function parseJson<T>(value: string, fallback: T): T {
   }
 }
 
-function writingSnapshot(exercise: Awaited<ReturnType<typeof getWritingExercise>>): PracticeExerciseSnapshot {
-  return {
-    id: exercise.id,
-    title: exercise.title,
-    skill: 'WRITING',
-    exerciseType: exercise.exerciseType,
-    promptMarkdown: exercise.promptMarkdown,
-    options: [],
-    explanation: 'Bài Writing sẽ được chấm sau khi nộp.',
-    placeholder: 'Viết câu trả lời bằng English…',
-    lesson: null,
-  };
+function selectDiagnosticExercises(skill: Skill, exercises: PracticeExerciseSnapshot[]): PracticeExerciseSnapshot[] {
+  const target = diagnosticQuestionCounts[skill];
+  const candidates = skill === 'WRITING'
+    ? exercises.filter((exercise) => exercise.exerciseType === 'writing-prompt')
+    : skill === 'SPEAKING'
+      ? exercises.filter((exercise) => exercise.exerciseType === 'speaking-prompt')
+      : exercises.filter((exercise) => objectiveTypes.has(exercise.exerciseType));
+  return (candidates.length ? candidates : exercises).slice(0, target);
 }
 
 export async function startDiagnostic(prisma: PrismaClient): Promise<DiagnosticStartSnapshot> {
   const selected: Array<{ skill: Skill; exercise: PracticeExerciseSnapshot }> = [];
   for (const skill of diagnosticSkills) {
-    if (skill === 'WRITING') {
-      selected.push({ skill, exercise: writingSnapshot(await getWritingExercise(prisma)) });
-      continue;
-    }
     const exercises = await getPracticeExercises(prisma, skill);
-    const candidates = skill === 'SPEAKING'
-      ? exercises.filter((exercise) => exercise.exerciseType === 'speaking-prompt')
-      : exercises.filter((exercise) => objectiveTypes.has(exercise.exerciseType));
-    const exercise = candidates[0] ?? exercises[0];
-    if (!exercise) throw new Error(`Diagnostic content missing for ${skill}`);
-    selected.push({ skill, exercise });
+    selected.push(...selectDiagnosticExercises(skill, exercises).map((exercise) => ({ skill, exercise })));
   }
   const groupId = randomUUID();
   const sessionBySkill = new Map<Skill, string>();
@@ -76,6 +71,30 @@ export async function startDiagnostic(prisma: PrismaClient): Promise<DiagnosticS
   };
 }
 
+function normalizedAnswer(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(normalizedAnswer);
+  if (value && typeof value === 'object') {
+    return Object.entries(value as Record<string, unknown>)
+      .sort(([left], [right]) => left.localeCompare(right))
+      .map(([key, item]) => [normalizedAnswer(key), normalizedAnswer(item)]);
+  }
+  return typeof value === 'string' ? value.trim().toLowerCase().replace(/\s+/g, ' ') : value;
+}
+
+function submittedAnswer(answer: string, expected: unknown): unknown {
+  if (Array.isArray(expected)) {
+    const parsed = parseJson<unknown>(answer, null);
+    return Array.isArray(parsed) ? parsed : answer.split(/[,|\n]/).map((item) => item.trim()).filter(Boolean);
+  }
+  if (expected && typeof expected === 'object') return parseJson<unknown>(answer, answer);
+  return answer;
+}
+
+function scoreObjectiveAnswer(answer: string, expected: unknown): boolean | null {
+  if (expected === null || expected === undefined) return null;
+  return JSON.stringify(normalizedAnswer(submittedAnswer(answer, expected))) === JSON.stringify(normalizedAnswer(expected));
+}
+
 export async function completeDiagnostic(
   prisma: PrismaClient,
   diagnosticId: string,
@@ -83,24 +102,38 @@ export async function completeDiagnostic(
 ): Promise<DiagnosticResultSnapshot> {
   const sessions = await prisma.studySession.findMany({ where: { learnerId: config.learnerId, mode: 'DIAGNOSTIC' } });
   const groupSessions = sessions.filter((session) => parseJson<{ diagnosticId?: string }>(session.metadataJson, {}).diagnosticId === diagnosticId);
-  if (groupSessions.length !== diagnosticSkills.length) throw new Error('Diagnostic session not found');
   const sessionBySkill = new Map(groupSessions.map((session) => [session.skill as Skill, session]));
+  if (groupSessions.length !== diagnosticSkills.length || sessionBySkill.size !== diagnosticSkills.length || diagnosticSkills.some((skill) => !sessionBySkill.has(skill))) {
+    throw new Error('Diagnostic session not found');
+  }
+  const validatedAnswers = input.answers.map((answer) => {
+    const session = sessionBySkill.get(answer.skill);
+    if (!session) throw new Error(`Diagnostic skill session not found: ${answer.skill}`);
+    const metadata = parseJson<{ exerciseIds?: string[] }>(session.metadataJson, {});
+    const draftNumber = (metadata.exerciseIds ?? []).indexOf(answer.exerciseId) + 1;
+    if (draftNumber < 1) throw new Error('Diagnostic exercise is not part of this session');
+    return { answer, session, draftNumber };
+  });
+  const answerKeys = new Set(validatedAnswers.map(({ session, draftNumber }) => `${session.id}:${draftNumber}`));
+  if (answerKeys.size !== validatedAnswers.length) throw new Error('Diagnostic answer submitted more than once');
+  const expectedKeys = new Set(groupSessions.flatMap((session) => {
+    const metadata = parseJson<{ exerciseIds?: string[] }>(session.metadataJson, {});
+    return (metadata.exerciseIds ?? []).map((exerciseId) => `${session.id}:${exerciseId}`);
+  }));
+  const submittedKeys = new Set(validatedAnswers.map(({ session, answer }) => `${session.id}:${answer.exerciseId}`));
+  if (submittedKeys.size !== expectedKeys.size || [...expectedKeys].some((key) => !submittedKeys.has(key))) {
+    throw new Error('Diagnostic answers incomplete');
+  }
   const results = await prisma.$transaction(async (tx) => {
     const next: DiagnosticResultSnapshot['items'] = [];
-    for (const answer of input.answers) {
-      const session = sessionBySkill.get(answer.skill);
-      if (!session) throw new Error(`Diagnostic skill session not found: ${answer.skill}`);
-      const metadata = parseJson<{ exerciseIds?: string[] }>(session.metadataJson, {});
-      const questionNumber = (metadata.exerciseIds ?? []).indexOf(answer.exerciseId) + 1;
-      if (questionNumber < 1) throw new Error('Diagnostic exercise is not part of this session');
+    for (const { answer, session, draftNumber } of validatedAnswers) {
       const exercise = await tx.exercise.findUnique({ where: { id: answer.exerciseId } });
-      if (!exercise) throw new Error('Diagnostic exercise not found');
+      if (!exercise || exercise.skill !== session.skill) throw new Error('Diagnostic exercise does not match session');
       const answerKey = parseJson<{ answer?: unknown }>(exercise.answerKeyJson, {});
-      const expected = typeof answerKey.answer === 'string' ? answerKey.answer.trim().toLowerCase() : null;
-      const isOpen = ['speaking-prompt', 'writing-prompt'].includes(exercise.exerciseType);
-      const isCorrect = isOpen || expected === null ? null : answer.answer.trim().toLowerCase() === expected;
-      const feedback = isCorrect === true ? 'Đúng.' : isCorrect === false ? 'Chưa đúng.' : 'Đã lưu, chờ tutor/examiner đánh giá.';
-      const existing = await tx.attempt.findUnique({ where: { sessionId_draftNumber: { sessionId: session.id, draftNumber: questionNumber } } });
+      const isOpen = session.skill === 'WRITING' || session.skill === 'SPEAKING';
+      const isCorrect = isOpen ? null : scoreObjectiveAnswer(answer.answer, answerKey.answer);
+      const feedback = isCorrect === true ? 'Đúng.' : isCorrect === false ? 'Chưa đúng.' : 'Đã lưu, chờ Tutor/Examiner đánh giá.';
+      const existing = await tx.attempt.findUnique({ where: { sessionId_draftNumber: { sessionId: session.id, draftNumber } } });
       if (!existing) {
         await tx.attempt.create({
           data: {
@@ -111,7 +144,7 @@ export async function completeDiagnostic(
             isCorrect,
             submittedAt: new Date(),
             startedAt: session.startedAt,
-            draftNumber: questionNumber,
+            draftNumber,
           },
         });
       }
@@ -135,4 +168,34 @@ export async function completeDiagnostic(
   });
   const scored = results.filter((item) => item.isCorrect !== null).length;
   return { groupId: diagnosticId, status: 'COMPLETED', items: results, scored, total: results.length };
+}
+
+export async function getLatestDiagnosticResult(prisma: PrismaClient): Promise<DiagnosticResultSnapshot | null> {
+  const sessions = await prisma.studySession.findMany({
+    where: { learnerId: config.learnerId, mode: 'DIAGNOSTIC', status: 'COMPLETED' },
+    orderBy: { completedAt: 'desc' },
+    take: 100,
+    include: { attempts: { orderBy: { draftNumber: 'asc' } } },
+  });
+  const groups = new Map<string, typeof sessions>();
+  for (const session of sessions) {
+    const diagnosticId = parseJson<{ diagnosticId?: string }>(session.metadataJson, {}).diagnosticId;
+    if (!diagnosticId) continue;
+    const group = groups.get(diagnosticId) ?? [];
+    group.push(session);
+    groups.set(diagnosticId, group);
+  }
+  const latest = [...groups.values()].sort((left, right) => (
+    (right[0]?.completedAt?.getTime() ?? 0) - (left[0]?.completedAt?.getTime() ?? 0)
+  ))[0];
+  if (!latest?.length) return null;
+  const items = latest
+    .sort((left, right) => diagnosticSkills.indexOf(left.skill) - diagnosticSkills.indexOf(right.skill))
+    .flatMap((session) => session.attempts.map((attempt) => ({
+      skill: session.skill as Skill,
+      isCorrect: attempt.isCorrect,
+      feedback: attempt.isCorrect === true ? 'Đúng.' : attempt.isCorrect === false ? 'Chưa đúng.' : 'Đã lưu, chờ Tutor/Examiner đánh giá.',
+    })));
+  if (!items.length) return null;
+  return { groupId: parseJson<{ diagnosticId: string }>(latest[0]!.metadataJson, { diagnosticId: '' }).diagnosticId, status: 'COMPLETED', items, scored: items.filter((item) => item.isCorrect !== null).length, total: items.length };
 }

@@ -89,6 +89,7 @@ type AppState = {
   vocabularyReview: VocabularyReviewSnapshot | null;
   vocabularyReviewLoading: boolean;
   vocabularyReviewError: string | null;
+  diagnosticLatest: DiagnosticResultSnapshot | null;
   shadowingClips: ShadowingClipSnapshot[];
   shadowingClip: ShadowingClipSnapshot | null;
   shadowingLoading: boolean;
@@ -120,6 +121,7 @@ type AppState = {
   submitPracticeAnswer: (skill: Skill, exerciseId: string, input: PracticeAnswerInput) => Promise<PracticeAttemptSnapshot>;
   startDiagnostic: () => Promise<DiagnosticStartSnapshot>;
   completeDiagnostic: (diagnosticId: string, input: DiagnosticSubmitInput) => Promise<DiagnosticResultSnapshot>;
+  loadLatestDiagnostic: () => Promise<void>;
   clearWritingSession: () => void;
   loadVocabulary: () => Promise<void>;
   loadVocabularyReview: () => Promise<void>;
@@ -131,6 +133,7 @@ type AppState = {
   submitShadowingAttempt: (clipId: string, captionId: string, audio: Blob, transcribe?: boolean) => Promise<ShadowingAttemptSnapshot>;
   reviewError: (id: string, correct: boolean) => Promise<void>;
   updateProfile: (input: ProfileUpdate) => Promise<void>;
+  resetLearningProgress: () => Promise<{ backupPath: string; resetAt: string; deleted: Record<string, number> }>;
   saveProvider: (input: ProviderConfigInput) => Promise<void>;
   testProvider: (input: ProviderConfigInput) => Promise<{ ok: boolean; message: string }>;
   startWriting: () => Promise<{ id: string }>;
@@ -160,6 +163,7 @@ export const useAppStore = create<AppState>((set) => ({
   vocabularyReview: null,
   vocabularyReviewLoading: false,
   vocabularyReviewError: null,
+  diagnosticLatest: null,
   shadowingClips: [],
   shadowingClip: null,
   shadowingLoading: false,
@@ -391,6 +395,17 @@ export const useAppStore = create<AppState>((set) => ({
     await api('/api/v1/profile', { method: 'PATCH', body: JSON.stringify(input) });
     await useAppStore.getState().loadDashboard();
   },
+  resetLearningProgress: async () => {
+    const result = await api<{ backupPath: string; resetAt: string; deleted: Record<string, number> }>('/api/v1/profile/reset', {
+      method: 'POST',
+      body: JSON.stringify({ confirmation: 'RESET_LEARNING_PROGRESS' }),
+    });
+    persistMockSessionId(null);
+    set({ dashboard: null, progress: null, errors: [], vocabulary: [], vocabularyReview: null, mockSession: null, writingSession: null });
+    const state = useAppStore.getState();
+    await Promise.all([state.loadDashboard(), state.loadProgress(), state.loadErrors(), state.loadVocabulary(), state.loadVocabularyReview()]);
+    return result;
+  },
   saveProvider: async (input) => {
     const result = await api<{ provider: ProviderView }>('/api/v1/settings/provider', { method: 'PUT', body: JSON.stringify(input) });
     set({ provider: result.provider });
@@ -403,4 +418,11 @@ export const useAppStore = create<AppState>((set) => ({
     api<TutorReply>('/api/v1/tutor/chat', { method: 'POST', body: JSON.stringify({ skill, messages }) }),
   startDiagnostic: () => api<DiagnosticStartSnapshot>('/api/v1/diagnostic/sessions', { method: 'POST', body: '{}' }),
   completeDiagnostic: (diagnosticId, input) => api<DiagnosticResultSnapshot>(`/api/v1/diagnostic/sessions/${diagnosticId}/complete`, { method: 'POST', body: JSON.stringify(input) }),
+  loadLatestDiagnostic: async () => {
+    try {
+      set({ diagnosticLatest: (await api<{ result: DiagnosticResultSnapshot | null }>('/api/v1/diagnostic/latest')).result });
+    } catch (error) {
+      set({ error: error instanceof Error ? error.message : 'Không tải được Diagnostic gần nhất.' });
+    }
+  },
 }));

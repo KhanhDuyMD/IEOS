@@ -25,6 +25,12 @@
 - [x] M22 Mock expiry/leave guards, route breadcrumb fix, and Playwright QA
 - [x] M23 Backend request initialization and progress-query performance
 - [x] M24 Lesson-before-practice flow with local source fallback
+- [x] M25 Reset learning progress with confirmation and backup
+- [x] M26 iOS Safari Shadowing recording compatibility
+- [x] M27 Tray launcher LAN toggle
+- [x] M28 UI descriptions, Diagnostic history, Practice deduplication, and Progress layout
+- [x] M29 Multi-question Diagnostic bank and Speaking local STT capture
+- [x] M30 Shadowing manual playback
 
 ## Current evidence
 
@@ -58,3 +64,7 @@
 - Playwright `1.61.0` is a root dev dependency; final Chromium smoke covers all routes, mobile overflow, Mock expiry/leave, Vocabulary focus, Shadowing controls, console errors, and local HTTP failures.
 - Performance baseline/after: `/api/v1/progress` median `34.9ms` to `6.6ms`; `/api/v1/dashboard` current median `4.9ms`; initialization no longer repeats 8 upserts per request.
 - Practice lesson flow: linked lessons open before Task; missing lessons query verified local FTS/content sources lazily; no-source state stays explicit and non-hallucinated.
+- Reset profile flow: exact confirmation, local JSON backup, skill/progress reset; profile targets, provider, content and Shadowing preserved.
+- Reset deletes all learner `StudySession` rows and cascaded attempts/assessments/writing/recording/error data.
+- iOS Shadowing: secure-context guidance, Safari `audio/mp4` recording support, `.m4a` persistence/STT input, and YouTube iframe seek commands.
+- `IELTSCompass.exe` tray menu toggles LAN HTTPS mode and passes `IEOS_HOST`/TLS certificate paths to server.

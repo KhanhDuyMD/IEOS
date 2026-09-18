@@ -3,20 +3,25 @@ using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Net;
+using System.Net.NetworkInformation;
+using System.Net.Sockets;
 using System.Windows.Forms;
 
 internal sealed class TrayApplicationContext : ApplicationContext
 {
     private readonly string root;
-    private readonly string url = "http://127.0.0.1:3210";
+    private readonly string localUrl = "http://127.0.0.1:3210";
     private readonly NotifyIcon notifyIcon;
+    private ToolStripMenuItem networkModeItem;
     private Process serverProcess;
     private bool ownsServer;
+    private bool lanEnabled;
 
     public TrayApplicationContext()
     {
         root = Environment.GetEnvironmentVariable("IEOS_ROOT");
         if (String.IsNullOrWhiteSpace(root)) root = AppDomain.CurrentDomain.BaseDirectory.TrimEnd('\\');
+        lanEnabled = LoadLanMode() && HasLanCertificate();
 
         if (!File.Exists(Path.Combine(root, "apps", "server", "dist", "main.js")))
         {
@@ -28,7 +33,7 @@ internal sealed class TrayApplicationContext : ApplicationContext
         if (!IsReady()) StartServer();
         if (!IsReady())
         {
-            ShowError("IELTS Study did not become ready at " + url + ".");
+            ShowError("IELTS Study did not become ready at " + CurrentUrl() + ".");
             StopServer();
             ExitThread();
             return;
@@ -51,20 +56,107 @@ internal sealed class TrayApplicationContext : ApplicationContext
     {
         var menu = new ContextMenuStrip();
         var open = new ToolStripMenuItem("Open");
+        networkModeItem = new ToolStripMenuItem();
         var exit = new ToolStripMenuItem("Exit");
         open.Click += delegate { OpenApp(); };
+        networkModeItem.Click += delegate { ToggleLanMode(); };
         exit.Click += delegate { CloseApp(); };
         menu.Items.Add(open);
+        menu.Items.Add(networkModeItem);
         menu.Items.Add(exit);
+        menu.Opening += delegate { RefreshNetworkModeItem(); };
+        RefreshNetworkModeItem();
         return menu;
+    }
+
+    private string CurrentUrl()
+    {
+        return lanEnabled ? "https://" + GetLanAddress() + ":3210" : localUrl;
+    }
+
+    private string LanModePath()
+    {
+        return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "IELTSCompass", "lan-mode.txt");
+    }
+
+    private bool LoadLanMode()
+    {
+        try { return File.Exists(LanModePath()) && File.ReadAllText(LanModePath()).Trim() == "1"; }
+        catch { return false; }
+    }
+
+    private void SaveLanMode()
+    {
+        try
+        {
+            string path = LanModePath();
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
+            File.WriteAllText(path, lanEnabled ? "1" : "0");
+        }
+        catch { }
+    }
+
+    private bool HasLanCertificate()
+    {
+        return File.Exists(Path.Combine(root, "certs", "lan-key.pem")) && File.Exists(Path.Combine(root, "certs", "lan-cert.pem"));
+    }
+
+    private string GetLanAddress()
+    {
+        foreach (NetworkInterface nic in NetworkInterface.GetAllNetworkInterfaces())
+        {
+            if (nic.OperationalStatus != OperationalStatus.Up || nic.NetworkInterfaceType == NetworkInterfaceType.Loopback) continue;
+            if (nic.NetworkInterfaceType != NetworkInterfaceType.Wireless80211 && nic.NetworkInterfaceType != NetworkInterfaceType.Ethernet) continue;
+            foreach (UnicastIPAddressInformation item in nic.GetIPProperties().UnicastAddresses)
+            {
+                IPAddress address = item.Address;
+                if (address.AddressFamily != AddressFamily.InterNetwork || IPAddress.IsLoopback(address)) continue;
+                byte[] bytes = address.GetAddressBytes();
+                if (bytes[0] == 10 || (bytes[0] == 192 && bytes[1] == 168) || (bytes[0] == 172 && bytes[1] >= 16 && bytes[1] <= 31)) return address.ToString();
+            }
+        }
+        return "127.0.0.1";
+    }
+
+    private void RefreshNetworkModeItem()
+    {
+        if (networkModeItem == null) return;
+        networkModeItem.Text = lanEnabled ? "Disable LAN (HTTPS)" : "Enable LAN (HTTPS)";
+        networkModeItem.Checked = lanEnabled;
+        networkModeItem.ToolTipText = lanEnabled ? CurrentUrl() : "Share on trusted private LAN only";
+    }
+
+    private void ToggleLanMode()
+    {
+        bool previous = lanEnabled;
+        if (!lanEnabled && !HasLanCertificate())
+        {
+            ShowError("LAN HTTPS certificate missing. Expected certs\\lan-key.pem and certs\\lan-cert.pem.");
+            return;
+        }
+        lanEnabled = !lanEnabled;
+        StopServer();
+        if (!IsReady()) StartServer();
+        if (!IsReady())
+        {
+            lanEnabled = previous;
+            StopServer();
+            if (!IsReady()) StartServer();
+            ShowError("Could not switch network mode. Check certificate and Windows Firewall Private rule.");
+            return;
+        }
+        SaveLanMode();
+        RefreshNetworkModeItem();
+        OpenApp();
     }
 
     private bool IsReady()
     {
         try
         {
-            var request = (HttpWebRequest)WebRequest.Create(url + "/api/v1/health");
+            var request = (HttpWebRequest)WebRequest.Create(CurrentUrl() + "/api/v1/health");
             request.Timeout = 1500;
+            if (lanEnabled) request.ServerCertificateValidationCallback = delegate { return true; };
             using (var response = (HttpWebResponse)request.GetResponse())
             using (var reader = new StreamReader(response.GetResponseStream()))
             {
@@ -94,6 +186,12 @@ internal sealed class TrayApplicationContext : ApplicationContext
                 WindowStyle = ProcessWindowStyle.Hidden
             };
             startInfo.EnvironmentVariables["IEOS_ROOT"] = root;
+            startInfo.EnvironmentVariables["IEOS_HOST"] = lanEnabled ? "0.0.0.0" : "127.0.0.1";
+            if (lanEnabled)
+            {
+                startInfo.EnvironmentVariables["IEOS_TLS_KEY_PATH"] = Path.Combine(root, "certs", "lan-key.pem");
+                startInfo.EnvironmentVariables["IEOS_TLS_CERT_PATH"] = Path.Combine(root, "certs", "lan-cert.pem");
+            }
             string bundledPython = Path.Combine(root, "runtime", "python", "python.exe");
             string bundledModel = Path.Combine(root, "runtime", "whisper-base");
             if (File.Exists(bundledPython)) startInfo.EnvironmentVariables["IEOS_PYTHON"] = bundledPython;
@@ -110,7 +208,7 @@ internal sealed class TrayApplicationContext : ApplicationContext
 
     private void OpenApp()
     {
-        Process.Start(new ProcessStartInfo { FileName = url, UseShellExecute = true });
+        Process.Start(new ProcessStartInfo { FileName = CurrentUrl(), UseShellExecute = true });
     }
 
     private void StopServer()

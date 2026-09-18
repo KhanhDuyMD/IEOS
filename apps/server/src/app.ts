@@ -27,10 +27,11 @@ import {
   startWritingSession,
   submitPracticeAttempt,
   updateProfile,
+  resetLearningProgress,
 } from './repositories';
 import { ensureStudyPlan, refreshStudyPlan } from './planner-service';
 import { answerTutorChat } from './tutor-service';
-import { completeDiagnostic, startDiagnostic } from './diagnostic-service';
+import { completeDiagnostic, getLatestDiagnosticResult, startDiagnostic } from './diagnostic-service';
 import { mockRecordingMaxBytes, mockRecordingMimeTypes, transcribeLocalAudio } from './stt-service';
 import { getMockReadiness, getMockRecording, getMockSession, leaveMockSession, MockServiceError, prepareMockSession, saveMockRecording, saveMockResponses, startMockSession, startPreparedMockSession, submitMockSession } from './mock-service';
 import { createShadowingClip, getShadowingAttemptAudio, getShadowingClip, getShadowingClips, saveShadowingAttempt, ShadowingServiceError } from './shadowing-service';
@@ -57,6 +58,7 @@ const shadowingAttemptQuerySchema = z.object({
 const vocabularyReviewQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(20).default(10),
 }).strict();
+const resetLearningProgressSchema = z.object({ confirmation: z.literal('RESET_LEARNING_PROGRESS') }).strict();
 
 function sendMockSession(res: express.Response, snapshot: unknown, status = 200): void {
   const parsed = mockSessionSnapshotSchema.safeParse(snapshot);
@@ -83,6 +85,12 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json(await getProfile(prisma));
   });
 
+  app.post('/api/v1/profile/reset', async (req, res) => {
+    resetLearningProgressSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await resetLearningProgress(prisma));
+  });
+
   app.get('/api/v1/dashboard', async (_req, res) => {
     await ensureLocalData(prisma);
     await ensureStudyPlan(prisma);
@@ -103,6 +111,11 @@ export function createApp(prisma: PrismaClient): express.Express {
   app.post('/api/v1/diagnostic/sessions', async (_req, res) => {
     await ensureLocalData(prisma);
     res.status(201).json(await startDiagnostic(prisma));
+  });
+
+  app.get('/api/v1/diagnostic/latest', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json({ result: await getLatestDiagnosticResult(prisma) });
   });
 
   app.post('/api/v1/diagnostic/sessions/:diagnosticId/complete', async (req, res) => {
@@ -227,7 +240,7 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json(await answerTutorChat(prisma, input));
   });
 
-  app.post('/api/v1/stt/transcribe', express.raw({ type: ['audio/webm', 'audio/wav', 'audio/ogg', 'application/octet-stream'], limit: '25mb' }), async (req, res) => {
+  app.post('/api/v1/stt/transcribe', express.raw({ type: ['audio/webm', 'audio/wav', 'audio/ogg', 'audio/mp4', 'application/octet-stream'], limit: '25mb' }), async (req, res) => {
     if (!Buffer.isBuffer(req.body) || req.body.length === 0) return res.status(400).json({ error: { code: 'EMPTY_AUDIO', message: 'Audio is empty.' } });
     res.json(await transcribeLocalAudio(req.body, req.headers['content-type'] ?? 'audio/webm'));
   });

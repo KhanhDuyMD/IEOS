@@ -148,7 +148,7 @@ export const diagnosticAnswerSchema = z.object({
   answer: z.string().trim().max(20000),
 });
 export const diagnosticSubmitSchema = z.object({
-  answers: z.array(diagnosticAnswerSchema).max(skills.length),
+  answers: z.array(diagnosticAnswerSchema).max(16),
 });
 export type DiagnosticAnswer = z.infer<typeof diagnosticAnswerSchema>;
 export type DiagnosticSubmitInput = z.infer<typeof diagnosticSubmitSchema>;

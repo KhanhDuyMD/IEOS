@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { ensureLocalData, getLatestWritingSession } from './repositories';
+import { ensureLocalData, getLatestWritingSession, resetLearningProgressData } from './repositories';
 
 describe('writing session repository', () => {
   it('only resumes Practice Writing sessions', async () => {
@@ -35,5 +35,27 @@ describe('local data initialization', () => {
     expect(prisma.learnerProfile.upsert).toHaveBeenCalledTimes(1);
     expect(prisma.skillState.upsert).toHaveBeenCalledTimes(6);
     expect(prisma.modelProfile.upsert).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('learning progress reset', () => {
+  it('deletes all learner sessions while preserving profile state', async () => {
+    const tx = {
+      studyPlan: { deleteMany: vi.fn().mockResolvedValue({ count: 1 }) },
+      skillAssessmentHistory: { deleteMany: vi.fn().mockResolvedValue({ count: 2 }) },
+      studySession: { deleteMany: vi.fn().mockResolvedValue({ count: 6 }) },
+      errorPattern: { deleteMany: vi.fn().mockResolvedValue({ count: 3 }) },
+      vocabularyItem: { deleteMany: vi.fn().mockResolvedValue({ count: 4 }) },
+      memoryItem: { deleteMany: vi.fn().mockResolvedValue({ count: 5 }) },
+      skillState: { updateMany: vi.fn().mockResolvedValue({ count: 6 }) },
+    };
+
+    const result = await resetLearningProgressData(tx as never);
+
+    expect(result.sessions).toBe(6);
+    expect(tx.studySession.deleteMany).toHaveBeenCalledWith({ where: { learnerId: 'local-learner' } });
+    expect(tx.skillState.updateMany).toHaveBeenCalledWith(expect.objectContaining({
+      data: expect.objectContaining({ estimatedBand: 5, confidence: 0.2, evidenceCount: 0 }),
+    }));
   });
 });

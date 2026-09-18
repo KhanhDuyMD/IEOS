@@ -10,6 +10,13 @@
 - Fixed Mock expiry controls and duplicate leave submission guard, corrected `/vocabulary/review` breadcrumb, and pinned `playwright@1.61.0` for repeatable browser QA.
 - Reduced backend request overhead by caching local-data initialization per Prisma client and parallelizing independent progress reads; verified `/api/v1/progress` median latency dropped from `34.9ms` to `6.6ms`.
 - Added lesson-before-practice flow; missing lesson content now uses verified local FTS citations through a lazy API fallback, with explicit no-source state.
+- Added Settings reset for learning progress with exact confirmation and automatic local backup under `data/backups/`.
+- Reset now clears all recent learner sessions and dependent attempts/assessments/recordings; profile/provider/content/Shadowing remain.
+- Added iOS Safari Shadowing support: HTTPS guidance, `audio/mp4`/M4A upload and playback, Safari microphone errors, and iframe `seekTo` support.
+- Added tray-logo menu toggle for LAN HTTPS mode; launcher persists mode and starts server with LAN/TLS environment settings.
+- Refined page descriptions and Progress layout, removed Mock General Training, restored latest Diagnostic result, and removed duplicated Practice lesson headings; Playwright desktop/mobile smoke passes.
+- Expanded Diagnostic to a bank-backed `3/3/1/3/3/3` question set, added server-side completeness checks, and connected Speaking recording to local Whisper transcript capture.
+- Disabled Shadowing iframe autoplay; YouTube playback now starts only after `Nghe câu` or `Nghe lại`.
 
 ## 2026-09-15
 

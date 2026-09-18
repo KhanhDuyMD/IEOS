@@ -53,7 +53,7 @@ const mockRecordingSnapshotSchema = z.object({
   part: z.enum(['PART_1', 'PART_2', 'PART_3']),
   transcript: z.string().nullable(),
   durationMs: z.number().int().nonnegative().nullable(),
-  contentType: z.enum(['audio/webm', 'audio/wav', 'audio/ogg']),
+  contentType: z.enum(['audio/webm', 'audio/wav', 'audio/ogg', 'audio/mp4']),
   bytes: z.number().int().positive(),
 });
 
@@ -525,7 +525,7 @@ export async function saveMockRecording(prisma: PrismaClient, input: MockRecordi
   if (!Buffer.isBuffer(input.audio) || input.audio.length === 0) throw new MockServiceError(400, 'EMPTY_AUDIO', 'Audio is empty.');
   if (input.audio.length > mockRecordingMaxBytes) throw new MockServiceError(413, 'AUDIO_TOO_LARGE', 'Audio exceeds the 25 MB limit.');
   const format = recordingFormatFor(input.mimeType);
-  if (!format) throw new MockServiceError(415, 'UNSUPPORTED_AUDIO_TYPE', 'Only WebM, WAV, and OGG audio are supported.');
+  if (!format) throw new MockServiceError(415, 'UNSUPPORTED_AUDIO_TYPE', 'Only WebM, WAV, OGG, and MP4 audio are supported.');
 
   const found = await findSession(prisma, target.sessionId);
   await assertActive(prisma, found.session, found.metadata);
