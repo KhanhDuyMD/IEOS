@@ -17,6 +17,8 @@
 - Refined page descriptions and Progress layout, removed Mock General Training, restored latest Diagnostic result, and removed duplicated Practice lesson headings; Playwright desktop/mobile smoke passes.
 - Expanded Diagnostic to a bank-backed `3/3/1/3/3/3` question set, added server-side completeness checks, and connected Speaking recording to local Whisper transcript capture.
 - Disabled Shadowing iframe autoplay; YouTube playback now starts only after `Nghe câu` or `Nghe lại`.
+- Audited all web routes with Playwright desktop/mobile; constrained long Shadowing caption lists and parallelized safe backend reads without changing SQLite data.
+- Reworked Mock Test into an IELTS-style exam shell with section tabs, timer, question navigator, answer progress, and fixed submit action.
 
 ## 2026-09-15
 

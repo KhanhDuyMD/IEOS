@@ -41,11 +41,10 @@ function selectDiagnosticExercises(skill: Skill, exercises: PracticeExerciseSnap
 }
 
 export async function startDiagnostic(prisma: PrismaClient): Promise<DiagnosticStartSnapshot> {
-  const selected: Array<{ skill: Skill; exercise: PracticeExerciseSnapshot }> = [];
-  for (const skill of diagnosticSkills) {
-    const exercises = await getPracticeExercises(prisma, skill);
-    selected.push(...selectDiagnosticExercises(skill, exercises).map((exercise) => ({ skill, exercise })));
-  }
+  const exerciseSets = await Promise.all(diagnosticSkills.map((skill) => getPracticeExercises(prisma, skill)));
+  const selected = diagnosticSkills.flatMap((skill, index) => (
+    selectDiagnosticExercises(skill, exerciseSets[index]!).map((exercise) => ({ skill, exercise }))
+  ));
   const groupId = randomUUID();
   const sessionBySkill = new Map<Skill, string>();
   await prisma.$transaction(async (tx) => {
@@ -105,6 +104,22 @@ export async function completeDiagnostic(
   const sessionBySkill = new Map(groupSessions.map((session) => [session.skill as Skill, session]));
   if (groupSessions.length !== diagnosticSkills.length || sessionBySkill.size !== diagnosticSkills.length || diagnosticSkills.some((skill) => !sessionBySkill.has(skill))) {
     throw new Error('Diagnostic session not found');
+  }
+  if (groupSessions.every((session) => session.status === 'COMPLETED')) {
+    const attempts = await prisma.attempt.findMany({
+      where: { sessionId: { in: groupSessions.map((session) => session.id) } },
+      orderBy: [{ sessionId: 'asc' }, { draftNumber: 'asc' }],
+    });
+    const items = groupSessions
+      .sort((left, right) => diagnosticSkills.indexOf(left.skill as Skill) - diagnosticSkills.indexOf(right.skill as Skill))
+      .flatMap((session) => attempts.filter((attempt) => attempt.sessionId === session.id).map((attempt) => ({
+        skill: session.skill as Skill,
+        isCorrect: attempt.isCorrect,
+        feedback: attempt.isCorrect === true ? 'Đúng.' : attempt.isCorrect === false ? 'Chưa đúng.' : 'Đã lưu, chờ Tutor/Examiner đánh giá.',
+      })));
+    if (items.length) {
+      return { groupId: diagnosticId, status: 'COMPLETED', items, scored: items.filter((item) => item.isCorrect !== null).length, total: items.length };
+    }
   }
   const validatedAnswers = input.answers.map((answer) => {
     const session = sessionBySkill.get(answer.skill);

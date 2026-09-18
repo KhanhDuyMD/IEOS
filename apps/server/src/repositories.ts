@@ -16,6 +16,7 @@ import type {
 } from '@ielts/shared';
 import { calculateOverallBand, compareWritingAssessments, updateErrorMastery, updateVocabularyProgress } from '@ielts/core';
 import { config } from './config';
+import { ensureStudyPlan } from './planner-service';
 import { searchTutorContext } from './retrieval-service';
 
 const allSkills: PrismaSkill[] = ['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'GRAMMAR', 'VOCABULARY'];
@@ -70,26 +71,26 @@ async function initializeLocalData(prisma: PrismaClient): Promise<void> {
     GRAMMAR: learner.targetWritingBand,
     VOCABULARY: learner.targetWritingBand,
   };
-  for (const skill of allSkills) {
-    await prisma.skillState.upsert({
+  await Promise.all([
+    ...allSkills.map((skill) => prisma.skillState.upsert({
       where: { learnerId_skill: { learnerId: learner.id, skill } },
       update: { targetBand: targets[skill] },
       create: { learnerId: learner.id, skill, targetBand: targets[skill] },
-    });
-  }
-  await prisma.modelProfile.upsert({
-    where: { id: 'mock-profile' },
-    update: {},
-    create: {
-      id: 'mock-profile',
-      learnerId: learner.id,
-      name: 'Local Mock',
-      providerType: 'MOCK',
-      strongModel: 'mock-ielts-examiner',
-      fastModel: 'mock-ielts-tutor',
-      isActive: true,
-    },
-  });
+    })),
+    prisma.modelProfile.upsert({
+      where: { id: 'mock-profile' },
+      update: {},
+      create: {
+        id: 'mock-profile',
+        learnerId: learner.id,
+        name: 'Local Mock',
+        providerType: 'MOCK',
+        strongModel: 'mock-ielts-examiner',
+        fastModel: 'mock-ielts-tutor',
+        isActive: true,
+      },
+    }),
+  ]);
 }
 
 export function ensureLocalData(prisma: PrismaClient): Promise<void> {
@@ -173,9 +174,8 @@ export async function saveProviderConfig(prisma: PrismaClient, input: ProviderCo
 }
 
 export async function getDashboard(prisma: PrismaClient): Promise<DashboardSnapshot> {
-  const { profile, skills } = await getProfile(prisma);
-  const [plan, patterns, sessions] = await Promise.all([
-    prisma.studyPlan.findFirst({ where: { learnerId: config.learnerId, status: 'ACTIVE' }, orderBy: { createdAt: 'desc' } }),
+  const [{ profile, skills }, plan] = await Promise.all([getProfile(prisma), ensureStudyPlan(prisma)]);
+  const [patterns, sessions] = await Promise.all([
     prisma.errorPattern.findMany({ where: { learnerId: config.learnerId, status: { not: 'MASTERED' } }, orderBy: [{ occurrenceCount: 'desc' }, { lastSeenAt: 'desc' }], take: 6 }),
     prisma.studySession.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'desc' }, take: 6 }),
   ]);
@@ -530,11 +530,12 @@ export async function reviewVocabulary(prisma: PrismaClient, id: string, recalle
 }
 
 export async function getProgress(prisma: PrismaClient) {
-  const [skills, history, sessions] = await Promise.all([
+  const [skills, historyRows, sessions] = await Promise.all([
     prisma.skillState.findMany({ where: { learnerId: config.learnerId }, orderBy: { skill: 'asc' } }),
-    prisma.skillAssessmentHistory.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' }, take: 100 }),
+    prisma.skillAssessmentHistory.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'desc' }, take: 100 }),
     prisma.studySession.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'desc' }, take: 30 }),
   ]);
+  const history = historyRows.reverse();
   return {
     skills: skills.map((skill) => ({ skill: skill.skill as Skill, band: skill.estimatedBand, target: skill.targetBand, confidence: skill.confidence })),
     history: history.map((item) => ({ skill: item.skill as Skill, band: item.band, createdAt: item.createdAt.toISOString() })),

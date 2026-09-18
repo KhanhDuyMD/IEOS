@@ -29,7 +29,7 @@ import {
   updateProfile,
   resetLearningProgress,
 } from './repositories';
-import { ensureStudyPlan, refreshStudyPlan } from './planner-service';
+import { refreshStudyPlan } from './planner-service';
 import { answerTutorChat } from './tutor-service';
 import { completeDiagnostic, getLatestDiagnosticResult, startDiagnostic } from './diagnostic-service';
 import { mockRecordingMaxBytes, mockRecordingMimeTypes, transcribeLocalAudio } from './stt-service';
@@ -93,7 +93,6 @@ export function createApp(prisma: PrismaClient): express.Express {
 
   app.get('/api/v1/dashboard', async (_req, res) => {
     await ensureLocalData(prisma);
-    await ensureStudyPlan(prisma);
     res.json(await getDashboard(prisma));
   });
 

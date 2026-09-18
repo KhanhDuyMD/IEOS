@@ -31,6 +31,8 @@
 - [x] M28 UI descriptions, Diagnostic history, Practice deduplication, and Progress layout
 - [x] M29 Multi-question Diagnostic bank and Speaking local STT capture
 - [x] M30 Shadowing manual playback
+- [x] M31 Full Playwright audit and Shadowing long-list performance
+- [x] M32 IELTS-style Mock Test interface
 
 ## Current evidence
 

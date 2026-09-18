@@ -839,6 +839,7 @@ function MockPage() {
   const [mockSttStatus, setMockSttStatus] = useState('');
   const [mockDifficulty, setMockDifficulty] = useState<MockDifficulty>('ANY');
   const [mockForm, setMockForm] = useState<MockForm>('ACADEMIC');
+  const [mockActiveSkill, setMockActiveSkill] = useState<MockSkill>('LISTENING');
   const hydratedSessionId = useRef<string | null>(null);
   const mockRecorderRef = useRef<MediaRecorder | null>(null);
   const mockMediaStreamRef = useRef<MediaStream | null>(null);
@@ -996,6 +997,9 @@ function MockPage() {
   const remainingSeconds = mockSession?.status === 'ACTIVE' && mockSession.expiresAt
     ? Math.max(0, Math.min(mockSession.remainingSeconds, Math.ceil((Date.parse(mockSession.expiresAt) - clock) / 1000)))
     : 0;
+  const mockDurationMinutes = mockSession?.startedAt && mockSession.expiresAt
+    ? Math.round(Math.max(0, Date.parse(mockSession.expiresAt) - Date.parse(mockSession.startedAt)) / 60000)
+    : Math.round((readiness?.durationSeconds ?? 0) / 60);
   const mockVoiceBusy = recordingQuestionId !== null || transcribingQuestionId !== null;
 
   useEffect(() => {
@@ -1035,6 +1039,15 @@ function MockPage() {
       latestResponseRef.current = nextResponse;
       return nextResponse;
     });
+  }
+
+  function answeredMockCount(skill: MockSkill): number {
+    return mockSession?.questions[skill].filter((question) => Boolean(answerFor(skill, question.id).trim())).length ?? 0;
+  }
+
+  function selectMockSection(skill: MockSkill): void {
+    setMockActiveSkill(skill);
+    window.setTimeout(() => document.getElementById(`mock-section-${skill.toLowerCase()}`)?.scrollIntoView({ block: 'start' }), 0);
   }
 
   async function toggleMockRecording(questionId: string) {
@@ -1284,17 +1297,23 @@ function MockPage() {
         <Loading />
       )}
       {mockSession && (
-        <section className="panel" aria-labelledby="mock-session-title">
-          <div className="panel-heading">
+        <section className="mock-exam-shell" aria-labelledby="mock-session-title">
+          <header className="mock-exam-header">
             <div>
-              <span className="section-label">Phiên Mock</span>
-              <h2 id="mock-session-title">{mockSession.status === 'CREATED' ? 'Bộ đề đã sẵn sàng' : mockSession.status === 'ACTIVE' ? 'Đang làm bài' : mockSession.status === 'SUBMITTED' ? 'Đã nộp bài' : 'Đã hết giờ'}</h2>
+              <span className="section-label">IELTS Academic · Local exam</span>
+              <h2 id="mock-session-title">{mockSession.status === 'CREATED' ? 'Bộ đề đã sẵn sàng' : mockSession.status === 'ACTIVE' ? 'Mock Test đang diễn ra' : mockSession.status === 'SUBMITTED' ? 'Đã nộp bài' : 'Đã hết giờ'}</h2>
+              <span className="mock-exam-candidate">Candidate · IELTS Compass</span>
             </div>
-            <span className={`tag ${mockSession.status === 'ACTIVE' ? 'tag-amber' : 'tag-green'}`}>
-              {mockSession.status === 'CREATED' ? 'CHƯA BẮT ĐẦU' : mockSession.status === 'ACTIVE' ? formatMockTimer(remainingSeconds) : mockSession.status}
-            </span>
+            <div className={`mock-exam-clock ${mockSession.status === 'ACTIVE' ? 'is-active' : ''}`} aria-label="Thời gian còn lại">
+              <span>Time remaining</span>
+              <strong>{mockSession.status === 'CREATED' ? '--:--' : formatMockTimer(remainingSeconds)}</strong>
+              <small>{mockSession.status === 'ACTIVE' ? 'Autosave bật' : mockSession.status === 'CREATED' ? 'Chưa bắt đầu' : mockSession.status}</small>
+            </div>
+          </header>
+          <div className="mock-exam-instructions">
+            <span>{mockSession.status === 'CREATED' ? 'Bộ đề đã khóa. Bấm Bắt đầu làm bài để chạy timer.' : 'Làm từng section như bài thi IELTS. Chuyển section không xóa câu trả lời.'}</span>
+            <span className="mock-exam-duration">{mockDurationMinutes} min</span>
           </div>
-          <p className="muted">{mockSession.status === 'CREATED' ? 'Bộ đề đã khóa. Bấm Bắt đầu làm bài để chạy timer.' : 'Timer lấy từ `expiresAt` do server cấp. Autosave sau mỗi thay đổi.'}</p>
           {mockSession.result && <MockResultPanel result={mockSession.result} />}
           {mockSessionError && (
             <div className="mock-blockers" role="alert">
@@ -1304,7 +1323,7 @@ function MockPage() {
               </button>
             </div>
           )}
-          {mockSession.status === 'ACTIVE' && <div className="mock-submit-bar" aria-live="polite">
+          {mockSession.status === 'ACTIVE' && <div className="mock-submit-bar mock-exam-submit" aria-live="polite">
             <div className="mock-submit-copy">
               <strong>Hoàn thành phần thi</strong>
               <span>Submit lưu toàn bộ câu trả lời hiện tại.</span>
@@ -1319,23 +1338,62 @@ function MockPage() {
               {mockSession.status === 'ACTIVE' ? 'Hoàn thành phần thi và nộp' : mockSession.status === 'SUBMITTED' ? 'Đã nộp Mock Test' : 'Mock Test hết giờ'}
             </button>
           </div>}
-          {mockSkills.map((skill) => (
-            <section className="panel skill-practice-panel" key={skill} aria-labelledby={`mock-${skill.toLowerCase()}`}>
-              <div className="panel-heading">
-                <h3 id={`mock-${skill.toLowerCase()}`}>{skillLabel[skill]}</h3>
-                <span className="mono">{mockSession.questions[skill].length} câu</span>
+          <nav className="mock-section-tabs" aria-label="Các phần thi" role="tablist">
+            {mockSkills.map((skill, index) => (
+              <button
+                className={`mock-section-tab ${mockActiveSkill === skill ? 'is-active' : ''}`}
+                key={skill}
+                type="button"
+                role="tab"
+                aria-selected={mockActiveSkill === skill}
+                onClick={() => selectMockSection(skill)}
+              >
+                <span>Section {index + 1}</span>
+                <strong>{skillLabel[skill]}</strong>
+                <small>{answeredMockCount(skill)}/{mockSession.questions[skill].length} answered</small>
+              </button>
+            ))}
+          </nav>
+          <div className="mock-exam-layout">
+            <aside className="mock-question-nav" aria-label={`Câu hỏi ${skillLabel[mockActiveSkill]}`}>
+              <span className="section-label">Question paper</span>
+              <strong>{skillLabel[mockActiveSkill]}</strong>
+              <span className="muted small">Chọn số câu để di chuyển nhanh.</span>
+              <div className="mock-question-grid">
+                {mockSession.questions[mockActiveSkill].map((question, index) => (
+                  <button
+                    className={`mock-question-number ${answerFor(mockActiveSkill, question.id).trim() ? 'is-answered' : ''}`}
+                    key={question.id}
+                    type="button"
+                    onClick={() => document.getElementById(`mock-exam-question-${mockActiveSkill.toLowerCase()}-${question.id}`)?.scrollIntoView({ block: 'start' })}
+                    aria-label={`Câu ${index + 1}${answerFor(mockActiveSkill, question.id).trim() ? ', đã trả lời' : ', chưa trả lời'}`}
+                  >
+                    {index + 1}
+                  </button>
+                ))}
               </div>
-              {mockSession.questions[skill].map((question, index) => {
-                const value = answerFor(skill, question.id);
-                const questionLabelId = `mock-question-${skill.toLowerCase()}-${question.id}`;
-                const answerId = `mock-answer-${skill.toLowerCase()}-${question.id}`;
+              <div className="mock-question-legend"><span className="is-answered" /> Đã trả lời</div>
+              <div className="mock-question-legend"><span /> Chưa trả lời</div>
+            </aside>
+            <main className="mock-exam-main" id={`mock-section-${mockActiveSkill.toLowerCase()}`}>
+              <div className="mock-exam-section-heading">
+                <div>
+                  <span className="section-label">Section {mockSkills.indexOf(mockActiveSkill) + 1}</span>
+                  <h3>{skillLabel[mockActiveSkill]}</h3>
+                </div>
+                <span className="tag tag-green">{answeredMockCount(mockActiveSkill)}/{mockSession.questions[mockActiveSkill].length} answered</span>
+              </div>
+              {mockSession.questions[mockActiveSkill].map((question, index) => {
+                const value = answerFor(mockActiveSkill, question.id);
+                const questionLabelId = `mock-question-${mockActiveSkill.toLowerCase()}-${question.id}`;
+                const answerId = `mock-answer-${mockActiveSkill.toLowerCase()}-${question.id}`;
                 return (
-                  <article className="skill-demo-prompt" key={question.id}>
+                  <article className="mock-exam-question" id={`mock-exam-question-${mockActiveSkill.toLowerCase()}-${question.id}`} key={question.id}>
                     <span className="section-label">{index + 1}. {question.part ?? question.exerciseType}</span>
                     <h4 id={questionLabelId}>{question.title}</h4>
                     <p>{question.promptMarkdown}</p>
                     {question.stimuli.length > 0 && <MockStimuli stimuli={question.stimuli} />}
-                    {skill === 'SPEAKING' && (
+                    {mockActiveSkill === 'SPEAKING' && (
                       <div className="speech-stt-panel">
                         <button
                           className="button button-secondary"
@@ -1358,20 +1416,20 @@ function MockPage() {
                         <span className="muted small">Audio và transcript được autosave; có thể phát lại sau khi tải lại trang.</span>
                       </div>
                     )}
-                    <label className="sr-only" htmlFor={answerId}>Câu trả lời {skillLabel[skill]} {index + 1}</label>
+                    <label className="sr-only" htmlFor={answerId}>Câu trả lời {skillLabel[mockActiveSkill]} {index + 1}</label>
                     {question.options.length > 0 ? (
-                      <select id={answerId} className="diagnostic-answer" aria-labelledby={questionLabelId} value={value} disabled={mockSession.status !== 'ACTIVE' || remainingSeconds === 0 || busy || mockVoiceBusy} onChange={(event) => updateAnswer(skill, question.id, event.target.value)}>
+                      <select id={answerId} className="diagnostic-answer" aria-labelledby={questionLabelId} value={value} disabled={mockSession.status !== 'ACTIVE' || remainingSeconds === 0 || busy || mockVoiceBusy} onChange={(event) => updateAnswer(mockActiveSkill, question.id, event.target.value)}>
                         <option value="">Chọn đáp án…</option>
                         {question.options.map((option) => <option key={option} value={option}>{option}</option>)}
                       </select>
                     ) : (
-                      <textarea id={answerId} className="diagnostic-answer" aria-labelledby={questionLabelId} rows={skill === 'WRITING' ? 6 : 4} value={value} disabled={mockSession.status !== 'ACTIVE' || remainingSeconds === 0 || busy || mockVoiceBusy} onChange={(event) => updateAnswer(skill, question.id, event.target.value)} placeholder="Nhập câu trả lời…" />
+                      <textarea id={answerId} className="diagnostic-answer" aria-labelledby={questionLabelId} rows={mockActiveSkill === 'WRITING' ? 6 : 4} value={value} disabled={mockSession.status !== 'ACTIVE' || remainingSeconds === 0 || busy || mockVoiceBusy} onChange={(event) => updateAnswer(mockActiveSkill, question.id, event.target.value)} placeholder="Nhập câu trả lời…" />
                     )}
                   </article>
                 );
               })}
-            </section>
-          ))}
+            </main>
+          </div>
           {mockSttStatus && <p className="speech-status" role="status" aria-live="polite">{mockSttStatus}</p>}
         </section>
       )}
@@ -2882,6 +2940,7 @@ function ShadowingPage() {
   const chunksRef = useRef<BlobPart[]>([]);
   const recordingCaptionRef = useRef<{ clipId: string; captionId: string } | null>(null);
   const playerRef = useRef<HTMLIFrameElement | null>(null);
+  const captionListRef = useRef<HTMLDivElement | null>(null);
   const currentCaption: ShadowingCaption | null = selectedClip?.captions[captionIndex] ?? null;
 
   useEffect(() => {
@@ -2914,6 +2973,10 @@ function ShadowingPage() {
     }, Math.max(1000, currentCaption.endMs - currentCaption.startMs + 700));
     return () => window.clearTimeout(timeout);
   }, [currentCaption?.id, currentCaption?.startMs, currentCaption?.endMs, loop]);
+
+  useEffect(() => {
+    captionListRef.current?.querySelector<HTMLElement>('.shadowing-caption-button.active')?.scrollIntoView({ block: 'nearest' });
+  }, [captionIndex, selectedClip?.id]);
 
   useEffect(() => () => {
     const recorder = recorderRef.current;
@@ -3103,7 +3166,7 @@ function ShadowingPage() {
               </div>
               <div className="panel shadowing-sentence-list">
                 <div className="panel-heading"><h2>Các câu trong video</h2><span className="muted small">Luyện từng câu</span></div>
-                <div className="shadowing-caption-list">
+                <div ref={captionListRef} className="shadowing-caption-list">
                   {selectedClip.captions.map((caption, index) => (
                     <button key={caption.id} className={`shadowing-caption-button ${index === captionIndex ? 'active' : ''}`} type="button" onClick={() => selectCaption(index)} disabled={recording || uploading}>
                       <span className="mono">{String(index + 1).padStart(2, '0')}</span><span>{caption.text}</span><time>{formatCaptionTime(caption.startMs)}</time>

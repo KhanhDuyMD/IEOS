@@ -34,17 +34,22 @@ function diagnosticBank(): Record<Skill, PracticeExerciseSnapshot[]> {
 }
 
 function prismaFor(bank: Record<Skill, PracticeExerciseSnapshot[]>) {
-  const sessions: Array<Record<string, unknown>> = [];
+  type FakeSession = Record<string, unknown> & { attempts: Array<Record<string, unknown>> };
+  const sessions: FakeSession[] = [];
   const attempts: Array<Record<string, unknown>> = [];
   const exercises = new Map(Object.values(bank).flat().map((item) => [item.id, item]));
   const tx = {
-    studySession: {
+      studySession: {
       create: vi.fn(async ({ data }: { data: Record<string, unknown> }) => {
-        const session = { id: `session-${String(data.skill).toLowerCase()}`, startedAt: new Date('2026-09-18T00:00:00.000Z'), ...data };
+        const session: FakeSession = { ...data, id: `session-${String(data.skill).toLowerCase()}`, startedAt: new Date('2026-09-18T00:00:00.000Z'), attempts: [] };
         sessions.push(session);
         return session;
       }),
-      update: vi.fn().mockResolvedValue({}),
+      update: vi.fn(async ({ where, data }: { where: { id: string }; data: Record<string, unknown> }) => {
+        const session = sessions.find((item) => item.id === where.id);
+        if (session) Object.assign(session, data);
+        return session;
+      }),
     },
     exercise: {
       findUnique: vi.fn(async ({ where }: { where: { id: string } }) => {
@@ -53,10 +58,13 @@ function prismaFor(bank: Record<Skill, PracticeExerciseSnapshot[]>) {
       }),
     },
     attempt: {
+      findMany: vi.fn(async ({ where }: { where: { sessionId: { in: string[] } } }) => attempts.filter((item) => where.sessionId.in.includes(String(item.sessionId)))),
       findUnique: vi.fn(async ({ where }: { where: { sessionId_draftNumber: { sessionId: string; draftNumber: number } } }) => attempts.find((item) => item.sessionId === where.sessionId_draftNumber.sessionId && item.draftNumber === where.sessionId_draftNumber.draftNumber) ?? null),
       create: vi.fn(async ({ data }: { data: Record<string, unknown> }) => {
         const attempt = { id: `attempt-${attempts.length + 1}`, ...data };
         attempts.push(attempt);
+        const session = sessions.find((item) => item.id === data.sessionId);
+        session?.attempts.push(attempt);
         return attempt;
       }),
     },
@@ -72,6 +80,7 @@ function prismaFor(bank: Record<Skill, PracticeExerciseSnapshot[]>) {
     tx,
     prisma: {
       studySession: { findMany: vi.fn().mockImplementation(async () => sessions) },
+      attempt: { findMany: vi.fn(async ({ where }: { where: { sessionId: { in: string[] } } }) => attempts.filter((item) => where.sessionId.in.includes(String(item.sessionId)))) },
       $transaction: async <T>(callback: (transaction: typeof tx) => Promise<T>) => callback(tx),
     },
   };
@@ -113,6 +122,23 @@ describe('Diagnostic service', () => {
     await expect(completeDiagnostic(fixture.prisma as never, snapshot.groupId, {
       answers: [{ skill: 'LISTENING', exerciseId: writing.exercise.id, answer: 'x' }],
     })).rejects.toThrow('Diagnostic exercise is not part of this session');
+  });
+
+  it('returns persisted result when Diagnostic is submitted twice', async () => {
+    const bank = diagnosticBank();
+    getPracticeExercisesMock.mockImplementation(async (_prisma, skill) => bank[skill as Skill]);
+    const fixture = prismaFor(bank);
+    const snapshot = await startDiagnostic(fixture.prisma as never);
+    const answers = snapshot.items.map((item) => ({ skill: item.skill, exerciseId: item.exercise.id, answer: 'correct' }));
+
+    const first = await completeDiagnostic(fixture.prisma as never, snapshot.groupId, { answers });
+    const stateUpdates = fixture.tx.skillState.update.mock.calls.length;
+    const historyWrites = fixture.tx.skillAssessmentHistory.create.mock.calls.length;
+    const second = await completeDiagnostic(fixture.prisma as never, snapshot.groupId, { answers });
+
+    expect(second).toEqual(first);
+    expect(fixture.tx.skillState.update).toHaveBeenCalledTimes(stateUpdates);
+    expect(fixture.tx.skillAssessmentHistory.create).toHaveBeenCalledTimes(historyWrites);
   });
 
   it('rejects incomplete submissions before completing sessions', async () => {

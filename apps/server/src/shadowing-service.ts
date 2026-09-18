@@ -255,7 +255,7 @@ export async function saveShadowingAttempt(prisma: PrismaClient, input: Shadowin
   if (parsed.audio.length === 0) throw new ShadowingServiceError(400, 'SHADOWING_AUDIO_EMPTY', 'Audio is empty.');
   if (parsed.audio.length > mockRecordingMaxBytes) throw new ShadowingServiceError(413, 'SHADOWING_AUDIO_TOO_LARGE', 'Audio exceeds the 25 MB limit.');
   const format = recordingFormatFor(parsed.mimeType);
-  if (!format) throw new ShadowingServiceError(415, 'SHADOWING_AUDIO_TYPE_UNSUPPORTED', 'Only WebM, WAV, and OGG audio are supported.');
+  if (!format) throw new ShadowingServiceError(415, 'SHADOWING_AUDIO_TYPE_UNSUPPORTED', 'Only WebM, WAV, OGG, or MP4 audio are supported.');
   const clip = await getShadowingClip(prisma, parsed.clipId);
   const caption = clip.captions.find((item) => item.id === parsed.captionId);
   if (!caption) throw new ShadowingServiceError(400, 'SHADOWING_CAPTION_NOT_FOUND', 'Shadowing sentence does not belong to this clip.');
