@@ -29,15 +29,17 @@ import {
   updateProfile,
   resetLearningProgress,
 } from './repositories';
-import { getDiagnosticPlanJob, refreshStudyPlan } from './planner-service';
+import { getDiagnosticPlanJob, refreshStudyPlan, updateDiagnosticPlanJob } from './planner-service';
 import { answerTutorChat, createDiagnosticStudyPlan, enqueueDiagnosticStudyPlan } from './tutor-service';
-import { completeDiagnostic, getLatestDiagnosticResult, startDiagnostic } from './diagnostic-service';
+import { completeDiagnostic, completeDiagnosticRetest, getLatestDiagnosticResult, startDiagnostic, startDiagnosticRetest } from './diagnostic-service';
 import { mockRecordingMaxBytes, mockRecordingMimeTypes, transcribeLocalAudio } from './stt-service';
 import { getMockReadiness, getMockRecording, getMockSession, leaveMockSession, MockServiceError, prepareMockSession, saveMockRecording, saveMockResponses, startMockSession, startPreparedMockSession, submitMockSession } from './mock-service';
 import { createShadowingClip, getShadowingAttemptAudio, getShadowingClip, getShadowingClips, saveShadowingAttempt, ShadowingServiceError } from './shadowing-service';
 import { getVocabularyReview, submitVocabularyReview } from './vocabulary-review';
 import { completePlanTask, getDailyPlan, selectPersonalizedExercises, skipPlanTask, startPlanTask } from './plan-execution-service';
 import { getProgressReport } from './progress-report-service';
+import { getContentHealth } from './content-health-service';
+import { getDueQueue, getSpeakingEvidence, getTutorJobCenter, reviseSpeakingEvidence } from './learning-features-service';
 import type { PrismaClient } from '@prisma/client';
 
 const writingSubmissionRequestSchema = z.object({
@@ -70,6 +72,7 @@ const speakingAssessmentRequestSchema = z.object({
   sessionId: z.string().trim().min(1).max(120).optional(),
   context: z.record(z.unknown()).optional(),
 }).strict();
+const transcriptRevisionSchema = z.object({ transcript: z.string().trim().min(1).max(20000) }).strict();
 
 function sendMockSession(res: express.Response, snapshot: unknown, status = 200): void {
   const parsed = mockSessionSnapshotSchema.safeParse(snapshot);
@@ -83,6 +86,10 @@ export function createApp(prisma: PrismaClient): express.Express {
   app.use(pinoHttp({ logger }));
 
   app.get('/api/v1/health', (_req, res) => res.json({ status: 'ok' }));
+
+  app.get('/api/v1/content/health', async (_req, res) => {
+    res.json(await getContentHealth(prisma));
+  });
 
   app.get('/api/v1/profile', async (_req, res) => {
     await ensureLocalData(prisma);
@@ -134,6 +141,29 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json(await getDailyPlan(prisma));
   });
 
+  app.get('/api/v1/plans/due', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getDueQueue(prisma));
+  });
+
+  app.get('/api/v1/plans/job-center/:diagnosticId', async (req, res) => {
+    const diagnosticId = z.string().trim().min(1).max(120).parse(req.params.diagnosticId);
+    await ensureLocalData(prisma);
+    const job = await getTutorJobCenter(prisma, diagnosticId);
+    if (!job) return res.status(404).json({ error: { code: 'PLAN_JOB_NOT_FOUND', message: 'Tutor plan job not found.' } });
+    res.json(job);
+  });
+
+  app.post('/api/v1/plans/job-center/:diagnosticId/rerun', async (req, res) => {
+    const diagnosticId = z.string().trim().min(1).max(120).parse(req.params.diagnosticId);
+    await ensureLocalData(prisma);
+    const job = await getDiagnosticPlanJob(prisma, diagnosticId);
+    if (!job) return res.status(404).json({ error: { code: 'PLAN_JOB_NOT_FOUND', message: 'Tutor plan job not found.' } });
+    await updateDiagnosticPlanJob(prisma, job.id, { jobStatus: 'QUEUED', jobAttempts: 0, fallbackReason: null, allocationJson: '[]' });
+    const next = await enqueueDiagnosticStudyPlan(prisma, diagnosticId);
+    res.status(202).json({ id: next.id, diagnosticId, status: next.jobStatus ?? 'QUEUED', attempts: next.jobAttempts, fallbackReason: next.fallbackReason });
+  });
+
   app.post('/api/v1/plans/tasks/:taskId/start', async (req, res) => {
     const taskId = planTaskIdSchema.parse(req.params.taskId);
     await ensureLocalData(prisma);
@@ -171,6 +201,12 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.status(201).json(await startDiagnostic(prisma));
   });
 
+  app.post('/api/v1/diagnostic/retest/:skill', async (req, res) => {
+    const skill = planSkillSchema.parse(req.params.skill);
+    await ensureLocalData(prisma);
+    res.status(201).json(await startDiagnosticRetest(prisma, skill));
+  });
+
   app.get('/api/v1/diagnostic/latest', async (_req, res) => {
     await ensureLocalData(prisma);
     res.json({ result: await getLatestDiagnosticResult(prisma) });
@@ -180,6 +216,12 @@ export function createApp(prisma: PrismaClient): express.Express {
     const input = diagnosticSubmitSchema.parse(req.body);
     await ensureLocalData(prisma);
     res.json(await completeDiagnostic(prisma, req.params.diagnosticId, input));
+  });
+
+  app.post('/api/v1/diagnostic/retest/:diagnosticId/complete', async (req, res) => {
+    const input = diagnosticSubmitSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await completeDiagnosticRetest(prisma, req.params.diagnosticId, input));
   });
 
   app.get('/api/v1/mock/readiness', async (_req, res) => {
@@ -296,6 +338,17 @@ export function createApp(prisma: PrismaClient): express.Express {
     const input = speakingAssessmentRequestSchema.parse(req.body);
     await ensureLocalData(prisma);
     res.json(await assessSpeakingTranscript(prisma, input));
+  });
+
+  app.get('/api/v1/speaking/evidence', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getSpeakingEvidence(prisma));
+  });
+
+  app.post('/api/v1/speaking/evidence/:id/revise', async (req, res) => {
+    const input = transcriptRevisionSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await reviseSpeakingEvidence(prisma, req.params.id, input.transcript));
   });
 
   app.post('/api/v1/tutor/chat', async (req, res) => {

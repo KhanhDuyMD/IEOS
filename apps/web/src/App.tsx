@@ -745,9 +745,9 @@ function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['pla
               <small>{planTaskStatusLabel(task.status)} · {nullableMetric(task.minutes, ' phút')} · {nullableMetric(task.accuracy, '%')}</small>
             </div>
             <div className="plan-task-actions">
-              <button className="button button-secondary button-compact" type="button" onClick={() => void act(task, 'start')} disabled={workspaceLoading}>Bắt đầu</button>
-              <button className="button button-primary button-compact" type="button" onClick={() => void act(task, 'complete')} disabled={workspaceLoading}>Hoàn tất</button>
-              <button className="text-button" type="button" onClick={() => void act(task, 'skip')} disabled={workspaceLoading}>Bỏ qua</button>
+              <button className="button button-secondary button-compact" type="button" onClick={() => void act(task, 'start')} disabled={workspaceLoading || task.status === 'IN_PROGRESS' || task.status === 'COMPLETED' || task.status === 'SKIPPED'}>Bắt đầu</button>
+              <button className="button button-primary button-compact" type="button" onClick={() => void act(task, 'complete')} disabled={workspaceLoading || task.status !== 'IN_PROGRESS'}>Hoàn tất</button>
+              <button className="text-button" type="button" onClick={() => void act(task, 'skip')} disabled={workspaceLoading || task.status !== 'IN_PROGRESS'}>Bỏ qua</button>
             </div>
           </article>
         )) : <EmptyState text="Chưa có nhiệm vụ trong kế hoạch." />}
@@ -762,6 +762,18 @@ function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['pla
         )) : <EmptyState text="Chưa có gợi ý." />}
       </div>
       {message && <p className="live-message" role="status" aria-live="polite">{message}</p>}
+    </section>
+  );
+}
+
+function DueQueuePanel() {
+  const items = useAppStore((state) => state.dueQueue);
+  const loadDueQueue = useAppStore((state) => state.loadDueQueue);
+  useEffect(() => { void loadDueQueue(); }, [loadDueQueue]);
+  return (
+    <section className="panel plan-execution" aria-labelledby="due-queue-title">
+      <div className="panel-heading"><div><span className="section-label">Hàng đợi đến hạn</span><h2 id="due-queue-title">Học tiếp theo ưu tiên</h2></div></div>
+      {items.length ? items.slice(0, 8).map((item) => <div className="recommendation-row" key={`${item.kind}:${item.id}`}><strong>{item.title}</strong><p>{item.kind} · {item.reason} · {item.minutes} phút</p></div>) : <EmptyState text="Chưa có nội dung đến hạn." />}
     </section>
   );
 }
@@ -934,6 +946,7 @@ function LearnPage() {
         </div>
       </section>
       {dashboard?.plan && <PlanExecutionPanel plan={dashboard.plan} />}
+      <DueQueuePanel />
     </div>
   );
 }
@@ -1566,6 +1579,9 @@ function DiagnosticPage() {
   const latestDiagnostic = useAppStore((state) => state.diagnosticLatest);
   const loadLatestDiagnostic = useAppStore((state) => state.loadLatestDiagnostic);
   const createDiagnosticStudyPlan = useAppStore((state) => state.createDiagnosticStudyPlan);
+  const tutorJobCenter = useAppStore((state) => state.tutorJobCenter);
+  const loadTutorJobCenter = useAppStore((state) => state.loadTutorJobCenter);
+  const rerunTutorJob = useAppStore((state) => state.rerunTutorJob);
   const studyPlan = useAppStore((state) => state.studyPlan);
   const [snapshot, setSnapshot] = useState<DiagnosticStartSnapshot | null>(null);
   const [result, setResult] = useState<DiagnosticResultSnapshot | null>(null);
@@ -1757,6 +1773,7 @@ function DiagnosticPage() {
     try {
       setPlanStatus('RUNNING');
       const plan = await createDiagnosticStudyPlan(diagnosticId);
+      await loadTutorJobCenter(diagnosticId);
       const status = plan.jobStatus === 'TUTOR' || plan.jobStatus === 'FALLBACK'
         ? plan.jobStatus
         : plan.mode === 'TUTOR' ? 'TUTOR' : 'FALLBACK';
@@ -1806,8 +1823,9 @@ function DiagnosticPage() {
           </div>
           {planStatus && <div className="diagnostic-plan-status"><span>Trạng thái Tutor plan</span><PlanStatusTag status={planStatus} /></div>}
           {planFallbackReason && <p className="plan-contract-note">{planFallbackReason}</p>}
-          {planMessage && <p className="live-message" role="status" aria-live="polite">{planMessage}</p>}
-          <button className="button button-secondary" onClick={() => void start()} disabled={busy || planBusy}>Chạy lại Diagnostic</button>
+           {planMessage && <p className="live-message" role="status" aria-live="polite">{planMessage}</p>}
+           {tutorJobCenter?.diagnosticId === latestDiagnostic.groupId && <div className="diagnostic-job-center"><strong>Job center</strong><span>{tutorJobCenter.status} · attempt {tutorJobCenter.attempts}</span><small>{tutorJobCenter.provider ?? 'provider chưa có'} / {tutorJobCenter.model ?? 'model chưa có'} · {tutorJobCenter.latencyMs ?? '—'} ms</small><button className="text-button" type="button" onClick={() => void rerunTutorJob(latestDiagnostic.groupId)}>Chạy lại job</button></div>}
+           <button className="button button-secondary" onClick={() => void start()} disabled={busy || planBusy}>Chạy lại Diagnostic</button>
         </section>
       )}
       {snapshot && !result && (
@@ -2613,11 +2631,12 @@ function MarkdownFeedback({ value, labelledBy }: { value: string; labelledBy: st
 }
 
 function ProgressPage() {
-  const { progress, loadProgress, errors, loadErrors, progressReport, progressReportLoading, progressReportError, loadProgressReport, error } = useAppStore();
+  const { progress, loadProgress, errors, loadErrors, progressReport, progressReportLoading, progressReportError, loadProgressReport, error, contentHealth, loadContentHealth } = useAppStore();
   useEffect(() => {
     void loadProgress();
     void loadErrors();
-  }, [loadErrors, loadProgress]);
+    void loadContentHealth();
+  }, [loadContentHealth, loadErrors, loadProgress]);
   const chartData = useMemo(() => {
     if (!progress) return [];
     return progress.history.map((item) => ({
@@ -2747,6 +2766,16 @@ function ProgressPage() {
             </div>
             {progressReportError && <p className="plan-contract-note" role="status">{progressReportError}</p>}
           </section>
+          <section className="panel progress-report" aria-labelledby="content-health-title">
+            <div className="panel-heading"><div><span className="section-label">Content health</span><h2 id="content-health-title">Kho nội dung</h2></div><span className="tag tag-green">{String((contentHealth?.validation as { status?: string } | undefined)?.status ?? 'NOT_CHECKED')}</span></div>
+            <div className="progress-report-grid">
+              <div className="progress-report-card"><span className="section-label">Lessons</span><strong className="progress-report-number">{String((contentHealth?.lessons as { total?: number } | undefined)?.total ?? '—')}</strong><p className="muted small">Theo DB local</p></div>
+              <div className="progress-report-card"><span className="section-label">Exercises</span><strong className="progress-report-number">{String((contentHealth?.exercises as { total?: number } | undefined)?.total ?? '—')}</strong><p className="muted small">Theo DB local</p></div>
+              <div className="progress-report-card"><span className="section-label">Media pending</span><strong className="progress-report-number">{String((contentHealth?.media as { pending?: number } | undefined)?.pending ?? '—')}</strong><p className="muted small">Network checks skipped</p></div>
+            </div>
+          </section>
+          <DiagnosticRetestPanel />
+          <SpeakingEvidencePanel />
           <div className="progress-goal-grid" aria-label="Tiến độ tới mục tiêu">
             {progress.skills.map((skill) => (
               <div className="progress-goal-card" key={skill.skill}>
@@ -2768,6 +2797,51 @@ function ProgressPage() {
       )}
     </div>
   );
+}
+
+function SpeakingEvidencePanel() {
+  const evidence = useAppStore((state) => state.speakingEvidence);
+  const load = useAppStore((state) => state.loadSpeakingEvidence);
+  const revise = useAppStore((state) => state.reviseSpeakingEvidence);
+  const [drafts, setDrafts] = useState<Record<string, string>>({});
+  useEffect(() => { void load(); }, [load]);
+  const items = [...(evidence?.recordings ?? []), ...(evidence?.shadowing ?? [])].slice(0, 5);
+  return <section className="panel progress-report" aria-labelledby="speaking-evidence-title">
+    <div className="panel-heading"><div><span className="section-label">Speaking evidence</span><h2 id="speaking-evidence-title">Bản ghi và transcript</h2></div><span className="tag">PRONUNCIATION UNGRADED</span></div>
+    {items.length ? items.map((item) => <div className="recommendation-row" key={item.id}>
+      <strong>{item.part ?? item.targetText ?? 'Speaking attempt'}</strong>
+      <p>{item.wordCount} từ · {item.durationMs ? `${Math.round(item.durationMs / 1000)}s` : 'chưa có duration'} · {item.wordsPerMinute ?? '—'} WPM</p>
+      {item.audioRef && <audio controls preload="metadata" src={item.audioRef} aria-label={`Recording ${item.id}`} />}
+      <textarea aria-label={`Transcript ${item.id}`} value={drafts[item.id] ?? item.transcript ?? ''} onChange={(event) => setDrafts((current) => ({ ...current, [item.id]: event.target.value }))} />
+      <button className="button button-secondary button-compact" type="button" onClick={() => void revise(item.id, drafts[item.id] ?? item.transcript ?? '')}>Lưu transcript</button>
+    </div>) : <EmptyState text="Chưa có Speaking recording hoặc Shadowing attempt." />}
+  </section>;
+}
+
+function DiagnosticRetestPanel() {
+  const start = useAppStore((state) => state.startDiagnosticRetest);
+  const complete = useAppStore((state) => state.completeDiagnosticRetest);
+  const [skill, setSkill] = useState<Skill>('LISTENING');
+  const [snapshot, setSnapshot] = useState<DiagnosticStartSnapshot | null>(null);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [notice, setNotice] = useState('');
+  async function begin() {
+    const next = await start(skill);
+    setSnapshot(next);
+    setAnswers({});
+    setNotice('');
+  }
+  async function finish() {
+    if (!snapshot || snapshot.items.some((item) => !answers[item.exercise.id]?.trim())) return;
+    const result = await complete(snapshot.groupId, { answers: snapshot.items.map((item) => ({ skill: item.skill, exerciseId: item.exercise.id, answer: answers[item.exercise.id] ?? '' })) });
+    setNotice(`Retest đã lưu: ${result.scored}/${result.total} objective.`);
+  }
+  return <section className="panel progress-report" aria-labelledby="diagnostic-retest-title">
+    <div className="panel-heading"><div><span className="section-label">Diagnostic retest</span><h2 id="diagnostic-retest-title">Đo lại một kỹ năng</h2></div></div>
+    <div className="form-actions"><select aria-label="Kỹ năng retest" value={skill} onChange={(event) => setSkill(event.target.value as Skill)}>{practiceSkills.map((item) => <option key={item} value={item}>{skillLabel[item]}</option>)}</select><button className="button button-secondary button-compact" type="button" onClick={() => void begin()}>Bắt đầu retest</button></div>
+    {snapshot && <div className="diagnostic-list">{snapshot.items.map((item) => <label key={item.exercise.id}>{item.exercise.promptMarkdown}{item.exercise.options.length ? <select value={answers[item.exercise.id] ?? ''} onChange={(event) => setAnswers((current) => ({ ...current, [item.exercise.id]: event.target.value }))}><option value="">Chọn đáp án</option>{item.exercise.options.map((option) => <option key={option}>{option}</option>)}</select> : <textarea value={answers[item.exercise.id] ?? ''} onChange={(event) => setAnswers((current) => ({ ...current, [item.exercise.id]: event.target.value }))} />}</label>)}<button className="button button-primary" type="button" onClick={() => void finish()}>Lưu retest</button></div>}
+    {notice && <p className="live-message" role="status">{notice}</p>}
+  </section>;
 }
 
 function ErrorsPage() {

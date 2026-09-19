@@ -21,6 +21,9 @@ export type TutorPlanRunStatus = 'QUEUED' | 'RUNNING' | 'TUTOR' | 'FALLBACK' | '
 export type PlanTaskStatus = 'PENDING' | 'IN_PROGRESS' | 'COMPLETED' | 'SKIPPED';
 export type PlanTaskAction = 'start' | 'complete' | 'skip';
 type DiagnosticPlanJob = { status?: unknown; fallbackReason?: unknown; plan?: unknown };
+export type DueQueueItem = { kind: string; id: string; skill: Skill | null; title: string; reason: string; minutes: number; priority: number };
+export type TutorJobCenter = { id: string; diagnosticId: string; status: TutorPlanRunStatus; attempts: number; fallbackReason: string | null; provider: string | null; model: string | null; runStatus: string | null; latencyMs: number | null; runError: string | null };
+export type SpeakingEvidenceItem = { id: string; sessionId?: string; part?: string; clipId?: string; captionId?: string; targetText?: string; status?: string; audioRef?: string | null; transcript: string | null; originalTranscript: string | null; editedTranscript: string | null; wordCount: number; durationMs: number | null; wordsPerMinute: number | null; pronunciation: null | number; createdAt: string };
 
 export type PlanWorkspaceTask = {
   id: string;
@@ -130,10 +133,11 @@ function normalizePlanWorkspace(planId: string, value: unknown): PlanWorkspaceSn
   const tasks = rawTasks.flatMap((item): PlanWorkspaceTask[] => {
     const task = record(item);
     const lesson = record(task.lesson);
+    const firstExercise = Array.isArray(task.exercises) ? record(task.exercises[0]) : {};
     const id = optionalString(task.id ?? task.taskId);
-    const title = optionalString(task.title ?? task.objective);
+    const title = optionalString(task.title ?? lesson.title ?? firstExercise.title ?? task.objective);
     const skill = skillValues.includes(task.skill as Skill) ? task.skill as Skill : null;
-    const kind = task.kind === 'LESSON' || task.kind === 'EXERCISE' ? task.kind : optionalString(lesson.id) ? 'LESSON' : 'EXERCISE';
+    const kind = task.kind === 'LESSON' || task.kind === 'EXERCISE' ? task.kind : Array.isArray(task.exercises) && task.exercises.length ? 'EXERCISE' : optionalString(lesson.id) ? 'LESSON' : 'EXERCISE';
     if (!id || !title || !skill || !kind) return [];
     return [{
       id,
@@ -253,6 +257,10 @@ type AppState = {
   practiceExercises: PracticeExerciseSnapshot[];
   practiceLoading: boolean;
   practiceError: string | null;
+  dueQueue: DueQueueItem[];
+  contentHealth: Record<string, unknown> | null;
+  tutorJobCenter: TutorJobCenter | null;
+  speakingEvidence: { recordings: SpeakingEvidenceItem[]; shadowing: SpeakingEvidenceItem[] } | null;
   loading: boolean;
   error: string | null;
   loadDashboard: () => Promise<void>;
@@ -266,6 +274,12 @@ type AppState = {
   loadProgressReport: () => Promise<ProgressReportSnapshot | null>;
   loadPlanWorkspace: (planId: string) => Promise<PlanWorkspaceSnapshot | null>;
   updatePlanTask: (planId: string, taskId: string, action: PlanTaskAction) => Promise<PlanWorkspaceSnapshot | null>;
+  loadDueQueue: () => Promise<void>;
+  loadContentHealth: () => Promise<void>;
+  loadTutorJobCenter: (diagnosticId: string) => Promise<void>;
+  rerunTutorJob: (diagnosticId: string) => Promise<void>;
+  loadSpeakingEvidence: () => Promise<void>;
+  reviseSpeakingEvidence: (id: string, transcript: string) => Promise<void>;
   loadErrors: () => Promise<void>;
   loadProvider: () => Promise<void>;
   loadWritingExercise: () => Promise<void>;
@@ -276,6 +290,8 @@ type AppState = {
   submitPracticeAnswer: (skill: Skill, exerciseId: string, input: PracticeAnswerInput) => Promise<PracticeAttemptSnapshot>;
   startDiagnostic: () => Promise<DiagnosticStartSnapshot>;
   completeDiagnostic: (diagnosticId: string, input: DiagnosticSubmitInput) => Promise<DiagnosticResultSnapshot>;
+  startDiagnosticRetest: (skill: Skill) => Promise<DiagnosticStartSnapshot>;
+  completeDiagnosticRetest: (diagnosticId: string, input: DiagnosticSubmitInput) => Promise<DiagnosticResultSnapshot>;
   loadLatestDiagnostic: () => Promise<void>;
   createDiagnosticStudyPlan: (diagnosticId?: string) => Promise<StudyPlanSnapshot>;
   clearWritingSession: () => void;
@@ -338,6 +354,10 @@ export const useAppStore = create<AppState>((set) => ({
   practiceExercises: [],
   practiceLoading: false,
   practiceError: null,
+  dueQueue: [],
+  contentHealth: null,
+  tutorJobCenter: null,
+  speakingEvidence: null,
   loading: false,
   error: null,
   loadDashboard: async () => {
@@ -478,6 +498,43 @@ export const useAppStore = create<AppState>((set) => ({
       set({ planWorkspaceLoading: false, planWorkspaceError: message });
       return null;
     }
+  },
+  loadDueQueue: async () => {
+    try {
+      const result = await api<{ items: DueQueueItem[] }>('/api/v1/plans/due');
+      set({ dueQueue: result.items });
+    } catch (error) {
+      set({ error: apiErrorMessage(error, 'Không tải được hàng đợi học.') });
+    }
+  },
+  loadContentHealth: async () => {
+    try {
+      set({ contentHealth: await api<Record<string, unknown>>('/api/v1/content/health') });
+    } catch (error) {
+      set({ error: apiErrorMessage(error, 'Không tải được Content Health.') });
+    }
+  },
+  loadTutorJobCenter: async (diagnosticId) => {
+    try {
+      set({ tutorJobCenter: await api<TutorJobCenter>(`/api/v1/plans/job-center/${encodeURIComponent(diagnosticId)}`) });
+    } catch (error) {
+      set({ error: apiErrorMessage(error, 'Không tải được trạng thái Tutor job.') });
+    }
+  },
+  rerunTutorJob: async (diagnosticId) => {
+    await api(`/api/v1/plans/job-center/${encodeURIComponent(diagnosticId)}/rerun`, { method: 'POST', body: '{}' });
+    await useAppStore.getState().loadTutorJobCenter(diagnosticId);
+  },
+  loadSpeakingEvidence: async () => {
+    try {
+      set({ speakingEvidence: await api<{ recordings: SpeakingEvidenceItem[]; shadowing: SpeakingEvidenceItem[] }>('/api/v1/speaking/evidence') });
+    } catch (error) {
+      set({ error: apiErrorMessage(error, 'Không tải được Speaking evidence.') });
+    }
+  },
+  reviseSpeakingEvidence: async (id, transcript) => {
+    await api(`/api/v1/speaking/evidence/${encodeURIComponent(id)}/revise`, { method: 'POST', body: JSON.stringify({ transcript }) });
+    await useAppStore.getState().loadSpeakingEvidence();
   },
   loadErrors: async () => {
     try {
@@ -624,6 +681,8 @@ export const useAppStore = create<AppState>((set) => ({
     api<TutorReply>('/api/v1/tutor/chat', { method: 'POST', body: JSON.stringify({ skill, messages }) }),
   startDiagnostic: () => api<DiagnosticStartSnapshot>('/api/v1/diagnostic/sessions', { method: 'POST', body: '{}' }),
   completeDiagnostic: (diagnosticId, input) => api<DiagnosticResultSnapshot>(`/api/v1/diagnostic/sessions/${diagnosticId}/complete`, { method: 'POST', body: JSON.stringify(input) }),
+  startDiagnosticRetest: (skill) => api<DiagnosticStartSnapshot>(`/api/v1/diagnostic/retest/${skill}`, { method: 'POST', body: '{}' }),
+  completeDiagnosticRetest: (diagnosticId, input) => api<DiagnosticResultSnapshot>(`/api/v1/diagnostic/retest/${diagnosticId}/complete`, { method: 'POST', body: JSON.stringify(input) }),
   createDiagnosticStudyPlan: async (diagnosticId) => {
     await api<DiagnosticPlanJob>('/api/v1/plans/from-diagnostic', {
       method: 'POST',

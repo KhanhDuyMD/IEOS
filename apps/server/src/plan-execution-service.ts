@@ -27,6 +27,42 @@ function taskAllocations(plan: { id: string; diagnosticId: string | null; alloca
   }));
 }
 
+async function taskAllocationsFor(prisma: PrismaClient, plan: { id: string; diagnosticId: string | null; allocationJson: string }): Promise<TaskAllocation[]> {
+  const allocations = taskAllocations(plan);
+  const missing = allocations.filter((allocation) => !allocation.lesson && !allocation.exercises?.length);
+  if (!missing.length) return allocations;
+  if (!prisma.exercise?.findMany) return allocations;
+  const skills = [...new Set(missing.map((allocation) => allocation.skill as PrismaSkill))];
+  const exercises = await prisma.exercise.findMany({
+    where: { source: 'USER_IMPORTED', skill: { in: skills } },
+    orderBy: [{ difficulty: 'asc' }, { id: 'asc' }],
+    take: 100,
+    include: { lesson: true, contentSource: true },
+  });
+  const bySkill = new Map<PrismaSkill, typeof exercises>();
+  for (const exercise of exercises) bySkill.set(exercise.skill, [...(bySkill.get(exercise.skill) ?? []), exercise]);
+  return allocations.map((allocation) => {
+    if (allocation.lesson || allocation.exercises?.length) return allocation;
+    const candidates = bySkill.get(allocation.skill as PrismaSkill) ?? [];
+    const provenance = (exercise: typeof candidates[number]) => {
+      const parsed = parseJson<{ sourceIds?: string[]; sourceId?: string; locators?: string[] }>(exercise.provenanceJson, {});
+      return {
+        sourceId: parsed.sourceId ?? parsed.sourceIds?.[0] ?? exercise.contentSource?.catalogSourceId ?? 'local',
+        sourceTitle: exercise.contentSource?.title ?? 'Local derived content',
+        rights: exercise.contentSource?.rightsStatus ?? 'UNKNOWN',
+        locator: parsed.locators?.[0] ?? null,
+      };
+    };
+    const first = candidates[0];
+    if (!first) return allocation;
+    return {
+      ...allocation,
+      lesson: first.lesson ? { id: first.lesson.id, title: first.lesson.title, provenance: provenance(first) } : null,
+      exercises: candidates.slice(0, 3).map((exercise) => ({ id: exercise.id, title: exercise.title, type: exercise.exerciseType, provenance: provenance(exercise) })),
+    };
+  });
+}
+
 function accuracyFromAttempts(attempts: Array<{ isCorrect: boolean | null }>): number | null {
   const scored = attempts.filter((attempt) => attempt.isCorrect !== null);
   return scored.length ? scored.filter((attempt) => attempt.isCorrect).length / scored.length : null;
@@ -61,7 +97,7 @@ export async function getDailyPlan(prisma: PrismaClient) {
   const plan = await prisma.studyPlan.findFirst({ where: { learnerId: config.learnerId, status: 'ACTIVE' }, orderBy: { updatedAt: 'desc' } });
   if (!plan) return { plan: null, tasks: [], metrics: { minutes: 0, accuracy: null, completed: 0, total: 0, streak: 0 } };
   if (plan.jobStatus === 'QUEUED' || plan.jobStatus === 'RUNNING') return { plan: { id: plan.id, diagnosticId: plan.diagnosticId, jobStatus: plan.jobStatus, fallbackReason: plan.fallbackReason, jobAttempts: plan.jobAttempts }, tasks: [], metrics: { minutes: 0, accuracy: null, completed: 0, total: 0, streak: 0 } };
-  const allocations = taskAllocations(plan);
+  const allocations = await taskAllocationsFor(prisma, plan);
   const sessions = await prisma.studySession.findMany({ where: { learnerId: config.learnerId, studyPlanId: plan.id }, include: { attempts: { select: { isCorrect: true } } }, orderBy: { createdAt: 'asc' } });
   const completed = sessions.filter((session) => session.status === 'COMPLETED');
   const minutes = Math.round(completed.reduce((sum, session) => sum + (session.durationSeconds ?? 0), 0) / 60);
@@ -77,7 +113,7 @@ export async function getDailyPlan(prisma: PrismaClient) {
 
 export async function startPlanTask(prisma: PrismaClient, taskId: string) {
   const plan = await activePlan(prisma);
-  const allocations = taskAllocations(plan);
+  const allocations = await taskAllocationsFor(prisma, plan);
   const task = allocations.find((allocation) => allocation.taskId === taskId);
   if (!task) throw new Error('Plan task not found');
   if (task.taskStatus === 'COMPLETED' || task.taskStatus === 'SKIPPED') throw new Error('Plan task is already terminal');
@@ -106,7 +142,7 @@ export async function startPlanTask(prisma: PrismaClient, taskId: string) {
 
 async function finishPlanTask(prisma: PrismaClient, taskId: string, action: PlanTaskAction, status: 'COMPLETED' | 'SKIPPED') {
   const plan = await activePlan(prisma);
-  const allocations = taskAllocations(plan);
+  const allocations = await taskAllocationsFor(prisma, plan);
   const task = allocations.find((allocation) => allocation.taskId === taskId);
   if (!task) throw new Error('Plan task not found');
   if (task.taskStatus === 'COMPLETED' || task.taskStatus === 'SKIPPED') return { task, sessionId: null, durationSeconds: task.taskDurationSeconds ?? 0, accuracy: task.taskAccuracy ?? null };

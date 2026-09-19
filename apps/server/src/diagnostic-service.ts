@@ -72,6 +72,57 @@ export async function startDiagnostic(prisma: PrismaClient): Promise<DiagnosticS
   };
 }
 
+export async function startDiagnosticRetest(prisma: PrismaClient, skill: Skill): Promise<DiagnosticStartSnapshot> {
+  const exercises = selectDiagnosticExercises(skill, await getPracticeExercises(prisma, skill));
+  const groupId = randomUUID();
+  const session = await prisma.studySession.create({
+    data: {
+      learnerId: config.learnerId,
+      skill: skill as PrismaSkill,
+      mode: 'DIAGNOSTIC',
+      goal: `Retest ${skill}`,
+      status: 'WAITING_FOR_USER',
+      startedAt: new Date(),
+      metadataJson: JSON.stringify({ kind: 'diagnostic-retest', diagnosticId: groupId, retestSkill: skill, exerciseIds: exercises.map((exercise) => exercise.id), version: 'diagnostic-retest-v1' }),
+    },
+  });
+  return { groupId, items: exercises.map((exercise) => ({ skill, sessionId: session.id, exercise })) };
+}
+
+export async function completeDiagnosticRetest(prisma: PrismaClient, diagnosticId: string, input: DiagnosticSubmitInput): Promise<DiagnosticResultSnapshot> {
+  const session = await prisma.studySession.findFirst({ where: { learnerId: config.learnerId, mode: 'DIAGNOSTIC', status: 'WAITING_FOR_USER', metadataJson: { contains: `"diagnosticId":"${diagnosticId}"` } } });
+  if (!session) throw new Error('Diagnostic retest session not found');
+  const metadata = parseJson<{ retestSkill?: Skill; exerciseIds?: string[] }>(session.metadataJson, {});
+  const answers = input.answers.filter((answer) => answer.skill === metadata.retestSkill);
+  if (!metadata.retestSkill || answers.length !== (metadata.exerciseIds?.length ?? 0)) throw new Error('Diagnostic retest answers incomplete');
+  const results = await prisma.$transaction(async (tx) => {
+    const next: DiagnosticResultSnapshot['items'] = [];
+    for (const answer of answers) {
+      const draftNumber = (metadata.exerciseIds ?? []).indexOf(answer.exerciseId) + 1;
+      if (draftNumber < 1) throw new Error('Diagnostic retest exercise is not part of this session');
+      const exercise = await tx.exercise.findUnique({ where: { id: answer.exerciseId } });
+      if (!exercise || exercise.skill !== session.skill) throw new Error('Diagnostic retest exercise does not match session');
+      const expected = parseJson<{ answer?: unknown }>(exercise.answerKeyJson, {}).answer;
+      const isCorrect = session.skill === 'WRITING' || session.skill === 'SPEAKING' ? null : scoreObjectiveAnswer(answer.answer, expected);
+      await tx.attempt.create({ data: { sessionId: session.id, exerciseId: exercise.id, answerText: answer.answer, answerJson: JSON.stringify({ answer: answer.answer, diagnosticId, retest: true }), isCorrect, submittedAt: new Date(), startedAt: session.startedAt, draftNumber } });
+      next.push({ skill: session.skill as Skill, isCorrect, feedback: isCorrect === true ? 'Đúng.' : isCorrect === false ? 'Chưa đúng.' : 'Đã lưu, chờ đánh giá.' });
+    }
+    await tx.studySession.update({ where: { id: session.id }, data: { status: 'COMPLETED', completedAt: new Date(), summary: `Diagnostic retest ${session.skill} completed` } });
+    const scored = next.filter((item) => item.isCorrect !== null);
+    if (scored.length) {
+      const rate = scored.filter((item) => item.isCorrect).length / scored.length;
+      const state = await tx.skillState.findUniqueOrThrow({ where: { learnerId_skill: { learnerId: config.learnerId, skill: session.skill } } });
+      const band = Math.round((4 + rate * 4) * 2) / 2;
+      const estimatedBand = updateEstimatedBand(state.estimatedBand, band, 0.6);
+      const confidence = Math.min(1, Math.max(state.confidence, 0.35));
+      await tx.skillState.update({ where: { id: state.id }, data: { estimatedBand, confidence, evidenceCount: { increment: 1 }, lastPracticedAt: new Date(), lastAssessedAt: new Date() } });
+      await tx.skillAssessmentHistory.create({ data: { learnerId: config.learnerId, skillStateId: state.id, skill: session.skill, band: estimatedBand, confidence, evidenceCount: state.evidenceCount + 1, source: 'diagnostic-retest-v1' } });
+    }
+    return next;
+  });
+  return { groupId: diagnosticId, status: 'COMPLETED', items: results, scored: results.filter((item) => item.isCorrect !== null).length, total: results.length };
+}
+
 function normalizedAnswer(value: unknown): unknown {
   if (Array.isArray(value)) return value.map(normalizedAnswer);
   if (value && typeof value === 'object') {
