@@ -124,6 +124,13 @@ export type PracticeExerciseSnapshot = {
   options: string[];
   explanation: string;
   placeholder: string;
+  media?: {
+    kind: 'audio' | 'audio-script' | 'passage';
+    url: string | null;
+    transcript: string;
+    startMs?: number;
+    endMs?: number;
+  };
   lesson: {
     title: string;
     bodyMarkdown: string;
@@ -152,6 +159,32 @@ export const diagnosticSubmitSchema = z.object({
 });
 export type DiagnosticAnswer = z.infer<typeof diagnosticAnswerSchema>;
 export type DiagnosticSubmitInput = z.infer<typeof diagnosticSubmitSchema>;
+
+export const tutorStudyPlanDraftAllocationSchema = z.object({
+  skill: z.enum(skills),
+  minutes: z.number().int().min(5).max(60),
+  objective: z.string().trim().min(1).max(300),
+  reason: z.string().trim().min(1).max(500),
+  lessonId: z.string().trim().min(1).nullable(),
+  exerciseIds: z.array(z.string().trim().min(1)).min(2).max(3),
+});
+export const tutorStudyPlanDraftSchema = z.object({
+  allocations: z.array(tutorStudyPlanDraftAllocationSchema).min(1).max(6),
+});
+export type TutorStudyPlanDraft = z.infer<typeof tutorStudyPlanDraftSchema>;
+
+export const diagnosticStudyPlanRequestSchema = z.object({
+  diagnosticId: z.string().trim().min(1).max(120).optional(),
+}).strict();
+export type DiagnosticStudyPlanRequest = z.infer<typeof diagnosticStudyPlanRequestSchema>;
+
+export const studyPlanJobStatusSchema = z.enum(['QUEUED', 'RUNNING', 'TUTOR', 'FALLBACK', 'FAILED']);
+export type StudyPlanJobStatus = z.infer<typeof studyPlanJobStatusSchema>;
+export const planTaskActionSchema = z.object({
+  durationSeconds: z.number().int().min(0).max(24 * 60 * 60).optional(),
+  accuracy: z.number().min(0).max(1).nullable().optional(),
+}).strict();
+export type PlanTaskAction = z.infer<typeof planTaskActionSchema>;
 
 export type DiagnosticItemSnapshot = {
   skill: Skill;
@@ -515,7 +548,89 @@ export type PlanAllocation = {
   priority: number;
   objective: string;
   reason: string;
+  diagnosticId?: string;
+  planMode?: 'TUTOR' | 'DETERMINISTIC_FALLBACK';
+  taskId?: string;
+  taskStatus?: 'PENDING' | 'ACTIVE' | 'COMPLETED' | 'SKIPPED';
+  taskStartedAt?: string | null;
+  taskCompletedAt?: string | null;
+  taskDurationSeconds?: number;
+  taskAccuracy?: number | null;
+  lesson?: {
+    id: string;
+    title: string;
+    provenance: {
+      sourceId: string;
+      sourceTitle: string;
+      rights: string;
+      locator: string | null;
+    };
+  } | null;
+  exercises?: Array<{
+    id: string;
+    title: string;
+    type: string;
+    provenance: {
+      sourceId: string;
+      sourceTitle: string;
+      rights: string;
+      locator: string | null;
+    };
+  }>;
 };
+
+export const planAllocationSchema = z.object({
+  skill: z.enum(skills),
+  minutes: z.number().int().positive(),
+  priority: z.number().min(0).max(1),
+  objective: z.string(),
+  reason: z.string(),
+  diagnosticId: z.string().optional(),
+  planMode: z.enum(['TUTOR', 'DETERMINISTIC_FALLBACK']).optional(),
+  taskId: z.string().optional(),
+  taskStatus: z.enum(['PENDING', 'ACTIVE', 'COMPLETED', 'SKIPPED']).optional(),
+  taskStartedAt: z.string().datetime().nullable().optional(),
+  taskCompletedAt: z.string().datetime().nullable().optional(),
+  taskDurationSeconds: z.number().int().min(0).optional(),
+  taskAccuracy: z.number().min(0).max(1).nullable().optional(),
+  lesson: z.object({
+    id: z.string(),
+    title: z.string(),
+    provenance: z.object({
+      sourceId: z.string(),
+      sourceTitle: z.string(),
+      rights: z.string(),
+      locator: z.string().nullable(),
+    }),
+  }).nullable().optional(),
+  exercises: z.array(z.object({
+    id: z.string(),
+    title: z.string(),
+    type: z.string(),
+    provenance: z.object({
+      sourceId: z.string(),
+      sourceTitle: z.string(),
+      rights: z.string(),
+      locator: z.string().nullable(),
+    }),
+  })).max(3).optional(),
+});
+
+export const studyPlanSnapshotSchema = z.object({
+  id: z.string(),
+  status: z.enum(['ACTIVE', 'COMPLETED', 'SUPERSEDED']),
+  startDate: z.string().datetime(),
+  endDate: z.string().datetime(),
+  rationale: z.string(),
+  diagnosticId: z.string().nullable(),
+  mode: z.enum(['TUTOR', 'DETERMINISTIC_FALLBACK']).optional(),
+  jobStatus: studyPlanJobStatusSchema.nullable().optional(),
+  jobAttempts: z.number().int().min(0).optional(),
+  fallbackReason: z.string().nullable().optional(),
+  jobUpdatedAt: z.string().datetime().nullable().optional(),
+  allocations: z.array(planAllocationSchema),
+});
+export type StudyPlanSnapshot = z.infer<typeof studyPlanSnapshotSchema>;
 
 export type DashboardSnapshot = {
   profile: ProfileSnapshot;
@@ -526,6 +641,8 @@ export type DashboardSnapshot = {
     startDate: string;
     endDate: string;
     rationale: string;
+    diagnosticId: string | null;
+    mode?: 'TUTOR' | 'DETERMINISTIC_FALLBACK';
     allocations: PlanAllocation[];
   } | null;
   activeErrors: ErrorPatternSnapshot[];

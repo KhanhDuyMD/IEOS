@@ -16,7 +16,7 @@ import type {
 } from '@ielts/shared';
 import { calculateOverallBand, compareWritingAssessments, updateErrorMastery, updateVocabularyProgress } from '@ielts/core';
 import { config } from './config';
-import { ensureStudyPlan } from './planner-service';
+import { diagnosticIdFromPlan, ensureStudyPlan } from './planner-service';
 import { searchTutorContext } from './retrieval-service';
 
 const allSkills: PrismaSkill[] = ['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'GRAMMAR', 'VOCABULARY'];
@@ -204,6 +204,8 @@ export async function getDashboard(prisma: PrismaClient): Promise<DashboardSnaps
           startDate: plan.startDate.toISOString(),
           endDate: plan.endDate.toISOString(),
           rationale: plan.rationaleJson,
+          diagnosticId: diagnosticIdFromPlan(plan.allocationJson),
+          mode: JSON.parse(plan.allocationJson).find((item: { planMode?: string }) => item.planMode)?.planMode,
           allocations: parseJson(plan.allocationJson, []),
         }
       : null,
@@ -269,6 +271,18 @@ export async function getLatestWritingSession(prisma: PrismaClient) {
     assessment,
     findings: latestAssessment ? parseJson(latestAssessment.findingsJson, []) : [],
     feedback: latestAssessment?.feedbackMarkdown ?? '',
+    tutorFeedback: latestAssessment?.tutorFeedbackMarkdown ?? '',
+    examinerEstimate: latestAssessment
+      ? {
+          status: latestAssessment.calibrationStatus ?? 'UNGRADED',
+          band: latestAssessment.overallBand,
+          confidence: latestAssessment.confidence,
+          evidence: parseJson(latestAssessment.evidenceJson ?? '[]', []),
+          provider: latestAssessment.modelProvider,
+          model: latestAssessment.modelName,
+          promptVersion: latestAssessment.promptVersion,
+        }
+      : null,
     comparison,
   };
 }
@@ -296,6 +310,19 @@ function practicePlaceholder(exerciseType: string, hasOptions: boolean): string 
   return 'Nhập đáp án…';
 }
 
+function exerciseMedia(value: unknown): PracticeExerciseSnapshot['media'] {
+  if (!value || typeof value !== 'object') return undefined;
+  const media = value as Record<string, unknown>;
+  if (!['audio', 'audio-script', 'passage'].includes(String(media.kind)) || typeof media.transcript !== 'string') return undefined;
+  return {
+    kind: media.kind as 'audio' | 'audio-script' | 'passage',
+    url: typeof media.url === 'string' ? media.url : null,
+    transcript: media.transcript,
+    ...(typeof media.startMs === 'number' ? { startMs: media.startMs } : {}),
+    ...(typeof media.endMs === 'number' ? { endMs: media.endMs } : {}),
+  };
+}
+
 function practiceExerciseSnapshot(exercise: {
   id: string;
   title: string;
@@ -305,7 +332,7 @@ function practiceExerciseSnapshot(exercise: {
   payloadJson: string;
   lesson: { title: string; bodyMarkdown: string; objectivesJson: string } | null;
 }): PracticeExerciseSnapshot {
-  const payload = parseJson<{ options?: unknown; explanation?: string }>(exercise.payloadJson, {});
+  const payload = parseJson<{ options?: unknown; explanation?: string; metadata?: { media?: unknown } }>(exercise.payloadJson, {});
   const options = Array.isArray(payload.options) ? payload.options.filter((item): item is string => typeof item === 'string') : [];
   return {
     id: exercise.id,
@@ -316,6 +343,7 @@ function practiceExerciseSnapshot(exercise: {
     options,
     explanation: payload.explanation ?? '',
     placeholder: practicePlaceholder(exercise.exerciseType, options.length > 0),
+    media: exerciseMedia(payload.metadata?.media),
     lesson: exercise.lesson
       ? {
           title: exercise.lesson.title,

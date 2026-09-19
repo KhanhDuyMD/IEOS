@@ -71,6 +71,8 @@ describe('assessSpeakingTranscript', () => {
     await expect(assessSpeakingTranscript({} as never, { transcript, prompt: 'Describe your studies.', sessionId: 'speaking-1' })).resolves.toEqual({
       assessment,
       provider: { type: 'MOCK', model: 'mock-speaking', promptVersion: 'speaking-examiner-v1' },
+      examinerEstimate: { status: 'UNGRADED', band: 6, confidence: 0.8, evidence: assessment.evidence, provider: 'MOCK', model: 'mock-speaking', promptVersion: 'speaking-examiner-v1' },
+      tutorFeedback: { nextSteps: ['Extend answers'], strengths: ['Clear idea'] },
     });
     expect(mocks.structured).toHaveBeenCalledTimes(2);
     expect(mocks.recordAgentRun.mock.calls.map((call) => call[1].status)).toEqual(['RETRIED', 'RETRIED']);

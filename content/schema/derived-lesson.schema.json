@@ -14,8 +14,26 @@
     "objectives": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
     "concepts": { "type": "array", "items": { "type": "object", "required": ["name", "explanation"], "properties": { "name": { "type": "string" }, "explanation": { "type": "string" }, "examples": { "type": "array", "items": { "type": "string" } } }, "additionalProperties": false } },
     "steps": { "type": "array", "items": { "type": "object", "required": ["type", "instruction"], "properties": { "type": { "enum": ["recall", "teach", "guided", "independent", "review"] }, "instruction": { "type": "string" }, "minutes": { "type": "integer", "minimum": 1 } }, "additionalProperties": false }, "minItems": 1 },
-    "exercises": { "type": "array", "items": { "type": "object", "required": ["id", "type", "prompt", "answer", "explanation"], "properties": { "id": { "type": "string" }, "type": { "enum": ["mcq", "short-answer", "matching", "speaking-prompt", "writing-prompt", "error-correction", "transcription"] }, "prompt": { "type": "string" }, "options": { "type": "array", "items": { "type": "string" } }, "answer": {}, "explanation": { "type": "string" }, "difficulty": { "type": "number", "minimum": 0, "maximum": 9 } }, "additionalProperties": false } },
+    "exercises": { "type": "array", "items": { "type": "object", "required": ["id", "type", "prompt", "answer", "explanation"], "properties": { "id": { "type": "string" }, "type": { "enum": ["mcq", "short-answer", "matching", "speaking-prompt", "writing-prompt", "error-correction", "transcription"] }, "prompt": { "type": "string" }, "options": { "type": "array", "items": { "type": "string" } }, "answer": {}, "explanation": { "type": "string" }, "difficulty": { "type": "number", "minimum": 0, "maximum": 9 }, "metadata": { "$ref": "#/$defs/exerciseMetadata" } }, "additionalProperties": false } },
     "provenance": { "type": "object", "required": ["sourceIds", "locators", "rightsStatus", "storagePolicy", "method", "extractorVersion"], "properties": { "sourceIds": { "type": "array", "items": { "type": "string" }, "minItems": 1 }, "locators": { "type": "array", "items": { "type": "string" } }, "rightsStatus": { "enum": ["UNKNOWN", "USER_OWNED", "PUBLIC_DOMAIN", "OPEN_LICENSE", "LICENSED", "RESTRICTED"] }, "storagePolicy": { "enum": ["DERIVED_ONLY", "FULL_TEXT_ALLOWED"] }, "method": { "enum": ["manual", "rule-based", "model-assisted", "hybrid"] }, "extractorVersion": { "type": "string" }, "model": { "type": "string" }, "promptVersion": { "type": "string" } }, "additionalProperties": false }
+  },
+  "$defs": {
+    "exerciseMetadata": {
+      "type": "object",
+      "required": ["skill", "part", "difficulty", "band", "source", "rights", "answerKey", "explanation"],
+      "properties": {
+        "skill": { "enum": ["LISTENING", "READING", "WRITING", "SPEAKING", "GRAMMAR", "VOCABULARY"] },
+        "part": { "type": "string", "minLength": 1 },
+        "difficulty": { "type": "number", "minimum": 0, "maximum": 9 },
+        "band": { "type": ["number", "null"], "minimum": 0, "maximum": 9 },
+        "source": { "type": "object", "required": ["sourceId", "title", "locator"], "properties": { "sourceId": { "type": "string" }, "title": { "type": "string" }, "url": { "type": ["string", "null"], "format": "uri" }, "locator": { "type": "string" } }, "additionalProperties": false },
+        "rights": { "type": "object", "required": ["status", "storagePolicy", "licenseName"], "properties": { "status": { "enum": ["USER_OWNED", "OPEN_LICENSE", "PUBLIC_DOMAIN", "RESTRICTED", "UNKNOWN"] }, "storagePolicy": { "enum": ["DERIVED_ONLY", "FULL_TEXT_ALLOWED"] }, "licenseName": { "type": "string" }, "licenseUrl": { "type": ["string", "null"], "format": "uri" } }, "additionalProperties": false },
+        "answerKey": { "type": "object", "required": ["kind"], "properties": { "kind": { "enum": ["exact", "accepted", "rubric", "transcript"] }, "sourceLocator": { "type": ["string", "null"] } }, "additionalProperties": false },
+        "explanation": { "type": "string", "minLength": 1 },
+        "media": { "type": "object", "required": ["kind", "transcript"], "properties": { "kind": { "enum": ["audio", "audio-script", "passage"] }, "url": { "type": ["string", "null"], "format": "uri-reference" }, "transcript": { "type": "string" }, "startMs": { "type": "integer", "minimum": 0 }, "endMs": { "type": "integer", "minimum": 0 } }, "additionalProperties": false }
+      },
+      "additionalProperties": false
+    }
   },
   "additionalProperties": false
 }

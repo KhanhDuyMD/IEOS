@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "open-ielts-reading-urban-water-resilience",
+  "title": "Reading Part 3: Building urban water resilience",
+  "level": "IELTS 6.0-6.5 practice",
+  "skills": ["READING"],
+  "topic": "Urban water demand, reuse, green infrastructure and evaluation",
+  "objectives": [
+    "Identify the main claim and function of each paragraph.",
+    "Locate paraphrased evidence about demand reduction and water reuse.",
+    "Distinguish green infrastructure from permanent storage.",
+    "Use paragraph evidence to correct an overgeneralized conclusion."
+  ],
+  "concepts": [
+    {
+      "name": "Demand management",
+      "explanation": "Reducing avoidable consumption can lower pressure on a water system before new capacity is added.",
+      "examples": ["repair leaks", "use efficient fixtures"]
+    },
+    {
+      "name": "Water reuse boundaries",
+      "explanation": "A reuse plan must distinguish lower-risk non-potable applications from drinking use that needs appropriate treatment.",
+      "examples": ["irrigation", "toilet flushing"]
+    },
+    {
+      "name": "Resilience as a managed system",
+      "explanation": "Resilience depends on infrastructure, maintenance, responsibilities, backup arrangements and evidence from evaluation.",
+      "examples": ["inspect overflow points", "review resident feedback"]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "instruction": "Predict which paragraph will define a problem, explain a sequence, describe a feature or qualify a conclusion.", "minutes": 4},
+    {"type": "teach", "instruction": "Review paragraph mapping, evidence locators, paraphrase matching and cautious conclusions.", "minutes": 9},
+    {"type": "guided", "instruction": "Read paragraphs A-D and underline each limiting word such as unless, however or alone.", "minutes": 10},
+    {"type": "independent", "instruction": "Complete six original IELTS-style questions and cite the paragraph supporting each answer.", "minutes": 10},
+    {"type": "review", "instruction": "Reject an answer when it sounds plausible but lacks a matching sentence in the passage.", "minutes": 5}
+  ],
+  "exercises": [
+    {
+      "id": "open-reading-water-01",
+      "type": "mcq",
+      "prompt": "Read the original passage below and answer the question.\n\nA. Urban water systems face pressure from population growth, aging pipes and periods of low rainfall. A useful response does not begin by assuming that a city needs a larger supply. It first looks for avoidable demand, such as leaks and inefficient fixtures, because water that is not wasted does not need to be collected, treated or pumped.\n\nB. After demand has been reduced, a neighborhood can consider collecting rainwater or reusing suitable water. These sources may serve gardens or toilet flushing, but they should not be connected to drinking taps without treatment that meets the relevant safety standard. The boundary between non-potable and potable use is therefore part of the design, not a detail added later.\n\nC. Green infrastructure can support this plan. A rain garden, for example, is a planted depression that temporarily receives runoff, slows its movement and allows some water to enter the soil. It is not meant to remain a permanent pond. Its value comes from managing a flow during rain, while vegetation and soil provide additional environmental benefits.\n\nD. A resilient neighborhood system also needs maintenance, clear responsibility and a response for dry periods. Its success should be judged with more than one measure: water-use records, inspections of overflow points and feedback from residents can reveal different strengths and weaknesses. A lower bill may be encouraging, but by itself it cannot prove that the whole system is reliable or easy to use.\n\nWhat is the main purpose of the passage?",
+      "options": [
+        "To explain how several coordinated measures can make urban water management more resilient",
+        "To argue that every city should replace its pipes with rain gardens",
+        "To show that a lower water bill is the only reliable success measure",
+        "To describe why collected rainwater should always enter drinking taps"
+      ],
+      "answer": "To explain how several coordinated measures can make urban water management more resilient",
+      "explanation": "The passage moves from demand reduction to bounded reuse, green infrastructure and multi-measure evaluation. The other options overstate one detail or contradict the passage.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - multiple choice",
+        "difficulty": 5,
+        "band": 6,
+        "source": {
+          "sourceId": "openstax:environmental-science-2e",
+          "title": "OpenStax Environmental Science 2e",
+          "url": "https://openstax.org/details/books/environmental-science-2e",
+          "locator": "Water resources, conservation and urban sustainability concepts; original four-paragraph passage"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Original passage, paragraphs A-D; main claim synthesized across all paragraph functions"
+        },
+        "explanation": "Evidence locator: A establishes demand, B sets reuse boundaries, C explains green infrastructure and D defines resilience and evaluation.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-water-02",
+      "type": "matching",
+      "prompt": "Use the original passage in Exercise open-reading-water-01. Match each paragraph with its main function.",
+      "answer": {
+        "Paragraph A": "Explains why demand reduction is an early step",
+        "Paragraph B": "Sets a safety boundary for water reuse",
+        "Paragraph C": "Describes how a rain garden manages runoff",
+        "Paragraph D": "Defines practical requirements and evaluation measures for resilience"
+      },
+      "explanation": "The paragraph jobs follow the passage structure. The words first, but and by itself help identify the sequence and qualifications.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - matching paragraph functions",
+        "difficulty": 5,
+        "band": 6,
+        "source": {
+          "sourceId": "openstax:environmental-science-2e",
+          "title": "OpenStax Environmental Science 2e",
+          "url": "https://openstax.org/details/books/environmental-science-2e",
+          "locator": "Water resources and urban sustainability concepts; original paragraph map"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Original passage paragraphs A-D; opening claims and final qualifications"
+        },
+        "explanation": "Evidence locator: A focuses on avoidable demand, B on treatment boundaries, C on runoff and soil, and D on maintenance and evaluation.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-water-03",
+      "type": "short-answer",
+      "prompt": "Use the original passage in Exercise open-reading-water-01. Complete the sentence with NO MORE THAN THREE WORDS. Before a city adds new supply, it should look for ________.",
+      "answer": "avoidable demand",
+      "explanation": "Paragraph A says that a useful response first looks for avoidable demand, including leaks and inefficient fixtures.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - sentence completion",
+        "difficulty": 4,
+        "band": 6,
+        "source": {
+          "sourceId": "openstax:environmental-science-2e",
+          "title": "OpenStax Environmental Science 2e",
+          "url": "https://openstax.org/details/books/environmental-science-2e",
+          "locator": "Water conservation and demand management concepts; original paragraph A"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "accepted",
+          "sourceLocator": "Original passage, paragraph A, sentence 3: first looks for avoidable demand"
+        },
+        "explanation": "Evidence locator: paragraph A, sentence 3. The two-word phrase fits the sentence and the word limit.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-water-04",
+      "type": "mcq",
+      "prompt": "Use the original passage in Exercise open-reading-water-01. Why is a rain garden not described as a permanent pond?",
+      "options": [
+        "Its role is to manage runoff temporarily and let some water enter the soil",
+        "It must keep all rain above the ground until the next dry season",
+        "It is designed only to store treated drinking water",
+        "Its vegetation prevents any water from moving through soil"
+      ],
+      "answer": "Its role is to manage runoff temporarily and let some water enter the soil",
+      "explanation": "Paragraph C links the feature to temporary runoff management, slower movement and infiltration rather than permanent standing water.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - inference",
+        "difficulty": 5,
+        "band": 6,
+        "source": {
+          "sourceId": "openstax:environmental-science-2e",
+          "title": "OpenStax Environmental Science 2e",
+          "url": "https://openstax.org/details/books/environmental-science-2e",
+          "locator": "Stormwater and green infrastructure concepts; original paragraph C"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Original passage, paragraph C, sentences 2-4: temporary runoff, slower movement and soil entry"
+        },
+        "explanation": "Evidence locator: paragraph C defines the rain garden by what it does during rain and explicitly contrasts it with permanent ponding.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-water-05",
+      "type": "matching",
+      "prompt": "Use the original passage in Exercise open-reading-water-01. Match each statement with the paragraph where the evidence appears.",
+      "answer": {
+        "Leaks create avoidable pressure on a water system": "A",
+        "Drinking use requires an appropriate treatment boundary": "B",
+        "Vegetation and soil can provide additional environmental benefits": "C",
+        "Resident feedback can reveal whether a system is easy to use": "D"
+      },
+      "explanation": "The statements are paraphrases. Locate the matching idea instead of searching for identical words.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - matching information",
+        "difficulty": 5,
+        "band": 6,
+        "source": {
+          "sourceId": "openstax:environmental-science-2e",
+          "title": "OpenStax Environmental Science 2e",
+          "url": "https://openstax.org/details/books/environmental-science-2e",
+          "locator": "Water conservation, reuse, green infrastructure and evaluation concepts; original evidence matching task"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Original passage paragraphs A-D; one paraphrased evidence location per statement"
+        },
+        "explanation": "Evidence locator: A sentence 3, B sentence 3, C final sentence and D sentence 3.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-water-06",
+      "type": "error-correction",
+      "prompt": "Use the original passage in Exercise open-reading-water-01. A learner writes: 'A lower water bill proves that the whole system is reliable.' Correct the core claim with NO MORE THAN FIVE WORDS.",
+      "answer": "does not prove system reliability",
+      "explanation": "Paragraph D says that a lower bill may be encouraging but cannot prove the whole system is reliable or easy to use. The correction restores that qualification.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - error correction",
+        "difficulty": 5,
+        "band": 6,
+        "source": {
+          "sourceId": "openstax:environmental-science-2e",
+          "title": "OpenStax Environmental Science 2e",
+          "url": "https://openstax.org/details/books/environmental-science-2e",
+          "locator": "Environmental monitoring and adaptive management concepts; original paragraph D"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "accepted",
+          "sourceLocator": "Original passage, paragraph D, sentence 3: a lower bill alone cannot prove system reliability"
+        },
+        "explanation": "Evidence locator: paragraph D, sentence 3. The learner turned a limited positive signal into proof, so the correction must restore 'cannot prove'.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openstax:environmental-science-2e"],
+    "locators": [
+      "OpenStax Environmental Science 2e, water resources and urban sustainability concepts: https://openstax.org/details/books/environmental-science-2e",
+      "All passage text and questions are original paraphrases created for IELTS practice; no source text copied."
+    ],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "open-content-authoring-v1"
+  }
+}

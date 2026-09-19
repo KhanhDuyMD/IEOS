@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type { DashboardSnapshot, DiagnosticResultSnapshot, DiagnosticStartSnapshot, DiagnosticSubmitInput, ErrorPatternSnapshot, MockReadinessSnapshot, MockResponse, MockSessionOptions, MockSessionSnapshot, PracticeAnswerInput, PracticeAttemptSnapshot, PracticeExerciseSnapshot, ProfileUpdate, ProviderConfigInput, ShadowingAttemptSnapshot, ShadowingClipCreateInput, ShadowingClipSnapshot, Skill, TutorMessage, TutorReply, VocabularyItemSnapshot, VocabularyReviewResult, VocabularyReviewSnapshot, WritingAssessment, WritingComparison } from '@ielts/shared';
+import type { DashboardSnapshot, DiagnosticResultSnapshot, DiagnosticStartSnapshot, DiagnosticSubmitInput, ErrorPatternSnapshot, MockReadinessSnapshot, MockResponse, MockSessionOptions, MockSessionSnapshot, PracticeAnswerInput, PracticeAttemptSnapshot, PracticeExerciseSnapshot, ProfileUpdate, ProviderConfigInput, ShadowingAttemptSnapshot, ShadowingClipCreateInput, ShadowingClipSnapshot, Skill, StudyPlanSnapshot, TutorMessage, TutorReply, VocabularyItemSnapshot, VocabularyReviewResult, VocabularyReviewSnapshot, WritingAssessment, WritingComparison } from '@ielts/shared';
 
 type PracticeResult = {
   sessionId: string;
@@ -15,6 +15,38 @@ type ProgressSnapshot = {
   skills: Array<{ skill: string; band: number; target: number; confidence: number }>;
   history: Array<{ skill: string; band: number; createdAt: string }>;
   activity: Array<{ date: string; skill: string; status: string }>;
+};
+
+export type TutorPlanRunStatus = 'QUEUED' | 'RUNNING' | 'TUTOR' | 'FALLBACK' | 'FAILED';
+export type PlanTaskStatus = 'PENDING' | 'IN_PROGRESS' | 'COMPLETED' | 'SKIPPED';
+export type PlanTaskAction = 'start' | 'complete' | 'skip';
+type DiagnosticPlanJob = { status?: unknown; fallbackReason?: unknown; plan?: unknown };
+
+export type PlanWorkspaceTask = {
+  id: string;
+  kind: 'LESSON' | 'EXERCISE';
+  skill: Skill;
+  title: string;
+  minutes: number | null;
+  accuracy: number | null;
+  status: PlanTaskStatus | null;
+};
+
+export type PlanWorkspaceSnapshot = {
+  planId: string;
+  status: TutorPlanRunStatus | null;
+  fallbackReason: string | null;
+  tasks: PlanWorkspaceTask[];
+  minutes: number | null;
+  accuracy: number | null;
+  streak: number | null;
+  recommendations: Array<{ id: string; skill: Skill | null; title: string; reason: string }>;
+};
+
+export type ProgressReportSnapshot = {
+  weeklyMinutesEstimate: number | null;
+  skillGaps: Array<{ skill: Skill; current: number; target: number; gap: number }>;
+  questionTypes: Array<{ label: string; count: number }>;
 };
 
 type ProviderView = ProviderConfigInput & { apiKeyConfigured: boolean };
@@ -47,6 +79,119 @@ async function parseApiResponse<T>(response: Response, fallback: string): Promis
 
 function apiErrorMessage(error: unknown, fallback: string): string {
   return error instanceof Error ? error.message : fallback;
+}
+
+const skillValues: Skill[] = ['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'GRAMMAR', 'VOCABULARY'];
+const tutorPlanRunStatuses: TutorPlanRunStatus[] = ['QUEUED', 'RUNNING', 'TUTOR', 'FALLBACK', 'FAILED'];
+const planTaskStatuses: PlanTaskStatus[] = ['PENDING', 'IN_PROGRESS', 'COMPLETED', 'SKIPPED'];
+
+function record(value: unknown): Record<string, unknown> {
+  return value && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {};
+}
+
+function optionalString(value: unknown): string | null {
+  return typeof value === 'string' && value.trim() ? value : null;
+}
+
+function optionalNumber(value: unknown): number | null {
+  return typeof value === 'number' && Number.isFinite(value) ? value : null;
+}
+
+function isStudyPlanSnapshot(value: unknown): value is StudyPlanSnapshot {
+  const plan = record(value);
+  const allocations = Array.isArray(plan.allocations) ? plan.allocations : [];
+  return optionalString(plan.id) !== null
+    && ['ACTIVE', 'COMPLETED', 'SUPERSEDED'].includes(plan.status as string)
+    && typeof plan.rationale === 'string'
+    && (typeof plan.diagnosticId === 'string' || plan.diagnosticId === null)
+    && Number.isFinite(Date.parse(String(plan.startDate)))
+    && Number.isFinite(Date.parse(String(plan.endDate)))
+    && allocations.length > 0
+    && allocations.every((item) => {
+      const allocation = record(item);
+      return skillValues.includes(allocation.skill as Skill)
+        && Number.isInteger(allocation.minutes) && Number(allocation.minutes) > 0
+        && typeof allocation.priority === 'number' && allocation.priority >= 0 && allocation.priority <= 1
+        && typeof allocation.objective === 'string' && typeof allocation.reason === 'string';
+    });
+}
+
+function normalizePlanTaskStatus(value: unknown): PlanTaskStatus | null {
+  if (value === 'ACTIVE') return 'IN_PROGRESS';
+  return planTaskStatuses.includes(value as PlanTaskStatus) ? value as PlanTaskStatus : null;
+}
+
+function normalizePlanWorkspace(planId: string, value: unknown): PlanWorkspaceSnapshot {
+  const root = record(value);
+  const tutor = record(root.tutor ?? root.plan ?? root);
+  const daily = record(root.daily ?? root.checklist ?? root);
+  const metrics = record(root.metrics ?? daily);
+  const rawTasks = Array.isArray(daily.tasks) ? daily.tasks : Array.isArray(root.tasks) ? root.tasks : [];
+  const tasks = rawTasks.flatMap((item): PlanWorkspaceTask[] => {
+    const task = record(item);
+    const lesson = record(task.lesson);
+    const id = optionalString(task.id ?? task.taskId);
+    const title = optionalString(task.title ?? task.objective);
+    const skill = skillValues.includes(task.skill as Skill) ? task.skill as Skill : null;
+    const kind = task.kind === 'LESSON' || task.kind === 'EXERCISE' ? task.kind : optionalString(lesson.id) ? 'LESSON' : 'EXERCISE';
+    if (!id || !title || !skill || !kind) return [];
+    return [{
+      id,
+      kind,
+      skill,
+      title,
+      minutes: optionalNumber(task.minutes),
+      accuracy: optionalNumber(task.accuracy ?? task.taskAccuracy),
+      status: normalizePlanTaskStatus(task.status ?? task.taskStatus),
+    }];
+  });
+  const recommendations = (Array.isArray(root.recommendations) ? root.recommendations : []).flatMap((item): PlanWorkspaceSnapshot['recommendations'] => {
+    const recommendation = record(item);
+    const id = optionalString(recommendation.id);
+    const title = optionalString(recommendation.title);
+    const reason = optionalString(recommendation.reason);
+    if (!id || !title || !reason) return [];
+    return [{ id, title, reason, skill: skillValues.includes(recommendation.skill as Skill) ? recommendation.skill as Skill : null }];
+  });
+  const status = tutorPlanRunStatuses.includes((tutor.status ?? tutor.jobStatus) as TutorPlanRunStatus)
+    ? (tutor.status ?? tutor.jobStatus) as TutorPlanRunStatus
+    : null;
+  return {
+    planId,
+    status,
+    fallbackReason: optionalString(tutor.fallbackReason ?? root.fallbackReason),
+    tasks,
+    minutes: optionalNumber(metrics.minutes ?? metrics.minutesCompleted),
+    accuracy: optionalNumber(metrics.accuracy),
+    streak: optionalNumber(metrics.streak),
+    recommendations,
+  };
+}
+
+function normalizeProgressReport(value: unknown): ProgressReportSnapshot {
+  const root = record(value);
+  const skillGaps = (Array.isArray(root.weeklySkillGaps) ? root.weeklySkillGaps : Array.isArray(root.skillGaps) ? root.skillGaps : []).flatMap((item): ProgressReportSnapshot['skillGaps'] => {
+    const gap = record(item);
+    const skill = skillValues.includes(gap.skill as Skill) ? gap.skill as Skill : null;
+    const current = optionalNumber(gap.current ?? gap.estimatedBand);
+    const target = optionalNumber(gap.target ?? gap.targetBand);
+    const computedGap = optionalNumber(gap.gap);
+    if (!skill || current === null || target === null) return [];
+    return [{ skill, current, target, gap: computedGap ?? Math.max(0, target - current) }];
+  });
+  const questionTypes = (Array.isArray(root.wrongExerciseTypes) ? root.wrongExerciseTypes : Array.isArray(root.questionTypes) ? root.questionTypes : []).flatMap((item): ProgressReportSnapshot['questionTypes'] => {
+    const questionType = record(item);
+    const label = optionalString(questionType.label ?? questionType.key);
+    const count = optionalNumber(questionType.count);
+    if (!label || count === null) return [];
+    return [{ label, count }];
+  });
+  const estimatedMinutes = record(root.estimatedStudyMinutes);
+  return { weeklyMinutesEstimate: optionalNumber(root.weeklyMinutesEstimate ?? estimatedMinutes.weekly), skillGaps, questionTypes };
+}
+
+function isMissingContract(error: unknown): boolean {
+  return error instanceof ApiRequestError && [404, 405, 501].includes(error.status);
 }
 
 const mockSessionStorageKey = 'ieos.mock.sessionId';
@@ -84,12 +229,19 @@ type AppState = {
   mockSessionLoading: boolean;
   mockSessionError: string | null;
   progress: ProgressSnapshot | null;
+  progressReport: ProgressReportSnapshot | null;
+  progressReportLoading: boolean;
+  progressReportError: string | null;
+  planWorkspace: PlanWorkspaceSnapshot | null;
+  planWorkspaceLoading: boolean;
+  planWorkspaceError: string | null;
   errors: ErrorPatternSnapshot[];
   vocabulary: VocabularyItemSnapshot[];
   vocabularyReview: VocabularyReviewSnapshot | null;
   vocabularyReviewLoading: boolean;
   vocabularyReviewError: string | null;
   diagnosticLatest: DiagnosticResultSnapshot | null;
+  studyPlan: StudyPlanSnapshot | null;
   shadowingClips: ShadowingClipSnapshot[];
   shadowingClip: ShadowingClipSnapshot | null;
   shadowingLoading: boolean;
@@ -111,6 +263,9 @@ type AppState = {
   saveMockResponses: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
   submitMockSession: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
   loadProgress: () => Promise<void>;
+  loadProgressReport: () => Promise<ProgressReportSnapshot | null>;
+  loadPlanWorkspace: (planId: string) => Promise<PlanWorkspaceSnapshot | null>;
+  updatePlanTask: (planId: string, taskId: string, action: PlanTaskAction) => Promise<PlanWorkspaceSnapshot | null>;
   loadErrors: () => Promise<void>;
   loadProvider: () => Promise<void>;
   loadWritingExercise: () => Promise<void>;
@@ -122,6 +277,7 @@ type AppState = {
   startDiagnostic: () => Promise<DiagnosticStartSnapshot>;
   completeDiagnostic: (diagnosticId: string, input: DiagnosticSubmitInput) => Promise<DiagnosticResultSnapshot>;
   loadLatestDiagnostic: () => Promise<void>;
+  createDiagnosticStudyPlan: (diagnosticId?: string) => Promise<StudyPlanSnapshot>;
   clearWritingSession: () => void;
   loadVocabulary: () => Promise<void>;
   loadVocabularyReview: () => Promise<void>;
@@ -158,12 +314,19 @@ export const useAppStore = create<AppState>((set) => ({
   mockSessionLoading: false,
   mockSessionError: null,
   progress: null,
+  progressReport: null,
+  progressReportLoading: false,
+  progressReportError: null,
+  planWorkspace: null,
+  planWorkspaceLoading: false,
+  planWorkspaceError: null,
   errors: [],
   vocabulary: [],
   vocabularyReview: null,
   vocabularyReviewLoading: false,
   vocabularyReviewError: null,
   diagnosticLatest: null,
+  studyPlan: null,
   shadowingClips: [],
   shadowingClip: null,
   shadowingLoading: false,
@@ -271,6 +434,49 @@ export const useAppStore = create<AppState>((set) => ({
       set({ progress: await api<ProgressSnapshot>('/api/v1/progress') });
     } catch (error) {
       set({ error: error instanceof Error ? error.message : 'Không tải được tiến độ.' });
+    }
+  },
+  loadProgressReport: async () => {
+    set({ progressReportLoading: true, progressReportError: null });
+    try {
+      const report = normalizeProgressReport(await api<unknown>('/api/v1/progress/report'));
+      set({ progressReport: report, progressReportLoading: false, progressReportError: null });
+      return report;
+    } catch (error) {
+      const message = isMissingContract(error)
+        ? 'Backend chưa cung cấp báo cáo tiến bộ mở rộng.'
+        : apiErrorMessage(error, 'Không tải được báo cáo tiến bộ mở rộng.');
+      set({ progressReportLoading: false, progressReportError: message });
+      return null;
+    }
+  },
+  loadPlanWorkspace: async (planId) => {
+    set({ planWorkspaceLoading: true, planWorkspaceError: null });
+    try {
+      const workspace = normalizePlanWorkspace(planId, await api<unknown>('/api/v1/plans/daily'));
+      set({ planWorkspace: workspace, planWorkspaceLoading: false, planWorkspaceError: null });
+      return workspace;
+    } catch (error) {
+      const message = isMissingContract(error)
+        ? 'Backend chưa cung cấp workspace thực thi kế hoạch.'
+        : apiErrorMessage(error, 'Không tải được workspace kế hoạch.');
+      set({ planWorkspaceLoading: false, planWorkspaceError: message });
+      return null;
+    }
+  },
+  updatePlanTask: async (planId, taskId, action) => {
+    set({ planWorkspaceLoading: true, planWorkspaceError: null });
+    try {
+      await api<unknown>(`/api/v1/plans/tasks/${encodeURIComponent(taskId)}/${action}`, { method: 'POST', body: '{}' });
+      const workspace = normalizePlanWorkspace(planId, await api<unknown>('/api/v1/plans/daily'));
+      set({ planWorkspace: workspace, planWorkspaceLoading: false, planWorkspaceError: null });
+      return workspace;
+    } catch (error) {
+      const message = isMissingContract(error)
+        ? 'Backend chưa cung cấp thao tác checklist cho kế hoạch.'
+        : apiErrorMessage(error, 'Không cập nhật được nhiệm vụ kế hoạch.');
+      set({ planWorkspaceLoading: false, planWorkspaceError: message });
+      return null;
     }
   },
   loadErrors: async () => {
@@ -401,7 +607,7 @@ export const useAppStore = create<AppState>((set) => ({
       body: JSON.stringify({ confirmation: 'RESET_LEARNING_PROGRESS' }),
     });
     persistMockSessionId(null);
-    set({ dashboard: null, progress: null, errors: [], vocabulary: [], vocabularyReview: null, mockSession: null, writingSession: null });
+    set({ dashboard: null, progress: null, progressReport: null, progressReportError: null, planWorkspace: null, planWorkspaceError: null, errors: [], vocabulary: [], vocabularyReview: null, mockSession: null, writingSession: null, studyPlan: null });
     const state = useAppStore.getState();
     await Promise.all([state.loadDashboard(), state.loadProgress(), state.loadErrors(), state.loadVocabulary(), state.loadVocabularyReview()]);
     return result;
@@ -418,6 +624,27 @@ export const useAppStore = create<AppState>((set) => ({
     api<TutorReply>('/api/v1/tutor/chat', { method: 'POST', body: JSON.stringify({ skill, messages }) }),
   startDiagnostic: () => api<DiagnosticStartSnapshot>('/api/v1/diagnostic/sessions', { method: 'POST', body: '{}' }),
   completeDiagnostic: (diagnosticId, input) => api<DiagnosticResultSnapshot>(`/api/v1/diagnostic/sessions/${diagnosticId}/complete`, { method: 'POST', body: JSON.stringify(input) }),
+  createDiagnosticStudyPlan: async (diagnosticId) => {
+    await api<DiagnosticPlanJob>('/api/v1/plans/from-diagnostic', {
+      method: 'POST',
+      body: JSON.stringify(diagnosticId ? { diagnosticId } : {}),
+    });
+    let job: DiagnosticPlanJob = {};
+    for (let attempt = 0; attempt < 30; attempt += 1) {
+      job = await api<DiagnosticPlanJob>(`/api/v1/plans/from-diagnostic/${encodeURIComponent(diagnosticId ?? '')}`);
+      const status = tutorPlanRunStatuses.includes(job.status as TutorPlanRunStatus) ? job.status as TutorPlanRunStatus : null;
+      if (status === 'FAILED') throw new Error(optionalString(job.fallbackReason) ?? 'Tutor không tạo được kế hoạch.');
+      if (status === 'TUTOR' || status === 'FALLBACK') {
+        if (!isStudyPlanSnapshot(job.plan)) throw new Error('Tutor trả về kế hoạch không hợp lệ.');
+        const plan = job.plan;
+        set({ studyPlan: plan, error: null });
+        await useAppStore.getState().loadDashboard();
+        return plan;
+      }
+      if (attempt < 29) await new Promise((resolve) => setTimeout(resolve, 500));
+    }
+    throw new Error('Hết thời gian chờ Tutor tạo kế hoạch.');
+  },
   loadLatestDiagnostic: async () => {
     try {
       set({ diagnosticLatest: (await api<{ result: DiagnosticResultSnapshot | null }>('/api/v1/diagnostic/latest')).result });

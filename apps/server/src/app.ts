@@ -2,8 +2,8 @@ import express from 'express';
 import pinoHttp from 'pino-http';
 import { z } from 'zod';
 import { createProvider } from '@ielts/ai-core';
-import { diagnosticSubmitSchema, mockLeaveRequestSchema, mockResponseRequestSchema, mockSessionCreateRequestSchema, mockSessionSnapshotSchema, practiceAnswerSchema, profileUpdateSchema, providerConfigSchema, shadowingClipCreateSchema, skills, tutorChatRequestSchema, vocabularyInputSchema } from '@ielts/shared';
-import { completeWritingSubmission } from './assessment-service';
+import { diagnosticStudyPlanRequestSchema, diagnosticSubmitSchema, mockLeaveRequestSchema, mockResponseRequestSchema, mockSessionCreateRequestSchema, mockSessionSnapshotSchema, planTaskActionSchema, practiceAnswerSchema, profileUpdateSchema, providerConfigSchema, shadowingClipCreateSchema, skills, tutorChatRequestSchema, vocabularyInputSchema } from '@ielts/shared';
+import { assessSpeakingTranscript, completeWritingSubmission } from './assessment-service';
 import { logger } from './logger';
 import {
   ensureLocalData,
@@ -29,13 +29,15 @@ import {
   updateProfile,
   resetLearningProgress,
 } from './repositories';
-import { refreshStudyPlan } from './planner-service';
-import { answerTutorChat } from './tutor-service';
+import { getDiagnosticPlanJob, refreshStudyPlan } from './planner-service';
+import { answerTutorChat, createDiagnosticStudyPlan, enqueueDiagnosticStudyPlan } from './tutor-service';
 import { completeDiagnostic, getLatestDiagnosticResult, startDiagnostic } from './diagnostic-service';
 import { mockRecordingMaxBytes, mockRecordingMimeTypes, transcribeLocalAudio } from './stt-service';
 import { getMockReadiness, getMockRecording, getMockSession, leaveMockSession, MockServiceError, prepareMockSession, saveMockRecording, saveMockResponses, startMockSession, startPreparedMockSession, submitMockSession } from './mock-service';
 import { createShadowingClip, getShadowingAttemptAudio, getShadowingClip, getShadowingClips, saveShadowingAttempt, ShadowingServiceError } from './shadowing-service';
 import { getVocabularyReview, submitVocabularyReview } from './vocabulary-review';
+import { completePlanTask, getDailyPlan, selectPersonalizedExercises, skipPlanTask, startPlanTask } from './plan-execution-service';
+import { getProgressReport } from './progress-report-service';
 import type { PrismaClient } from '@prisma/client';
 
 const writingSubmissionRequestSchema = z.object({
@@ -59,6 +61,15 @@ const vocabularyReviewQuerySchema = z.object({
   limit: z.coerce.number().int().min(1).max(20).default(10),
 }).strict();
 const resetLearningProgressSchema = z.object({ confirmation: z.literal('RESET_LEARNING_PROGRESS') }).strict();
+const planTaskIdSchema = z.string().trim().min(1).max(200);
+const planTaskActionRequestSchema = planTaskActionSchema.extend({ sessionId: z.string().trim().min(1).max(120).optional() }).strict();
+const planSkillSchema = z.enum(skills);
+const speakingAssessmentRequestSchema = z.object({
+  transcript: z.string().trim().min(1).max(20000),
+  prompt: z.string().trim().max(4000).optional(),
+  sessionId: z.string().trim().min(1).max(120).optional(),
+  context: z.record(z.unknown()).optional(),
+}).strict();
 
 function sendMockSession(res: express.Response, snapshot: unknown, status = 200): void {
   const parsed = mockSessionSnapshotSchema.safeParse(snapshot);
@@ -99,6 +110,54 @@ export function createApp(prisma: PrismaClient): express.Express {
   app.post('/api/v1/plans/refresh', async (_req, res) => {
     await ensureLocalData(prisma);
     res.json(await refreshStudyPlan(prisma));
+  });
+
+  app.post('/api/v1/plans/from-diagnostic', async (req, res) => {
+    const input = diagnosticStudyPlanRequestSchema.parse(req.body ?? {});
+    await ensureLocalData(prisma);
+    const diagnosticId = input.diagnosticId;
+    if (!diagnosticId) return res.status(400).json({ error: { code: 'DIAGNOSTIC_ID_REQUIRED', message: 'Diagnostic ID is required.' } });
+    const job = await enqueueDiagnosticStudyPlan(prisma, diagnosticId);
+    res.status(202).json({ id: job.id, diagnosticId, status: job.jobStatus ?? 'QUEUED', attempts: job.jobAttempts, fallbackReason: job.fallbackReason, updatedAt: job.jobUpdatedAt?.toISOString() ?? null });
+  });
+
+  app.get('/api/v1/plans/from-diagnostic/:diagnosticId', async (req, res) => {
+    const diagnosticId = z.string().trim().min(1).max(120).parse(req.params.diagnosticId);
+    await ensureLocalData(prisma);
+    const job = await getDiagnosticPlanJob(prisma, diagnosticId);
+    if (!job) return res.status(404).json({ error: { code: 'PLAN_JOB_NOT_FOUND', message: 'Tutor plan job not found.' } });
+    res.json({ id: job.id, diagnosticId, status: job.jobStatus ?? 'FAILED', attempts: job.jobAttempts, fallbackReason: job.fallbackReason, updatedAt: job.jobUpdatedAt?.toISOString() ?? null, plan: job.jobStatus === 'TUTOR' || job.jobStatus === 'FALLBACK' ? await createDiagnosticStudyPlan(prisma, diagnosticId, job.id) : null });
+  });
+
+  app.get('/api/v1/plans/daily', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getDailyPlan(prisma));
+  });
+
+  app.post('/api/v1/plans/tasks/:taskId/start', async (req, res) => {
+    const taskId = planTaskIdSchema.parse(req.params.taskId);
+    await ensureLocalData(prisma);
+    res.status(201).json(await startPlanTask(prisma, taskId));
+  });
+
+  app.post('/api/v1/plans/tasks/:taskId/complete', async (req, res) => {
+    const taskId = planTaskIdSchema.parse(req.params.taskId);
+    const input = planTaskActionRequestSchema.parse(req.body ?? {});
+    await ensureLocalData(prisma);
+    res.json(await completePlanTask(prisma, taskId, input));
+  });
+
+  app.post('/api/v1/plans/tasks/:taskId/skip', async (req, res) => {
+    const taskId = planTaskIdSchema.parse(req.params.taskId);
+    const input = planTaskActionRequestSchema.parse(req.body ?? {});
+    await ensureLocalData(prisma);
+    res.json(await skipPlanTask(prisma, taskId, input));
+  });
+
+  app.get('/api/v1/plans/exercises/:skill', async (req, res) => {
+    const skill = planSkillSchema.parse(req.params.skill);
+    await ensureLocalData(prisma);
+    res.json({ exercises: await selectPersonalizedExercises(prisma, skill) });
   });
 
   app.get('/api/v1/practice/writing/exercise', async (_req, res) => {
@@ -233,6 +292,12 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.status(201).json(await completeWritingSubmission(prisma, req.params.sessionId, input.response, input.draftNumber));
   });
 
+  app.post('/api/v1/assessments/speaking', async (req, res) => {
+    const input = speakingAssessmentRequestSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await assessSpeakingTranscript(prisma, input));
+  });
+
   app.post('/api/v1/tutor/chat', async (req, res) => {
     const input = tutorChatRequestSchema.parse(req.body);
     await ensureLocalData(prisma);
@@ -336,6 +401,11 @@ export function createApp(prisma: PrismaClient): express.Express {
   app.get('/api/v1/progress', async (_req, res) => {
     await ensureLocalData(prisma);
     res.json(await getProgress(prisma));
+  });
+
+  app.get('/api/v1/progress/report', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getProgressReport(prisma));
   });
 
   app.get('/api/v1/backup', async (_req, res) => {

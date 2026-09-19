@@ -1,0 +1,247 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "open-ielts-reading-perception-and-decision-making",
+  "title": "Reading Part 3: Perception and decision-making",
+  "level": "IELTS 6.0-6.5 practice",
+  "skills": ["READING"],
+  "topic": "Sensory input, expectations, concepts and decision shortcuts",
+  "objectives": [
+    "Trace how a passage moves from sensory input to interpretation and decision.",
+    "Match paragraph functions with evidence and examples.",
+    "Recognize paraphrases for bottom-up, top-down and heuristic processing.",
+    "Use a local evidence locator rather than an attractive but unsupported idea."
+  ],
+  "concepts": [
+    {
+      "name": "Sensory input and perception",
+      "explanation": "Sensation supplies signals; perception organizes and interprets those signals into a meaningful experience.",
+      "examples": ["detect a shape", "interpret the shape using context"]
+    },
+    {
+      "name": "Expectation and prototypes",
+      "explanation": "Prior knowledge can speed interpretation, and a prototype represents a typical category member, but unusual examples may not fit it.",
+      "examples": ["read a blurred sign from nearby words", "recognize a non-standard chair"]
+    },
+    {
+      "name": "Heuristic limits",
+      "explanation": "A quick rule can reduce decision effort, but closer evidence is safer when a case is unusual or the cost of error is high.",
+      "examples": ["screen a familiar pattern quickly", "verify a surprising result"]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "instruction": "Predict which paragraph will define a process, give an example, explain a limit or offer a recommendation.", "minutes": 4},
+    {"type": "teach", "instruction": "Review paragraph mapping, local evidence, inference and paraphrase clusters.", "minutes": 9},
+    {"type": "guided", "instruction": "Read the original passage, label paragraphs A-D and circle each qualification such as but, however or when.", "minutes": 10},
+    {"type": "independent", "instruction": "Complete six original IELTS-style questions and cite the paragraph that supports each answer.", "minutes": 10},
+    {"type": "review", "instruction": "Reject answers that sound plausible but lack a matching sentence in the passage.", "minutes": 5}
+  ],
+  "exercises": [
+    {
+      "id": "open-reading-perception-01",
+      "type": "mcq",
+      "prompt": "Read the original passage below and answer the question.\n\nA. Sensory systems detect signals such as light, sound and pressure. Perception begins when the mind organizes those signals into an experience that can be recognized. In a bottom-up process, the incoming information provides the starting point before a person identifies what it may mean.\n\nB. Interpretation can also move in the other direction. Expectations and previous knowledge help a person make sense of an incomplete or unclear signal. A blurred label beside familiar laboratory equipment may be interpreted differently from the same marks seen without context.\n\nC. Concepts help people group related examples. A prototype is a typical member of a category, so it can make recognition efficient. Efficiency has a cost, however: an unusual member may be overlooked when it differs from the familiar example.\n\nD. Heuristics provide another kind of shortcut. They can reduce the effort needed for a quick decision, but they are not a guarantee of accuracy. When a case is unusual or an error would be costly, the decision maker should slow down and compare the available evidence.\n\nWhat is the main argument of the passage?",
+      "options": [
+        "Interpretation combines incoming signals with knowledge, and shortcuts need checking in difficult cases",
+        "Sensory systems can identify the meaning of every signal without prior knowledge",
+        "Prototypes and heuristics always produce faster and more accurate decisions",
+        "Unclear labels are the only reason people interpret information differently"
+      ],
+      "answer": "Interpretation combines incoming signals with knowledge, and shortcuts need checking in difficult cases",
+      "explanation": "Paragraphs A-D build this argument in order: signals, expectations, category prototypes and the limits of quick decisions.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - multiple choice",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Sections 5.1 Sensation versus Perception and 7.1 What Is Cognition?; original four-paragraph passage"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "exact", "sourceLocator": "Original passage, paragraphs A-D; main argument synthesized across paragraph conclusions"},
+        "explanation": "Evidence locator: A introduces sensory input, B adds expectations, C gives a prototype limit and D gives the evidence-checking recommendation.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-perception-02",
+      "type": "matching",
+      "prompt": "Use the original passage in Exercise open-reading-perception-01. Match each paragraph with its function.",
+      "answer": {
+        "Paragraph A": "Defines the starting role of sensory signals",
+        "Paragraph B": "Shows how expectations help interpret incomplete input",
+        "Paragraph C": "Explains a benefit and limit of prototypes",
+        "Paragraph D": "Recommends evidence checking when shortcuts are risky"
+      },
+      "explanation": "Each paragraph has a distinct job. The contrast word however in C and the conditional when in D help identify the qualifications.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - matching paragraph functions",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Sections 5.1 Sensation versus Perception and 7.1 What Is Cognition?; original paragraph map"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "exact", "sourceLocator": "Original passage paragraphs A-D; first and final sentences of each paragraph"},
+        "explanation": "Evidence locator: paragraph openings introduce the subject and final clauses state the consequence or limit.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-perception-03",
+      "type": "short-answer",
+      "prompt": "Use the original passage in Exercise open-reading-perception-01. Complete the sentence with NO MORE THAN TWO WORDS. In a bottom-up process, ________ provides the starting point.",
+      "answer": "incoming information",
+      "explanation": "Paragraph A states that incoming information provides the starting point in bottom-up processing.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - sentence completion",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 5.1 Sensation versus Perception; original bottom-up sentence"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "accepted", "sourceLocator": "Original passage, paragraph A, sentence 3: incoming information is the starting point"},
+        "explanation": "Evidence locator: paragraph A, sentence 3. The two-word noun phrase fits the grammar and the word limit.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-perception-04",
+      "type": "mcq",
+      "prompt": "Use the original passage in Exercise open-reading-perception-01. Why can a prototype cause a problem?",
+      "options": [
+        "A familiar category member can hide an unusual example",
+        "A prototype prevents the mind from grouping related examples",
+        "A prototype is created only from sound and pressure",
+        "A familiar example always contains more evidence than an unusual one"
+      ],
+      "answer": "A familiar category member can hide an unusual example",
+      "explanation": "Paragraph C says that the efficiency of a typical example has a cost: an unusual member may be overlooked.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - inference",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 7.1 What Is Cognition?; original prototype limitation"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "exact", "sourceLocator": "Original passage, paragraph C, sentences 2-3"},
+        "explanation": "Evidence locator: paragraph C links typical examples with efficient recognition, then states that unusual members may be overlooked.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-perception-05",
+      "type": "short-answer",
+      "prompt": "Use the original passage in Exercise open-reading-perception-01. Complete the sentence with NO MORE THAN TWO WORDS. When an error would be costly, the decision maker should compare the available ________.",
+      "answer": "evidence",
+      "explanation": "Paragraph D ends with the recommendation to compare the available evidence. One word is enough.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - sentence completion",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 7.1 What Is Cognition?; original recommendation about heuristic limits"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "accepted", "sourceLocator": "Original passage, paragraph D, final sentence: compare available evidence"},
+        "explanation": "Evidence locator: paragraph D, final sentence. The answer is the noun that follows available.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-perception-06",
+      "type": "matching",
+      "prompt": "Use the original passage in Exercise open-reading-perception-01. Match each statement with the paragraph where it appears.",
+      "answer": {
+        "The process begins with a signal from outside": "A",
+        "Context can support an unclear interpretation": "B",
+        "A typical category member can improve efficiency": "C",
+        "A quick rule should be checked in a risky unusual case": "D"
+      },
+      "explanation": "The statements are located by meaning, not by identical wording: signal, context, typical member and risky case correspond to A-D.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 3 - matching information",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Sections 5.1 Sensation versus Perception and 7.1 What Is Cognition?; original evidence matching task"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "exact", "sourceLocator": "Original passage paragraphs A-D; one evidence sentence per statement"},
+        "explanation": "Evidence locator: A sentence 3, B sentence 2, C sentences 2-3 and D sentences 2-3.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openstax:psychology-2e"],
+    "locators": [
+      "OpenStax Psychology 2e, Section 5.1 Sensation versus Perception: https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+      "OpenStax Psychology 2e, Section 7.1 What Is Cognition?: https://openstax.org/books/psychology-2e/pages/7-1-what-is-cognition"
+    ],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "open-content-authoring-v1"
+  }
+}

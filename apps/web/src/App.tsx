@@ -49,7 +49,7 @@ import type {
   VocabularyReviewResult,
   WritingAssessment,
 } from '@ielts/shared';
-import { getPersistedMockSessionId, useAppStore } from './store';
+import { getPersistedMockSessionId, type PlanTaskAction, type PlanWorkspaceTask, type TutorPlanRunStatus, useAppStore } from './store';
 
 const navItems = [
   { to: '/', label: 'Tổng quan', icon: Gauge },
@@ -256,6 +256,9 @@ function MockStimuli({ stimuli }: { stimuli: MockStimulusRef[] }) {
 }
 
 function MockResultPanel({ result }: { result: MockResult }) {
+  const tutorFeedback = typeof (result as MockResult & { tutorFeedback?: unknown }).tutorFeedback === 'string'
+    ? (result as MockResult & { tutorFeedback: string }).tutorFeedback.trim()
+    : '';
   return (
     <section className="panel mock-result" aria-labelledby="mock-result-title">
       <div className="panel-heading">
@@ -284,13 +287,21 @@ function MockResultPanel({ result }: { result: MockResult }) {
           );
         })}
       </div>
-      {result.sections.SPEAKING.status === 'ASSESSED' && (
+      <div className="mock-feedback-grid">
         <div className="mock-assessment-detail">
-          <strong>Speaking examiner</strong>
-          <span>Fluency {result.sections.SPEAKING.assessment.fluencyCoherence.toFixed(1)} · Lexical {result.sections.SPEAKING.assessment.lexicalResource.toFixed(1)} · Grammar {result.sections.SPEAKING.assessment.grammaticalRangeAccuracy.toFixed(1)} · Pronunciation {result.sections.SPEAKING.assessment.pronunciation.toFixed(1)}</span>
-          <small>{result.sections.SPEAKING.assessment.priorityProblems.join(' · ')}</small>
+          <strong>Examiner estimate</strong>
+          {result.sections.SPEAKING.status === 'ASSESSED' ? (
+            <>
+              <span>Speaking · band {result.sections.SPEAKING.assessment.overallBand.toFixed(1)} · confidence {Math.round(result.sections.SPEAKING.assessment.confidence * 100)}%</span>
+              <small>Fluency {result.sections.SPEAKING.assessment.fluencyCoherence.toFixed(1)} · Lexical {result.sections.SPEAKING.assessment.lexicalResource.toFixed(1)} · Grammar {result.sections.SPEAKING.assessment.grammaticalRangeAccuracy.toFixed(1)} · Pronunciation {result.sections.SPEAKING.assessment.pronunciation.toFixed(1)}</small>
+            </>
+          ) : <span>UNGRADED — chưa có output Examiner hợp lệ.</span>}
         </div>
-      )}
+        <div className="mock-assessment-detail">
+          <strong id="mock-tutor-feedback">Tutor feedback</strong>
+          {tutorFeedback ? <MarkdownFeedback value={tutorFeedback} labelledBy="mock-tutor-feedback" /> : <span>UNGRADED — backend chưa cung cấp feedback Tutor.</span>}
+        </div>
+      </div>
       <p className="muted small">
         Objective tổng: {result.totals.correct} đúng · {result.totals.incorrect} sai · {result.totals.unanswered} chưa trả lời · {result.totals.invalid} không hợp lệ.
       </p>
@@ -546,7 +557,7 @@ function DashboardPage() {
         <div className="panel plan-card">
           <div className="panel-heading">
             <span className="section-label">Kế hoạch hôm nay</span>
-            <span className="mono">50 MIN</span>
+            <PlanStatusTag status={planModeStatus(dashboard.plan?.mode)} />
           </div>
           {dashboard.plan?.allocations
             .slice(0, 3)
@@ -641,10 +652,120 @@ function PlanRow({ allocation }: { allocation: PlanAllocation }) {
       <div>
         <strong>{skillLabel[allocation.skill]}</strong>
         <p>{allocation.objective}</p>
+        {allocation.lesson && <p className="plan-resource">Bài học: {allocation.lesson.title}</p>}
+        {allocation.exercises?.length ? <p className="plan-resource">{allocation.exercises.length} bài tập có nguồn kiểm định</p> : null}
       </div>
     </div>
   );
 }
+
+function planModeStatus(mode: 'TUTOR' | 'DETERMINISTIC_FALLBACK' | undefined | null): TutorPlanRunStatus | null {
+  return mode === 'TUTOR' ? 'TUTOR' : mode === 'DETERMINISTIC_FALLBACK' ? 'FALLBACK' : null;
+}
+
+function PlanStatusTag({ status }: { status: TutorPlanRunStatus | null }) {
+  if (!status) return <span className="tag">CHƯA CÓ TRẠNG THÁI</span>;
+  const className = status === 'TUTOR' ? 'tag-green' : status === 'FALLBACK' || status === 'FAILED' ? 'tag-coral' : 'tag-amber';
+  return <span className={`tag ${className}`}>{status}</span>;
+}
+
+function planTasksFromAllocations(allocations: PlanAllocation[]): PlanWorkspaceTask[] {
+  return allocations.flatMap((allocation) => allocation.taskId ? [{
+    id: allocation.taskId,
+    kind: allocation.lesson ? 'LESSON' as const : 'EXERCISE' as const,
+    skill: allocation.skill,
+    title: allocation.objective,
+    minutes: allocation.minutes,
+    accuracy: allocation.taskAccuracy ?? null,
+    status: allocation.taskStatus === 'ACTIVE' ? 'IN_PROGRESS' as const : allocation.taskStatus ?? null,
+  }] : []);
+}
+
+function planTaskStatusLabel(status: PlanWorkspaceTask['status']): string {
+  return status ? status : 'CHƯA ĐỒNG BỘ';
+}
+
+function nullableMetric(value: number | null | undefined, suffix = ''): string {
+  return typeof value === 'number' && Number.isFinite(value) ? `${value}${suffix}` : 'Chưa có dữ liệu';
+}
+
+function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['plan']> }) {
+  const workspace = useAppStore((state) => state.planWorkspace?.planId === plan.id ? state.planWorkspace : null);
+  const workspaceLoading = useAppStore((state) => state.planWorkspaceLoading);
+  const workspaceError = useAppStore((state) => state.planWorkspaceError);
+  const loadPlanWorkspace = useAppStore((state) => state.loadPlanWorkspace);
+  const updatePlanTask = useAppStore((state) => state.updatePlanTask);
+  const [message, setMessage] = useState('');
+  useEffect(() => {
+    void loadPlanWorkspace(plan.id);
+  }, [loadPlanWorkspace, plan.id]);
+  const tasks = workspace ? workspace.tasks : planTasksFromAllocations(plan.allocations);
+  const recommendations = workspace?.recommendations.length
+    ? workspace.recommendations
+    : plan.allocations.map((allocation) => ({ id: allocation.skill, skill: allocation.skill, title: allocation.objective, reason: allocation.reason }));
+
+  async function syncWorkspace() {
+    setMessage('Đang tải trạng thái thực thi…');
+    const result = await loadPlanWorkspace(plan.id);
+    setMessage(result ? 'Đã đồng bộ workspace kế hoạch.' : useAppStore.getState().planWorkspaceError ?? 'Chưa đồng bộ được workspace.');
+  }
+
+  async function act(task: PlanWorkspaceTask, action: PlanTaskAction) {
+    setMessage(`${action === 'start' ? 'Đang bắt đầu' : action === 'complete' ? 'Đang hoàn tất' : 'Đang bỏ qua'}: ${task.title}`);
+    const result = await updatePlanTask(plan.id, task.id, action);
+    setMessage(result ? 'Đã cập nhật checklist.' : useAppStore.getState().planWorkspaceError ?? 'Chưa cập nhật được checklist.');
+  }
+
+  return (
+    <section className="panel plan-execution" aria-labelledby="plan-execution-title">
+      <div className="panel-heading">
+        <div>
+          <span className="section-label">Thực thi kế hoạch</span>
+          <h2 id="plan-execution-title">Checklist hôm nay</h2>
+        </div>
+        <div className="plan-status-group">
+          <PlanStatusTag status={workspace?.status ?? planModeStatus(plan.mode)} />
+          <button className="button button-secondary button-compact" type="button" onClick={() => void syncWorkspace()} disabled={workspaceLoading}>
+            {workspaceLoading ? 'Đang tải…' : 'Đồng bộ'}
+          </button>
+        </div>
+      </div>
+      {(workspace?.fallbackReason || workspaceError) && <p className="plan-contract-note" role="status">{workspace?.fallbackReason ?? workspaceError}</p>}
+      <div className="plan-metrics" aria-label="Chỉ số học hôm nay">
+        <span><strong>{nullableMetric(workspace?.minutes)}</strong><small>phút đã học</small></span>
+        <span><strong>{nullableMetric(workspace?.accuracy, '%')}</strong><small>độ chính xác</small></span>
+        <span><strong>{nullableMetric(workspace?.streak)}</strong><small>ngày streak</small></span>
+      </div>
+      <div className="plan-task-list">
+        {tasks.length ? tasks.map((task) => (
+          <article className="plan-task" key={`${task.kind}:${task.id}`}>
+            <div className="plan-task-copy">
+              <span className="tag tag-amber">{task.kind === 'LESSON' ? 'BÀI HỌC' : 'BÀI TẬP'} · {skillLabel[task.skill]}</span>
+              <strong>{task.title}</strong>
+              <small>{planTaskStatusLabel(task.status)} · {nullableMetric(task.minutes, ' phút')} · {nullableMetric(task.accuracy, '%')}</small>
+            </div>
+            <div className="plan-task-actions">
+              <button className="button button-secondary button-compact" type="button" onClick={() => void act(task, 'start')} disabled={workspaceLoading}>Bắt đầu</button>
+              <button className="button button-primary button-compact" type="button" onClick={() => void act(task, 'complete')} disabled={workspaceLoading}>Hoàn tất</button>
+              <button className="text-button" type="button" onClick={() => void act(task, 'skip')} disabled={workspaceLoading}>Bỏ qua</button>
+            </div>
+          </article>
+        )) : <EmptyState text="Chưa có nhiệm vụ trong kế hoạch." />}
+      </div>
+      <div className="plan-recommendations">
+        <div className="panel-heading"><span className="section-label">Gợi ý cá nhân</span><span className="muted small">Theo dữ liệu đã lưu</span></div>
+        {recommendations.length ? recommendations.map((item) => (
+          <div className="recommendation-row" key={item.id}>
+            <strong>{item.title}</strong>
+            <p>{item.reason}</p>
+          </div>
+        )) : <EmptyState text="Chưa có gợi ý." />}
+      </div>
+      {message && <p className="live-message" role="status" aria-live="polite">{message}</p>}
+    </section>
+  );
+}
+
 function ErrorRow({ item }: { item: ErrorPatternSnapshot }) {
   return (
     <div className="error-row">
@@ -801,7 +922,7 @@ function LearnPage() {
         <div className="panel plan-large">
           <div className="panel-heading">
             <span className="section-label">50 phút hôm nay</span>
-            <span className="tag tag-green">Adaptive</span>
+            <PlanStatusTag status={planModeStatus(dashboard?.plan?.mode)} />
           </div>
           <h2>{allocations[0]?.objective ?? 'Hoàn thành diagnostic để tạo mục tiêu.'}</h2>
           <p className="lede">
@@ -812,6 +933,7 @@ function LearnPage() {
           ))}
         </div>
       </section>
+      {dashboard?.plan && <PlanExecutionPanel plan={dashboard.plan} />}
     </div>
   );
 }
@@ -1438,15 +1560,22 @@ function MockPage() {
 }
 
 function DiagnosticPage() {
+  const navigate = useNavigate();
   const startDiagnostic = useAppStore((state) => state.startDiagnostic);
   const completeDiagnostic = useAppStore((state) => state.completeDiagnostic);
   const latestDiagnostic = useAppStore((state) => state.diagnosticLatest);
   const loadLatestDiagnostic = useAppStore((state) => state.loadLatestDiagnostic);
+  const createDiagnosticStudyPlan = useAppStore((state) => state.createDiagnosticStudyPlan);
+  const studyPlan = useAppStore((state) => state.studyPlan);
   const [snapshot, setSnapshot] = useState<DiagnosticStartSnapshot | null>(null);
   const [result, setResult] = useState<DiagnosticResultSnapshot | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
+  const [planBusy, setPlanBusy] = useState(false);
+  const [planMessage, setPlanMessage] = useState('');
+  const [planStatus, setPlanStatus] = useState<TutorPlanRunStatus | null>(null);
+  const [planFallbackReason, setPlanFallbackReason] = useState<string | null>(null);
   const [diagnosticSttQuestionId, setDiagnosticSttQuestionId] = useState<string | null>(null);
   const [diagnosticRecordingQuestionId, setDiagnosticRecordingQuestionId] = useState<string | null>(null);
   const [diagnosticTranscribingQuestionId, setDiagnosticTranscribingQuestionId] = useState<string | null>(null);
@@ -1491,6 +1620,8 @@ function DiagnosticPage() {
       setDiagnosticTranscribingQuestionId(null);
       setDiagnosticSttPhase('idle');
       setDiagnosticSttMessage('');
+      setPlanStatus(null);
+      setPlanFallbackReason(null);
     } catch (error) {
       setMessage(error instanceof Error ? error.message : 'Không mở được Diagnostic.');
     } finally {
@@ -1618,6 +1749,29 @@ function DiagnosticPage() {
     }
   }
 
+  async function createTutorPlan(diagnosticId: string) {
+    setPlanBusy(true);
+    setPlanStatus('QUEUED');
+    setPlanFallbackReason(null);
+    setPlanMessage('Tutor đang phân tích Diagnostic và chọn bài học…');
+    try {
+      setPlanStatus('RUNNING');
+      const plan = await createDiagnosticStudyPlan(diagnosticId);
+      const status = plan.jobStatus === 'TUTOR' || plan.jobStatus === 'FALLBACK'
+        ? plan.jobStatus
+        : plan.mode === 'TUTOR' ? 'TUTOR' : 'FALLBACK';
+      setPlanStatus(status);
+      setPlanFallbackReason(plan.fallbackReason ?? null);
+      setPlanMessage(status === 'FALLBACK' ? 'Tutor đã tạo kế hoạch bằng fallback xác định.' : 'Tutor đã tạo kế hoạch học hằng ngày từ kết quả Diagnostic.');
+    } catch (error) {
+      setPlanStatus('FAILED');
+      setPlanFallbackReason(error instanceof Error ? error.message : 'Không tạo được kế hoạch Tutor.');
+      setPlanMessage(error instanceof Error ? error.message : 'Không tạo được kế hoạch Tutor.');
+    } finally {
+      setPlanBusy(false);
+    }
+  }
+
   return (
     <div className="page">
       <PageHeader
@@ -1644,7 +1798,16 @@ function DiagnosticPage() {
           <div className="panel-heading"><span className="section-label">Kết quả gần nhất</span><span className="mono">{latestDiagnostic.scored}/{latestDiagnostic.total} objective</span></div>
           <h2>Baseline đã lưu</h2>
           {latestDiagnostic.items.map((item, index) => <p key={`${item.skill}-${index}`}><strong>{skillLabel[item.skill]}:</strong> {item.feedback}</p>)}
-          <button className="button button-secondary" onClick={() => void start()} disabled={busy}>Chạy lại Diagnostic</button>
+           <div className="diagnostic-plan-actions">
+            <button className="button button-primary" onClick={() => void createTutorPlan(latestDiagnostic.groupId)} disabled={busy || planBusy}>
+              {planBusy ? 'Tutor đang lập kế hoạch…' : studyPlan?.diagnosticId === latestDiagnostic.groupId ? 'Cập nhật kế hoạch Tutor' : 'Tạo kế hoạch với Tutor'}
+            </button>
+            {studyPlan?.diagnosticId === latestDiagnostic.groupId && <button className="button button-secondary" onClick={() => navigate('/learn')}>Mở kế hoạch học</button>}
+          </div>
+          {planStatus && <div className="diagnostic-plan-status"><span>Trạng thái Tutor plan</span><PlanStatusTag status={planStatus} /></div>}
+          {planFallbackReason && <p className="plan-contract-note">{planFallbackReason}</p>}
+          {planMessage && <p className="live-message" role="status" aria-live="polite">{planMessage}</p>}
+          <button className="button button-secondary" onClick={() => void start()} disabled={busy || planBusy}>Chạy lại Diagnostic</button>
         </section>
       )}
       {snapshot && !result && (
@@ -1739,6 +1902,15 @@ function DiagnosticPage() {
           <div className="panel-heading"><span className="section-label">Kết quả</span><span className="mono">{result.scored}/{result.total} objective</span></div>
           <h2>Baseline đã lưu</h2>
           {result.items.map((item, index) => <p key={`${item.skill}-${index}`}><strong>{skillLabel[item.skill]}:</strong> {item.feedback}</p>)}
+           <div className="diagnostic-plan-actions">
+            <button className="button button-primary" onClick={() => void createTutorPlan(result.groupId)} disabled={busy || planBusy}>
+              {planBusy ? 'Tutor đang lập kế hoạch…' : 'Tạo kế hoạch với Tutor'}
+            </button>
+            {studyPlan?.diagnosticId === result.groupId && <button className="button button-secondary" onClick={() => navigate('/learn')}>Mở kế hoạch học</button>}
+          </div>
+          {planStatus && <div className="diagnostic-plan-status"><span>Trạng thái Tutor plan</span><PlanStatusTag status={planStatus} /></div>}
+          {planFallbackReason && <p className="plan-contract-note">{planFallbackReason}</p>}
+          {planMessage && <p className="live-message" role="status" aria-live="polite">{planMessage}</p>}
           <button className="button button-secondary" onClick={() => { setSnapshot(null); setResult(null); setMessage(''); }}>Chạy lại Diagnostic</button>
         </section>
       )}
@@ -2158,6 +2330,19 @@ function PracticeExercisePanel({
         <span className="section-label">Task</span>
         <p>{exercise.promptMarkdown}</p>
       </div>
+      {exercise.media && (
+        <div className="practice-media">
+          <div className="practice-media-heading">
+            <span className="section-label">Listening material</span>
+            {exercise.media.startMs !== undefined && exercise.media.endMs !== undefined && <span className="mono">{formatCaptionTime(exercise.media.startMs)}–{formatCaptionTime(exercise.media.endMs)}</span>}
+          </div>
+          {exercise.media.url ? <audio controls preload="metadata" src={exercise.media.url} aria-label={`Audio ${exercise.title}`} /> : <p className="muted small">Audio đang chờ tạo.</p>}
+          <details>
+            <summary>Hiện transcript</summary>
+            <p>{exercise.media.transcript}</p>
+          </details>
+        </div>
+      )}
       {exercise.exerciseType === 'speaking-prompt' && (
         <div className="speech-stt-panel">
           <button className="button button-secondary speech-local-button" type="button" onClick={() => void toggleLocalRecording()} disabled={!canAnswer || busy || localTranscribing}>
@@ -2325,6 +2510,10 @@ function AssessmentResult({
       </div>
       <div className="panel result-panel">
         <div className="criteria-grid">
+          <div className="assessment-column-heading">
+            <h3 className="eyebrow">Examiner estimate</h3>
+            <span className="tag tag-amber">Không phải điểm IELTS chính thức</span>
+          </div>
           {criteria.map(([label, value]) => (
             <div key={label}>
               <span>{label}</span>
@@ -2336,10 +2525,11 @@ function AssessmentResult({
           ))}
         </div>
         <div className="feedback-copy">
-          <h3 id="assessment-feedback-title" className="eyebrow">
-            Feedback đã lưu
-          </h3>
-          <MarkdownFeedback value={result.feedback} labelledBy="assessment-feedback-title" />
+          <div className="assessment-column-heading">
+            <h3 id="assessment-feedback-title" className="eyebrow">Tutor feedback</h3>
+            <span className="tag tag-green">Đã lưu</span>
+          </div>
+          {result.feedback.trim() ? <MarkdownFeedback value={result.feedback} labelledBy="assessment-feedback-title" /> : <p className="muted">UNGRADED — Tutor chưa trả feedback.</p>}
           {result.comparison && (
             <div className="comparison">
               <h3 className="eyebrow">Draft comparison</h3>
@@ -2423,10 +2613,11 @@ function MarkdownFeedback({ value, labelledBy }: { value: string; labelledBy: st
 }
 
 function ProgressPage() {
-  const { progress, loadProgress, error } = useAppStore();
+  const { progress, loadProgress, errors, loadErrors, progressReport, progressReportLoading, progressReportError, loadProgressReport, error } = useAppStore();
   useEffect(() => {
     void loadProgress();
-  }, [loadProgress]);
+    void loadErrors();
+  }, [loadErrors, loadProgress]);
   const chartData = useMemo(() => {
     if (!progress) return [];
     return progress.history.map((item) => ({
@@ -2438,6 +2629,22 @@ function ProgressPage() {
       skill: skillLabel[item.skill as Skill],
     }));
   }, [progress]);
+  const skillGaps = progressReport?.skillGaps ?? progress?.skills.map((skill) => ({
+    skill: skill.skill as Skill,
+    current: skill.band,
+    target: skill.target,
+    gap: Math.max(0, skill.target - skill.band),
+  })) ?? [];
+  const topErrors = useMemo(() => errors
+    .reduce<Array<{ label: string; count: number }>>((items, item) => {
+      const label = item.subtype.replaceAll('_', ' ');
+      const existing = items.find((entry) => entry.label === label);
+      if (existing) existing.count += item.occurrenceCount;
+      else items.push({ label, count: item.occurrenceCount });
+      return items;
+    }, [])
+    .sort((left, right) => right.count - left.count)
+    .slice(0, 5), [errors]);
   return (
     <div className="page">
       <PageHeader
@@ -2507,6 +2714,38 @@ function ProgressPage() {
             ) : (
               <EmptyState text="Chưa có assessment. Hoàn thành Writing Task 2 để bắt đầu lịch sử." />
             )}
+          </section>
+          <section className="panel progress-report" aria-labelledby="progress-report-title">
+            <div className="panel-heading">
+              <div>
+                <span className="section-label">Báo cáo tiến bộ</span>
+                <h2 id="progress-report-title">Khoảng cách và ưu tiên</h2>
+              </div>
+              <button className="button button-secondary button-compact" type="button" onClick={() => void loadProgressReport()} disabled={progressReportLoading}>
+                {progressReportLoading ? 'Đang tải…' : 'Tải báo cáo mở rộng'}
+              </button>
+            </div>
+            <div className="progress-report-grid">
+              <div className="progress-report-card">
+                <span className="section-label">Skill gap</span>
+                {skillGaps.length ? skillGaps.map((item) => (
+                  <div className="progress-report-row" key={item.skill}>
+                    <strong>{skillLabel[item.skill]}</strong>
+                    <span>{item.current.toFixed(1)} / {item.target.toFixed(1)} · thiếu {item.gap.toFixed(1)}</span>
+                  </div>
+                )) : <EmptyState text="Chưa có dữ liệu skill gap." />}
+              </div>
+              <div className="progress-report-card">
+                <span className="section-label">Dạng lỗi cần ưu tiên</span>
+                {progressReport?.questionTypes?.length ? progressReport.questionTypes.map((item) => <div className="progress-report-row" key={item.label}><strong>{item.label}</strong><span>×{item.count}</span></div>) : topErrors.length ? topErrors.map((item) => <div className="progress-report-row" key={item.label}><strong>{item.label}</strong><span>×{item.count}</span></div>) : <EmptyState text="Chưa có error pattern." />}
+              </div>
+              <div className="progress-report-card">
+                <span className="section-label">Dự báo thời lượng</span>
+                <strong className="progress-report-number">{progressReport?.weeklyMinutesEstimate ?? '—'}</strong>
+                <p className="muted small">{progressReport?.weeklyMinutesEstimate != null ? 'phút/tuần theo backend.' : 'Chưa có estimate từ backend.'}</p>
+              </div>
+            </div>
+            {progressReportError && <p className="plan-contract-note" role="status">{progressReportError}</p>}
           </section>
           <div className="progress-goal-grid" aria-label="Tiến độ tới mục tiêu">
             {progress.skills.map((skill) => (

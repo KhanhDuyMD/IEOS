@@ -27,6 +27,14 @@ enum StudyPlanStatus {
   SUPERSEDED
 }
 
+enum StudyPlanJobStatus {
+  QUEUED
+  RUNNING
+  TUTOR
+  FALLBACK
+  FAILED
+}
+
 enum StudyMode {
   LEARN
   PRACTICE
@@ -186,6 +194,11 @@ model StudyPlan {
   id             String          @id @default(cuid())
   learnerId      String
   status         StudyPlanStatus @default(ACTIVE)
+  jobStatus      StudyPlanJobStatus?
+  jobAttempts    Int             @default(0)
+  fallbackReason String?
+  diagnosticId   String?
+  jobUpdatedAt   DateTime?
   startDate      DateTime
   endDate        DateTime
   rationaleJson  String
@@ -197,6 +210,7 @@ model StudyPlan {
   sessions StudySession[]
 
   @@index([learnerId, status])
+  @@index([learnerId, diagnosticId])
 }
 
 model StudySession {
@@ -379,6 +393,9 @@ model Assessment {
   subscoresJson    String         @default("{}")
   findingsJson     String         @default("[]")
   feedbackMarkdown String         @default("")
+  tutorFeedbackMarkdown String    @default("")
+  calibrationStatus String        @default("UNGRADED")
+  evidenceJson     String         @default("[]")
   modelProvider    String
   modelName        String
   promptVersion    String

@@ -9,7 +9,9 @@ import type {
   Skill,
 } from '@ielts/shared';
 import { config } from './config';
+import { logger } from './logger';
 import { getPracticeExercises } from './repositories';
+import { enqueueDiagnosticStudyPlan } from './tutor-service';
 
 const diagnosticSkills: PrismaSkill[] = ['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'GRAMMAR', 'VOCABULARY'];
 const objectiveTypes = new Set(['mcq', 'short-answer', 'error-correction']);
@@ -94,6 +96,12 @@ function scoreObjectiveAnswer(answer: string, expected: unknown): boolean | null
   return JSON.stringify(normalizedAnswer(submittedAnswer(answer, expected))) === JSON.stringify(normalizedAnswer(expected));
 }
 
+function queueDiagnosticStudyPlan(prisma: PrismaClient, diagnosticId: string): void {
+  void enqueueDiagnosticStudyPlan(prisma, diagnosticId).catch((error) => {
+    logger.warn({ err: error, diagnosticId }, 'Could not queue Diagnostic study plan');
+  });
+}
+
 export async function completeDiagnostic(
   prisma: PrismaClient,
   diagnosticId: string,
@@ -118,6 +126,7 @@ export async function completeDiagnostic(
         feedback: attempt.isCorrect === true ? 'Đúng.' : attempt.isCorrect === false ? 'Chưa đúng.' : 'Đã lưu, chờ Tutor/Examiner đánh giá.',
       })));
     if (items.length) {
+      queueDiagnosticStudyPlan(prisma, diagnosticId);
       return { groupId: diagnosticId, status: 'COMPLETED', items, scored: items.filter((item) => item.isCorrect !== null).length, total: items.length };
     }
   }
@@ -182,6 +191,7 @@ export async function completeDiagnostic(
     return next;
   });
   const scored = results.filter((item) => item.isCorrect !== null).length;
+  queueDiagnosticStudyPlan(prisma, diagnosticId);
   return { groupId: diagnosticId, status: 'COMPLETED', items: results, scored, total: results.length };
 }
 

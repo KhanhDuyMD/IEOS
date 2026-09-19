@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "open-ielts-reading-memory-becomes-usable-knowledge",
+  "title": "Reading Part 2: How memory becomes usable knowledge",
+  "level": "IELTS 5.5-6.5 practice",
+  "skills": ["READING"],
+  "topic": "Encoding, working memory, retrieval and spaced review",
+  "objectives": [
+    "Map the purpose of each paragraph in an academic passage.",
+    "Locate paraphrased evidence for a main idea, definition and inference.",
+    "Complete short answers with exact wording and a word limit.",
+    "Distinguish a memory process from a practical study recommendation."
+  ],
+  "concepts": [
+    {
+      "name": "Encoding",
+      "explanation": "Encoding is the organization of incoming information so that it can be used later; structure and meaningful labels can support this step.",
+      "examples": ["group terms by category", "connect a new term with a known example"]
+    },
+    {
+      "name": "Working memory",
+      "explanation": "A brief active workspace helps a person hold and manipulate a small amount of information, but distraction can interrupt it.",
+      "examples": ["compare two ideas", "follow a short set of directions"]
+    },
+    {
+      "name": "Retrieval and spacing",
+      "explanation": "Recall attempts reveal gaps, while time between attempts can make later access more reliable when paired with feedback.",
+      "examples": ["answer before rereading", "return to an item after a delay"]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "instruction": "Predict four paragraph jobs: definition, limitation, evidence and recommendation.", "minutes": 4},
+    {"type": "teach", "instruction": "Review paragraph mapping, paraphrase matching, evidence location and word-limit control.", "minutes": 9},
+    {"type": "guided", "instruction": "Read the original passage, label paragraphs A-D and underline one sentence that supports each answer.", "minutes": 10},
+    {"type": "independent", "instruction": "Complete six original IELTS-style questions without copying unnecessary words.", "minutes": 10},
+    {"type": "review", "instruction": "Check every answer against its paragraph and record why the evidence supports it.", "minutes": 5}
+  ],
+  "exercises": [
+    {
+      "id": "open-reading-memory-01",
+      "type": "mcq",
+      "prompt": "Read the original passage below and answer the question.\n\nA. People often describe memory as a storehouse, but studying depends on several linked operations. During encoding, a learner selects and organizes incoming information. A clear label or comparison can make material easier to encode than a long unstructured list.\n\nB. A brief holding system keeps a small amount active while a person uses it. It is useful for following directions or comparing two ideas, but it is vulnerable to distraction. Long-term memory includes different forms: facts and events can be described deliberately, while skills can be expressed through action without a spoken explanation.\n\nC. Retrieval is not merely the final step. Trying to recall an idea before rereading can reveal a gap, and the failed attempt tells the learner what to revisit. Repeated retrieval with time between attempts can make later access more reliable.\n\nD. A practical routine therefore alternates understanding, recall and feedback. The goal is not to make every session longer. It is to choose a manageable amount, remove interruptions, and return after a delay. This routine treats forgetting as information about the next study action.\n\nWhat is the passage mainly about?",
+      "options": [
+        "How linked memory processes can guide a practical study routine",
+        "Why every learner should study for longer sessions",
+        "How to classify every human skill as a spoken fact",
+        "Why distraction has no effect on active information"
+      ],
+      "answer": "How linked memory processes can guide a practical study routine",
+      "explanation": "The passage moves from encoding and active memory to retrieval, then applies those ideas to a manageable routine. The other choices contradict or narrow the passage.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 2 - multiple choice",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 8.1 How Memory Functions; original four-paragraph passage synthesizing memory processes"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "exact", "sourceLocator": "Original passage, paragraphs A-D; main idea supported across all paragraphs"},
+        "explanation": "Evidence locator: paragraphs A-D together. The conclusion in D applies the processes introduced in A-C.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-memory-02",
+      "type": "matching",
+      "prompt": "Use the original passage in Exercise open-reading-memory-01. Match each paragraph with its best heading.",
+      "answer": {
+        "Paragraph A": "Organizing information during encoding",
+        "Paragraph B": "A limited active workspace and different memory forms",
+        "Paragraph C": "Retrieval as a diagnostic step",
+        "Paragraph D": "A study cycle based on feedback"
+      },
+      "explanation": "Paragraph A defines the first process, B describes limits and forms, C explains why recall is informative, and D gives the practical cycle.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 2 - matching headings",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 8.1 How Memory Functions; original paragraph-map exercise"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "exact", "sourceLocator": "Original passage paragraphs A, B, C and D; paragraph opening and closing sentences"},
+        "explanation": "Evidence locator: each paragraph's first sentence introduces its job and the remaining sentences develop it.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-memory-03",
+      "type": "short-answer",
+      "prompt": "Use the original passage in Exercise open-reading-memory-01. Complete the sentence with NO MORE THAN ONE WORD. The brief active workspace is vulnerable to ________.",
+      "answer": "distraction",
+      "explanation": "Paragraph B uses the exact noun distraction when it describes the limitation of the brief active workspace.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 2 - sentence completion",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 8.1 How Memory Functions; original paraphrase of a limited active workspace"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "accepted", "sourceLocator": "Original passage, paragraph B, sentence 2: 'it is vulnerable to distraction'"},
+        "explanation": "Evidence locator: paragraph B, sentence 2. The one-word source form fits both meaning and grammar.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-memory-04",
+      "type": "mcq",
+      "prompt": "Use the original passage in Exercise open-reading-memory-01. Why can a failed recall attempt still be useful?",
+      "options": [
+        "It identifies a gap that the learner can revisit",
+        "It proves that the learner has permanently forgotten the topic",
+        "It removes the need for feedback after studying",
+        "It makes every later recall attempt unnecessary"
+      ],
+      "answer": "It identifies a gap that the learner can revisit",
+      "explanation": "Paragraph C says that a failed attempt tells the learner what to revisit. It is diagnostic information, not proof of permanent failure.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 2 - inference",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 8.1 How Memory Functions; original inference from retrieval practice"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "exact", "sourceLocator": "Original passage, paragraph C, sentences 2-3"},
+        "explanation": "Evidence locator: paragraph C explains that the failed attempt tells the learner what to revisit.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-memory-05",
+      "type": "short-answer",
+      "prompt": "Use the original passage in Exercise open-reading-memory-01. Complete the sentence with NO MORE THAN TWO WORDS. Skills can be expressed through ________.",
+      "answer": "action",
+      "explanation": "Paragraph B contrasts facts and events that can be described with skills that can be expressed through action. Only one word is needed.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 2 - sentence completion",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 8.1 How Memory Functions; original contrast between declarative and skill memory"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "accepted", "sourceLocator": "Original passage, paragraph B, sentence 3: skill expressed through action"},
+        "explanation": "Evidence locator: paragraph B, sentence 3. The answer keeps the source noun and fits the sentence.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    },
+    {
+      "id": "open-reading-memory-06",
+      "type": "error-correction",
+      "prompt": "Use the original passage in Exercise open-reading-memory-01. A learner writes: 'The best routine makes every session longer.' Correct the core claim with NO MORE THAN FOUR WORDS.",
+      "answer": "not longer sessions",
+      "explanation": "Paragraph D explicitly rejects longer sessions as the goal. The concise correction restores that meaning and stays within the four-word limit.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Part 2 - error correction",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "openstax:psychology-2e",
+          "title": "OpenStax Psychology 2e",
+          "url": "https://openstax.org/details/books/psychology-2e",
+          "locator": "Section 8.1 How Memory Functions; original application paragraph"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {"kind": "accepted", "sourceLocator": "Original passage, paragraph D, sentence 2: 'The goal is not to make every session longer'"},
+        "explanation": "Evidence locator: paragraph D, sentence 2. The learner reversed the passage's qualification, so the correction must restore 'not'.",
+        "media": {"kind": "passage", "url": null, "transcript": "", "startMs": 0, "endMs": 0}
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openstax:psychology-2e"],
+    "locators": [
+      "OpenStax Psychology 2e, Section 8.1 How Memory Functions: https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+    ],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "open-content-authoring-v1"
+  }
+}

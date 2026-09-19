@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "open-ielts-grammar-health-education",
+  "title": "IELTS Grammar: Health and Education Outcomes",
+  "level": "IELTS 6.0-7.0",
+  "skills": ["GRAMMAR"],
+  "topic": "Health advice, research findings and educational outcomes",
+  "objectives": [
+    "Control subject-verb agreement and countability in health and education essays.",
+    "Use infinitives, gerunds and modal verbs accurately.",
+    "Use articles and present perfect passive forms for research claims.",
+    "Correct frequent learner errors in formal IELTS sentences."
+  ],
+  "concepts": [
+    {
+      "name": "Subject-verb agreement",
+      "explanation": "A singular subject takes a singular verb even when a phrase follows it. Vietnamese: động từ phải hòa hợp với chủ ngữ, không bị đánh lạc hướng bởi cụm từ sau.",
+      "examples": ["Regular exercise improves concentration.", "The benefits of exercise are clear."]
+    },
+    {
+      "name": "Infinitive after help and advise",
+      "explanation": "Use help + object + base verb or to-infinitive, and advise + object + to-infinitive. Vietnamese: cấu trúc động từ nguyên mẫu sau help và advise.",
+      "examples": ["A routine helps students manage stress.", "Doctors advise patients to sleep regularly."]
+    },
+    {
+      "name": "Gerunds after prepositions and avoid",
+      "explanation": "After a preposition and after avoid, use a gerund (-ing form). Vietnamese: dùng danh động từ sau giới từ và avoid.",
+      "examples": ["People can improve health by walking.", "Patients should avoid eating late at night."]
+    },
+    {
+      "name": "Present perfect passive for research findings",
+      "explanation": "Use has or have been + past participle when a finding began in the past and remains relevant now. Vietnamese: hiện tại hoàn thành bị động cho kết quả nghiên cứu còn liên quan.",
+      "examples": ["The method has been shown to reduce stress.", "Several benefits have been reported."]
+    },
+    {
+      "name": "Articles and countability",
+      "explanation": "Use an before a singular countable noun with a vowel sound, and many with plural countable nouns. Advice and information are uncountable. Vietnamese: mạo từ và danh từ đếm được/không đếm được.",
+      "examples": ["An effective intervention can help.", "Many students need support.", "Useful advice is available."]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "instruction": "Mark each noun as singular, plural, countable or uncountable before choosing a verb or quantifier.", "minutes": 4},
+    {"type": "teach", "instruction": "Review agreement, verb patterns, gerunds, present perfect passive and articles with health and education examples.", "minutes": 10},
+    {"type": "guided", "instruction": "Complete each cloze and explain why the selected form follows the word before it.", "minutes": 8},
+    {"type": "independent", "instruction": "Write a short paragraph about a health or education intervention using one passive research claim and one modal recommendation.", "minutes": 8},
+    {"type": "review", "instruction": "Correct the error items and check every subject, article, quantifier and verb pattern.", "minutes": 5}
+  ],
+  "exercises": [
+    {
+      "id": "health-edu-grammar-01",
+      "type": "mcq",
+      "prompt": "Choose the correct verb: Regular exercise ___ concentration in many learners.",
+      "options": ["improves", "improve", "are improving", "have improve"],
+      "answer": "improves",
+      "explanation": "Exercise is an uncountable singular subject in this sentence, so the present simple verb takes -s.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · agreement MCQ",
+        "difficulty": 3,
+        "band": 6,
+        "source": {"sourceId": "openstax:biology-2e", "title": "OpenStax Biology 2e", "url": "https://openstax.org/details/books/biology-2e", "locator": "Book-level topical reference: human health and body systems; original agreement item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "singular subject exercise"},
+        "explanation": "Exercise is treated as a singular uncountable activity here, so use improves."
+      }
+    },
+    {
+      "id": "health-edu-grammar-02",
+      "type": "short-answer",
+      "prompt": "Cloze: A balanced diet helps people ___ (maintain) a healthy weight. Use the base form or to-infinitive accepted after help.",
+      "answer": "maintain",
+      "explanation": "Help can be followed by an object and the base verb: helps people maintain. Helps people to maintain is also grammatical, but this key targets the shorter form.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · verb-pattern cloze",
+        "difficulty": 4,
+        "band": 6,
+        "source": {"sourceId": "openstax:biology-2e", "title": "OpenStax Biology 2e", "url": "https://openstax.org/details/books/biology-2e", "locator": "Book-level topical reference: nutrition and health; original verb-pattern cloze."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "accepted", "sourceLocator": "accept maintain or to maintain"},
+        "explanation": "After help + object, both maintain and to maintain are accepted in standard English."
+      }
+    },
+    {
+      "id": "health-edu-grammar-03",
+      "type": "error-correction",
+      "prompt": "Correct the modal error: People should to exercise regularly to protect their health.",
+      "answer": "People should exercise regularly to protect their health.",
+      "explanation": "A modal is followed by the base verb without to. Use should exercise, not should to exercise.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · modal error correction",
+        "difficulty": 3,
+        "band": 6,
+        "source": {"sourceId": "openstax:biology-2e", "title": "OpenStax Biology 2e", "url": "https://openstax.org/details/books/biology-2e", "locator": "Book-level topical reference: health behaviour; original modal item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "modal + base verb"},
+        "explanation": "Should is a modal and takes the base form exercise directly."
+      }
+    },
+    {
+      "id": "health-edu-grammar-04",
+      "type": "mcq",
+      "prompt": "Choose the correct article: The school introduced ___ effective intervention for exam stress.",
+      "options": ["an", "a", "the", "no article"],
+      "answer": "an",
+      "explanation": "Effective begins with a vowel sound, so the singular countable noun intervention takes an.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · article MCQ",
+        "difficulty": 3,
+        "band": 6,
+        "source": {"sourceId": "openstax:psychology-2e", "title": "OpenStax Psychology 2e", "url": "https://openstax.org/details/books/psychology-2e", "locator": "Book-level topical reference: stress, learning and behaviour; original article item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "an + vowel sound"},
+        "explanation": "Intervention is singular and countable; effective begins with a vowel sound, so use an."
+      }
+    },
+    {
+      "id": "health-edu-grammar-05",
+      "type": "short-answer",
+      "prompt": "Cloze: Regular sleep ___ (show) to improve memory and mood. Use the present perfect passive.",
+      "answer": "has been shown",
+      "explanation": "Regular sleep is singular, so use has been shown. The passive focuses on the research finding rather than the researchers.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · present-perfect passive cloze",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:biology-2e", "title": "OpenStax Biology 2e", "url": "https://openstax.org/details/books/biology-2e", "locator": "Book-level topical reference: sleep and human health; original research-claim cloze."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "has been + past participle"},
+        "explanation": "Use has because sleep is singular, and been shown is the present perfect passive form."
+      }
+    },
+    {
+      "id": "health-edu-grammar-06",
+      "type": "error-correction",
+      "prompt": "Correct the quantifier error: Much students report that quiet study spaces improve concentration.",
+      "answer": "Many students report that quiet study spaces improve concentration.",
+      "explanation": "Students is a plural countable noun, so use many. Much is used with uncountable nouns.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · quantifier error correction",
+        "difficulty": 4,
+        "band": 6,
+        "source": {"sourceId": "openstax:psychology-2e", "title": "OpenStax Psychology 2e", "url": "https://openstax.org/details/books/psychology-2e", "locator": "Book-level topical reference: attention and learning; original countability item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "many + plural countable noun"},
+        "explanation": "Use many with plural countable students."
+      }
+    },
+    {
+      "id": "health-edu-grammar-07",
+      "type": "mcq",
+      "prompt": "Choose the correct form: By the time the treatment started, the symptoms ___.",
+      "options": ["had worsened", "have worsen", "are worsening", "worsen"],
+      "answer": "had worsened",
+      "explanation": "The symptoms worsened before another past event, so the past perfect shows the earlier action.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 1/2 · past perfect MCQ",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:biology-2e", "title": "OpenStax Biology 2e", "url": "https://openstax.org/details/books/biology-2e", "locator": "Book-level topical reference: disease progression; original past-perfect item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "earlier past event"},
+        "explanation": "Past perfect marks the worsening as earlier than the treatment start."
+      }
+    },
+    {
+      "id": "health-edu-grammar-08",
+      "type": "short-answer",
+      "prompt": "Cloze: Doctors often advise patients to avoid ___ (eat) large meals late at night. Use the correct form.",
+      "answer": "eating",
+      "explanation": "Avoid is followed by a gerund, so the correct form is eating, not eat or to eat.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · gerund cloze",
+        "difficulty": 4,
+        "band": 6,
+        "source": {"sourceId": "openstax:biology-2e", "title": "OpenStax Biology 2e", "url": "https://openstax.org/details/books/biology-2e", "locator": "Book-level topical reference: nutrition and health advice; original gerund cloze."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "avoid + gerund"},
+        "explanation": "Avoid is followed by a noun or gerund; eating is the correct form here."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openstax:biology-2e", "openstax:psychology-2e"],
+    "locators": ["OpenStax Biology 2e book-level reference: health, sleep, nutrition and disease; all grammar exercises newly authored.", "OpenStax Psychology 2e book-level reference: stress, attention and learning; all grammar exercises newly authored."],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-2026-09-18",
+    "promptVersion": "open-ielts-grammar-health-education-v1"
+  }
+}

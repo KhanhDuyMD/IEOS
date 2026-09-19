@@ -1,7 +1,8 @@
 import { randomUUID } from 'node:crypto';
 import type { PrismaClient } from '@prisma/client';
 import { createProvider, type ChatMessage, type ModelProvider } from '@ielts/ai-core';
-import { tutorReplySchema, type TutorChatRequest, type TutorReply } from '@ielts/shared';
+import { skills, tutorReplySchema, tutorStudyPlanDraftSchema, type PlanAllocation, type Skill, type StudyPlanSnapshot, type TutorChatRequest, type TutorReply } from '@ielts/shared';
+import { buildDiagnosticAllocations, createDiagnosticPlanJob, getDiagnosticStudyPlan, persistDiagnosticStudyPlan, updateDiagnosticPlanJob, type DiagnosticPlanContext, type PlanResource } from './planner-service';
 import { config } from './config';
 import { recordAgentRun } from './agent-log';
 import { logger } from './logger';
@@ -9,6 +10,7 @@ import { getProviderConfig } from './repositories';
 import { searchTutorContext } from './retrieval-service';
 
 const promptVersion = 'tutor-chat-v1';
+const planPromptVersion = 'tutor-diagnostic-plan-v1';
 
 async function logTutorRun(
   prisma: PrismaClient,
@@ -85,5 +87,329 @@ export async function answerTutorChat(prisma: PrismaClient, input: TutorChatRequ
     const message = error instanceof Error ? error.message : 'Tutor request failed';
     await logTutorRun(prisma, input, provider ?? { type: 'UNKNOWN', model: 'unknown' }, 'FAILED', started, 0, message);
     throw new Error(message);
+  }
+}
+
+type DiagnosticExercise = {
+  id: string;
+  skill: Skill;
+  exerciseType: string;
+  title: string;
+  provenanceJson: string;
+  lesson: { id: string; title: string; provenanceJson: string; contentSourceId: string | null } | null;
+  contentSource: { id: string; title: string; rightsStatus: string; sourcePath: string | null } | null;
+};
+
+type DiagnosticSession = {
+  id: string;
+  skill: Skill;
+  metadataJson: string;
+  completedAt: Date | null;
+  attempts: Array<{ exerciseId: string; isCorrect: boolean | null; exercise: DiagnosticExercise }>;
+};
+
+function parseJson<T>(value: string, fallback: T): T {
+  try {
+    return JSON.parse(value) as T;
+  } catch {
+    return fallback;
+  }
+}
+
+function diagnosticIdFor(session: DiagnosticSession): string | null {
+  const value = parseJson<{ diagnosticId?: unknown }>(session.metadataJson, {}).diagnosticId;
+  return typeof value === 'string' ? value : null;
+}
+
+function latestDiagnosticGroup(sessions: DiagnosticSession[], requestedId?: string): DiagnosticSession[] {
+  const groups = new Map<string, DiagnosticSession[]>();
+  for (const session of sessions) {
+    const diagnosticId = diagnosticIdFor(session);
+    if (!diagnosticId) continue;
+    const group = groups.get(diagnosticId) ?? [];
+    group.push(session);
+    groups.set(diagnosticId, group);
+  }
+  if (requestedId) return groups.get(requestedId) ?? [];
+  return [...groups.values()].sort((left, right) => (
+    (right[0]?.completedAt?.getTime() ?? 0) - (left[0]?.completedAt?.getTime() ?? 0)
+  ))[0] ?? [];
+}
+
+function firstLocator(value: string): string | null {
+  const parsed = parseJson<{ locators?: unknown[] }>(value, {});
+  const locator = parsed.locators?.find((item): item is string => typeof item === 'string' && item.trim().length > 0);
+  return locator ?? null;
+}
+
+function planResource(exercise: DiagnosticExercise): PlanResource | null {
+  const source = exercise.contentSource;
+  if (!source || source.rightsStatus === 'UNKNOWN') return null;
+  const provenance = {
+    sourceId: source.id,
+    sourceTitle: source.title,
+    rights: source.rightsStatus,
+    locator: firstLocator(exercise.provenanceJson) ?? firstLocator(exercise.lesson?.provenanceJson ?? '{}'),
+  };
+  return {
+    id: exercise.id,
+    title: exercise.title,
+    type: exercise.exerciseType,
+    provenance,
+    lesson: exercise.lesson
+      ? { id: exercise.lesson.id, title: exercise.lesson.title, provenance }
+      : null,
+  };
+}
+
+function mergeTutorDraft(
+  deterministic: PlanAllocation[],
+  draft: ReturnType<typeof tutorStudyPlanDraftSchema.parse>,
+  resourcesBySkill: Partial<Record<Skill, PlanResource[]>>,
+): PlanAllocation[] {
+  const bySkill = new Map(draft.allocations.map((allocation) => [allocation.skill, allocation]));
+  const expectedMinutes = deterministic.reduce((sum, allocation) => sum + allocation.minutes, 0);
+  const draftMinutes = draft.allocations.reduce((sum, allocation) => sum + allocation.minutes, 0);
+  if (bySkill.size !== deterministic.length || draft.allocations.length !== deterministic.length || draftMinutes !== expectedMinutes) {
+    throw new Error('Tutor plan does not preserve deterministic allocation shape');
+  }
+
+  return deterministic.map((allocation) => {
+    const suggestion = bySkill.get(allocation.skill);
+    if (!suggestion) throw new Error(`Tutor plan omitted ${allocation.skill}`);
+    const resources = resourcesBySkill[allocation.skill] ?? [];
+    const resourcesById = new Map(resources.map((resource) => [resource.id, resource]));
+    const selected = suggestion.exerciseIds.map((id) => resourcesById.get(id));
+    if (selected.some((resource) => !resource) || new Set(suggestion.exerciseIds).size !== suggestion.exerciseIds.length) {
+      throw new Error(`Tutor plan selected an unverified exercise for ${allocation.skill}`);
+    }
+    let lesson = allocation.lesson ?? null;
+    if (suggestion.lessonId !== null) {
+      const selectedLesson = resources.find((resource) => resource.lesson?.id === suggestion.lessonId)?.lesson;
+      if (!selectedLesson) throw new Error(`Tutor plan selected an unverified lesson for ${allocation.skill}`);
+      lesson = selectedLesson;
+    }
+    return {
+      ...allocation,
+      minutes: suggestion.minutes,
+      objective: suggestion.objective,
+      reason: suggestion.reason,
+      lesson,
+      exercises: selected as PlanResource[],
+    };
+  });
+}
+
+async function logDiagnosticPlanRun(
+  prisma: PrismaClient,
+  diagnosticId: string,
+  provider: { type: string; model: string },
+  status: 'SUCCESS' | 'FALLBACK',
+  started: number,
+  allocationCount: number,
+  errorMessage?: string,
+): Promise<void> {
+  try {
+    await recordAgentRun(prisma, {
+      runId: randomUUID(),
+      learnerId: config.learnerId,
+      agentRole: 'Tutor Planner',
+      provider: provider.type,
+      model: provider.model,
+      promptVersion: planPromptVersion,
+      status,
+      inputSummary: `Diagnostic ${diagnosticId}`,
+      outputSummary: status === 'SUCCESS' ? `${allocationCount} daily allocations` : 'Deterministic fallback plan',
+      latencyMs: Date.now() - started,
+      errorMessage,
+      trace: { diagnosticId, schemaValidated: status === 'SUCCESS', fallback: status === 'FALLBACK' },
+    });
+  } catch (error) {
+    logger.warn({ err: error }, 'Could not log diagnostic plan run');
+  }
+}
+
+async function tutorPlanProvider(prisma: PrismaClient): Promise<ModelProvider> {
+  const profile = await getProviderConfig(prisma);
+  return createProvider(
+    profile
+      ? {
+          providerType: profile.providerType,
+          strongModel: profile.fastModel,
+          baseUrl: profile.baseUrl,
+          apiKey: profile.apiKey,
+        }
+      : undefined,
+  );
+}
+
+export async function createDiagnosticStudyPlan(prisma: PrismaClient, requestedDiagnosticId?: string, planId?: string): Promise<StudyPlanSnapshot> {
+  const sessions = await prisma.studySession.findMany({
+    where: { learnerId: config.learnerId, mode: 'DIAGNOSTIC', status: 'COMPLETED' },
+    orderBy: { completedAt: 'desc' },
+    include: { attempts: { orderBy: { draftNumber: 'asc' }, include: { exercise: { include: { lesson: true, contentSource: true } } } } },
+  }) as unknown as DiagnosticSession[];
+  const group = latestDiagnosticGroup(sessions, requestedDiagnosticId);
+  const diagnosticId = requestedDiagnosticId ?? diagnosticIdFor(group[0] ?? ({} as DiagnosticSession));
+  if (!diagnosticId || !group.length) throw new Error('Completed Diagnostic not found');
+  const existing = await getDiagnosticStudyPlan(prisma, diagnosticId);
+  if (existing) return existing;
+
+  const [skillStates, patterns, importedExercises] = await Promise.all([
+    prisma.skillState.findMany({ where: { learnerId: config.learnerId } }),
+    prisma.errorPattern.findMany({ where: { learnerId: config.learnerId, status: { not: 'MASTERED' } } }),
+    prisma.exercise.findMany({
+      where: { source: 'USER_IMPORTED', contentSourceId: { not: null } },
+      orderBy: [{ difficulty: 'asc' }, { id: 'asc' }],
+      take: 300,
+      include: { lesson: true, contentSource: true },
+    }),
+  ]);
+  const exercises = [...(importedExercises as unknown as DiagnosticExercise[])];
+  const knownIds = new Set(exercises.map((exercise) => exercise.id));
+  for (const session of group) {
+    for (const attempt of session.attempts) {
+      if (!knownIds.has(attempt.exercise.id)) {
+        exercises.push(attempt.exercise);
+        knownIds.add(attempt.exercise.id);
+      }
+    }
+  }
+  const resourcesBySkill: Partial<Record<Skill, PlanResource[]>> = {};
+  for (const exercise of exercises) {
+    const resource = planResource(exercise);
+    if (!resource) continue;
+    (resourcesBySkill[exercise.skill] ??= []).push(resource);
+  }
+  for (const resources of Object.values(resourcesBySkill)) {
+    resources?.sort((left, right) => {
+      const rank = (rights: string) => rights === 'OPEN_LICENSE' || rights === 'PUBLIC_DOMAIN' || rights === 'USER_OWNED' ? 0 : 1;
+      return rank(left.provenance.rights) - rank(right.provenance.rights) || left.id.localeCompare(right.id);
+    });
+  }
+  const wrongExerciseIds: Partial<Record<Skill, string[]>> = {};
+  for (const session of group) {
+    for (const attempt of session.attempts) {
+      if (attempt.isCorrect === false) (wrongExerciseIds[session.skill] ??= []).push(attempt.exerciseId);
+    }
+  }
+  const activeErrorCounts = patterns.reduce<Partial<Record<Skill, number>>>((counts, pattern) => {
+    counts[pattern.skill as Skill] = (counts[pattern.skill as Skill] ?? 0) + pattern.occurrenceCount;
+    return counts;
+  }, {});
+  const context: DiagnosticPlanContext = {
+    diagnosticId,
+    skills: skillStates.filter((state) => skills.includes(state.skill as Skill)).map((state) => ({
+      skill: state.skill as Skill,
+      estimatedBand: state.estimatedBand,
+      targetBand: state.targetBand,
+      confidence: state.confidence,
+    })),
+    wrongExerciseIds,
+    activeErrorCounts,
+    resourcesBySkill,
+  };
+  const deterministic = buildDiagnosticAllocations(context);
+  if (!deterministic.length) throw new Error('Diagnostic has no skill state');
+
+  const started = Date.now();
+  let allocations = deterministic;
+  let providerInfo = { type: 'UNKNOWN', model: 'unknown' };
+  let runStatus: 'SUCCESS' | 'FALLBACK' = 'FALLBACK';
+  let errorMessage: string | undefined;
+  const candidateResources = deterministic.map((allocation) => ({
+    skill: allocation.skill,
+    lesson: allocation.lesson,
+    exercises: (resourcesBySkill[allocation.skill] ?? []).slice(0, 6).map((resource) => ({ id: resource.id, title: resource.title, type: resource.type, lessonId: resource.lesson?.id ?? null })),
+  }));
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    try {
+      const provider = await tutorPlanProvider(prisma);
+      providerInfo = { type: provider.type, model: provider.model };
+      const draft = tutorStudyPlanDraftSchema.parse(await provider.structured({
+        schemaName: 'TutorStudyPlan',
+        schema: tutorStudyPlanDraftSchema,
+        messages: [
+          {
+            role: 'system',
+            content: 'You are an IELTS Tutor planning one daily study block. Use only supplied skill states and candidate IDs. Do not invent bands, citations, lessons, exercises, or learner facts. Return JSON matching schema; preserve allocation skills and total minutes.',
+          },
+          {
+            role: 'user',
+            content: JSON.stringify({ diagnosticId, dailyMinutes: deterministic.reduce((sum, item) => sum + item.minutes, 0), skillStates: context.skills, wrongExerciseIds, activeErrorCounts, candidateResources }),
+          },
+        ],
+        context: { diagnosticId, candidateResources },
+      }));
+      allocations = mergeTutorDraft(deterministic, draft, resourcesBySkill);
+      runStatus = 'SUCCESS';
+      errorMessage = undefined;
+      break;
+    } catch (error) {
+      errorMessage = safePlanError(error);
+      if (attempt === 1 || !retryablePlanProviderError(error)) break;
+    }
+  }
+  await logDiagnosticPlanRun(prisma, diagnosticId, providerInfo, runStatus, started, allocations.length, errorMessage);
+  const lead = allocations[0];
+  return persistDiagnosticStudyPlan(
+    prisma,
+    diagnosticId,
+    allocations,
+    `Tutor đánh giá Diagnostic ${diagnosticId}; ưu tiên ${lead?.skill ?? 'các kỹ năng cần củng cố'} theo khoảng cách mục tiêu, câu sai và nội dung có provenance.`,
+    runStatus === 'SUCCESS' ? 'TUTOR' : 'DETERMINISTIC_FALLBACK',
+    { planId, fallbackReason: errorMessage ?? null },
+  );
+}
+
+function retryablePlanProviderError(error: unknown): boolean {
+  const message = error instanceof Error ? error.message : String(error);
+  return /timeout|timed out|aborted|fetch failed|request failed.*(?:408|429|5\d\d)/i.test(message);
+}
+
+function safePlanError(error: unknown): string {
+  const message = error instanceof Error ? error.message : String(error);
+  return message.replace(/sk-[A-Za-z0-9_-]+/g, '[redacted-key]').slice(0, 500);
+}
+
+export async function enqueueDiagnosticStudyPlan(prisma: PrismaClient, diagnosticId: string) {
+  const job = await createDiagnosticPlanJob(prisma, diagnosticId);
+  if (job.jobStatus === 'TUTOR' || job.jobStatus === 'FALLBACK') return job;
+  if (job.jobStatus !== 'RUNNING') {
+    await updateDiagnosticPlanJob(prisma, job.id, { jobStatus: 'QUEUED', jobAttempts: job.jobAttempts });
+  }
+  void runDiagnosticStudyPlanJob(prisma, job.id, diagnosticId).catch(async (error) => {
+    await updateDiagnosticPlanJob(prisma, job.id, { jobStatus: 'FAILED', fallbackReason: safePlanError(error) });
+    logger.warn({ err: error, diagnosticId }, 'Diagnostic Tutor plan job failed');
+  });
+  return prisma.studyPlan.findUniqueOrThrow({ where: { id: job.id } });
+}
+
+export async function runDiagnosticStudyPlanJob(prisma: PrismaClient, planId: string, diagnosticId: string): Promise<void> {
+  const current = await prisma.studyPlan.findUnique({ where: { id: planId } });
+  if (!current || current.jobStatus === 'TUTOR' || current.jobStatus === 'FALLBACK') return;
+  const attempts = current.jobAttempts + 1;
+  await updateDiagnosticPlanJob(prisma, planId, { jobStatus: 'RUNNING', jobAttempts: attempts, fallbackReason: null });
+  try {
+    await createDiagnosticStudyPlan(prisma, diagnosticId, planId);
+  } catch (error) {
+    if (attempts < 2 && retryablePlanProviderError(error)) {
+      await updateDiagnosticPlanJob(prisma, planId, { jobStatus: 'QUEUED', jobAttempts: attempts, fallbackReason: safePlanError(error) });
+      return runDiagnosticStudyPlanJob(prisma, planId, diagnosticId);
+    }
+    await updateDiagnosticPlanJob(prisma, planId, { jobStatus: 'FAILED', jobAttempts: attempts, fallbackReason: safePlanError(error) });
+    throw error;
+  }
+}
+
+export async function resumeDiagnosticStudyPlanJobs(prisma: PrismaClient): Promise<void> {
+  const jobs = await prisma.studyPlan.findMany({
+    where: { learnerId: config.learnerId, status: 'ACTIVE', jobStatus: { in: ['QUEUED', 'RUNNING'] }, diagnosticId: { not: null } },
+    orderBy: { jobUpdatedAt: 'asc' },
+    take: 10,
+  });
+  for (const job of jobs) {
+    if (!job.diagnosticId) continue;
+    void runDiagnosticStudyPlanJob(prisma, job.id, job.diagnosticId).catch((error) => logger.warn({ err: error, planId: job.id }, 'Could not resume Diagnostic Tutor plan job'));
   }
 }

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "open-ielts-grammar-environment",
+  "title": "IELTS Grammar: Environment and Public Policy",
+  "level": "IELTS 6.0-7.0",
+  "skills": ["GRAMMAR"],
+  "topic": "Environmental problems, solutions and policy claims",
+  "objectives": [
+    "Use conditionals to describe environmental consequences and policy options.",
+    "Use passive voice when the process or result matters more than the agent.",
+    "Control articles, relative clauses and modal verbs in formal environmental writing.",
+    "Correct frequent agreement, preposition and tense errors."
+  ],
+  "concepts": [
+    {
+      "name": "First conditional for likely policy results",
+      "explanation": "Use if + present simple with will or a modal in the result clause for a realistic future consequence. Vietnamese: câu điều kiện loại một cho kết quả có khả năng xảy ra.",
+      "examples": ["If cities improve public transport, emissions may fall.", "If households separate waste, recycling will become easier."]
+    },
+    {
+      "name": "Passive voice in environmental processes",
+      "explanation": "Use be + past participle when the action or result is more important than the actor. Vietnamese: câu bị động, nhấn mạnh quá trình hoặc kết quả.",
+      "examples": ["Plastic waste is collected separately.", "New wetlands are being created near the river."]
+    },
+    {
+      "name": "Articles with environment and specific systems",
+      "explanation": "Use the with a specific shared system or natural world, such as the environment, the climate or the atmosphere. Use no article for plural ideas in a general sense when appropriate.",
+      "examples": ["The environment is under pressure.", "Trees absorb carbon dioxide."]
+    },
+    {
+      "name": "Relative clauses",
+      "explanation": "Use which or that to add information about a thing. A non-defining clause after a comma normally uses which, not that. Vietnamese: mệnh đề quan hệ.",
+      "examples": ["Solar panels, which produce clean electricity, are becoming cheaper.", "The policy that reduced waste was simple."]
+    },
+    {
+      "name": "Modal verbs for obligation and recommendation",
+      "explanation": "Use must or have to for strong obligation and should for advice. A modal is followed by the base verb without to. Vietnamese: động từ khuyết thiếu chỉ nghĩa vụ hoặc khuyến nghị.",
+      "examples": ["Factories must control toxic emissions.", "Households should reduce unnecessary packaging."]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "instruction": "Underline the time or certainty signal in each environmental claim: likely result, current process, general fact or advice.", "minutes": 4},
+    {"type": "teach", "instruction": "Review first conditionals, passive forms, articles, relative clauses and modal + base verb patterns.", "minutes": 10},
+    {"type": "guided", "instruction": "Complete the cloze items and explain which word controls the grammar choice.", "minutes": 8},
+    {"type": "independent", "instruction": "Write five sentences proposing an environmental policy, using one conditional, one passive and one relative clause.", "minutes": 8},
+    {"type": "review", "instruction": "Correct the error items and check agreement, prepositions, articles and verb forms.", "minutes": 5}
+  ],
+  "exercises": [
+    {
+      "id": "env-grammar-01",
+      "type": "mcq",
+      "prompt": "Choose the best completion: If cities invest in reliable public transport, traffic congestion ___.",
+      "options": ["may decrease", "decreased", "has decreased", "decreasing"],
+      "answer": "may decrease",
+      "explanation": "The if-clause describes a realistic future condition, so a modal plus the base verb works in the result clause.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · first conditional MCQ",
+        "difficulty": 4,
+        "band": 6,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: transport and environmental impacts; grammar item newly authored."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "first conditional result clause"},
+        "explanation": "A realistic condition uses present simple after if and may/will/can plus the base verb for the result."
+      }
+    },
+    {
+      "id": "env-grammar-02",
+      "type": "short-answer",
+      "prompt": "Cloze: More public transport ___ (introduce) if cities want to cut emissions. Use a passive form with must.",
+      "answer": "must be introduced",
+      "explanation": "After must, use be + past participle for a passive obligation: must be introduced.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · passive cloze",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: transport policy; original passive cloze."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "must + be + past participle"},
+        "explanation": "The passive is needed because public transport receives the action."
+      }
+    },
+    {
+      "id": "env-grammar-03",
+      "type": "error-correction",
+      "prompt": "Correct the agreement error: There is several causes of water pollution in the report.",
+      "answer": "There are several causes of water pollution in the report.",
+      "explanation": "The noun causes is plural, so the existential structure needs are, not is.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 1/2 · subject-verb agreement error correction",
+        "difficulty": 4,
+        "band": 6,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: water pollution; original agreement item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "plural noun requires are"},
+        "explanation": "In there is/are structures, the verb agrees with the noun that follows it."
+      }
+    },
+    {
+      "id": "env-grammar-04",
+      "type": "mcq",
+      "prompt": "Choose the best article: ___ environment in coastal cities is changing rapidly.",
+      "options": ["The", "A", "An", "No article"],
+      "answer": "The",
+      "explanation": "The sentence refers to the specific shared system of the environment in coastal cities, so the is appropriate.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · article MCQ",
+        "difficulty": 4,
+        "band": 6,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: environmental systems; original article item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "the environment"},
+        "explanation": "Use the for the shared or specific concept environment in this sentence."
+      }
+    },
+    {
+      "id": "env-grammar-05",
+      "type": "short-answer",
+      "prompt": "Cloze: Solar panels, ___ produce electricity without burning fuel, are becoming cheaper. Use one relative pronoun.",
+      "answer": "which",
+      "explanation": "The comma marks a non-defining relative clause, so which is used. That is not used after a comma in this pattern.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · relative-clause cloze",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: solar energy; original relative-clause cloze."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "which after comma"},
+        "explanation": "Which introduces non-defining information about solar panels."
+      }
+    },
+    {
+      "id": "env-grammar-06",
+      "type": "error-correction",
+      "prompt": "Correct the preposition error: Scientists are discussing about the impact of microplastics.",
+      "answer": "Scientists are discussing the impact of microplastics.",
+      "explanation": "Discuss is transitive and takes a direct object. Do not add about after discuss.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · verb pattern error correction",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: microplastics; original verb-pattern item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "discuss + direct object"},
+        "explanation": "Use discuss the impact, not discuss about the impact."
+      }
+    },
+    {
+      "id": "env-grammar-07",
+      "type": "mcq",
+      "prompt": "Choose the strongest form for a legal requirement: Waste ___ be separated before collection.",
+      "options": ["must", "might", "could", "would"],
+      "answer": "must",
+      "explanation": "Must expresses a strong obligation or rule, which matches a legal requirement.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · modal meaning MCQ",
+        "difficulty": 3,
+        "band": 6,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: waste separation; original modal item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "must for obligation"},
+        "explanation": "Must communicates obligation; might, could and would do not express the required strength here."
+      }
+    },
+    {
+      "id": "env-grammar-08",
+      "type": "short-answer",
+      "prompt": "Cloze: Industrial growth ___ (lead) to higher energy demand in many regions. Use the present perfect.",
+      "answer": "has led",
+      "explanation": "Use has led because growth is singular and the present perfect connects a past development with its current result.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "IELTS Writing Task 2 · present-perfect cloze",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: industrial energy demand; original tense cloze."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "has + past participle"},
+        "explanation": "The singular subject industrial growth takes has, and the past participle of lead is led."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openstax:environmental-science-2e"],
+    "locators": ["OpenStax Environmental Science 2e book-level reference: environmental systems, pollution, energy and policy; all grammar explanations and exercises newly authored."],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-2026-09-18",
+    "promptVersion": "open-ielts-grammar-environment-v1"
+  }
+}

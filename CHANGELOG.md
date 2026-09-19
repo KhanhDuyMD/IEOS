@@ -19,6 +19,9 @@
 - Disabled Shadowing iframe autoplay; YouTube playback now starts only after `Nghe câu` or `Nghe lại`.
 - Audited all web routes with Playwright desktop/mobile; constrained long Shadowing caption lists and parallelized safe backend reads without changing SQLite data.
 - Reworked Mock Test into an IELTS-style exam shell with section tabs, timer, question navigator, answer progress, and fixed submit action.
+- Added VieNeu-TTS local WAV generation for the open Listening batch, catalog registration, range serving, and Practice audio/transcript controls.
+- Added Tutor Diagnostic planning: structured plan generation, provenance-checked lessons/exercises, deterministic fallback, idempotent API, and dashboard/Learn display.
+- Added second open-content batch across all skills: 6 lessons and 40 exercises with metadata, provenance, and rights status.
 
 ## 2026-09-15
 

@@ -7,6 +7,9 @@ import { getPracticeExercises } from './repositories';
 vi.mock('./repositories', () => ({ getPracticeExercises: vi.fn() }));
 
 const getPracticeExercisesMock = vi.mocked(getPracticeExercises);
+const enqueueDiagnosticStudyPlanMock = vi.hoisted(() => vi.fn().mockResolvedValue({}));
+
+vi.mock('./tutor-service', () => ({ enqueueDiagnosticStudyPlan: enqueueDiagnosticStudyPlanMock }));
 
 function exercise(id: string, skill: Skill, exerciseType: string): PracticeExerciseSnapshot {
   return {
@@ -106,6 +109,7 @@ describe('Diagnostic service', () => {
     const result = await completeDiagnostic(fixture.prisma as never, snapshot.groupId, { answers });
 
     expect(result).toMatchObject({ total: 15, scored: 11 });
+    expect(enqueueDiagnosticStudyPlanMock).toHaveBeenCalledWith(fixture.prisma, snapshot.groupId);
     expect(fixture.attempts.filter((attempt) => attempt.sessionId === 'session-listening').map((attempt) => attempt.draftNumber).sort()).toEqual([1, 2, 3]);
     expect(fixture.attempts.filter((attempt) => attempt.sessionId === 'session-speaking').every((attempt) => attempt.isCorrect === null)).toBe(true);
     expect(() => diagnosticSubmitSchema.parse({ answers: Array.from({ length: 16 }, (_, index) => ({ skill: 'LISTENING', exerciseId: `exercise-${index}`, answer: 'x' })) })).not.toThrow();
@@ -122,6 +126,17 @@ describe('Diagnostic service', () => {
     await expect(completeDiagnostic(fixture.prisma as never, snapshot.groupId, {
       answers: [{ skill: 'LISTENING', exerciseId: writing.exercise.id, answer: 'x' }],
     })).rejects.toThrow('Diagnostic exercise is not part of this session');
+  });
+
+  it('returns Diagnostic result without waiting for Tutor planner completion', async () => {
+    const bank = diagnosticBank();
+    getPracticeExercisesMock.mockImplementation(async (_prisma, skill) => bank[skill as Skill]);
+    enqueueDiagnosticStudyPlanMock.mockReturnValueOnce(new Promise(() => undefined));
+    const fixture = prismaFor(bank);
+    const snapshot = await startDiagnostic(fixture.prisma as never);
+    const answers = snapshot.items.map((item) => ({ skill: item.skill, exerciseId: item.exercise.id, answer: 'correct' }));
+
+    await expect(completeDiagnostic(fixture.prisma as never, snapshot.groupId, { answers })).resolves.toMatchObject({ status: 'COMPLETED' });
   });
 
   it('returns persisted result when Diagnostic is submitted twice', async () => {

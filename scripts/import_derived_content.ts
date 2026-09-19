@@ -11,7 +11,7 @@ type DerivedLesson = {
   objectives: string[];
   concepts?: Array<{ name: string; explanation: string; examples?: string[] }>;
   steps: Array<{ type: string; instruction: string; minutes?: number }>;
-  exercises: Array<{ id: string; type: string; prompt: string; options?: string[]; answer: unknown; explanation: string; difficulty?: number }>;
+  exercises: Array<{ id: string; type: string; prompt: string; options?: string[]; answer: unknown; explanation: string; difficulty?: number; metadata?: Record<string, unknown> }>;
   provenance: { sourceIds: string[]; locators: string[]; rightsStatus: string; storagePolicy: string; method: string; extractorVersion: string; model?: string; promptVersion?: string };
 };
 
@@ -31,8 +31,13 @@ function pageStart(locator: string): number | undefined {
 
 async function main(): Promise<void> {
   const catalog = JSON.parse(await readFile(path.join(root, 'content/source_catalog.json'), 'utf8')) as { files: Array<Record<string, unknown>> };
+  const openCatalogPath = path.join(root, 'content/open_source_catalog.json');
+  const openCatalog = JSON.parse(await readFile(openCatalogPath, 'utf8')) as { sources?: Array<Record<string, unknown>> };
   const rights = JSON.parse(await readFile(path.join(root, 'content/rights_override.json'), 'utf8')) as { rightsStatus: 'LICENSED'; storagePolicy: 'FULL_TEXT_ALLOWED'; basis: string };
-  const catalogById = new Map(catalog.files.map((item) => [String(item.sourceId), item]));
+  const catalogById = new Map([
+    ...catalog.files,
+    ...(openCatalog.sources ?? []).map((item) => ({ ...item, fileName: item.title, kind: 'WEB', relativePath: item.url ?? item.sourceId })),
+  ].map((item) => [String(item.sourceId), item]));
   const files = await (await import('node:fs/promises')).readdir(path.join(root, 'content/derived'), { recursive: true });
   const jsonFiles = files.filter((file): file is string => file.endsWith('.json') && !file.includes('source_catalog'));
   let lessons = 0;
@@ -41,10 +46,13 @@ async function main(): Promise<void> {
     const lesson = JSON.parse(await readFile(path.join(root, 'content/derived', relative), 'utf8')) as DerivedLesson;
     const catalogItem = catalogById.get(lesson.provenance.sourceIds[0] ?? '');
     if (!catalogItem) throw new Error(`Unknown sourceId in ${relative}`);
+    const sourceRightsStatus = lesson.provenance.rightsStatus || String(catalogItem.rightsStatus ?? rights.rightsStatus);
+    const sourceStoragePolicy = lesson.provenance.storagePolicy || String(catalogItem.storagePolicy ?? rights.storagePolicy);
+    const sourceRightsNote = String(catalogItem.licenseName ?? rights.basis);
     const source = await prisma.contentSource.upsert({
       where: { catalogSourceId: String(catalogItem.sourceId) },
-      update: { title: String(catalogItem.fileName), sourceKind: String(catalogItem.kind), sourcePath: String(catalogItem.relativePath), sha256: catalogItem.sha256 ? String(catalogItem.sha256) : null, rightsStatus: rights.rightsStatus, storagePolicy: rights.storagePolicy, rightsNote: rights.basis, metadataJson: JSON.stringify(catalogItem) },
-      create: { catalogSourceId: String(catalogItem.sourceId), title: String(catalogItem.fileName), sourceKind: String(catalogItem.kind), sourcePath: String(catalogItem.relativePath), sha256: catalogItem.sha256 ? String(catalogItem.sha256) : null, rightsStatus: rights.rightsStatus, storagePolicy: rights.storagePolicy, rightsNote: rights.basis, metadataJson: JSON.stringify(catalogItem) },
+      update: { title: String(catalogItem.fileName), sourceKind: String(catalogItem.kind), sourcePath: String(catalogItem.relativePath), sha256: catalogItem.sha256 ? String(catalogItem.sha256) : null, rightsStatus: sourceRightsStatus as never, storagePolicy: sourceStoragePolicy as never, licenseName: typeof catalogItem.licenseName === 'string' ? catalogItem.licenseName : null, licenseUrl: typeof catalogItem.licenseUrl === 'string' ? catalogItem.licenseUrl : null, rightsNote: sourceRightsNote, metadataJson: JSON.stringify(catalogItem) },
+      create: { catalogSourceId: String(catalogItem.sourceId), title: String(catalogItem.fileName), sourceKind: String(catalogItem.kind), sourcePath: String(catalogItem.relativePath), sha256: catalogItem.sha256 ? String(catalogItem.sha256) : null, rightsStatus: sourceRightsStatus as never, storagePolicy: sourceStoragePolicy as never, licenseName: typeof catalogItem.licenseName === 'string' ? catalogItem.licenseName : null, licenseUrl: typeof catalogItem.licenseUrl === 'string' ? catalogItem.licenseUrl : null, rightsNote: sourceRightsNote, metadataJson: JSON.stringify(catalogItem) },
     });
     await prisma.$transaction(async (tx) => {
       await tx.contentCitation.deleteMany({ where: { lessonId: lesson.id } });
@@ -58,10 +66,15 @@ async function main(): Promise<void> {
       }
       for (const item of lesson.exercises) {
         const externalId = `${lesson.id}:${item.id}`;
+        const metadata = item.metadata ?? {};
+        const metadataSource = metadata.source;
+        const sourceId = metadataSource && typeof metadataSource === 'object' && typeof (metadataSource as Record<string, unknown>).sourceId === 'string'
+          ? String((metadataSource as Record<string, unknown>).sourceId)
+          : lesson.provenance.sourceIds[0];
         await tx.exercise.upsert({
           where: { externalId },
-          update: { lessonId: lesson.id, contentSourceId: source.id, skill: (lesson.skills[0] as Skill) ?? 'VOCABULARY', exerciseType: item.type, title: `${lesson.title} · ${item.id}`, promptMarkdown: item.prompt, payloadJson: JSON.stringify({ options: item.options ?? [], explanation: item.explanation }), answerKeyJson: JSON.stringify({ answer: item.answer }), difficulty: item.difficulty ?? 5, source: 'USER_IMPORTED', tagsJson: JSON.stringify([lesson.id, lesson.topic ?? lesson.title]), rubricJson: '{}', provenanceJson: JSON.stringify(lesson.provenance) },
-          create: { externalId, lessonId: lesson.id, contentSourceId: source.id, skill: (lesson.skills[0] as Skill) ?? 'VOCABULARY', exerciseType: item.type, title: `${lesson.title} · ${item.id}`, promptMarkdown: item.prompt, payloadJson: JSON.stringify({ options: item.options ?? [], explanation: item.explanation }), answerKeyJson: JSON.stringify({ answer: item.answer }), difficulty: item.difficulty ?? 5, source: 'USER_IMPORTED', tagsJson: JSON.stringify([lesson.id, lesson.topic ?? lesson.title]), rubricJson: '{}', provenanceJson: JSON.stringify(lesson.provenance) },
+          update: { lessonId: lesson.id, contentSourceId: source.id, skill: (lesson.skills[0] as Skill) ?? 'VOCABULARY', exerciseType: item.type, title: `${lesson.title} · ${item.id}`, promptMarkdown: item.prompt, payloadJson: JSON.stringify({ options: item.options ?? [], explanation: item.explanation, metadata }), answerKeyJson: JSON.stringify({ answer: item.answer }), difficulty: item.difficulty ?? 5, source: 'USER_IMPORTED', tagsJson: JSON.stringify([lesson.id, lesson.topic ?? lesson.title, sourceId]), rubricJson: '{}', provenanceJson: JSON.stringify({ ...lesson.provenance, exerciseMetadata: metadata }) },
+          create: { externalId, lessonId: lesson.id, contentSourceId: source.id, skill: (lesson.skills[0] as Skill) ?? 'VOCABULARY', exerciseType: item.type, title: `${lesson.title} · ${item.id}`, promptMarkdown: item.prompt, payloadJson: JSON.stringify({ options: item.options ?? [], explanation: item.explanation, metadata }), answerKeyJson: JSON.stringify({ answer: item.answer }), difficulty: item.difficulty ?? 5, source: 'USER_IMPORTED', tagsJson: JSON.stringify([lesson.id, lesson.topic ?? lesson.title, sourceId]), rubricJson: '{}', provenanceJson: JSON.stringify({ ...lesson.provenance, exerciseMetadata: metadata }) },
         });
       }
     });

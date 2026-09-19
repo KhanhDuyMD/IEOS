@@ -10,6 +10,7 @@ from zipfile import BadZipFile, ZipFile
 ROOTS = {
     "ielts": Path(r"D:\IELTS"),
     "edmicro": Path(r"D:\Edmicro IELTS"),
+    "ieos-data-audio": Path(__file__).parents[1] / "data" / "content" / "audio",
 }
 DOCUMENT_EXTENSIONS = {".pdf", ".docx", ".doc", ".epub", ".txt", ".md", ".pptx", ".xlsx"}
 AUDIO_EXTENSIONS = {".mp3", ".wav", ".wma", ".m4a", ".ogg"}

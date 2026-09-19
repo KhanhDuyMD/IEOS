@@ -27,6 +27,8 @@ export type SpeakingAssessmentResult = {
     model: string;
     promptVersion: string;
   };
+  examinerEstimate: { status: 'UNGRADED'; band: number; confidence: number; evidence: SpeakingAssessment['evidence']; provider: string; model: string; promptVersion: string };
+  tutorFeedback: { nextSteps: string[]; strengths: string[] };
 };
 
 function retryableProviderError(error: unknown): boolean {
@@ -45,7 +47,7 @@ function feedbackFor(assessment: ReturnType<typeof writingAssessmentSchema.parse
   const errors = findings.length
     ? findings.map((item) => `- **${item.subtype}**: ${item.correction}`).join('\n')
     : '- No recurring error detected in this sample.';
-  return `## Examiner feedback
+  return `## Examiner estimate (UNGRADED)
 
 Estimated overall band: **${assessment.overallBand.toFixed(1)}**  
 Confidence: **${Math.round(assessment.confidence * 100)}%**
@@ -63,6 +65,14 @@ ${errors}
 ${assessment.recommendedFocus.map((item) => `- ${item}`).join('\n')}
 
 _This is an AI-assisted estimate, not an official IELTS score._`;
+}
+
+function tutorFeedbackFor(assessment: WritingAssessment, findings: ReturnType<typeof detectWritingErrors>): string {
+  return [
+    '## Tutor feedback',
+    ...assessment.recommendedFocus.map((item) => `- ${item}`),
+    ...findings.slice(0, 3).map((item) => `- Ôn ${item.subtype}: ${item.correction}`),
+  ].join('\n');
 }
 
 async function providerFor(prisma: PrismaClient): Promise<ModelProvider> {
@@ -192,7 +202,12 @@ export async function assessSpeakingTranscript(prisma: PrismaClient, input: Spea
       latencyMs: Date.now() - started,
       trace: { attempt: attempt + 1, schemaValidated: true },
     });
-    return { assessment, provider: { type: provider.type, model: provider.model, promptVersion: speakingPromptVersion } };
+    return {
+      assessment,
+      provider: { type: provider.type, model: provider.model, promptVersion: speakingPromptVersion },
+      examinerEstimate: { status: 'UNGRADED', band: assessment.overallBand, confidence: assessment.confidence, evidence: assessment.evidence, provider: provider.type, model: provider.model, promptVersion: speakingPromptVersion },
+      tutorFeedback: { nextSteps: assessment.recommendedFocus, strengths: assessment.strengths },
+    };
   }
 
   throw lastError instanceof Error ? lastError : new Error('Speaking assessment failed');
@@ -241,6 +256,7 @@ export async function completeWritingSubmission(prisma: PrismaClient, sessionId:
     assessment = await assessWithRetry(prisma, provider, session.id, exercise.promptMarkdown, response);
     findings = detectWritingErrors(response);
     feedback = feedbackFor(assessment, findings);
+    const tutorFeedback = tutorFeedbackFor(assessment, findings);
     const now = new Date();
     await prisma.$transaction(async (tx) => {
       await tx.assessment.create({
@@ -254,6 +270,9 @@ export async function completeWritingSubmission(prisma: PrismaClient, sessionId:
           subscoresJson: JSON.stringify({ taskResponse: assessment.taskResponse, coherenceCohesion: assessment.coherenceCohesion, lexicalResource: assessment.lexicalResource, grammaticalRangeAccuracy: assessment.grammaticalRangeAccuracy }),
           findingsJson: JSON.stringify(findings),
           feedbackMarkdown: feedback,
+          tutorFeedbackMarkdown: tutorFeedback,
+          calibrationStatus: 'UNGRADED',
+          evidenceJson: JSON.stringify(assessment.evidence),
           modelProvider: provider.type,
           modelName: provider.model,
           promptVersion,
@@ -301,5 +320,15 @@ export async function completeWritingSubmission(prisma: PrismaClient, sessionId:
       comparison = compareWritingAssessments(before, assessment, beforeFindings, findings.map((item) => item.fingerprint));
     }
   }
-  return { sessionId: session.id, wordCount, assessment, findings, feedback, comparison, planId };
+  return {
+    sessionId: session.id,
+    wordCount,
+    assessment,
+    examinerEstimate: { status: 'UNGRADED', band: assessment.overallBand, confidence: assessment.confidence, evidence: assessment.evidence, provider: provider.type, model: provider.model, promptVersion },
+    tutorFeedback: tutorFeedbackFor(assessment, findings),
+    findings,
+    feedback,
+    comparison,
+    planId,
+  };
 }

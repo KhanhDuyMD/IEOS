@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "open-ielts-writing-task1-data-comparisons",
+  "title": "Writing Task 1: Turning data into clear comparisons",
+  "level": "IELTS Academic 6.0-6.5",
+  "skills": ["WRITING"],
+  "topic": "Community transport and water use",
+  "objectives": [
+    "Write a precise introduction from visual metadata.",
+    "Write an overview that states the main pattern and an important exception.",
+    "Group related data instead of listing every number.",
+    "Use accurate comparison language for change, contrast and stability.",
+    "Organize a report with a clear four-part outline.",
+    "Review Task Response, Coherence, Lexical Resource and Grammar without treating the rubric as an official score."
+  ],
+  "concepts": [
+    {
+      "name": "Four-part report outline",
+      "explanation": "Use an introduction, an overview, detail group one and detail group two. The outline is a planning aid, not a fixed answer template.",
+      "examples": [
+        "Introduction: visual, subject, period and units",
+        "Overview: dominant pattern plus exception",
+        "Details: two logical groups with selected figures"
+      ]
+    },
+    {
+      "name": "Task Response checklist",
+      "explanation": "Check that the report identifies the visual, gives a real overview, covers the important comparisons and does not invent causes or opinions.",
+      "examples": ["overview is separate from details", "figures match the prompt", "no unsupported explanation"]
+    },
+    {
+      "name": "Coherence checklist",
+      "explanation": "Each paragraph needs one job. Group categories by a shared trend, level or contrast and use references that make the comparison easy to follow.",
+      "examples": ["group rising categories", "use whereas for a clear contrast", "avoid jumping between unrelated years"]
+    },
+    {
+      "name": "Lexical Resource checklist",
+      "explanation": "Choose accurate language for increase, decrease, stability, proportion and comparison. Do not replace precision with forced synonyms.",
+      "examples": ["rose from 18% to 31%", "remained stable at 12%", "was twice as high as"]
+    },
+    {
+      "name": "Grammar checklist",
+      "explanation": "Check tense, subject-verb agreement, countability, comparative forms and prepositions used with numbers.",
+      "examples": ["the figure increased", "the number of users was", "from 2015 to 2025"]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "instruction": "Recall the four paragraph jobs and the difference between an overview and a detail sentence.", "minutes": 4},
+    {"type": "teach", "instruction": "Study the outline and four-criterion checklist, then mark trend, exception, highest value and lowest value in each data set.", "minutes": 9},
+    {"type": "guided", "instruction": "Draft introductions, overviews and grouped detail sentences from the original data prompts.", "minutes": 12},
+    {"type": "independent", "instruction": "Write one 160-190 word report from one original visual prompt.", "minutes": 20},
+    {"type": "review", "instruction": "Run the four-criterion checklist and correct any number, tense or comparison error.", "minutes": 6}
+  ],
+  "exercises": [
+    {
+      "id": "open-t1-01",
+      "type": "writing-prompt",
+      "prompt": "Original table prompt: A town records the percentage of household water used for drinking, cooking, washing and gardening in 2015 and 2025. The values are 12/18, 16/17, 42/38 and 30/27 respectively. Write a one-sentence introduction that identifies the table, subject, years and unit.",
+      "answer": {"rubric": ["identifies a table", "names household water use categories", "includes 2015 and 2025", "states percentages"], "sample_structure": "The table compares the percentages of household water used for four purposes in 2015 and 2025."},
+      "explanation": "A complete introduction frames the visual without reporting every figure or explaining why the figures changed.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "TASK_1_INTRODUCTION",
+        "difficulty": 3,
+        "band": 6.0,
+        "source": {"sourceId": "user-authored:ielts-compass", "title": "IELTS Compass original practice content", "url": null, "locator": "Original table prompt; household water-use data authored for this lesson."},
+        "rights": {"status": "USER_OWNED", "storagePolicy": "FULL_TEXT_ALLOWED", "licenseName": "User-owned original content", "licenseUrl": null},
+        "answerKey": {"kind": "rubric", "sourceLocator": "Original prompt rubric: open-t1-01"},
+        "explanation": "Assess coverage of visual metadata, not memorized wording."
+      }
+    },
+    {
+      "id": "open-t1-02",
+      "type": "writing-prompt",
+      "prompt": "Original bar-chart prompt: The share of commuters using bus, bicycle, walking and car in a district is shown for 2012 and 2022. Bus changes from 35% to 31%, bicycle from 8% to 19%, walking from 22% to 24% and car from 35% to 26%. Write a two-sentence overview.",
+      "answer": {"rubric": ["states that bicycle and walking increased", "states that bus and car decreased", "mentions the largest rise or a meaningful contrast", "does not give unsupported causes"], "sample_structure": "Active travel became more common, especially cycling, while car and bus use declined; car remained one of the largest modes despite its fall."},
+      "explanation": "An overview selects the shape of the data. It should not become a list of all eight figures.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "TASK_1_OVERVIEW",
+        "difficulty": 4,
+        "band": 6.0,
+        "source": {"sourceId": "user-authored:ielts-compass", "title": "IELTS Compass original practice content", "url": null, "locator": "Original bar-chart prompt; commuter-mode data authored for this lesson."},
+        "rights": {"status": "USER_OWNED", "storagePolicy": "FULL_TEXT_ALLOWED", "licenseName": "User-owned original content", "licenseUrl": null},
+        "answerKey": {"kind": "rubric", "sourceLocator": "Original prompt rubric: open-t1-02"},
+        "explanation": "Reward main trends and contrasts; do not reward invented reasons."
+      }
+    },
+    {
+      "id": "open-t1-03",
+      "type": "writing-prompt",
+      "prompt": "Original line-chart prompt: Monthly visits to a public learning centre are 420, 460, 455, 520, 610 and 590 from January to June. Write one detail paragraph that groups the months logically and includes at least three figures.",
+      "answer": {"rubric": ["groups the early months from the later rise", "reports at least three accurate values", "uses a clear comparison or sequence", "does not claim a continuous rise"], "sample_structure": "Visits began at 420 in January, rose slightly to 460 in February, dipped marginally in March, then climbed to a peak of 610 in May before easing to 590 in June."},
+      "explanation": "The small March fall matters because it prevents an inaccurate claim of uninterrupted growth.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "TASK_1_DETAIL_GROUPING",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "user-authored:ielts-compass", "title": "IELTS Compass original practice content", "url": null, "locator": "Original line-chart prompt; learning-centre visit data authored for this lesson."},
+        "rights": {"status": "USER_OWNED", "storagePolicy": "FULL_TEXT_ALLOWED", "licenseName": "User-owned original content", "licenseUrl": null},
+        "answerKey": {"kind": "rubric", "sourceLocator": "Original prompt rubric: open-t1-03"},
+        "explanation": "Assess grouping, accuracy and treatment of the exception."
+      }
+    },
+    {
+      "id": "open-t1-04",
+      "type": "writing-prompt",
+      "prompt": "Paraphrase this original task statement in one sentence without changing meaning: The table shows the percentage of residents who used four local services in 2018 and 2023.",
+      "answer": {"rubric": ["keeps table and percentage meaning", "keeps four services", "keeps both years", "uses original wording rather than copying the sentence"], "sample_structure": "The table presents the proportions of local residents using four services in 2018 and 2023."},
+      "explanation": "A safe paraphrase changes grammar or vocabulary while preserving the visual, population, measure and years.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "TASK_1_PARAPHRASE",
+        "difficulty": 4,
+        "band": 6.0,
+        "source": {"sourceId": "user-authored:ielts-compass", "title": "IELTS Compass original practice content", "url": null, "locator": "Original paraphrase task authored for this lesson."},
+        "rights": {"status": "USER_OWNED", "storagePolicy": "FULL_TEXT_ALLOWED", "licenseName": "User-owned original content", "licenseUrl": null},
+        "answerKey": {"kind": "rubric", "sourceLocator": "Original prompt rubric: open-t1-04"},
+        "explanation": "Do not add causes, predictions or opinions while paraphrasing."
+      }
+    },
+    {
+      "id": "open-t1-05",
+      "type": "writing-prompt",
+      "prompt": "Use the original figures 14% in 2010 and 26% in 2020 to write two comparison sentences: one with from...to and one with a relative comparison.",
+      "answer": {"rubric": ["uses both figures accurately", "writes one from...to sentence", "writes one relative comparison", "keeps the subject and unit clear"], "sample_structure": ["The proportion increased from 14% in 2010 to 26% in 2020.", "The 2020 figure was nearly twice the 2010 figure."]},
+      "explanation": "Different comparison forms improve precision without forcing unnatural synonym changes.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "TASK_1_COMPARISON_LANGUAGE",
+        "difficulty": 4,
+        "band": 6.5,
+        "source": {"sourceId": "user-authored:ielts-compass", "title": "IELTS Compass original practice content", "url": null, "locator": "Original comparison task authored for this lesson."},
+        "rights": {"status": "USER_OWNED", "storagePolicy": "FULL_TEXT_ALLOWED", "licenseName": "User-owned original content", "licenseUrl": null},
+        "answerKey": {"kind": "rubric", "sourceLocator": "Original prompt rubric: open-t1-05"},
+        "explanation": "Assess numerical accuracy and natural comparison grammar."
+      }
+    },
+    {
+      "id": "open-t1-06",
+      "type": "writing-prompt",
+      "prompt": "Write a 160-190 word report for this original table: a library records visitors by purpose in 2016 and 2024. Reading changes from 48% to 41%, study from 27% to 36%, events from 15% to 17% and computer use from 10% to 6%.",
+      "answer": {"rubric": ["four-part outline is visible", "overview identifies the major shift toward study and the decline in reading/computer use", "details contain at least four accurate figures", "paragraphs are logically grouped", "word count is at least 160", "language is objective"], "sample_outline": ["Introduction: table, library visitors, purposes, years", "Overview: study rises; reading and computer use fall", "Details 1: reading and study", "Details 2: events and computer use"], "checklist": {"Task Response": "visual covered, overview present, figures accurate", "Coherence": "paragraph jobs and grouping clear", "Lexical": "change and comparison terms accurate", "Grammar": "tense, articles, agreement and percentages checked"}},
+      "explanation": "This is an original full-report task. Many answers are valid when they select and compare the data accurately.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "TASK_1_FULL_REPORT",
+        "difficulty": 6,
+        "band": 6.5,
+        "source": {"sourceId": "user-authored:ielts-compass", "title": "IELTS Compass original practice content", "url": null, "locator": "Original library-visitor table; data and task authored for this lesson."},
+        "rights": {"status": "USER_OWNED", "storagePolicy": "FULL_TEXT_ALLOWED", "licenseName": "User-owned original content", "licenseUrl": null},
+        "answerKey": {"kind": "rubric", "sourceLocator": "Original full-report rubric: open-t1-06"},
+        "explanation": "Use criterion feedback only; this task does not produce an official IELTS score."
+      }
+    },
+    {
+      "id": "open-t1-07",
+      "type": "writing-prompt",
+      "prompt": "Edit this original detail sentence so that it reports the data accurately: The number of households using solar power increased by 18% from 2019 to 2024, from 22% to 40%.",
+      "answer": {"rubric": ["recognizes ambiguity between percentage points and relative percentage change", "chooses wording that matches the displayed values", "keeps 22% and 40%"], "sample_structure": "The proportion of households using solar power increased by 18 percentage points, from 22% in 2019 to 40% in 2024."},
+      "explanation": "The displayed values differ by 18 percentage points. Calling this an 18% increase may imply a different calculation.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "TASK_1_DATA_ACCURACY",
+        "difficulty": 6,
+        "band": 7.0,
+        "source": {"sourceId": "user-authored:ielts-compass", "title": "IELTS Compass original practice content", "url": null, "locator": "Original percentage-point editing task authored for this lesson."},
+        "rights": {"status": "USER_OWNED", "storagePolicy": "FULL_TEXT_ALLOWED", "licenseName": "User-owned original content", "licenseUrl": null},
+        "answerKey": {"kind": "rubric", "sourceLocator": "Original prompt rubric: open-t1-07"},
+        "explanation": "Reward precise treatment of percentage points and numerical evidence."
+      }
+    },
+    {
+      "id": "open-t1-08",
+      "type": "writing-prompt",
+      "prompt": "Create a five-minute self-review for your own Task 1 report. Write one check question for each of Task Response, Coherence, Lexical Resource and Grammar, then identify one sentence that needs revision.",
+      "answer": {"rubric": ["has one relevant question for each criterion", "checks the report against the supplied data", "identifies a concrete revision", "does not convert the checklist into an official band score"], "sample_checklist": {"Task Response": "Did I state the main pattern and a key exception?", "Coherence": "Can a reader see why each detail belongs in its paragraph?", "Lexical": "Are change and comparison words accurate?", "Grammar": "Are tense, agreement, articles and percentage forms correct?"}},
+      "explanation": "A short repeatable review catches more errors than a vague instruction to proofread.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "TASK_1_SELF_REVIEW",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "user-authored:ielts-compass", "title": "IELTS Compass original practice content", "url": null, "locator": "Original four-criterion self-review task authored for this lesson."},
+        "rights": {"status": "USER_OWNED", "storagePolicy": "FULL_TEXT_ALLOWED", "licenseName": "User-owned original content", "licenseUrl": null},
+        "answerKey": {"kind": "rubric", "sourceLocator": "Original prompt rubric: open-t1-08"},
+        "explanation": "This checklist supports feedback and revision; it is not a certified assessment."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["user-authored:ielts-compass"],
+    "locators": ["Original Task 1 lesson, prompts, data sets, outlines and rubrics authored for IELTS Compass; no commercial question bank text reused."],
+    "rightsStatus": "USER_OWNED",
+    "storagePolicy": "FULL_TEXT_ALLOWED",
+    "method": "manual",
+    "extractorVersion": "open-ielts-author-v1",
+    "promptVersion": "open-ielts-writing-task1-v1"
+  }
+}

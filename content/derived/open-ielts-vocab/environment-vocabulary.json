@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "open-ielts-vocab-environment",
+  "title": "IELTS Vocabulary: Environment and Sustainability",
+  "level": "IELTS 6.0-7.0",
+  "skills": ["VOCABULARY"],
+  "topic": "Environmental protection, sustainability and pollution",
+  "objectives": [
+    "Use environmental word families accurately in IELTS responses.",
+    "Combine environmental nouns and verbs with natural collocations.",
+    "Explain key environmental terms in English and Vietnamese.",
+    "Correct frequent countability, preposition and collocation errors."
+  ],
+  "concepts": [
+    {
+      "name": "biodiversity — EN: the variety of living species in a place; VI: đa dạng sinh học",
+      "explanation": "Biodiversity is a noun. Use it for the range of plants, animals and other living organisms in an ecosystem. Common collocations include protect biodiversity and loss of biodiversity.",
+      "examples": ["Protecting biodiversity can make ecosystems more resilient.", "Suy giảm đa dạng sinh học thường làm hệ sinh thái kém ổn định hơn."]
+    },
+    {
+      "name": "sustain — sustainable — sustainability",
+      "explanation": "Sustain means continue or support over time; sustainable describes a practice that can continue without exhausting resources; sustainability is the related noun. Vietnamese: duy trì; bền vững; tính bền vững.",
+      "examples": ["The city needs a sustainable transport plan.", "Long-term sustainability depends on responsible resource use."]
+    },
+    {
+      "name": "renewable energy — EN: energy from sources naturally replaced; VI: năng lượng tái tạo",
+      "explanation": "Renewable energy is a fixed collocation. Use sources such as solar, wind and hydropower as examples, but do not replace energy with energies in this phrase.",
+      "examples": ["Renewable energy can reduce dependence on fossil fuels.", "Năng lượng tái tạo có thể giảm phụ thuộc vào nhiên liệu hóa thạch."]
+    },
+    {
+      "name": "carbon footprint — EN: total greenhouse-gas emissions caused by an activity; VI: dấu chân carbon",
+      "explanation": "Carbon footprint is a countable noun phrase. It can describe a person, product, organisation or event. Reduce, measure and calculate are useful verbs.",
+      "examples": ["Cycling to work may reduce an individual's carbon footprint.", "Doanh nghiệp có thể đo dấu chân carbon của chuỗi cung ứng."]
+    },
+    {
+      "name": "pollute — pollution — polluted",
+      "explanation": "Pollute is a verb, pollution is the uncountable noun and polluted is an adjective. Vietnamese: làm ô nhiễm; sự ô nhiễm; bị ô nhiễm.",
+      "examples": ["Untreated sewage can pollute rivers.", "Air pollution is worse near busy roads."]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "instruction": "Sort the target words into people, processes, energy sources and environmental problems.", "minutes": 4},
+    {"type": "teach", "instruction": "Study each word family, bilingual meaning and collocation. Say one original sentence for five target terms.", "minutes": 9},
+    {"type": "guided", "instruction": "Complete the cloze and collocation items. Check whether each answer is a noun, verb or adjective.", "minutes": 8},
+    {"type": "independent", "instruction": "Write a short IELTS-style paragraph about one environmental problem using four target terms.", "minutes": 8},
+    {"type": "review", "instruction": "Correct the two error-correction items again without looking at the answers, then explain each correction in Vietnamese.", "minutes": 5}
+  ],
+  "exercises": [
+    {
+      "id": "env-vocab-01",
+      "type": "mcq",
+      "prompt": "Which word means the variety of plants, animals and other living species in an area?",
+      "options": ["biodiversity", "productivity", "infrastructure", "consumption"],
+      "answer": "biodiversity",
+      "explanation": "Biodiversity means the variety of living species in a place; in Vietnamese, đa dạng sinh học.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "VOCABULARY",
+        "part": "IELTS lexical resource · meaning MCQ",
+        "difficulty": 3,
+        "band": 6,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: biodiversity; question and explanation newly authored."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "newly-authored answer key"},
+        "explanation": "Biodiversity means the variety of living species in a place; in Vietnamese, đa dạng sinh học."
+      }
+    },
+    {
+      "id": "env-vocab-02",
+      "type": "short-answer",
+      "prompt": "Cloze: The long-term ___ of a forest depends on careful management of water, soil and wildlife. Use the correct form of sustain.",
+      "answer": "sustainability",
+      "explanation": "Sustainability is the noun needed after the article the. Sustain is a verb and sustainable is an adjective. Vietnamese: tính bền vững.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "VOCABULARY",
+        "part": "IELTS lexical resource · cloze word family",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: sustainability; original cloze using sustain word family."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "accepted", "sourceLocator": "accept sustainability only"},
+        "explanation": "The article the and the phrase long-term require the noun sustainability, not sustain or sustainable."
+      }
+    },
+    {
+      "id": "env-vocab-03",
+      "type": "mcq",
+      "prompt": "Which collocation is natural in an IELTS essay about replacing coal?",
+      "options": ["renewable energy", "renewable pollution", "renewable waste", "renewable emission"],
+      "answer": "renewable energy",
+      "explanation": "Renewable energy is the standard collocation for energy from sources that are naturally replenished, such as sunlight and wind.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "VOCABULARY",
+        "part": "IELTS lexical resource · collocation MCQ",
+        "difficulty": 4,
+        "band": 6,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: renewable energy; original collocation item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "newly-authored answer key"},
+        "explanation": "Renewable energy is the natural noun phrase. The other combinations are not standard collocations."
+      }
+    },
+    {
+      "id": "env-vocab-04",
+      "type": "error-correction",
+      "prompt": "Correct the collocation error: Governments should make stronger action to reduce plastic waste.",
+      "answer": "Governments should take stronger action to reduce plastic waste.",
+      "explanation": "The fixed collocation is take action, not make action. Stronger can modify action when the intended meaning is more forceful action.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "VOCABULARY",
+        "part": "IELTS lexical resource · collocation error correction",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: environmental action; original error-correction item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "take action collocation"},
+        "explanation": "Use take action. Make action is a frequent learner error in formal environmental writing."
+      }
+    },
+    {
+      "id": "env-vocab-05",
+      "type": "short-answer",
+      "prompt": "Give a concise English meaning and Vietnamese meaning for carbon footprint.",
+      "answer": "English: the total greenhouse-gas emissions caused by a person, activity, product or organisation; Vietnamese: tổng lượng khí nhà kính do một người, hoạt động, sản phẩm hoặc tổ chức tạo ra.",
+      "explanation": "A carbon footprint measures total greenhouse-gas emissions linked to a source. Accept equivalent wording that keeps both the English definition and the Vietnamese meaning.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "VOCABULARY",
+        "part": "IELTS lexical resource · bilingual short answer",
+        "difficulty": 6,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: greenhouse-gas emissions; bilingual definition newly authored."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "accepted", "sourceLocator": "accept equivalent English and Vietnamese definitions"},
+        "explanation": "The answer must identify total greenhouse-gas emissions and the person, activity, product or organisation responsible."
+      }
+    },
+    {
+      "id": "env-vocab-06",
+      "type": "mcq",
+      "prompt": "The ___ of contaminated land may require removing pollutants and restoring native plants.",
+      "options": ["restore", "restoration", "restorative", "restoringly"],
+      "answer": "restoration",
+      "explanation": "The article the and the phrase of require the noun restoration. The word family is restore (verb), restoration (noun) and restorative (adjective).",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "VOCABULARY",
+        "part": "IELTS lexical resource · word-family MCQ",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: ecosystem restoration; original word-family item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "newly-authored answer key"},
+        "explanation": "Restoration is the noun required by the sentence structure."
+      }
+    },
+    {
+      "id": "env-vocab-07",
+      "type": "short-answer",
+      "prompt": "Cloze: Untreated sewage can ___ rivers and threaten public health. Use the correct form of pollute.",
+      "answer": "pollute",
+      "explanation": "Can is followed by the base verb pollute. Pollution is the noun and polluted is the adjective. Vietnamese: làm ô nhiễm.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "VOCABULARY",
+        "part": "IELTS lexical resource · cloze word family",
+        "difficulty": 4,
+        "band": 6,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: water pollution; original cloze using pollute family."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "base verb after can"},
+        "explanation": "The modal can takes the base verb pollute. Do not use pollution after can."
+      }
+    },
+    {
+      "id": "env-vocab-08",
+      "type": "error-correction",
+      "prompt": "Correct the preposition error: Many households do not know how to dispose waste safely.",
+      "answer": "Many households do not know how to dispose of waste safely.",
+      "explanation": "The verb dispose requires the preposition of before its object. Dispose waste is a common learner error.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "VOCABULARY",
+        "part": "IELTS lexical resource · preposition error correction",
+        "difficulty": 5,
+        "band": 6.5,
+        "source": {"sourceId": "openstax:environmental-science-2e", "title": "OpenStax Environmental Science 2e", "url": "https://openstax.org/details/books/environmental-science-2e", "locator": "Book-level topical reference: waste management; original preposition item."},
+        "rights": {"status": "OPEN_LICENSE", "storagePolicy": "DERIVED_ONLY", "licenseName": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"},
+        "answerKey": {"kind": "exact", "sourceLocator": "dispose of + noun"},
+        "explanation": "Use dispose of waste. The preposition of is part of the verb pattern."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openstax:environmental-science-2e"],
+    "locators": ["OpenStax Environmental Science 2e book-level reference: sustainability, biodiversity, renewable energy, pollution and waste management; all exercises newly authored and paraphrased."],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-2026-09-18",
+    "promptVersion": "open-ielts-vocab-environment-v1"
+  }
+}

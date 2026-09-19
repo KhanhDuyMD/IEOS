@@ -33,6 +33,9 @@
 - [x] M30 Shadowing manual playback
 - [x] M31 Full Playwright audit and Shadowing long-list performance
 - [x] M32 IELTS-style Mock Test interface
+- [x] M33 VieNeu Listening TTS and catalog integration
+- [x] M34 Tutor Diagnostic daily study plan
+- [x] M35 Second open-content batch across all skills
 
 ## Current evidence
 

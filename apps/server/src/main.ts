@@ -7,6 +7,7 @@ import { createApp } from './app';
 import { config } from './config';
 import { prisma } from './db/client';
 import { ensureLocalData } from './repositories';
+import { resumeDiagnosticStudyPlanJobs } from './tutor-service';
 
 type CatalogFile = {
   sourceId: string;
@@ -23,7 +24,7 @@ type SourceCatalog = {
   files: CatalogFile[];
 };
 
-const approvedLocalRootIds = new Set(['ielts', 'edmicro']);
+const approvedLocalRootIds = new Set(['ielts', 'edmicro', 'ieos-data-audio']);
 const localContentQuerySchema = z.object({
   ref: z.string().trim().min(1).max(1000).optional(),
   sourceId: z.string().trim().min(1).max(120).optional(),
@@ -228,6 +229,7 @@ async function main(): Promise<void> {
     : app.listen(config.port, config.host, () => {
       console.log(`IELTS server listening at http://${config.host}:${config.port}`);
     });
+  void resumeDiagnosticStudyPlanJobs(prisma).catch(() => console.error('Could not resume Tutor plan jobs'));
   const shutdown = async (): Promise<void> => {
     server.close();
     await prisma.$disconnect();
