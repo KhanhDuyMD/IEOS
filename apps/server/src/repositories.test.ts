@@ -20,6 +20,36 @@ describe('writing session repository', () => {
       where: { learnerId: 'local-learner', skill: 'WRITING', mode: 'PRACTICE' },
     }));
   });
+
+  it('exposes latest assessment review metadata from the Assessment row', async () => {
+    const evidence = [{ kind: 'LOCAL_REVIEW', provenance: { origin: 'LOCAL', reference: 'rubric-v1', locator: 'task-2' } }];
+    const findFirst = vi.fn().mockResolvedValue({
+      id: 'practice-session',
+      status: 'COMPLETED',
+      goal: 'Practice Task 2',
+      startedAt: new Date('2026-09-15T00:00:00.000Z'),
+      metadataJson: '{}',
+      writingSubmissions: [],
+      assessments: [{
+        id: 'assessment-1',
+        overallBand: 6,
+        confidence: 0.8,
+        subscoresJson: JSON.stringify({ taskResponse: 6, coherenceCohesion: 6, lexicalResource: 6, grammaticalRangeAccuracy: 5.5 }),
+        findingsJson: '[]',
+        feedbackMarkdown: 'Feedback',
+        tutorFeedbackMarkdown: 'Tutor feedback',
+        calibrationStatus: 'REVIEWED',
+        evidenceJson: JSON.stringify(evidence),
+        modelProvider: 'MOCK',
+        modelName: 'mock-writing',
+        promptVersion: 'writing-examiner-v1',
+      }],
+    });
+
+    const result = await getLatestWritingSession({ studySession: { findFirst }, exercise: { findUnique: vi.fn() } } as never);
+
+    expect(result?.assessmentReview).toEqual({ id: 'assessment-1', calibrationStatus: 'REVIEWED', evidence });
+  });
 });
 
 describe('local data initialization', () => {

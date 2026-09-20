@@ -899,3 +899,6 @@ export async function leaveMockSession(prisma: PrismaClient, sessionId: string, 
   const found = await findSession(prisma, sessionId);
   return submitMockSession(prisma, sessionId, found.metadata.response);
 }
+
+export { enterMockSection, exitMockSection, getMockTimingAggregates, MockTimingServiceError } from './mock-timing-service';
+export type { MockTimingAggregates, MockTimingSectionAggregate } from './mock-timing-service';

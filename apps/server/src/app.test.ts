@@ -7,6 +7,38 @@ import { describe, expect, it, vi } from 'vitest';
 import { createApp } from './app';
 import { attachLocalContentRoutes, attachWebRoutes } from './main';
 
+const routeAgentRun = {
+  id: 'run-row-1',
+  runId: 'run-1',
+  sessionId: 'session-1',
+  agentRole: 'Tutor',
+  provider: 'MOCK',
+  model: 'mock-tutor',
+  promptVersion: 'tutor-v1',
+  status: 'FAILED' as const,
+  inputSummary: 'Tutor chat, 2 messages',
+  outputSummary: 'Tutor reply 12 chars',
+  inputTokens: 10,
+  outputTokens: 12,
+  latencyMs: 42,
+  errorMessage: 'provider unavailable',
+  traceJson: '{}',
+  createdAt: new Date('2026-09-19T00:00:00.000Z'),
+};
+
+function agentRunRoutePrisma() {
+  return {
+    learnerProfile: { upsert: vi.fn().mockResolvedValue({ targetListeningBand: 6.5, targetReadingBand: 6.5, targetWritingBand: 6.5, targetSpeakingBand: 6.5 }) },
+    skillState: { upsert: vi.fn().mockResolvedValue({}) },
+    modelProfile: { upsert: vi.fn().mockResolvedValue({}) },
+    agentRun: {
+      findMany: vi.fn().mockResolvedValue([]),
+      count: vi.fn().mockResolvedValue(0),
+      findFirst: vi.fn().mockResolvedValue(null),
+    },
+  };
+}
+
 describe('health endpoint', () => {
   it('returns ok without database access', async () => {
     const response = await request(createApp({} as never)).get('/api/v1/health');
@@ -47,6 +79,83 @@ describe('latest Diagnostic endpoint', () => {
     expect(response.status).toBe(200);
     expect(response.body.result).toMatchObject({ groupId: diagnosticId, status: 'COMPLETED', scored: 1, total: 1 });
     expect(response.body.result.items).toEqual([{ skill: 'LISTENING', isCorrect: true, feedback: 'Đúng.' }]);
+  });
+});
+
+describe('agent run routes', () => {
+  it('scopes list filters to local learner and preserves pagination and redaction', async () => {
+    const prisma = agentRunRoutePrisma();
+    prisma.agentRun.findMany.mockResolvedValue([{
+      ...routeAgentRun,
+      inputSummary: 'Learner transcript: private text',
+      outputSummary: 'apiKey=sk-secret-value',
+      errorMessage: 'Bearer sk-secret-value',
+    }]);
+    prisma.agentRun.count.mockResolvedValue(1);
+
+    const response = await request(createApp(prisma as never))
+      .get('/api/v1/agent-runs')
+      .query({ page: '2', pageSize: '1', agentRole: 'Tutor', status: 'FAILED', provider: 'MOCK', model: 'mock-tutor', sessionId: 'session-1' });
+
+    expect(response.status).toBe(200);
+    expect(response.body).toMatchObject({ page: 2, pageSize: 1, total: 1, totalPages: 1 });
+    expect(response.body.items[0]).toMatchObject({ inputSummary: '[redacted transcript]', outputSummary: '[redacted output summary]', errorMessage: 'Bearer [redacted]' });
+    expect(response.text).not.toContain('sk-secret-value');
+    expect(prisma.agentRun.findMany).toHaveBeenCalledWith(expect.objectContaining({
+      where: { learnerId: 'local-learner', agentRole: 'Tutor', status: 'FAILED', provider: 'MOCK', model: 'mock-tutor', sessionId: 'session-1' },
+      skip: 1,
+      take: 1,
+    }));
+    expect(prisma.agentRun.count).toHaveBeenCalledWith({ where: { learnerId: 'local-learner', agentRole: 'Tutor', status: 'FAILED', provider: 'MOCK', model: 'mock-tutor', sessionId: 'session-1' } });
+  });
+
+  it('scopes detail lookup and returns 404 for hidden runs', async () => {
+    const prisma = agentRunRoutePrisma();
+
+    const response = await request(createApp(prisma as never)).get('/api/v1/agent-runs/hidden-run');
+
+    expect(response.status).toBe(404);
+    expect(response.body).toEqual({ error: { code: 'AGENT_RUN_NOT_FOUND', message: 'Agent run not found.' } });
+    expect(prisma.agentRun.findFirst).toHaveBeenCalledWith(expect.objectContaining({ where: { id: 'hidden-run', learnerId: 'local-learner' } }));
+  });
+
+  it('scopes aggregate filters and returns retry, fallback, and schema metrics', async () => {
+    const prisma = agentRunRoutePrisma();
+    prisma.agentRun.findMany.mockResolvedValue([
+      { status: 'SUCCESS', latencyMs: 10, errorMessage: null, traceJson: '{}' },
+      { status: 'RETRIED', latencyMs: 20, errorMessage: null, traceJson: '{"attempt":2}' },
+      { status: 'FALLBACK', latencyMs: 30, errorMessage: null, traceJson: '{"fallback":true}' },
+      { status: 'FAILED', latencyMs: 40, errorMessage: null, traceJson: '{"schemaValidated":false}' },
+    ]);
+
+    const response = await request(createApp(prisma as never)).get('/api/v1/agent-runs/aggregates').query({ provider: 'MOCK' });
+
+    expect(response.status).toBe(200);
+    expect(response.body).toMatchObject({
+      total: 4,
+      byStatus: { SUCCESS: 1, FAILED: 1, RETRIED: 1, FALLBACK: 1 },
+      latency: { count: 4, minMs: 10, averageMs: 25, p50Ms: 20, p95Ms: 40, maxMs: 40 },
+      retries: { count: 1, rate: 0.25 },
+      fallbacks: { count: 1, rate: 0.25 },
+      schemaFailures: { count: 1, rate: 0.25 },
+    });
+    expect(prisma.agentRun.findMany).toHaveBeenCalledWith(expect.objectContaining({
+      where: { learnerId: 'local-learner', provider: 'MOCK' },
+      select: { status: true, latencyMs: true, errorMessage: true, traceJson: true },
+    }));
+  });
+
+  it('returns Zod validation errors before database initialization', async () => {
+    const app = createApp({} as never);
+
+    for (const [path, query] of [
+      ['/api/v1/agent-runs', { page: '0' }],
+      ['/api/v1/agent-runs/aggregates', { status: 'UNKNOWN' }],
+    ] as const) {
+      const response = await request(app).get(path).query(query);
+      expect(response.status).toBe(400);
+      expect(response.body.error.code).toBe('VALIDATION_ERROR');
+    }
   });
 });
 

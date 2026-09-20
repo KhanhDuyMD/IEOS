@@ -147,6 +147,7 @@ model LearnerProfile {
   errorPatterns ErrorPattern[]
   vocabulary    VocabularyItem[]
   memories      MemoryItem[]
+  memoryRecallEvents MemoryRecallEvent[]
   agentRuns     AgentRun[]
   modelProfiles ModelProfile[]
   shadowingClips ShadowingClip[]
@@ -235,10 +236,25 @@ model StudySession {
   assessments        Assessment[]
   writingSubmissions WritingSubmission[]
   recordings         SpeakingRecording[]
+  mockSectionTimings MockSectionTiming[]
   errorEvents        ErrorEvent[]
   agentRuns          AgentRun[]
 
   @@index([learnerId, createdAt])
+}
+
+model MockSectionTiming {
+  id         String   @id @default(cuid())
+  sessionId  String
+  skill      Skill
+  enteredAt  DateTime
+  exitedAt   DateTime?
+  durationMs Int?
+
+  session StudySession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, skill])
+  @@index([sessionId, enteredAt])
 }
 
 model Exercise {
@@ -563,6 +579,21 @@ model MemoryItem {
   learner LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
 
   @@index([learnerId, kind, active])
+}
+
+model MemoryRecallEvent {
+  id             String   @id @default(cuid())
+  learnerId      String
+  queryHash      String
+  source         String
+  candidateCount Int
+  miss           Boolean
+  createdAt      DateTime @default(now())
+
+  learner LearnerProfile @relation(fields: [learnerId], references: [id], onDelete: Cascade)
+
+  @@index([learnerId, createdAt])
+  @@index([learnerId, queryHash])
 }
 
 model AgentRun {

@@ -52,9 +52,67 @@ export type ProgressReportSnapshot = {
   questionTypes: Array<{ label: string; count: number }>;
 };
 
+export type AgentRunStatus = 'SUCCESS' | 'FAILED' | 'RETRIED' | 'FALLBACK';
+export type AgentRunSummary = {
+  id: string;
+  runId: string;
+  sessionId: string | null;
+  agentRole: string;
+  provider: string;
+  model: string;
+  promptVersion: string;
+  status: AgentRunStatus;
+  inputSummary: string;
+  outputSummary: string;
+  inputTokens: number | null;
+  outputTokens: number | null;
+  latencyMs: number;
+  errorMessage: string | null;
+  flags: { attempt: number | null; retried: boolean; fallback: boolean; schemaValidated: boolean | null; schemaFailure: boolean };
+  createdAt: string;
+};
+
+export type AgentRunConsole = {
+  runs: { items: AgentRunSummary[]; page: number; pageSize: number; total: number; totalPages: number };
+  aggregates: {
+    total: number;
+    byStatus: Record<AgentRunStatus, number>;
+    latency: { count: number; minMs: number | null; averageMs: number | null; p50Ms: number | null; p95Ms: number | null; maxMs: number | null };
+    retries: { count: number; rate: number };
+    fallbacks: { count: number; rate: number };
+    schemaFailures: { count: number; rate: number };
+  };
+};
+
+type MockAnalyticsSection = 'LISTENING' | 'READING';
+type MockAnalyticsCounts = { correct: number; incorrect: number; total: number; accuracy: number | null };
+type MockAnalyticsSummary = MockAnalyticsCounts & { byExerciseType: Array<MockAnalyticsCounts & { exerciseType: string }> };
+type MockAnalyticsHistoryItem = { sessionId: string; submittedAt: string | null; sections: Record<MockAnalyticsSection, MockAnalyticsSummary> };
+type MockAnalyticsChange = { correctDelta: number; incorrectDelta: number; totalDelta: number; accuracyDelta: number | null };
+
+export type MockAnalytics = {
+  calibration: Record<'LISTENING' | 'READING' | 'WRITING' | 'SPEAKING', 'CALIBRATED' | 'UNCALIBRATED'>;
+  timing: { status: 'UNAVAILABLE'; reason: string };
+  history: MockAnalyticsHistoryItem[];
+  previous: MockAnalyticsHistoryItem | null;
+  latest: MockAnalyticsHistoryItem | null;
+  comparison: {
+    previousSessionId: string;
+    latestSessionId: string;
+    sections: Record<MockAnalyticsSection, MockAnalyticsChange>;
+    byExerciseType: Array<MockAnalyticsChange & { section: MockAnalyticsSection; exerciseType: string }>;
+  } | null;
+};
+
 type ProviderView = ProviderConfigInput & { apiKeyConfigured: boolean };
 type WritingExercise = { id: string; title: string; promptMarkdown: string; skill: string; exerciseType: string };
-type WritingSession = { id: string; status: string; goal: string; startedAt: string | null; exercise: WritingExercise | null; draftNumber: number; response: string; wordCount: number; assessment: WritingAssessment | null; findings: Array<Record<string, unknown>>; feedback: string; comparison: WritingComparison | null };
+export type WritingAssessmentReview = { id: string; calibrationStatus: string; evidence: unknown[] };
+export type LocalAssessmentReviewInput = {
+  reviewer: string;
+  note: string;
+  provenance: { reference: string; locator?: string; rubricVersion?: string };
+};
+type WritingSession = { id: string; status: string; goal: string; startedAt: string | null; exercise: WritingExercise | null; draftNumber: number; response: string; wordCount: number; assessment: WritingAssessment | null; findings: Array<Record<string, unknown>>; feedback: string; comparison: WritingComparison | null; assessmentReview: WritingAssessmentReview | null };
 class ApiRequestError extends Error {
   constructor(readonly status: number, readonly code: string, message: string) {
     super(message);
@@ -236,6 +294,12 @@ type AppState = {
   progressReport: ProgressReportSnapshot | null;
   progressReportLoading: boolean;
   progressReportError: string | null;
+  agentRunConsole: AgentRunConsole | null;
+  agentRunConsoleLoading: boolean;
+  agentRunConsoleError: string | null;
+  mockAnalytics: MockAnalytics | null;
+  mockAnalyticsLoading: boolean;
+  mockAnalyticsError: string | null;
   planWorkspace: PlanWorkspaceSnapshot | null;
   planWorkspaceLoading: boolean;
   planWorkspaceError: string | null;
@@ -272,6 +336,8 @@ type AppState = {
   submitMockSession: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
   loadProgress: () => Promise<void>;
   loadProgressReport: () => Promise<ProgressReportSnapshot | null>;
+  loadAgentRunConsole: () => Promise<void>;
+  loadMockAnalytics: () => Promise<void>;
   loadPlanWorkspace: (planId: string) => Promise<PlanWorkspaceSnapshot | null>;
   updatePlanTask: (planId: string, taskId: string, action: PlanTaskAction) => Promise<PlanWorkspaceSnapshot | null>;
   loadDueQueue: () => Promise<void>;
@@ -284,6 +350,8 @@ type AppState = {
   loadProvider: () => Promise<void>;
   loadWritingExercise: () => Promise<void>;
   loadWritingSession: () => Promise<void>;
+  reviewWritingAssessment: (id: string, input: LocalAssessmentReviewInput) => Promise<void>;
+  calibrateWritingAssessment: (id: string, input: LocalAssessmentReviewInput) => Promise<void>;
   loadPracticeExercise: (skill: Skill) => Promise<void>;
   loadPracticeExercises: (skill: Skill) => Promise<void>;
   loadPracticeLesson: (skill: Skill, exerciseId: string) => Promise<void>;
@@ -333,6 +401,12 @@ export const useAppStore = create<AppState>((set) => ({
   progressReport: null,
   progressReportLoading: false,
   progressReportError: null,
+  agentRunConsole: null,
+  agentRunConsoleLoading: false,
+  agentRunConsoleError: null,
+  mockAnalytics: null,
+  mockAnalyticsLoading: false,
+  mockAnalyticsError: null,
   planWorkspace: null,
   planWorkspaceLoading: false,
   planWorkspaceError: null,
@@ -470,6 +544,23 @@ export const useAppStore = create<AppState>((set) => ({
       return null;
     }
   },
+  loadAgentRunConsole: async () => {
+    set({ agentRunConsoleLoading: true, agentRunConsoleError: null });
+    try {
+      const [runs, aggregates] = await Promise.all([api<AgentRunConsole['runs']>('/api/v1/agent-runs?pageSize=25'), api<AgentRunConsole['aggregates']>('/api/v1/agent-runs/aggregates')]);
+      set({ agentRunConsole: { runs, aggregates }, agentRunConsoleLoading: false });
+    } catch (error) {
+      set({ agentRunConsoleLoading: false, agentRunConsoleError: apiErrorMessage(error, 'Không tải được AgentRun.') });
+    }
+  },
+  loadMockAnalytics: async () => {
+    set({ mockAnalyticsLoading: true, mockAnalyticsError: null });
+    try {
+      set({ mockAnalytics: await api<MockAnalytics>('/api/v1/mock/analytics'), mockAnalyticsLoading: false });
+    } catch (error) {
+      set({ mockAnalyticsLoading: false, mockAnalyticsError: apiErrorMessage(error, 'Không tải được Mock analytics.') });
+    }
+  },
   loadPlanWorkspace: async (planId) => {
     set({ planWorkspaceLoading: true, planWorkspaceError: null });
     try {
@@ -596,6 +687,14 @@ export const useAppStore = create<AppState>((set) => ({
       set({ error: error instanceof Error ? error.message : 'Không tải được phiên Writing.' });
     }
   },
+  reviewWritingAssessment: async (id, input) => {
+    await api(`/api/v1/assessments/${encodeURIComponent(id)}/review`, { method: 'POST', body: JSON.stringify({ kind: 'LOCAL_REVIEW', ...input, provenance: { origin: 'LOCAL', ...input.provenance } }) });
+    await useAppStore.getState().loadWritingSession();
+  },
+  calibrateWritingAssessment: async (id, input) => {
+    await api(`/api/v1/assessments/${encodeURIComponent(id)}/calibrate`, { method: 'POST', body: JSON.stringify({ kind: 'LOCAL_CALIBRATION', ...input, provenance: { origin: 'LOCAL', ...input.provenance } }) });
+    await useAppStore.getState().loadWritingSession();
+  },
   clearWritingSession: () => set({ writingSession: null }),
   loadVocabulary: async () => {
     try {
@@ -675,8 +774,11 @@ export const useAppStore = create<AppState>((set) => ({
   },
   testProvider: (input) => api<{ ok: boolean; message: string }>('/api/v1/settings/provider/test', { method: 'POST', body: JSON.stringify(input) }),
   startWriting: () => api<{ id: string }>('/api/v1/practice/writing/sessions', { method: 'POST', body: '{}' }),
-  submitWriting: (sessionId, response, draftNumber) =>
-    api<PracticeResult>(`/api/v1/practice/writing/sessions/${sessionId}/submit`, { method: 'POST', body: JSON.stringify({ response, draftNumber }) }),
+  submitWriting: async (sessionId, response, draftNumber) => {
+    const result = await api<PracticeResult>(`/api/v1/practice/writing/sessions/${sessionId}/submit`, { method: 'POST', body: JSON.stringify({ response, draftNumber }) });
+    await useAppStore.getState().loadWritingSession();
+    return result;
+  },
   sendTutorMessage: (skill, messages) =>
     api<TutorReply>('/api/v1/tutor/chat', { method: 'POST', body: JSON.stringify({ skill, messages }) }),
   startDiagnostic: () => api<DiagnosticStartSnapshot>('/api/v1/diagnostic/sessions', { method: 'POST', body: '{}' }),

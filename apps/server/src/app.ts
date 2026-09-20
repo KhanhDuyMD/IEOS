@@ -37,9 +37,16 @@ import { getMockReadiness, getMockRecording, getMockSession, leaveMockSession, M
 import { createShadowingClip, getShadowingAttemptAudio, getShadowingClip, getShadowingClips, saveShadowingAttempt, ShadowingServiceError } from './shadowing-service';
 import { getVocabularyReview, submitVocabularyReview } from './vocabulary-review';
 import { completePlanTask, getDailyPlan, selectPersonalizedExercises, skipPlanTask, startPlanTask } from './plan-execution-service';
+import { enterMockSection, exitMockSection, getMockTimingAggregates, mockTimingSkillSchema, MockTimingServiceError } from './mock-timing-service';
 import { getProgressReport } from './progress-report-service';
 import { getContentHealth } from './content-health-service';
 import { getDueQueue, getSpeakingEvidence, getTutorJobCenter, reviseSpeakingEvidence } from './learning-features-service';
+import { getAgentRunAggregates, getAgentRunDetail, listAgentRuns, agentRunFilterSchema, agentRunListQuerySchema } from './agent-run-service';
+import { getMockAnalytics } from './mock-analytics-service';
+import { alignShadowingTranscript } from './shadowing-alignment';
+import { createMemoryItem, deleteMemoryItem, getMemoryItem, listMemoryItems, searchMemoryItems, updateMemoryItem } from './learner-memory-service';
+import { calibrateAssessment, localCalibrationInputSchema, localReviewInputSchema, reviewAssessment } from './assessment-review-service';
+import { config } from './config';
 import type { PrismaClient } from '@prisma/client';
 
 const writingSubmissionRequestSchema = z.object({
@@ -73,6 +80,9 @@ const speakingAssessmentRequestSchema = z.object({
   context: z.record(z.unknown()).optional(),
 }).strict();
 const transcriptRevisionSchema = z.object({ transcript: z.string().trim().min(1).max(20000) }).strict();
+const shadowingAlignmentSchema = z.object({ targetText: z.string().trim().max(20000), transcript: z.string().nullable(), durationMs: z.number().finite().nonnegative().nullable().optional() }).strict();
+const memoryQuerySchema = z.object({ kind: z.string().trim().min(1).max(80).optional(), active: z.enum(['true', 'false']).default('true').transform((value) => value === 'true'), limit: z.coerce.number().int().min(1).max(100).default(50) }).strict();
+const memorySearchQuerySchema = memoryQuerySchema.extend({ query: z.string().trim().min(1).max(200) }).strict();
 
 function sendMockSession(res: express.Response, snapshot: unknown, status = 200): void {
   const parsed = mockSessionSnapshotSchema.safeParse(snapshot);
@@ -89,6 +99,25 @@ export function createApp(prisma: PrismaClient): express.Express {
 
   app.get('/api/v1/content/health', async (_req, res) => {
     res.json(await getContentHealth(prisma));
+  });
+
+  app.get('/api/v1/agent-runs', async (req, res) => {
+    const input = agentRunListQuerySchema.parse(req.query);
+    await ensureLocalData(prisma);
+    res.json(await listAgentRuns(prisma, config.learnerId, input));
+  });
+
+  app.get('/api/v1/agent-runs/aggregates', async (req, res) => {
+    const input = agentRunFilterSchema.parse(req.query);
+    await ensureLocalData(prisma);
+    res.json(await getAgentRunAggregates(prisma, config.learnerId, input));
+  });
+
+  app.get('/api/v1/agent-runs/:id', async (req, res) => {
+    await ensureLocalData(prisma);
+    const run = await getAgentRunDetail(prisma, config.learnerId, req.params.id);
+    if (!run) return res.status(404).json({ error: { code: 'AGENT_RUN_NOT_FOUND', message: 'Agent run not found.' } });
+    res.json(run);
   });
 
   app.get('/api/v1/profile', async (_req, res) => {
@@ -144,6 +173,11 @@ export function createApp(prisma: PrismaClient): express.Express {
   app.get('/api/v1/plans/due', async (_req, res) => {
     await ensureLocalData(prisma);
     res.json(await getDueQueue(prisma));
+  });
+
+  app.get('/api/v1/mock/analytics', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getMockAnalytics(prisma));
   });
 
   app.get('/api/v1/plans/job-center/:diagnosticId', async (req, res) => {
@@ -291,6 +325,21 @@ export function createApp(prisma: PrismaClient): express.Express {
     sendMockSession(res, await leaveMockSession(prisma, req.params.sessionId, input.response));
   });
 
+  app.get('/api/v1/mock/sessions/:sessionId/timing', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getMockTimingAggregates(prisma, req.params.sessionId));
+  });
+
+  app.post('/api/v1/mock/sessions/:sessionId/timing/:skill/enter', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await enterMockSection(prisma, req.params.sessionId, mockTimingSkillSchema.parse(req.params.skill)));
+  });
+
+  app.post('/api/v1/mock/sessions/:sessionId/timing/:skill/exit', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await exitMockSection(prisma, req.params.sessionId, mockTimingSkillSchema.parse(req.params.skill)));
+  });
+
   app.get('/api/v1/practice/skills/:skill', async (req, res) => {
     const skill = practiceSkillSchema.parse(req.params.skill);
     await ensureLocalData(prisma);
@@ -340,6 +389,16 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json(await assessSpeakingTranscript(prisma, input));
   });
 
+  app.post('/api/v1/assessments/:id/review', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await reviewAssessment(prisma, req.params.id, localReviewInputSchema.parse(req.body)));
+  });
+
+  app.post('/api/v1/assessments/:id/calibrate', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await calibrateAssessment(prisma, req.params.id, localCalibrationInputSchema.parse(req.body)));
+  });
+
   app.get('/api/v1/speaking/evidence', async (_req, res) => {
     await ensureLocalData(prisma);
     res.json(await getSpeakingEvidence(prisma));
@@ -360,6 +419,42 @@ export function createApp(prisma: PrismaClient): express.Express {
   app.post('/api/v1/stt/transcribe', express.raw({ type: ['audio/webm', 'audio/wav', 'audio/ogg', 'audio/mp4', 'application/octet-stream'], limit: '25mb' }), async (req, res) => {
     if (!Buffer.isBuffer(req.body) || req.body.length === 0) return res.status(400).json({ error: { code: 'EMPTY_AUDIO', message: 'Audio is empty.' } });
     res.json(await transcribeLocalAudio(req.body, req.headers['content-type'] ?? 'audio/webm'));
+  });
+
+  app.post('/api/v1/shadowing/alignment', async (req, res) => {
+    res.json(alignShadowingTranscript(shadowingAlignmentSchema.parse(req.body)));
+  });
+
+  app.get('/api/v1/memory/search', async (req, res) => {
+    await ensureLocalData(prisma);
+    const input = memorySearchQuerySchema.parse(req.query);
+    res.json({ items: await searchMemoryItems(prisma, { ...input, learnerId: config.learnerId }) });
+  });
+
+  app.get('/api/v1/memory', async (req, res) => {
+    await ensureLocalData(prisma);
+    const input = memoryQuerySchema.parse(req.query);
+    res.json({ items: await listMemoryItems(prisma, { ...input, learnerId: config.learnerId }) });
+  });
+
+  app.post('/api/v1/memory', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.status(201).json(await createMemoryItem(prisma, { ...req.body, learnerId: config.learnerId }));
+  });
+
+  app.get('/api/v1/memory/:id', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await getMemoryItem(prisma, { learnerId: config.learnerId, id: req.params.id }));
+  });
+
+  app.patch('/api/v1/memory/:id', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await updateMemoryItem(prisma, { ...req.body, learnerId: config.learnerId, id: req.params.id }));
+  });
+
+  app.delete('/api/v1/memory/:id', async (req, res) => {
+    await ensureLocalData(prisma);
+    res.json(await deleteMemoryItem(prisma, { learnerId: config.learnerId, id: req.params.id }));
   });
 
   app.get('/api/v1/errors', async (_req, res) => {
@@ -503,6 +598,9 @@ export function createApp(prisma: PrismaClient): express.Express {
       return res.status(error.status).json({ error: { code: error.code, message: error.message } });
     }
     if (error instanceof ShadowingServiceError) {
+      return res.status(error.status).json({ error: { code: error.code, message: error.message } });
+    }
+    if (error instanceof MockTimingServiceError) {
       return res.status(error.status).json({ error: { code: error.code, message: error.message } });
     }
     if (error instanceof z.ZodError) {

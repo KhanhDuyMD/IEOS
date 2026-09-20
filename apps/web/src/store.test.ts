@@ -49,6 +49,37 @@ describe('latest Diagnostic hydration', () => {
   });
 });
 
+describe('Writing assessment review actions', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    useAppStore.setState({ writingSession: null, error: null });
+  });
+
+  it('posts local provenance to review and calibrate endpoints, then refreshes row metadata', async () => {
+    const writingSession = { id: 'session-1', assessmentReview: { id: 'assessment-1', calibrationStatus: 'REVIEWED', evidence: [] } };
+    const fetchMock = vi.fn()
+      .mockResolvedValueOnce(new Response(JSON.stringify({ id: 'assessment-1', calibrationStatus: 'REVIEWED' }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify(writingSession), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ id: 'assessment-1', calibrationStatus: 'CALIBRATED' }), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ ...writingSession, assessmentReview: { ...writingSession.assessmentReview, calibrationStatus: 'CALIBRATED' } }), { status: 200 }));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const input = { reviewer: 'reviewer-1', note: 'Checked locally.', provenance: { reference: 'rubric-v1', locator: 'task-2', rubricVersion: '2026-09' } };
+    await useAppStore.getState().reviewWritingAssessment('assessment-1', input);
+    await useAppStore.getState().calibrateWritingAssessment('assessment-1', input);
+
+    expect(fetchMock.mock.calls.map(([url]) => url)).toEqual([
+      '/api/v1/assessments/assessment-1/review',
+      '/api/v1/practice/writing/sessions/latest',
+      '/api/v1/assessments/assessment-1/calibrate',
+      '/api/v1/practice/writing/sessions/latest',
+    ]);
+    expect(JSON.parse(String((fetchMock.mock.calls[0]?.[1] as RequestInit).body))).toEqual({ kind: 'LOCAL_REVIEW', ...input, provenance: { origin: 'LOCAL', ...input.provenance } });
+    expect(JSON.parse(String((fetchMock.mock.calls[2]?.[1] as RequestInit).body))).toEqual({ kind: 'LOCAL_CALIBRATION', ...input, provenance: { origin: 'LOCAL', ...input.provenance } });
+    expect(useAppStore.getState().writingSession?.assessmentReview).toMatchObject({ id: 'assessment-1', calibrationStatus: 'CALIBRATED' });
+  });
+});
+
 describe('study plan contracts', () => {
   it('polls queued Tutor jobs until it receives a real plan snapshot', async () => {
     const fetchMock = vi.fn()

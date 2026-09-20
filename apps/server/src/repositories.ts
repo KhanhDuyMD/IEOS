@@ -252,6 +252,13 @@ export async function getLatestWritingSession(prisma: PrismaClient) {
   const latestSubmission = session.writingSubmissions.at(-1);
   const latestAssessment = session.assessments.at(-1);
   const assessment = latestAssessment ? writingAssessmentFromRow(latestAssessment) : null;
+  const assessmentReview = latestAssessment
+    ? {
+        id: latestAssessment.id,
+        calibrationStatus: latestAssessment.calibrationStatus ?? 'UNGRADED',
+        evidence: parseJson<unknown[]>(latestAssessment.evidenceJson ?? '[]', []),
+      }
+    : null;
   let comparison = null;
   if (session.assessments.length > 1) {
     const before = writingAssessmentFromRow(session.assessments[0]!);
@@ -272,6 +279,7 @@ export async function getLatestWritingSession(prisma: PrismaClient) {
     findings: latestAssessment ? parseJson(latestAssessment.findingsJson, []) : [],
     feedback: latestAssessment?.feedbackMarkdown ?? '',
     tutorFeedback: latestAssessment?.tutorFeedbackMarkdown ?? '',
+    assessmentReview,
     examinerEstimate: latestAssessment
       ? {
           status: latestAssessment.calibrationStatus ?? 'UNGRADED',

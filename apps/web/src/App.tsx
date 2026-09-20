@@ -49,7 +49,7 @@ import type {
   VocabularyReviewResult,
   WritingAssessment,
 } from '@ielts/shared';
-import { getPersistedMockSessionId, type PlanTaskAction, type PlanWorkspaceTask, type TutorPlanRunStatus, useAppStore } from './store';
+import { getPersistedMockSessionId, type LocalAssessmentReviewInput, type PlanTaskAction, type PlanWorkspaceTask, type TutorPlanRunStatus, type WritingAssessmentReview, useAppStore } from './store';
 
 const navItems = [
   { to: '/', label: 'Tổng quan', icon: Gauge },
@@ -253,6 +253,59 @@ function MockStimuli({ stimuli }: { stimuli: MockStimulusRef[] }) {
       </div>
     );
   });
+}
+
+function AgentRunPanel() {
+  const [data, setData] = useState<{ items: Array<{ id: string; agentRole: string; provider: string; model: string; status: string; promptVersion: string; latencyMs: number; errorMessage: string | null; flags: { retried: boolean; fallback: boolean; schemaFailure: boolean }; createdAt: string }>; aggregates: { total: number; latency: { averageMs: number | null; p95Ms: number | null }; retries: { count: number }; fallbacks: { count: number }; schemaFailures: { count: number } } } | null>(null);
+  const [error, setError] = useState('');
+  useEffect(() => {
+    void Promise.all([fetch('/api/v1/agent-runs?pageSize=8').then((response) => response.json()), fetch('/api/v1/agent-runs/aggregates').then((response) => response.json())])
+      .then(([runs, aggregates]) => setData({ items: runs.items ?? [], aggregates }))
+      .catch((reason) => setError(reason instanceof Error ? reason.message : 'Không tải được AgentRun.'));
+  }, []);
+  return <section className="panel progress-report" aria-labelledby="agent-run-title">
+    <div className="panel-heading"><div><span className="section-label">Agent observability</span><h2 id="agent-run-title">AgentRun + Provider</h2></div><span className="tag">SAFE SUMMARY</span></div>
+    {error ? <p className="live-message" role="alert">{error}</p> : data ? <>
+      <div className="progress-report-grid">
+        <div className="progress-report-card"><span className="section-label">Runs</span><strong className="progress-report-number">{data.aggregates.total}</strong><p className="muted small">avg {data.aggregates.latency.averageMs ?? '—'} ms · p95 {data.aggregates.latency.p95Ms ?? '—'} ms</p></div>
+        <div className="progress-report-card"><span className="section-label">Retries / fallback</span><strong className="progress-report-number">{data.aggregates.retries.count} / {data.aggregates.fallbacks.count}</strong><p className="muted small">Structured output failures: {data.aggregates.schemaFailures.count}</p></div>
+      </div>
+      {data.items.map((item) => <div className="recommendation-row" key={item.id}><strong>{item.agentRole} · {item.provider}/{item.model}</strong><p>{item.status} · {item.promptVersion} · {item.latencyMs} ms{item.flags.retried ? ' · retry' : ''}{item.flags.fallback ? ' · fallback' : ''}{item.flags.schemaFailure ? ' · schema fail' : ''}</p>{item.errorMessage && <small className="muted">{item.errorMessage}</small>}</div>)}
+    </> : <Loading />}
+  </section>;
+}
+
+function MockAnalyticsPanel() {
+  const [data, setData] = useState<{ latest: Record<string, { correct: number; incorrect: number; total: number; accuracy: number | null; byExerciseType: Array<{ exerciseType: string; accuracy: number | null }> }> | null; comparison: { sections: Record<string, { accuracyDelta: number | null }> } | null; timing: { reason: string }; calibration: Record<string, string> } | null>(null);
+  useEffect(() => { void fetch('/api/v1/mock/analytics').then((response) => response.json()).then(setData).catch(() => setData(null)); }, []);
+  if (!data) return null;
+  return <section className="panel progress-report" aria-labelledby="mock-analytics-title">
+    <div className="panel-heading"><div><span className="section-label">Mock analytics</span><h2 id="mock-analytics-title">L/R tiến bộ</h2></div><span className="tag tag-amber">W/S UNCALIBRATED</span></div>
+    <div className="progress-report-grid">{(['LISTENING', 'READING'] as const).map((skill) => { const item = data.latest?.[skill]; return <div className="progress-report-card" key={skill}><span className="section-label">{skill}</span><strong className="progress-report-number">{item?.accuracy === null || item?.accuracy === undefined ? '—' : `${Math.round(item.accuracy * 100)}%`}</strong><p className="muted small">{item?.correct ?? 0} đúng · {item?.incorrect ?? 0} sai · Δ {data.comparison?.sections[skill]?.accuracyDelta === null || data.comparison?.sections[skill]?.accuracyDelta === undefined ? '—' : `${Math.round(data.comparison.sections[skill].accuracyDelta * 100)}%`}</p>{item?.byExerciseType.map((type) => <span className="muted small" key={type.exerciseType}>{type.exerciseType}: {type.accuracy === null ? '—' : `${Math.round(type.accuracy * 100)}%`}</span>)}</div>; })}</div>
+    <p className="muted small">Section timing: {data.timing.reason}. Writing/Speaking không dùng để tính band.</p>
+  </section>;
+}
+
+function LearnerMemoryPanel() {
+  const [items, setItems] = useState<Array<{ id: string; kind: string; content: string; active: boolean }>>([]);
+  const [kind, setKind] = useState('LEARNER_FACT');
+  const [content, setContent] = useState('');
+  const [notice, setNotice] = useState('');
+  async function load() { const response = await fetch('/api/v1/memory?limit=20'); const body = await response.json(); setItems(body.items ?? []); }
+  useEffect(() => { void load().catch(() => setNotice('Không tải được learner memory.')); }, []);
+  async function add() {
+    if (!content.trim()) return;
+    const response = await fetch('/api/v1/memory', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ kind, content }) });
+    if (!response.ok) { setNotice('Không lưu được learner memory.'); return; }
+    setContent(''); setNotice('Đã lưu memory local.'); await load();
+  }
+  return <section className="panel form-panel" aria-labelledby="learner-memory-title">
+    <h2 id="learner-memory-title" className="section-label">Learner memory</h2>
+    <p className="muted small">Memory do người học xác nhận. Chưa gọi embedding; search lexical trước.</p>
+    <div className="form-actions"><select value={kind} onChange={(event) => setKind(event.target.value)}><option>LEARNER_FACT</option><option>LEARNING_PREFERENCE</option><option>STRATEGY</option><option>LONG_TERM_OBSERVATION</option></select><input value={content} onChange={(event) => setContent(event.target.value)} placeholder="Ví dụ: học tốt hơn vào buổi sáng" /><button className="button button-secondary" type="button" onClick={() => void add()}>Thêm</button></div>
+    {items.slice(0, 8).map((item) => <div className="recommendation-row" key={item.id}><strong>{item.kind}</strong><p>{item.content}</p></div>)}
+    {notice && <p className="live-message" role="status">{notice}</p>}
+  </section>;
 }
 
 function MockResultPanel({ result }: { result: MockResult }) {
@@ -768,12 +821,33 @@ function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['pla
 
 function DueQueuePanel() {
   const items = useAppStore((state) => state.dueQueue);
+  const planId = useAppStore((state) => state.dashboard?.plan?.id);
+  const planWorkspaceLoading = useAppStore((state) => state.planWorkspaceLoading);
+  const planWorkspaceError = useAppStore((state) => state.planWorkspaceError);
   const loadDueQueue = useAppStore((state) => state.loadDueQueue);
+  const updatePlanTask = useAppStore((state) => state.updatePlanTask);
+  const navigate = useNavigate();
   useEffect(() => { void loadDueQueue(); }, [loadDueQueue]);
+
+  async function openItem(item: (typeof items)[number]) {
+    if (item.kind === 'PLAN') {
+      if (!planId) return;
+      const workspace = await updatePlanTask(planId, item.id, 'start');
+      if (workspace) navigate(item.skill ? `/practice?skill=${item.skill}` : '/practice');
+      return;
+    }
+    if (item.kind === 'ERROR') {
+      navigate('/errors');
+      return;
+    }
+    if (item.kind === 'VOCABULARY') navigate('/vocabulary/review');
+  }
+
   return (
     <section className="panel plan-execution" aria-labelledby="due-queue-title">
       <div className="panel-heading"><div><span className="section-label">Hàng đợi đến hạn</span><h2 id="due-queue-title">Học tiếp theo ưu tiên</h2></div></div>
-      {items.length ? items.slice(0, 8).map((item) => <div className="recommendation-row" key={`${item.kind}:${item.id}`}><strong>{item.title}</strong><p>{item.kind} · {item.reason} · {item.minutes} phút</p></div>) : <EmptyState text="Chưa có nội dung đến hạn." />}
+      {planWorkspaceError && <p className="live-message" role="alert">{planWorkspaceError}</p>}
+      {items.length ? items.slice(0, 8).map((item) => <div className="recommendation-row" key={`${item.kind}:${item.id}`}><strong>{item.title}</strong><p>{item.kind} · {item.reason} · {item.minutes} phút</p><button className="text-button" type="button" onClick={() => void openItem(item)} disabled={item.kind === 'PLAN' && (planWorkspaceLoading || !planId)}>{item.kind === 'PLAN' ? 'Bắt đầu' : item.kind === 'ERROR' ? 'Mở lỗi' : 'Ôn từ'}</button></div>) : <EmptyState text="Chưa có nội dung đến hạn." />}
     </section>
   );
 }
@@ -1450,6 +1524,7 @@ function MockPage() {
             <span className="mock-exam-duration">{mockDurationMinutes} min</span>
           </div>
           {mockSession.result && <MockResultPanel result={mockSession.result} />}
+          <MockAnalyticsPanel />
           {mockSessionError && (
             <div className="mock-blockers" role="alert">
               <p>{mockSessionError}</p>
@@ -2164,7 +2239,7 @@ function PracticePage() {
           )}
         </section>
           </div>
-          {result && <AssessmentResult result={result} />}
+          {result && <AssessmentResult result={result} review={writingSession?.assessmentReview ?? null} />}
         </>
       ) : (
           <PracticeExercisePanel
@@ -2496,6 +2571,7 @@ function TutorChat({ skill, promptSeed }: { skill: Skill; promptSeed: string }) 
 
 function AssessmentResult({
   result,
+  review,
 }: {
   result: {
     assessment: WritingAssessment;
@@ -2504,6 +2580,7 @@ function AssessmentResult({
     wordCount: number;
     comparison?: import('@ielts/shared').WritingComparison | null;
   };
+  review: WritingAssessmentReview | null;
 }) {
   const criteria = [
     ['Task Response', result.assessment.taskResponse],
@@ -2567,8 +2644,110 @@ function AssessmentResult({
               </p>
             </div>
           )}
+          <AssessmentReviewPanel review={review} />
         </div>
       </div>
+    </section>
+  );
+}
+
+function AssessmentReviewPanel({ review }: { review: WritingAssessmentReview | null }) {
+  const reviewWritingAssessment = useAppStore((state) => state.reviewWritingAssessment);
+  const calibrateWritingAssessment = useAppStore((state) => state.calibrateWritingAssessment);
+  const [reviewer, setReviewer] = useState('');
+  const [note, setNote] = useState('');
+  const [reference, setReference] = useState('');
+  const [locator, setLocator] = useState('');
+  const [rubricVersion, setRubricVersion] = useState('');
+  const [busy, setBusy] = useState<'review' | 'calibrate' | null>(null);
+  const [notice, setNotice] = useState<{ kind: 'status' | 'error'; text: string } | null>(null);
+
+  const currentReview = review;
+  if (!currentReview) return null;
+
+  const assessmentId = currentReview.id;
+  const status = currentReview.calibrationStatus;
+  const ready = Boolean(reviewer.trim() && note.trim() && reference.trim());
+  const canReview = status === 'UNGRADED' && ready && busy === null;
+  const canCalibrate = status === 'REVIEWED' && ready && busy === null;
+  const evidenceItems = currentReview.evidence.map((value, index) => {
+    const entry = value && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {};
+    const provenanceValue = entry.provenance;
+    const provenance = provenanceValue && typeof provenanceValue === 'object' && !Array.isArray(provenanceValue) ? provenanceValue as Record<string, unknown> : {};
+    const title = typeof entry.kind === 'string' ? entry.kind : typeof entry.criterion === 'string' ? `AI evidence · ${entry.criterion}` : `Evidence ${index + 1}`;
+    const detail = typeof entry.note === 'string' ? entry.note : typeof entry.explanation === 'string' ? entry.explanation : typeof entry.excerpt === 'string' ? entry.excerpt : '';
+    const provenanceText = [provenance.origin, provenance.reference, provenance.locator, provenance.rubricVersion]
+      .filter((item): item is string => typeof item === 'string' && item.trim().length > 0)
+      .join(' · ');
+    return { title, detail, provenanceText };
+  });
+
+  function input(): LocalAssessmentReviewInput {
+    return {
+      reviewer: reviewer.trim(),
+      note: note.trim(),
+      provenance: {
+        reference: reference.trim(),
+        ...(locator.trim() ? { locator: locator.trim() } : {}),
+        ...(rubricVersion.trim() ? { rubricVersion: rubricVersion.trim() } : {}),
+      },
+    };
+  }
+
+  async function submit(kind: 'review' | 'calibrate') {
+    if (kind === 'review' ? !canReview : !canCalibrate) return;
+    setBusy(kind);
+    setNotice(null);
+    try {
+      if (kind === 'review') await reviewWritingAssessment(assessmentId, input());
+      else await calibrateWritingAssessment(assessmentId, input());
+      setNotice({ kind: 'status', text: kind === 'review' ? 'Đã lưu local review.' : 'Đã lưu local calibration.' });
+    } catch (error) {
+      setNotice({ kind: 'error', text: error instanceof Error ? error.message : 'Không lưu được review.' });
+    } finally {
+      setBusy(null);
+    }
+  }
+
+  return (
+    <section className="comparison" aria-labelledby="assessment-review-title">
+      <div className="assessment-column-heading">
+        <div>
+          <h3 id="assessment-review-title" className="eyebrow">Local review</h3>
+          <p className="muted small">Assessment ID: <code>{assessmentId}</code></p>
+        </div>
+        <span className={`tag ${status === 'CALIBRATED' ? 'tag-green' : status === 'REVIEWED' ? 'tag-amber' : ''}`}>{status}</span>
+      </div>
+      <p className="muted small">AI estimate không tự chuyển trạng thái. Chỉ local review mới mở calibration.</p>
+      <form className="form-panel" onSubmit={(event) => { event.preventDefault(); void submit('review'); }}>
+        <label htmlFor="assessment-reviewer">Reviewer local
+          <input id="assessment-reviewer" value={reviewer} onChange={(event) => setReviewer(event.target.value)} disabled={status === 'CALIBRATED'} required />
+        </label>
+        <label htmlFor="assessment-review-note">Ghi chú review
+          <textarea id="assessment-review-note" value={note} onChange={(event) => setNote(event.target.value)} rows={4} disabled={status === 'CALIBRATED'} required />
+        </label>
+        <fieldset>
+          <legend>Evidence provenance</legend>
+          <label htmlFor="assessment-provenance-reference">Reference
+            <input id="assessment-provenance-reference" value={reference} onChange={(event) => setReference(event.target.value)} disabled={status === 'CALIBRATED'} required />
+          </label>
+          <label htmlFor="assessment-provenance-locator">Locator
+            <input id="assessment-provenance-locator" value={locator} onChange={(event) => setLocator(event.target.value)} disabled={status === 'CALIBRATED'} />
+          </label>
+          <label htmlFor="assessment-provenance-rubric">Rubric version
+            <input id="assessment-provenance-rubric" value={rubricVersion} onChange={(event) => setRubricVersion(event.target.value)} disabled={status === 'CALIBRATED'} />
+          </label>
+        </fieldset>
+        <div className="form-actions">
+          <button className="button button-secondary" type="submit" disabled={!canReview}>{busy === 'review' ? 'Đang lưu…' : 'Lưu review'}</button>
+          <button className="button button-primary" type="button" onClick={() => void submit('calibrate')} disabled={!canCalibrate}>{busy === 'calibrate' ? 'Đang lưu…' : 'Calibrate'}</button>
+        </div>
+      </form>
+      <div aria-labelledby="assessment-evidence-title">
+        <h4 id="assessment-evidence-title" className="eyebrow">Evidence đã lưu</h4>
+        {evidenceItems.length ? <ul>{evidenceItems.map((item, index) => <li key={`${item.title}-${index}`}><strong>{item.title}</strong>{item.detail && <p>{item.detail}</p>}{item.provenanceText && <small>Provenance: {item.provenanceText}</small>}</li>)}</ul> : <p className="muted small">Chưa có evidence provenance.</p>}
+      </div>
+      {notice && <p className="live-message" role={notice.kind === 'error' ? 'alert' : 'status'} aria-live="polite">{notice.text}</p>}
     </section>
   );
 }
@@ -3233,6 +3412,23 @@ function AudioWaveform({ audio }: { audio: Blob | null }) {
 
 type ShadowingImportState = { phase: 'idle' | 'loading' | 'success' | 'error'; message: string };
 
+function ShadowingAlignmentPanel({ targetText, transcript, durationMs }: { targetText: string; transcript: string; durationMs: number | null }) {
+  const [result, setResult] = useState<{ matchedWords: string[]; omissions: string[]; additions: string[]; coverage: number; wpm: number | null; pause: null } | null>(null);
+  const [error, setError] = useState('');
+  async function align() {
+    setError('');
+    try {
+      const response = await fetch('/api/v1/shadowing/alignment', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ targetText, transcript, durationMs }) });
+      const body = await response.json();
+      if (!response.ok) throw new Error(body.error?.message ?? 'Không phân tích được alignment.');
+      setResult(body);
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : 'Không phân tích được alignment.');
+    }
+  }
+  return <div className="shadowing-transcript"><div className="panel-heading"><strong>Alignment evidence</strong><button className="text-button" type="button" onClick={() => void align()}>Phân tích</button></div>{result && <p className="muted small">Coverage {Math.round(result.coverage * 100)}% · {result.wpm ?? '—'} WPM · matched {result.matchedWords.length}</p>}{result?.omissions.length ? <p className="muted small">Thiếu: {result.omissions.join(', ')}</p> : null}{result?.additions.length ? <p className="muted small">Thừa: {result.additions.join(', ')}</p> : null}<p className="muted small">Pause: unavailable nếu STT không có segment timestamps. Không phải pronunciation score.</p>{error && <p className="shadowing-warning" role="alert">{error}</p>}</div>;
+}
+
 function ShadowingPage() {
   const { shadowingClips, shadowingClip, shadowingLoading, shadowingError, loadShadowingClips, createShadowingClip, submitShadowingAttempt } = useAppStore();
   const [youtubeUrl, setYoutubeUrl] = useState('');
@@ -3452,7 +3648,7 @@ function ShadowingPage() {
                   <span className="mono">{formatCaptionTime(currentCaption.startMs)}–{formatCaptionTime(currentCaption.endMs)}</span>
                 </div>
                 <div className="shadowing-video-frame">
-                  <iframe key={`${currentCaption.id}-${playerNonce}`} ref={playerRef} src={playerUrl} title={`YouTube Shadowing: ${currentCaption.text}`} allow="encrypted-media; picture-in-picture" allowFullScreen onLoad={() => { seekPlayer(); window.setTimeout(seekPlayer, 250); }} />
+                  <iframe key={`${currentCaption.id}-${playerNonce}`} ref={playerRef} src={playerUrl} title={`YouTube Shadowing: ${currentCaption.text}`} allow="encrypted-media; picture-in-picture" allowFullScreen />
                 </div>
                 <div className="shadowing-player-actions">
                   <button className="button button-secondary" type="button" onClick={() => { setCaptionIndex((index) => Math.max(0, index - 1)); setPlayerNonce((value) => value + 1); setAttempt(null); }} disabled={captionIndex === 0 || recording || uploading}><ChevronLeft size={16} /> Câu trước</button>
@@ -3474,7 +3670,7 @@ function ShadowingPage() {
                 {recordingUrl && <p className="muted small">Waveform hiển thị biên độ âm thanh, không phải so sánh phát âm.</p>}
                 {recordingStatus && <p className="shadowing-status" role="status">{recordingStatus}</p>}
                 {attempt?.recordingRef && <a className="text-button" href={attempt.recordingRef} target="_blank" rel="noopener noreferrer">Mở recording đã lưu</a>}
-                {attempt?.transcript && <div className="shadowing-transcript"><strong>Transcript</strong><p>{attempt.transcript}</p><span className="muted small">Đối chiếu thủ công với câu mục tiêu; chưa có pronunciation score.</span></div>}
+                {attempt?.transcript && <><div className="shadowing-transcript"><strong>Transcript</strong><p>{attempt.transcript}</p><span className="muted small">Đối chiếu thủ công với câu mục tiêu; chưa có pronunciation score.</span></div><ShadowingAlignmentPanel targetText={currentCaption.text} transcript={attempt.transcript} durationMs={attempt.durationMs} /></>}
                 {attempt?.status === 'FAILED' && <p className="shadowing-warning" role="status">Đã lưu audio nhưng STT unavailable ({attempt.error ?? 'STT_FAILED'}). Không suy diễn điểm phát âm.</p>}
               </div>
               <div className="panel shadowing-sentence-list">
@@ -3851,6 +4047,8 @@ function SettingsPage() {
           {resetNotice && <p className="live-message" role={resetNoticeIsError ? 'alert' : 'status'} aria-live="polite">{resetNotice}</p>}
         </section>
       </div>
+      <AgentRunPanel />
+      <LearnerMemoryPanel />
     </div>
   );
 }

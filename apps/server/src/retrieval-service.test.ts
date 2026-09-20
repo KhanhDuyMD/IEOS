@@ -8,6 +8,7 @@ describe('RAG retrieval', () => {
     const charStart = body.indexOf('TARGETED');
     const charEnd = charStart + 'TARGETED guidance'.length;
     const queries: Array<{ strings: readonly string[] }> = [];
+    const telemetry: Array<{ strings: readonly string[]; values: readonly unknown[] }> = [];
     const chunk = {
       id: 'lesson-chunk-1',
       ftsRowid: 7,
@@ -25,6 +26,10 @@ describe('RAG retrieval', () => {
         queries.push(query);
         return [{ rowid: 7, rank: -1 }];
       },
+      $executeRaw: async (query: { strings: readonly string[]; values: readonly unknown[] }) => {
+        telemetry.push(query);
+        return 1;
+      },
       contentChunk: { findMany: async () => [chunk] },
       lesson: { findUnique: async () => ({ bodyMarkdown: body }) },
     };
@@ -36,6 +41,24 @@ describe('RAG retrieval', () => {
     expect(skillFilter).toBeGreaterThanOrEqual(0);
     expect(skillFilter).toBeLessThan(sql.indexOf('LIMIT'));
     expect(citations[0]?.quote).toBe('TARGETED guidance');
+    expect(telemetry[0]?.strings.join('?')).toContain('INSERT INTO "MemoryRecallEvent"');
+    expect(telemetry[0]?.values).toEqual(expect.arrayContaining(['local-learner', 'content-fts', 1, false]));
+  });
+
+  it('records a miss when lexical retrieval has no candidates', async () => {
+    const telemetry: Array<{ strings: readonly string[]; values: readonly unknown[] }> = [];
+    const prisma = {
+      $queryRaw: async () => [],
+      $executeRaw: async (query: { strings: readonly string[]; values: readonly unknown[] }) => {
+        telemetry.push(query);
+        return 1;
+      },
+      contentChunk: { findMany: async () => [] },
+      lesson: { findUnique: async () => null },
+    };
+
+    await expect(searchTutorContext(prisma as never, 'unknown phrase', 'GRAMMAR')).resolves.toEqual([]);
+    expect(telemetry[0]?.values).toEqual(expect.arrayContaining(['local-learner', 'content-fts', 0, true]));
   });
 
   it('fails when rehydrated source no longer matches the stored hash', async () => {

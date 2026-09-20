@@ -3,6 +3,8 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { Prisma, type PrismaClient } from '@prisma/client';
 import type { Skill, TutorCitation } from '@ielts/shared';
+import { config } from './config';
+import { recordMemoryRecallEvent } from './learner-memory-service';
 
 const root = path.resolve(__dirname, '../../..');
 
@@ -26,7 +28,10 @@ function matchQuery(query: string): string {
 
 export async function searchTutorContext(prisma: PrismaClient, query: string, skill: Skill, limit = 5): Promise<TutorCitation[]> {
   const match = matchQuery(query);
-  if (!match) return [];
+  if (!match) {
+    await recordMemoryRecallEvent(prisma, { learnerId: config.learnerId, query, source: 'content-fts', candidateCount: 0, miss: true });
+    return [];
+  }
   const rows = await prisma.$queryRaw<Array<{ rowid: number; rank: number }>>(
     Prisma.sql`SELECT "ContentChunkFts".rowid, bm25("ContentChunkFts") AS rank
       FROM "ContentChunkFts"
@@ -36,6 +41,7 @@ export async function searchTutorContext(prisma: PrismaClient, query: string, sk
       ORDER BY rank
       LIMIT ${limit}`,
   );
+  await recordMemoryRecallEvent(prisma, { learnerId: config.learnerId, query, source: 'content-fts', candidateCount: rows.length, miss: rows.length === 0 });
   const chunks = await prisma.contentChunk.findMany({ where: { ftsRowid: { in: rows.map((row) => row.rowid) } }, include: { contentSource: true } });
   const byRowid = new Map(chunks.map((chunk) => [chunk.ftsRowid, chunk]));
   const citations: TutorCitation[] = [];
