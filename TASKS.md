@@ -223,3 +223,8 @@
 - [x] Implemented deterministic `PAIR_IN_EITHER_ORDER` scoring in `packages/core/src/mock-scoring.ts`, `apps/server/src/mock-service.ts`, and `scripts/forms/validate_mock_forms.py` with unit tests (`packages/core/src/mock-scoring.test.ts`, `apps/server/src/mock-service.test.ts`, `scripts/forms/test_validate_mock_forms.py`).
 - [x] Extracted `MockPage.tsx`, `PracticePage.tsx`, `ShadowingPage.tsx`, and `shared-ui.tsx` from `apps/web/src/App.tsx` (4,369 → 2,124 lines).
 - [x] Added isolated Playwright E2E smoke suite (`playwright.config.ts`, `tests/e2e/web-server.mjs` using `scripts/backup_sqlite.py`, `tests/e2e/smoke.spec.ts`, `vitest.config.ts`, `pnpm run test:e2e`).
+
+## 2026-11-29 Refactor & Mock 4 (Cambridge 17 Test 1) Milestone
+
+- [x] Split `apps/web/src/store.ts` (1,290 → 679 lines) into `store-api.ts`, `store-mock-storage.ts`, and `store-types.ts`; split `apps/server/src/mock-service.ts` (1,234 → 514 lines) into `mock-types.ts`, `mock-catalog.ts`, and `mock-results.ts`.
+- [x] Built, validated (`readyForImport: true`, `fullMockReady: true`), backed up (`data/backups/ielts-pre-cam17.db`), and imported **Mock 4 (`cambridge-17-test-1`, 85 items)** into `data/ielts.db` (`Exercise: 1033 -> 1118`, `getMockReadiness` = `READY`, `getContentHealth` = `PASS` with 0 errors), wired into `apps/web/src/MockPage.tsx`, and verified with `pnpm test` (51/51 files, 418/418 tests), `pnpm lint`, `pnpm typecheck`, `pnpm build`, and `unittest` (22/22).

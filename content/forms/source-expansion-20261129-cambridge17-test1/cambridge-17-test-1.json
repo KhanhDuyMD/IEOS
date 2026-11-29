@@ -1,0 +1,2843 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-17-test-1",
+  "title": "IELTS Compass Academic Mock 4 (Cambridge 17 Test 1, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 17/Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "bytes": 2950946,
+      "catalogSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": 144
+    },
+    "audioArchive": {
+      "sourceId": "src-f5326dacfe673023",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 17/Audio cam 17.zip",
+      "sha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+      "bytes": 113006798,
+      "catalogSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+      "memberCountForTest1": 4,
+      "members": {
+        "1": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio1.mp3",
+          "memberSha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+          "memberBytes": 6631564,
+          "memberCrc32": "b138b71f",
+          "locator": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio1.mp3"
+        },
+        "2": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio2.mp3",
+          "memberSha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+          "memberBytes": 6604042,
+          "memberCrc32": "bb26c082",
+          "locator": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio2.mp3"
+        },
+        "3": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio3.mp3",
+          "memberSha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+          "memberBytes": 7096102,
+          "memberCrc32": "b80edaaa",
+          "locator": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio3.mp3"
+        },
+        "4": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t1_audio4.mp3",
+          "memberSha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+          "memberBytes": 7278748,
+          "memberCrc32": "92a1c1b3",
+          "locator": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+          "audioSourceId": "src-9350436887a0f99f",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio4.mp3"
+        }
+      }
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-1ffde4687b619c79",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge17-test1/ELT_IELTS17_t1_audio1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio1.mp3",
+        "sha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+        "bytes": 6631564,
+        "archiveSourceId": "src-f5326dacfe673023",
+        "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+        "member": "ELT_IELTS17_t1_audio1.mp3"
+      },
+      "2": {
+        "sourceId": "src-7b764207e5b8c125",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge17-test1/ELT_IELTS17_t1_audio2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio2.mp3",
+        "sha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+        "bytes": 6604042,
+        "archiveSourceId": "src-f5326dacfe673023",
+        "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+        "member": "ELT_IELTS17_t1_audio2.mp3"
+      },
+      "3": {
+        "sourceId": "src-f1aa0111c60d1f72",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge17-test1/ELT_IELTS17_t1_audio3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio3.mp3",
+        "sha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+        "bytes": 7096102,
+        "archiveSourceId": "src-f5326dacfe673023",
+        "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+        "member": "ELT_IELTS17_t1_audio3.mp3"
+      },
+      "4": {
+        "sourceId": "src-9350436887a0f99f",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge17-test1/ELT_IELTS17_t1_audio4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio4.mp3",
+        "sha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+        "bytes": 7278748,
+        "archiveSourceId": "src-f5326dacfe673023",
+        "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+        "member": "ELT_IELTS17_t1_audio4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-cf31513ddd0f9427",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+    "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+    "listeningLocator": "pdf-page=119;test=1;skill=LISTENING",
+    "readingLocator": "pdf-page=120;test=1;skill=READING"
+  },
+  "audio": {
+    "src-1ffde4687b619c79": {
+      "sourceId": "src-1ffde4687b619c79",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio1.mp3",
+      "sha256": "17ec074f002d649b64d4e0baec0998d455a6a1931784ed9bdc8a8bb4654c8448",
+      "bytes": 6631564
+    },
+    "src-7b764207e5b8c125": {
+      "sourceId": "src-7b764207e5b8c125",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio2.mp3",
+      "sha256": "d48d78102986b29028415c12abdc263eda52fa45fa55c409313ebe94a240fdbe",
+      "bytes": 6604042
+    },
+    "src-f1aa0111c60d1f72": {
+      "sourceId": "src-f1aa0111c60d1f72",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio3.mp3",
+      "sha256": "4e838a43ba51b29044bc0cf360162abff09ae940d9aab47ea3793d29c9e24e71",
+      "bytes": 7096102
+    },
+    "src-9350436887a0f99f": {
+      "sourceId": "src-9350436887a0f99f",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test1\\ELT_IELTS17_t1_audio4.mp3",
+      "sha256": "c134309c1582e47757757765afe76df022110192befacd62aa851741351f7f1f",
+      "bytes": 7278748
+    }
+  },
+  "passages": {
+    "pdf-pages=16-17;test=1;reading-passage=1": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": [
+        16,
+        17
+      ],
+      "locator": "pdf-pages=16-17;test=1;reading-passage=1"
+    },
+    "pdf-pages=20-21;test=1;reading-passage=2": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": [
+        20,
+        21
+      ],
+      "locator": "pdf-pages=20-21;test=1;reading-passage=2"
+    },
+    "pdf-pages=24-25;test=1;reading-passage=3": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": [
+        24,
+        25
+      ],
+      "locator": "pdf-pages=24-25;test=1;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=10;test=1;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-1ffde4687b619c79",
+      "audioSourceId": "src-1ffde4687b619c79",
+      "audioLocator": "zip-member=ELT_IELTS17_t1_audio1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 litter",
+          "answer": "litter",
+          "answerKeyText": "litter",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Regular activities — Beach\nQuestion 1. making sure the beach does not have ______ on it"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 dogs",
+          "answer": "dogs",
+          "answerKeyText": "dogs",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Regular activities — Beach\nQuestion 2. no ______."
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 insects",
+          "answer": "insects",
+          "answerKeyText": "insects",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Regular activities — Nature reserve\nQuestion 3. next task is taking action to attract ______ to the place"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 butterflies",
+          "answer": "butterflies",
+          "answerKeyText": "butterflies",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Regular activities — Nature reserve\nQuestion 4. identifying types of ______."
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 wall",
+          "answer": "wall",
+          "answerKeyText": "wall",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Regular activities — Nature reserve\nQuestion 5. building a new ______."
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 island",
+          "answer": "island",
+          "answerKeyText": "island",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Forthcoming events — Saturday\nQuestion 6. walk across the sands and reach the ______."
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 boots",
+          "answer": "boots",
+          "answerKeyText": "boots",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Forthcoming events — Saturday\nQuestion 7. wear appropriate ______."
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 beginners",
+          "answer": "beginners",
+          "answerKeyText": "beginners",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Forthcoming events — Woodwork session\nQuestion 8. suitable for ______ to participate in"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 spoons",
+          "answer": "spoons",
+          "answerKeyText": "spoons",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Forthcoming events — Woodwork session\nQuestion 9. making ______ out of wood"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=10",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "10 35 / thirty five",
+          "answer": [
+            "35",
+            "thirty five"
+          ],
+          "answerKeyText": "35 / thirty five",
+          "audioRef": "src-1ffde4687b619c79",
+          "audioSourceId": "src-1ffde4687b619c79",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nBuckworth Conservation Group — Forthcoming events — Woodwork session\nQuestion 10. cost of session (no camping): £ ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=11;test=1;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-7b764207e5b8c125",
+      "audioSourceId": "src-7b764207e5b8c125",
+      "audioLocator": "zip-member=ELT_IELTS17_t1_audio2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nChoose the correct letter, A, B or C.\n\nBoat trip round Tasmania\nQuestion 11. What is the maximum number of people who can stand on each side of the boat?\n\nA. 9\nB. 15\nC. 18"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nChoose the correct letter, A, B or C.\n\nBoat trip round Tasmania\nQuestion 12. What colour are the tour boats?\n\nA. dark red\nB. jet black\nC. light green"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nChoose the correct letter, A, B or C.\n\nBoat trip round Tasmania\nQuestion 13. Which lunchbox is suitable for someone who doesn’t eat meat or fish?\n\nA. Lunchbox 1\nB. Lunchbox 2\nC. Lunchbox 3"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nChoose the correct letter, A, B or C.\n\nBoat trip round Tasmania\nQuestion 14. What should people do with their litter?\n\nA. take it home\nB. hand it to a member of staff\nC. put it in the bins provided on the boat"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=15-16",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "15&16 IN EITHER ORDER: A, D",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L15",
+              "L16"
+            ],
+            "answers": [
+              "A",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=15-16"
+          },
+          "answerKeyText": "A, D",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=15-16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 15 and 16\n\nChoose TWO letters, A–E. Give one letter for each of questions 15 and 16; the two letters may be entered in either order.\n\nBoat trip round Tasmania\nQuestion 15 (of 15 and 16). Which TWO features of the lighthouse does Lou mention?\n\nA. why it was built\nB. who built it\nC. how long it took to build\nD. who staffed it\nE. what it was built with"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=15-16",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "15&16 IN EITHER ORDER: A, D",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L15",
+              "L16"
+            ],
+            "answers": [
+              "A",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=15-16"
+          },
+          "answerKeyText": "A, D",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=15-16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 15 and 16\n\nChoose TWO letters, A–E. Give one letter for each of questions 15 and 16; the two letters may be entered in either order.\n\nBoat trip round Tasmania\nQuestion 16 (of 15 and 16). Which TWO features of the lighthouse does Lou mention?\n\nA. why it was built\nB. who built it\nC. how long it took to build\nD. who staffed it\nE. what it was built with"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=17-18",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "17&18 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L17",
+              "L18"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=17-18"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=17-18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 17 and 18\n\nChoose TWO letters, A–E. Give one letter for each of questions 17 and 18; the two letters may be entered in either order.\n\nBoat trip round Tasmania\nQuestion 17 (of 17 and 18). Which TWO types of creature might come close to the boat?\n\nA. sea eagles\nB. fur seals\nC. dolphins\nD. whales\nE. penguins"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=17-18",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "17&18 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L17",
+              "L18"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=17-18"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=17-18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 17 and 18\n\nChoose TWO letters, A–E. Give one letter for each of questions 17 and 18; the two letters may be entered in either order.\n\nBoat trip round Tasmania\nQuestion 18 (of 17 and 18). Which TWO types of creature might come close to the boat?\n\nA. sea eagles\nB. fur seals\nC. dolphins\nD. whales\nE. penguins"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: D, E",
+          "answer": null,
+          "answerCandidates": [
+            "D",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "D",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "D, E",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 19 and 20\n\nChoose TWO letters, A–E. Give one letter for each of questions 19 and 20; the two letters may be entered in either order.\n\nBoat trip round Tasmania\nQuestion 19 (of 19 and 20). Which TWO points does Lou make about the caves?\n\nA. Only large tourist boats can visit them.\nB. The entrances to them are often blocked.\nC. It is too dangerous for individuals to go near them.\nD. Someone will explain what is inside them.\nE. They cannot be reached on foot."
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: D, E",
+          "answer": null,
+          "answerCandidates": [
+            "D",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "D",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=119;test=1;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "D, E",
+          "audioRef": "src-7b764207e5b8c125",
+          "audioSourceId": "src-7b764207e5b8c125",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 19 and 20\n\nChoose TWO letters, A–E. Give one letter for each of questions 19 and 20; the two letters may be entered in either order.\n\nBoat trip round Tasmania\nQuestion 20 (of 19 and 20). Which TWO points does Lou make about the caves?\n\nA. Only large tourist boats can visit them.\nB. The entrances to them are often blocked.\nC. It is too dangerous for individuals to go near them.\nD. Someone will explain what is inside them.\nE. They cannot be reached on foot."
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=13;test=1;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-f1aa0111c60d1f72",
+      "audioSourceId": "src-f1aa0111c60d1f72",
+      "audioLocator": "zip-member=ELT_IELTS17_t1_audio3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nWork experience for veterinary science students\nQuestion 21. What problem did both Diana and Tim have when arranging their work experience?\n\nA. making initial contact with suitable farms\nB. organising transport to and from the farm\nC. finding a placement for the required length of time"
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nWork experience for veterinary science students\nQuestion 22. Tim was pleased to be able to help\n\nA. a lamb that had a broken leg.\nB. a sheep that was having difficulty giving birth.\nC. a newly born lamb that was having trouble feeding."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nWork experience for veterinary science students\nQuestion 23. Diana says the sheep on her farm\n\nA. were of various different varieties.\nB. were mainly reared for their meat.\nC. had better quality wool than sheep on the hills."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nWork experience for veterinary science students\nQuestion 24. What did the students learn about adding supplements to chicken feed?\n\nA. These should only be given if specially needed.\nB. It is worth paying extra for the most effective ones.\nC. The amount given at one time should be limited."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nWork experience for veterinary science students\nQuestion 25. What happened when Diana was working with dairy cows?\n\nA. She identified some cows incorrectly.\nB. She accidentally threw some milk away.\nC. She made a mistake when storing milk."
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nWork experience for veterinary science students\nQuestion 26. What did both farmers mention about vets and farming?\n\nA. Vets are failing to cope with some aspects of animal health.\nB. There needs to be a fundamental change in the training of vets.\nC. Some jobs could be done by the farmer rather than by a vet."
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nWhat opinion do the students give about each of the following modules on their veterinary science course? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.\n\nOpinions\nA. Tim found this easier than expected.\nB. Tim thought this was not very clearly organised.\nC. Diana may do some further study on this.\nD. They both found the reading required for this was difficult.\nE. Tim was shocked at something he learned on this module.\nF. They were both surprised how little is known about some aspects of this.\n\nModules on Veterinary Science course\nQuestion 27. Medical terminology"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nWhat opinion do the students give about each of the following modules on their veterinary science course? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.\n\nOpinions\nA. Tim found this easier than expected.\nB. Tim thought this was not very clearly organised.\nC. Diana may do some further study on this.\nD. They both found the reading required for this was difficult.\nE. Tim was shocked at something he learned on this module.\nF. They were both surprised how little is known about some aspects of this.\n\nModules on Veterinary Science course\nQuestion 28. Diet and nutrition"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nWhat opinion do the students give about each of the following modules on their veterinary science course? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.\n\nOpinions\nA. Tim found this easier than expected.\nB. Tim thought this was not very clearly organised.\nC. Diana may do some further study on this.\nD. They both found the reading required for this was difficult.\nE. Tim was shocked at something he learned on this module.\nF. They were both surprised how little is known about some aspects of this.\n\nModules on Veterinary Science course\nQuestion 29. Animal disease"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-f1aa0111c60d1f72",
+          "audioSourceId": "src-f1aa0111c60d1f72",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nWhat opinion do the students give about each of the following modules on their veterinary science course? Choose FOUR answers from the box and write the correct letter, A–F, next to questions 27–30.\n\nOpinions\nA. Tim found this easier than expected.\nB. Tim thought this was not very clearly organised.\nC. Diana may do some further study on this.\nD. They both found the reading required for this was difficult.\nE. Tim was shocked at something he learned on this module.\nF. They were both surprised how little is known about some aspects of this.\n\nModules on Veterinary Science course\nQuestion 30. Wildlife medication"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=15;test=1;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-9350436887a0f99f",
+      "audioSourceId": "src-9350436887a0f99f",
+      "audioLocator": "zip-member=ELT_IELTS17_t1_audio4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 puzzle",
+          "answer": "puzzle",
+          "answerKeyText": "puzzle",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Labyrinths compared with mazes\nQuestion 31. Mazes are a type of ______."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 logic",
+          "answer": "logic",
+          "answerKeyText": "logic",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Labyrinths compared with mazes\nQuestion 32. ______ is needed to navigate through a maze"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 confusion",
+          "answer": "confusion",
+          "answerKeyText": "confusion",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Labyrinths compared with mazes\nQuestion 33. the word ‘maze’ is derived from a word meaning a feeling of ______."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 meditation",
+          "answer": "meditation",
+          "answerKeyText": "meditation",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Labyrinths compared with mazes\nQuestion 34. Labyrinths represent a journey through life — they have frequently been used in ______ and prayer"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 stone",
+          "answer": "stone",
+          "answerKeyText": "stone",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Early examples of the labyrinth spiral\nQuestion 35. Ancient carvings on ______ have been found across many cultures"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 coins",
+          "answer": "coins",
+          "answerKeyText": "coins",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Early examples of the labyrinth spiral\nQuestion 36. Ancient Greeks used the symbol on ______."
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 tree",
+          "answer": "tree",
+          "answerKeyText": "tree",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Walking labyrinths\nQuestion 37. The largest surviving example of a turf labyrinth once had a big ______ at its centre"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 breathing",
+          "answer": "breathing",
+          "answerKeyText": "breathing",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Labyrinths nowadays\nQuestion 38. Believed to have a beneficial impact on mental and physical health, e.g., walking a maze can reduce a person’s ______ rate"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 paper",
+          "answer": "paper",
+          "answerKeyText": "paper",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Labyrinths nowadays\nQuestion 39. patients who can’t walk can use ‘finger labyrinths’ made from ______."
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 anxiety",
+          "answer": "anxiety",
+          "answerKeyText": "anxiety",
+          "audioRef": "src-9350436887a0f99f",
+          "audioSourceId": "src-9350436887a0f99f",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=119;test=1;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nLabyrinths — Labyrinths nowadays\nQuestion 40. research has shown that Alzheimer’s sufferers experience less ______."
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=16-17;test=1;skill=READING;passage=1",
+      "passageRef": "pdf-pages=16-17;test=1;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 population",
+          "answer": "population",
+          "answerKeyText": "population",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=18;test=1;skill=READING;question=1",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nThe London underground railway\nQuestion 1. The problem: The ______ of London increased rapidly between 1800 and 1850."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 suburbs",
+          "answer": "suburbs",
+          "answerKeyText": "suburbs",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=18;test=1;skill=READING;question=2",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nThe London underground railway\nQuestion 2. The proposed solution: Building the railway would make it possible to move people to better housing in the ______."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 businessmen",
+          "answer": "businessmen",
+          "answerKeyText": "businessmen",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=18;test=1;skill=READING;question=3",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nThe London underground railway\nQuestion 3. The proposed solution: A number of ______ agreed with Pearson’s idea."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 funding",
+          "answer": "funding",
+          "answerKeyText": "funding",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=18;test=1;skill=READING;question=4",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nThe London underground railway\nQuestion 4. The proposed solution: The company initially had problems getting the ______ needed for the project."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 press",
+          "answer": "press",
+          "answerKeyText": "press",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=18;test=1;skill=READING;question=5",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nThe London underground railway\nQuestion 5. The proposed solution: Negative articles about the project appeared in the ______."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=18;test=1;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 soil",
+          "answer": "soil",
+          "answerKeyText": "soil",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=18;test=1;skill=READING;question=6",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nThe London underground railway\nQuestion 6. The construction: With the completion of the brick arch, the tunnel was covered with ______."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=7",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 7. Other countries had built underground railways before the Metropolitan line opened."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=8",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 8. More people than predicted travelled on the Metropolitan line on the first day."
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=9",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 9. The use of ventilation shafts failed to prevent pollution in the tunnels."
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=10",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 10. A different approach from the ‘cut and cover’ technique was required in London’s central area."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=11",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 11. The windows on City & South London trains were at eye level."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=12",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 12. The City & South London Railway was a financial success."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=13",
+            "passageLocator": "pdf-pages=16-17;test=1;reading-passage=1",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — The London underground railway\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 13. Trains on the ‘Tuppenny Tube’ nearly always ran on time."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=20-21;test=1;skill=READING;passage=2",
+      "passageRef": "pdf-pages=20-21;test=1;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=14",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nReading Passage 2 has seven sections, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 14–17 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 14. a mention of negative attitudes towards stadium building projects"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=15",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nReading Passage 2 has seven sections, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 14–17 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 15. figures demonstrating the environmental benefits of a certain stadium"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=16",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nReading Passage 2 has seven sections, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 14–17 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 16. examples of the wide range of facilities available at some new stadiums"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=17",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nReading Passage 2 has seven sections, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 14–17 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 17. reference to the disadvantages of the stadiums built during a certain era"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 fortress",
+          "answer": "fortress",
+          "answerKeyText": "fortress",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=18",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 18–22 on your answer sheet.\n\nRoman amphitheatres\nThe Roman stadiums of Europe have proved very versatile. The amphitheatre of Arles, for example, was converted first into a [18] ______, then into a residential area and finally into an arena where spectators could watch [19] ______. Meanwhile, the arena in Verona, one of the oldest Roman amphitheatres, is famous today as a venue where [20] ______ is performed. The site of Lucca’s amphitheatre has also been used for many purposes over the centuries, including the storage of [21] ______. It is now a market square with [22] ______ and homes incorporated into the remains of the Roman amphitheatre.\n\nQuestion 18. Write the answer for gap [18]."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 bullfights",
+          "answer": "bullfights",
+          "answerKeyText": "bullfights",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=19",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 18–22 on your answer sheet.\n\nRoman amphitheatres\nThe Roman stadiums of Europe have proved very versatile. The amphitheatre of Arles, for example, was converted first into a [18] ______, then into a residential area and finally into an arena where spectators could watch [19] ______. Meanwhile, the arena in Verona, one of the oldest Roman amphitheatres, is famous today as a venue where [20] ______ is performed. The site of Lucca’s amphitheatre has also been used for many purposes over the centuries, including the storage of [21] ______. It is now a market square with [22] ______ and homes incorporated into the remains of the Roman amphitheatre.\n\nQuestion 19. Write the answer for gap [19]."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 opera",
+          "answer": "opera",
+          "answerKeyText": "opera",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=20",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 18–22 on your answer sheet.\n\nRoman amphitheatres\nThe Roman stadiums of Europe have proved very versatile. The amphitheatre of Arles, for example, was converted first into a [18] ______, then into a residential area and finally into an arena where spectators could watch [19] ______. Meanwhile, the arena in Verona, one of the oldest Roman amphitheatres, is famous today as a venue where [20] ______ is performed. The site of Lucca’s amphitheatre has also been used for many purposes over the centuries, including the storage of [21] ______. It is now a market square with [22] ______ and homes incorporated into the remains of the Roman amphitheatre.\n\nQuestion 20. Write the answer for gap [20]."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 salt",
+          "answer": "salt",
+          "answerKeyText": "salt",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=21",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 18–22 on your answer sheet.\n\nRoman amphitheatres\nThe Roman stadiums of Europe have proved very versatile. The amphitheatre of Arles, for example, was converted first into a [18] ______, then into a residential area and finally into an arena where spectators could watch [19] ______. Meanwhile, the arena in Verona, one of the oldest Roman amphitheatres, is famous today as a venue where [20] ______ is performed. The site of Lucca’s amphitheatre has also been used for many purposes over the centuries, including the storage of [21] ______. It is now a market square with [22] ______ and homes incorporated into the remains of the Roman amphitheatre.\n\nQuestion 21. Write the answer for gap [21]."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 shops",
+          "answer": "shops",
+          "answerKeyText": "shops",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=22",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 18–22 on your answer sheet.\n\nRoman amphitheatres\nThe Roman stadiums of Europe have proved very versatile. The amphitheatre of Arles, for example, was converted first into a [18] ______, then into a residential area and finally into an arena where spectators could watch [19] ______. Meanwhile, the arena in Verona, one of the oldest Roman amphitheatres, is famous today as a venue where [20] ______ is performed. The site of Lucca’s amphitheatre has also been used for many purposes over the centuries, including the storage of [21] ______. It is now a market square with [22] ______ and homes incorporated into the remains of the Roman amphitheatre.\n\nQuestion 22. Write the answer for gap [22]."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: C, D",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R23",
+              "R24"
+            ],
+            "answers": [
+              "C",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=120;test=1;skill=READING;questions=23-24"
+          },
+          "answerKeyText": "C, D",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=23",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=23-24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Write the correct letters in boxes 23 and 24 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 23 (of 23 and 24). When comparing twentieth-century stadiums to ancient amphitheatres in Section D, which TWO negative features does the writer mention?\n\nA. They are less imaginatively designed.\nB. They are less spacious.\nC. They are in less convenient locations.\nD. They are less versatile.\nE. They are made of less durable materials."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: C, D",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R23",
+              "R24"
+            ],
+            "answers": [
+              "C",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=120;test=1;skill=READING;questions=23-24"
+          },
+          "answerKeyText": "C, D",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=24",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=23-24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Write the correct letters in boxes 23 and 24 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 24 (of 23 and 24). When comparing twentieth-century stadiums to ancient amphitheatres in Section D, which TWO negative features does the writer mention?\n\nA. They are less imaginatively designed.\nB. They are less spacious.\nC. They are in less convenient locations.\nD. They are less versatile.\nE. They are made of less durable materials."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=25-26",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "25&26 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R25",
+              "R26"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=120;test=1;skill=READING;questions=25-26"
+          },
+          "answerKeyText": "B, E",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=25",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=25-26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nQuestions 25 and 26\n\nChoose TWO letters, A–E. Write the correct letters in boxes 25 and 26 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 25 (of 25 and 26). Which TWO advantages of modern stadium design does the writer mention?\n\nA. offering improved amenities for the enjoyment of sports events\nB. bringing community life back into the city environment\nC. facilitating research into solar and wind energy solutions\nD. enabling local residents to reduce their consumption of electricity\nE. providing a suitable site for the installation of renewable power generators"
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=25-26",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "25&26 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R25",
+              "R26"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=120;test=1;skill=READING;questions=25-26"
+          },
+          "answerKeyText": "B, E",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=26",
+            "passageLocator": "pdf-pages=20-21;test=1;reading-passage=2",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=25-26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Stadiums: past, present and future\n\nQuestions 25 and 26\n\nChoose TWO letters, A–E. Write the correct letters in boxes 25 and 26 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 26 (of 25 and 26). Which TWO advantages of modern stadium design does the writer mention?\n\nA. offering improved amenities for the enjoyment of sports events\nB. bringing community life back into the city environment\nC. facilitating research into solar and wind energy solutions\nD. enabling local residents to reduce their consumption of electricity\nE. providing a suitable site for the installation of renewable power generators"
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=24-25;test=1;skill=READING;passage=3",
+      "passageRef": "pdf-pages=24-25;test=1;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=27",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nComplete the summary using the list of phrases, A–J, below. Write the correct letter, A–J, in boxes 27–31 on your answer sheet.\n\nThe story behind the hunt for Charles II\nCharles II’s father was executed by the Parliamentarian forces in 1649. Charles II then formed a [27] ______ with the Scots, and in order to become King of Scots, he abandoned an important [28] ______ that was held by his father and had contributed to his father’s death. The opposing sides then met outside Worcester in 1651. The battle led to a [29] ______ for the Parliamentarians and Charles had to flee for his life. A [30] ______ was offered for Charles’s capture, but after six weeks spent in hiding, he eventually managed to reach the [31] ______ of continental Europe.\n\nList of phrases:\nA. military innovation\nB. large reward\nC. widespread conspiracy\nD. relative safety\nE. new government\nF. decisive victory\nG. political debate\nH. strategic alliance\nI. popular solution\nJ. religious conviction\n\nQuestion 27. Choose the letter for gap [27]."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 J",
+          "answer": "J",
+          "answerKeyText": "J",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=28",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nComplete the summary using the list of phrases, A–J, below. Write the correct letter, A–J, in boxes 27–31 on your answer sheet.\n\nThe story behind the hunt for Charles II\nCharles II’s father was executed by the Parliamentarian forces in 1649. Charles II then formed a [27] ______ with the Scots, and in order to become King of Scots, he abandoned an important [28] ______ that was held by his father and had contributed to his father’s death. The opposing sides then met outside Worcester in 1651. The battle led to a [29] ______ for the Parliamentarians and Charles had to flee for his life. A [30] ______ was offered for Charles’s capture, but after six weeks spent in hiding, he eventually managed to reach the [31] ______ of continental Europe.\n\nList of phrases:\nA. military innovation\nB. large reward\nC. widespread conspiracy\nD. relative safety\nE. new government\nF. decisive victory\nG. political debate\nH. strategic alliance\nI. popular solution\nJ. religious conviction\n\nQuestion 28. Choose the letter for gap [28]."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=29",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nComplete the summary using the list of phrases, A–J, below. Write the correct letter, A–J, in boxes 27–31 on your answer sheet.\n\nThe story behind the hunt for Charles II\nCharles II’s father was executed by the Parliamentarian forces in 1649. Charles II then formed a [27] ______ with the Scots, and in order to become King of Scots, he abandoned an important [28] ______ that was held by his father and had contributed to his father’s death. The opposing sides then met outside Worcester in 1651. The battle led to a [29] ______ for the Parliamentarians and Charles had to flee for his life. A [30] ______ was offered for Charles’s capture, but after six weeks spent in hiding, he eventually managed to reach the [31] ______ of continental Europe.\n\nList of phrases:\nA. military innovation\nB. large reward\nC. widespread conspiracy\nD. relative safety\nE. new government\nF. decisive victory\nG. political debate\nH. strategic alliance\nI. popular solution\nJ. religious conviction\n\nQuestion 29. Choose the letter for gap [29]."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=30",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nComplete the summary using the list of phrases, A–J, below. Write the correct letter, A–J, in boxes 27–31 on your answer sheet.\n\nThe story behind the hunt for Charles II\nCharles II’s father was executed by the Parliamentarian forces in 1649. Charles II then formed a [27] ______ with the Scots, and in order to become King of Scots, he abandoned an important [28] ______ that was held by his father and had contributed to his father’s death. The opposing sides then met outside Worcester in 1651. The battle led to a [29] ______ for the Parliamentarians and Charles had to flee for his life. A [30] ______ was offered for Charles’s capture, but after six weeks spent in hiding, he eventually managed to reach the [31] ______ of continental Europe.\n\nList of phrases:\nA. military innovation\nB. large reward\nC. widespread conspiracy\nD. relative safety\nE. new government\nF. decisive victory\nG. political debate\nH. strategic alliance\nI. popular solution\nJ. religious conviction\n\nQuestion 30. Choose the letter for gap [30]."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=31",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nComplete the summary using the list of phrases, A–J, below. Write the correct letter, A–J, in boxes 27–31 on your answer sheet.\n\nThe story behind the hunt for Charles II\nCharles II’s father was executed by the Parliamentarian forces in 1649. Charles II then formed a [27] ______ with the Scots, and in order to become King of Scots, he abandoned an important [28] ______ that was held by his father and had contributed to his father’s death. The opposing sides then met outside Worcester in 1651. The battle led to a [29] ______ for the Parliamentarians and Charles had to flee for his life. A [30] ______ was offered for Charles’s capture, but after six weeks spent in hiding, he eventually managed to reach the [31] ______ of continental Europe.\n\nList of phrases:\nA. military innovation\nB. large reward\nC. widespread conspiracy\nD. relative safety\nE. new government\nF. decisive victory\nG. political debate\nH. strategic alliance\nI. popular solution\nJ. religious conviction\n\nQuestion 31. Choose the letter for gap [31]."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=32",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 32–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 32. Charles chose Pepys for the task because he considered him to be trustworthy."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=33",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 32–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 33. Charles’s personal recollection of the escape lacked sufficient detail."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=34",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 32–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 34. Charles indicated to Pepys that he had planned his escape before the battle."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=35",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 32–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 35. The inclusion of Charles’s account is a positive aspect of the book."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=36",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 36–40 on your answer sheet.\n\nTo catch a king\nQuestion 36. What is the reviewer’s main purpose in the first paragraph?\n\nA. to describe what happened during the Battle of Worcester\nB. to give an account of the circumstances leading to Charles II’s escape\nC. to provide details of the Parliamentarians’ political views\nD. to compare Charles II’s beliefs with those of his father"
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=37",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 36–40 on your answer sheet.\n\nTo catch a king\nQuestion 37. Why does the reviewer include examples of the fugitives’ behaviour in the third paragraph?\n\nA. to explain how close Charles II came to losing his life\nB. to suggest that Charles II’s supporters were badly prepared\nC. to illustrate how the events of the six weeks are brought to life\nD. to argue that certain aspects are not as well known as they should be"
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=38",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 36–40 on your answer sheet.\n\nTo catch a king\nQuestion 38. What point does the reviewer make about Charles II in the fourth paragraph?\n\nA. He chose to celebrate what was essentially a defeat.\nB. He misunderstood the motives of his opponents.\nC. He aimed to restore people’s faith in the monarchy.\nD. He was driven by a desire to be popular."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=39",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 36–40 on your answer sheet.\n\nTo catch a king\nQuestion 39. What does the reviewer say about Charles Spencer in the fifth paragraph?\n\nA. His decision to write the book comes as a surprise.\nB. He takes an unbiased approach to the subject matter.\nC. His descriptions of events would be better if they included more detail.\nD. He chooses language that is suitable for a twenty-first-century audience."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=40",
+            "passageLocator": "pdf-pages=24-25;test=1;reading-passage=3",
+            "answerKeyLocator": "pdf-page=120;test=1;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — To catch a king\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 36–40 on your answer sheet.\n\nTo catch a king\nQuestion 40. When the reviewer says the book ‘doesn’t quite hit the mark’, she is making the point that\n\nA. it overlooks the impact of events on ordinary people.\nB. it lacks an analysis of prevalent views on monarchy.\nC. it omits any references to the deceit practised by Charles II during his time in hiding.\nD. it fails to address whether Charles II’s experiences had a lasting influence on him."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=28;test=1;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=28;test=1;skill=WRITING;task_1",
+          "title": "Diagram: Norbiton industrial area now and planned future development.",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=28;test=1;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe maps below show an industrial area in the town of Norbiton, and planned future development of the site.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nSee the original maps in the local source PDF on page 28."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=29;test=1;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=29;test=1;skill=WRITING;task_2",
+          "title": "Essay: taking risks.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=29;test=1;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIt is important for people to take risks, both in their professional lives and their personal lives.\n\nDo you think the advantages of taking risks outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_1",
+          "title": "Topic: History.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: History\n\n- What did you study in history lessons when you were at school?\n- Did you enjoy studying history at school? [Why/Why not?]\n- How often do you watch TV programmes about history now? [Why/Why not?]\n- What period in history would you like to learn more about? [Why?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_2",
+          "title": "Cue card: the neighbourhood you lived in as a child.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe the neighbourhood you lived in when you were a child.\n\nYou should say:\n- where in your town/city the neighbourhood was\n- what kind of people lived there\n- what it was like to live in this neighbourhood\n\nand explain whether you would like to live in this neighbourhood in the future.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_3",
+          "title": "Discussion: neighbours and facilities in cities.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=30;test=1;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nNeighbours\n- What sort of things can neighbours do to help each other?\n- How well do people generally know their neighbours in your country?\n- How important do you think it is to have good neighbours?\n\nFacilities in cities\n- Which facilities are most important to people living in cities?\n- How does shopping in small local shops differ from shopping in large city centre shops?\n- Do you think that children should always go to the school nearest to where they live?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioArchiveAndMemberHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys carried from the audited skeleton (PDF pages 119-120); prompts transcribed from and visually checked against the rendered PDF pages 10-30.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

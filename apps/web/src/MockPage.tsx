@@ -32,6 +32,7 @@ const mockTestSetOptions = [
   { value: 'ieos-composite-academic-mock-1', label: 'Mock 1 · Cambridge 11 Test 1' },
   { value: 'ieos-composite-mock-2', label: 'Mock 2 · Cambridge 11 Test 3' },
   { value: 'cambridge-12-test-8', label: 'Mock 3 · Cambridge 12 Test 8' },
+  { value: 'cambridge-17-test-1', label: 'Mock 4 · Cambridge 17 Test 1' },
 ] as const;
 
 type MockDifficulty = (typeof mockDifficultyOptions)[number]['value'];
