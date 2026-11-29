@@ -1,16 +1,16 @@
 # IELTS Compass
 
-Local-first IELTS Academic tutor targeting Overall 7.0.
+Ứng dụng gia sư IELTS Academic chạy local-first, hướng tới mục tiêu Overall 7.0.
 
-Current MVP path:
+Luồng MVP cốt lõi:
 
 ```text
-SQLite learner state -> adaptive plan -> Writing Task 2 -> structured assessment -> error memory
+Trạng thái học viên (SQLite) -> Kế hoạch học thích ứng -> Writing Task 2 -> Chấm điểm có cấu trúc -> Bộ nhớ lỗi sai
 ```
 
-## Run
+## Khởi chạy
 
-Requirements: Node.js LTS and pnpm.
+Yêu cầu: Node.js LTS, pnpm và Python (để chạy các script kiểm tra/xử lý nội dung qua `requirements.txt`).
 
 ```powershell
 pnpm install
@@ -18,32 +18,33 @@ pnpm run db:setup
 pnpm run dev
 ```
 
-Database guard: `db:setup` runs tracked Prisma migrations, additively reconciles the legacy content schema, then seeds. The reconciliation preserves existing rows and can be rerun. Back up the selected database before migration work; `pnpm run db:push` stays explicit and is not part of normal setup.
+Bảo vệ cơ sở dữ liệu: `db:setup` chạy các migration Prisma đã theo dõi, bổ sung tương thích cho schema nội dung cũ rồi thực hiện seed. Quá trình này giữ nguyên dữ liệu hiện có và có thể chạy lại nhiều lần. Hãy sao lưu cơ sở dữ liệu trước khi migrate; `pnpm run db:push` chỉ dùng thủ công, không nằm trong quy trình setup mặc định.
 
-SQLite target: setup commands, seed, runtime, content importers and the FTS indexer share one resolver: `DATABASE_URL` first, otherwise `<IEOS_ROOT>/data/ielts.db`, otherwise this checkout's `data/ielts.db`. A relative `file:` path is resolved against this checkout's `prisma` directory, regardless of the command's working directory or `IEOS_ROOT`. Use raw Prisma paths, for example `$env:DATABASE_URL = 'file:D:/IEOS sandbox/học tập.sqlite'`; spaces, Unicode and percent characters are literal, not URL-decoded. Authority-style `file://` URLs, query/fragment syntax and ambiguous Windows drive-relative paths are rejected. Content source paths stay checkout-relative; explicit backup/repair database arguments and portable staging snapshots retain their existing meaning. `db:generate` and `build` do not prepare or connect to a database. Direct Prisma CLI calls require an explicit `DATABASE_URL`; prefer the `db:*` commands above.
+Đích SQLite: các lệnh setup, seed, runtime, script import nội dung và FTS indexer dùng chung một bộ phân giải: ưu tiên `DATABASE_URL`, kế đến `<IEOS_ROOT>/data/ielts.db`, và cuối cùng là `data/ielts.db` trong thư mục dự án. Đường dẫn `file:` tương đối được phân giải theo thư mục `prisma` của dự án, bất kể thư mục làm việc hiện tại hay `IEOS_ROOT`. Sử dụng đường dẫn Prisma thô (ví dụ `$env:DATABASE_URL = 'file:D:/IEOS sandbox/học tập.sqlite'`); khoảng trắng, ký tự Unicode và dấu `%` được giữ nguyên, không giải mã URL. Các URL dạng `file://` có authority, cú pháp query/fragment và đường dẫn Windows tương đối theo ổ đĩa không rõ ràng sẽ bị từ chối. Đường dẫn nguồn nội dung giữ tương đối theo repo; tham số backup/repair tường minh và snapshot portable giữ nguyên cơ chế hiện tại. `db:generate` và `build` không tạo hay kết nối database. Khi gọi trực tiếp Prisma CLI cần truyền `DATABASE_URL` tường minh; ưu tiên dùng các lệnh `db:*` ở trên.
 
-Tutor planning: refreshing a plan preserves unfinished tasks. A Diagnostic-created plan waits in the queue and starts when the current plan is finished. Transcript-only Speaking feedback leaves overall band, acoustic fluency and pronunciation ungraded.
+Lập kế hoạch Tutor: làm mới kế hoạch sẽ giữ lại các nhiệm vụ chưa hoàn thành. Kế hoạch được tạo từ Diagnostic sẽ nằm trong hàng đợi và tự kích hoạt khi kế hoạch hiện tại kết thúc. Phản hồi Speaking chỉ có transcript sẽ để trống overall band, acoustic fluency và pronunciation.
 
-Open `http://127.0.0.1:5173`.
+Mở trình duyệt tại `http://127.0.0.1:5173`.
 
-Mock Provider works without internet. API server defaults to `127.0.0.1:3210`.
-Server and launcher bind to localhost only. `IEOS_HOST` cannot enable LAN access; no authentication exists.
+Mock Provider hoạt động ngoại tuyến không cần Internet. API server mặc định chạy ở `127.0.0.1:3210`.
+Server và launcher chỉ bind trên `localhost`. `IEOS_HOST` không thể mở truy cập LAN; hệ thống không có lớp xác thực.
 
-Windows launcher: double-click `IELTSCompass.exe`. Tray menu exposes `Open` / `Exit`. Requires .NET Framework 4.x, Node.js LTS, pnpm, and project path `D:\IEOS` (override with `IEOS_ROOT`). Rebuild with `pnpm run package:exe`.
+Windows launcher: nhấp đúp `IELTSCompass.exe`. Menu khay hệ thống có `Open` / `Exit`. Yêu cầu .NET Framework 4.x, Node.js LTS, pnpm và đường dẫn dự án `D:\IEOS` (có thể ghi đè bằng `IEOS_ROOT`). Build lại bằng `pnpm run package:exe`.
 
-## Checks
+## Kiểm tra
 
 ```powershell
 pnpm run lint
 pnpm run typecheck
 pnpm run test
+pnpm run test:e2e
 pnpm run build
 ```
 
-## Scope
+## Phạm vi
 
-Implemented: local profile, SQLite persistence, provider boundary, dashboard, adaptive plan, six-skill Practice, Band 5.0–7.0 Lesson Roadmap (`/lessons`), imported lesson/exercise loops, Diagnostic baseline, Academic Mock exams (Mock 1–3), multi-draft Writing Task 2 assessment, Speaking browser & local Whisper STT, YouTube Shadowing, Tutor RAG chat, structured agent logs, error notebook, progress history, and Settings (with light/dark theme).
+Đã triển khai: hồ sơ học tập cục bộ, lưu trữ SQLite, lớp trừu tượng AI provider, bảng điều khiển, kế hoạch học thích ứng, luyện tập 6 kỹ năng, Lộ trình bài học Band 5.0–7.0 (`/lessons`), vòng lặp bài học/bài tập đã import, bài kiểm tra đầu vào Diagnostic, thi thử Academic Mock (Mock 1–3) kèm chấm điểm cặp không theo thứ tự `PAIR_IN_EITHER_ORDER`, chấm Writing Task 2 nhiều bản nháp, Speaking qua trình duyệt & Whisper STT cục bộ, YouTube Shadowing, chat Tutor RAG, log agent có cấu trúc, sổ tay lỗi sai, lịch sử tiến độ và Cài đặt (gồm giao diện Sáng/Tối).
 
-Deferred: semantic embeddings, `PAIR_IN_EITHER_ORDER` Mock scoring / full Cambridge test-bank ingestion, and optional Writing Examiner grading inside Mock exams.
+Tạm hoãn: semantic embeddings, nạp toàn bộ kho đề Cambridge mở rộng và tùy chọn chấm Writing Examiner tự động bên trong bài thi Mock.
 
-See `docs/ARCHITECTURE.md`, `docs/DEVELOPMENT.md`, and `TASKS.md`.
+Xem thêm `docs/ARCHITECTURE.md`, `docs/DEVELOPMENT.md` và `TASKS.md`.
