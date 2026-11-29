@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "achieve-reported-speech-practice",
+  "title": "Grammar Lesson: Reported Speech",
+  "level": "IELTS 5.5-7.0",
+  "practiceOnly": true,
+  "skills": ["GRAMMAR"],
+  "topic": "Reported speech, tense backshift, and indirect questions",
+  "objectives": [
+    "Report statements while preserving speaker, time, and meaning.",
+    "Apply common tense and modal backshifts after a past reporting verb.",
+    "Form indirect questions with statement word order."
+  ],
+  "concepts": [
+    {
+      "name": "A reliable conversion sequence",
+      "explanation": "First identify who is speaking and who is listening; then adjust pronouns and time/place words; finally check the verb form. Example: 'I am drafting a plan,' Mei said. → Mei said she was drafting a plan."
+    },
+    {
+      "name": "Common backshifts",
+      "explanation": "After a past reporting verb, present continuous commonly becomes past continuous, present perfect becomes past perfect, will becomes would, can becomes could, and must for obligation becomes had to. Example: 'I have checked the figures,' Omar said. → Omar said he had checked the figures."
+    },
+    {
+      "name": "Pronouns and time references",
+      "explanation": "Change words only when the reporting situation requires it: today may become that day, tomorrow may become the next day, and this may become that. Example: 'I will send you the chart tomorrow,' Nina told Ben. → Nina told Ben she would send him the chart the next day."
+    },
+    {
+      "name": "Indirect questions and exceptions",
+      "explanation": "Keep a question word, but use statement order and remove do/does/did inversion: 'Where can I find the archive?' → Leah asked where she could find the archive. Do not backshift mechanically when a statement is still presented as generally true; the source allows either present or past in that case."
+    }
+  ],
+  "steps": [
+    { "type": "recall", "instruction": "Underline the speaker, listener, verb tense, and time word in one direct statement.", "minutes": 3 },
+    { "type": "teach", "instruction": "Apply the conversion sequence: reporting verb, pronouns, backshift, then time/place references.", "minutes": 8 },
+    { "type": "guided", "instruction": "Convert one statement and one wh-question; check that the indirect question uses statement order.", "minutes": 5 },
+    { "type": "independent", "instruction": "Complete the six original multiple-choice transformations.", "minutes": 7 },
+    { "type": "review", "instruction": "Label each change and note whether any general fact can remain in the present tense.", "minutes": 4 }
+  ],
+  "exercises": [
+    {
+      "id": "reported-01",
+      "type": "mcq",
+      "prompt": "Maya said, \"I am preparing for the exam.\" Choose the accurate report.",
+      "options": [
+        "Maya said that she was preparing for the exam.",
+        "Maya said that she is prepare for the exam.",
+        "Maya said that I was preparing for the exam.",
+        "Maya said that she had prepared for the exam."
+      ],
+      "answer": "Maya said that she was preparing for the exam.",
+      "explanation": "The present continuous usually shifts to the past continuous after a past reporting verb; the pronoun changes to match Maya.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "Reported statements: continuous tense",
+        "difficulty": 4,
+        "band": 5.5,
+        "source": { "sourceId": "src-336d082be2c7403b", "title": "Achieve IELTS - Grammar and Vocabulary.pdf", "locator": "PDF pp.76-78, Grammar A31; newly authored practice item" },
+        "rights": { "status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Personal-use source; redistribution forbidden" },
+        "answerKey": { "kind": "exact", "sourceLocator": "PDF p.76, reported-speech tense table; answer newly authored" },
+        "explanation": "The present continuous usually shifts to the past continuous after a past reporting verb; the pronoun changes to match Maya."
+      }
+    },
+    {
+      "id": "reported-02",
+      "type": "mcq",
+      "prompt": "Omar said, \"I have sent the report.\" Choose the accurate report.",
+      "options": [
+        "Omar said that he sent the report yesterday.",
+        "Omar told that he has sent the report.",
+        "Omar said that he had sent the report.",
+        "Omar said that I had sent the report."
+      ],
+      "answer": "Omar said that he had sent the report.",
+      "explanation": "The present perfect normally shifts to the past perfect in this reported statement.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "Reported statements: perfect tense",
+        "difficulty": 4,
+        "band": 5.5,
+        "source": { "sourceId": "src-336d082be2c7403b", "title": "Achieve IELTS - Grammar and Vocabulary.pdf", "locator": "PDF p.76, Grammar A31; newly authored practice item" },
+        "rights": { "status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Personal-use source; redistribution forbidden" },
+        "answerKey": { "kind": "exact", "sourceLocator": "PDF p.76, present-perfect to past-perfect pattern; answer newly authored" },
+        "explanation": "The present perfect normally shifts to the past perfect in this reported statement."
+      }
+    },
+    {
+      "id": "reported-03",
+      "type": "mcq",
+      "prompt": "The tutor told the students, \"You can use this room today.\" Choose the accurate report.",
+      "options": [
+        "The tutor told the students they can use this room yesterday.",
+        "The tutor told the students that they could use that room that day.",
+        "The tutor said the students could use that room tomorrow.",
+        "The tutor told that the students could use that room that day."
+      ],
+      "answer": "The tutor told the students that they could use that room that day.",
+      "explanation": "Can changes to could, while this and today adjust to the new reporting context.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "Reported statements: modal and time reference",
+        "difficulty": 5,
+        "band": 6.0,
+        "source": { "sourceId": "src-336d082be2c7403b", "title": "Achieve IELTS - Grammar and Vocabulary.pdf", "locator": "PDF p.76, Grammar A31; newly authored practice item" },
+        "rights": { "status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Personal-use source; redistribution forbidden" },
+        "answerKey": { "kind": "exact", "sourceLocator": "PDF p.76, modal and demonstrative shifts; answer newly authored" },
+        "explanation": "Can changes to could, while this and today adjust to the new reporting context."
+      }
+    },
+    {
+      "id": "reported-04",
+      "type": "mcq",
+      "prompt": "Nina told Ben, \"I will call you tomorrow.\" Choose the accurate report.",
+      "options": [
+        "Nina told Ben that he would call her tomorrow.",
+        "Nina said Ben she will call him tomorrow.",
+        "Nina told Ben that she would call him the next day.",
+        "Nina told Ben that I would call you the next day."
+      ],
+      "answer": "Nina told Ben that she would call him the next day.",
+      "explanation": "Will normally changes to would, and the pronouns and time reference follow the original speaker and listener.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "Reported statements: future reference",
+        "difficulty": 5,
+        "band": 6.0,
+        "source": { "sourceId": "src-336d082be2c7403b", "title": "Achieve IELTS - Grammar and Vocabulary.pdf", "locator": "PDF p.76, Grammar A31; newly authored practice item" },
+        "rights": { "status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Personal-use source; redistribution forbidden" },
+        "answerKey": { "kind": "exact", "sourceLocator": "PDF p.76, will-to-would example; answer newly authored" },
+        "explanation": "Will normally changes to would, and the pronouns and time reference follow the original speaker and listener."
+      }
+    },
+    {
+      "id": "reported-05",
+      "type": "mcq",
+      "prompt": "Leah asked the librarian, \"Where can I find the reference books?\" Choose the accurate report.",
+      "options": [
+        "Leah asked the librarian where could she find the reference books.",
+        "Leah asked the librarian where she can find the reference books.",
+        "Leah asked the librarian where did she find the reference books.",
+        "Leah asked the librarian where she could find the reference books."
+      ],
+      "answer": "Leah asked the librarian where she could find the reference books.",
+      "explanation": "An indirect question uses statement order after the question word, and can shifts to could.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "Reported questions: word order",
+        "difficulty": 5,
+        "band": 6.0,
+        "source": { "sourceId": "src-336d082be2c7403b", "title": "Achieve IELTS - Grammar and Vocabulary.pdf", "locator": "PDF pp.76-78, Grammar A31; newly authored practice item" },
+        "rights": { "status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Personal-use source; redistribution forbidden" },
+        "answerKey": { "kind": "exact", "sourceLocator": "PDF p.78, reported-question practice; answer newly authored" },
+        "explanation": "An indirect question uses statement order after the question word, and can shifts to could."
+      }
+    },
+    {
+      "id": "reported-06",
+      "type": "mcq",
+      "prompt": "Mina said, \"I must submit the form tonight.\" Choose the accurate report.",
+      "options": [
+        "Mina said that she must submitted the form tonight.",
+        "Mina said that I had to submit the form that night.",
+        "Mina told that she had to submit the form that night.",
+        "Mina said that she had to submit the form that night."
+      ],
+      "answer": "Mina said that she had to submit the form that night.",
+      "explanation": "Must expressing obligation commonly changes to had to; tonight shifts to that night.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "GRAMMAR",
+        "part": "Reported statements: obligation",
+        "difficulty": 5,
+        "band": 6.0,
+        "source": { "sourceId": "src-336d082be2c7403b", "title": "Achieve IELTS - Grammar and Vocabulary.pdf", "locator": "PDF p.76, Grammar A31; newly authored practice item" },
+        "rights": { "status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Personal-use source; redistribution forbidden" },
+        "answerKey": { "kind": "exact", "sourceLocator": "PDF p.76, must-to-had-to example; answer newly authored" },
+        "explanation": "Must expressing obligation commonly changes to had to; tonight shifts to that night."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-336d082be2c7403b"],
+    "locators": ["source-sha256:41f30eb13caca908da9214962f63b01709990120420e00f82c1008c263f2c0ee", "PDF pp.76-78, Grammar A31: Reported Speech"],
+    "rightsStatus": "LICENSED",
+    "storagePolicy": "FULL_TEXT_ALLOWED",
+    "method": "model-assisted",
+    "extractorVersion": "source-practice-v1"
+  }
+}

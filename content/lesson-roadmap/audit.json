@@ -1,0 +1,341 @@
+{
+  "date": "2026-10-03",
+  "status": "COMPLETE",
+  "modules": 18,
+  "exercises": 90,
+  "references": 21,
+  "stages": [
+    "5.0–5.5",
+    "5.5–6.5",
+    "6.5–7.0"
+  ],
+  "maf": {
+    "authors": 18,
+    "planning": "Initial researcher plan from inspected source excerpts; planner endpoint returned final acceptance plan with internal discussion/critique. Its plan-only output did not constitute file verification.",
+    "workers": "14 raw responses and four runtime success/audit completion records recovered after app restart.",
+    "stage1": "Two MCQ defects repaired; targeted re-audit PASS. Other 28 had no reported defect; Codex inspected files.",
+    "stage2": "Malformed possessives repaired; other 29 had no reported defect. Codex verified final files.",
+    "stage3": "Direct full-payload audit found one missing-context question; repaired question re-audit and internal auditor PASS. Other29 had no reported defect.",
+    "limits": "Several automatic summary audits were NOT VERIFIED without file evidence; broad read-only audits timed out. No blanket claim all auto-audits passed."
+  },
+  "codeRepairs": [
+    "Owned-row guards on imports",
+    "Exact single SHA token validation",
+    "Monotonic progress",
+    "Selected-lesson async reply guards",
+    "Detail retry and error reset"
+  ],
+  "validation": {
+    "lint": "PASS",
+    "typecheck": "PASS",
+    "tests": 132,
+    "testFiles": 32,
+    "build": "PASS",
+    "sourceValidator": "PASS",
+    "rawSourceHashes": 21,
+    "idempotentImport": "PASS",
+    "backupCreated": false
+  },
+  "api": {
+    "modules": 18,
+    "correctKeysGraded": 90,
+    "wrongAnswerRejected": true,
+    "detailAnswerKeysHidden": true,
+    "pdfSourcesOpened": 6,
+    "detailMedianMs": 5.6,
+    "mock": {
+      "id": "academic-mock-v1",
+      "title": "IELTS Compass Academic Mock 1 (composite)",
+      "status": "READY",
+      "durationSeconds": 9900,
+      "sections": [
+        {
+          "skill": "LISTENING",
+          "available": 40,
+          "required": 40,
+          "hasStimulus": true,
+          "stimulusRefs": [
+            {
+              "kind": "AUDIO",
+              "ref": "CAMBRIDGE IELTS/CAMBRIDGE 11/IELTS11_Test1_Section1.mp3"
+            },
+            {
+              "kind": "PASSAGE",
+              "ref": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf"
+            },
+            {
+              "kind": "AUDIO",
+              "ref": "CAMBRIDGE IELTS/CAMBRIDGE 11/IELTS11_Test1_Section2.mp3"
+            },
+            {
+              "kind": "AUDIO",
+              "ref": "CAMBRIDGE IELTS/CAMBRIDGE 11/IELTS11_Test1_Section3.mp3"
+            },
+            {
+              "kind": "AUDIO",
+              "ref": "CAMBRIDGE IELTS/CAMBRIDGE 11/IELTS11_Test1_Section4.mp3"
+            }
+          ]
+        },
+        {
+          "skill": "READING",
+          "available": 40,
+          "required": 40,
+          "hasStimulus": true,
+          "stimulusRefs": [
+            {
+              "kind": "PASSAGE",
+              "ref": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf"
+            }
+          ]
+        },
+        {
+          "skill": "WRITING",
+          "available": 2,
+          "required": 2,
+          "hasStimulus": true,
+          "stimulusRefs": []
+        },
+        {
+          "skill": "SPEAKING",
+          "available": 3,
+          "required": 3,
+          "hasStimulus": true,
+          "stimulusRefs": []
+        }
+      ],
+      "blockers": []
+    },
+    "qaSessions": [
+      "cmusbjexp000dfa1ocxlysf6l",
+      "cmusbjey4000hfa1oyiljif4r",
+      "cmusbjez3000lfa1ozoabptel",
+      "cmusbjezu000pfa1ov38xzojp",
+      "cmusbjf04000tfa1o237h5h8h",
+      "cmusbjf13000xfa1oaiw4g5fd",
+      "cmusbjf1r0011fa1oxiit6utl",
+      "cmusbjf270015fa1ohe7syg20",
+      "cmusbjf2v0019fa1ohh742prx",
+      "cmusbjf3k001dfa1on2w4a8uw",
+      "cmusbjf4h001hfa1oytmms1j8",
+      "cmusbjf58001lfa1ob19l04da",
+      "cmusbjf5x001pfa1oz33yup81",
+      "cmusbjf6n001tfa1odsvgpsgc",
+      "cmusbjf72001xfa1ofo83x9bp",
+      "cmusbjf870021fa1oarmx2ed1",
+      "cmusbjf8p0025fa1o6vl73pnt",
+      "cmusbjf9d0029fa1ooumjru78",
+      "cmusbjfd7002dfa1o7v5a8c73",
+      "cmusbjfdt002hfa1onwbotrnz",
+      "cmusbjfed002lfa1orwuu1d8c",
+      "cmusbjfew002pfa1o4nnil4s0",
+      "cmusbjffb002tfa1oqm14nh4e",
+      "cmusbjffz002xfa1ohqlc0upg",
+      "cmusbjfgp0031fa1oxcnqz9sa",
+      "cmusbjfhh0035fa1opg34wna4",
+      "cmusbjfi00039fa1o2w08lai8",
+      "cmusbjfif003dfa1oapvz4fln",
+      "cmusbjfj3003hfa1o3v30ugg9",
+      "cmusbjfjs003lfa1oniazbopb",
+      "cmusbjfkj003pfa1o9000u1n8",
+      "cmusbjfl3003tfa1ogjwdq6n3",
+      "cmusbjflq003xfa1olqn3qfrc",
+      "cmusbjfmf0041fa1o1utdmx17",
+      "cmusbjfn30045fa1oe17zk1ug",
+      "cmusbjfo50049fa1od5o6u2jo",
+      "cmusbjfoq004dfa1o15cf1dbe",
+      "cmusbjfpe004hfa1omvcwizlq",
+      "cmusbjfq2004lfa1o96otplk0",
+      "cmusbjfqp004pfa1oniqwb332",
+      "cmusbjfrj004tfa1o3k0skkst",
+      "cmusbjfs6004xfa1ocdn71c84",
+      "cmusbjfsl0051fa1oui4d158i",
+      "cmusbjfsz0055fa1o68pnahhu",
+      "cmusbjfte0059fa1opmv648aq",
+      "cmusbjfug005dfa1opyk8iqp5",
+      "cmusbjfv3005hfa1ov3qlnesm",
+      "cmusbjfvw005lfa1ojtqtqgcu",
+      "cmusbjfw6005pfa1ogyowuasx",
+      "cmusbjfx1005tfa1opfgw6z7f",
+      "cmusbjfxy005xfa1os9fjt7ia",
+      "cmusbjfyk0061fa1okofmk0r2",
+      "cmusbjfz00065fa1o406lsfh2",
+      "cmusbjfzq0069fa1ofb8ewat2",
+      "cmusbjg0e006dfa1okxuzc75x",
+      "cmusbjg16006hfa1o9ym1n4bt",
+      "cmusbjg1r006lfa1ol5wirf7h",
+      "cmusbjg2i006pfa1oaqm2nsk9",
+      "cmusbjg2w006tfa1oeeot18yo",
+      "cmusbjg3b006xfa1ov6d1vop1",
+      "cmusbjg420071fa1oypv0qbzk",
+      "cmusbjg4n0075fa1owey3z6t1",
+      "cmusbjg5a0079fa1oe0g08r91",
+      "cmusbjg5y007dfa1oofzd2aks",
+      "cmusbjg6n007hfa1ohdau9t5o",
+      "cmusbjg7e007lfa1o6t3xu9rg",
+      "cmusbjg7x007pfa1od59lcdau",
+      "cmusbjg8m007tfa1o9bpaa8fy",
+      "cmusbjg99007xfa1ov7ckcc3d",
+      "cmusbjg9w0081fa1oqf34t2ty",
+      "cmusbjgap0085fa1oo50cu5jy",
+      "cmusbjgb80089fa1orge6vjbf",
+      "cmusbjgbx008dfa1ozjtu66u6",
+      "cmusbjgck008hfa1o5ffrtmrc",
+      "cmusbjgd0008lfa1og502p6n6",
+      "cmusbjgdt008pfa1oh73nfe85",
+      "cmusbjgeb008tfa1osimu7x31",
+      "cmusbjgez008xfa1ot5ylz8rs",
+      "cmusbjgfx0091fa1ofjgeicdx",
+      "cmusbjggm0095fa1oc1tqqxpc",
+      "cmusbjghf0099fa1o8y4s75i8",
+      "cmusbjghz009dfa1ogva7a0e9",
+      "cmusbjgio009hfa1ox7e6b9v7",
+      "cmusbjgjc009lfa1osc583vtw",
+      "cmusbjgka009pfa1oqys287us",
+      "cmusbjgl5009tfa1o9yqb9om2",
+      "cmusbjgln009xfa1odcvfhzey",
+      "cmusbjgmc00a1fa1omvqupphl",
+      "cmusbjgmy00a5fa1oecl76mjc",
+      "cmusbjgnl00a9fa1od06wdow3",
+      "cmusbjgod00adfa1oemhsi9xg"
+    ],
+    "qaSessionsRemoved": 91,
+    "latestQuestionRepairGraded": true
+  },
+  "browser": {
+    "stageTabs": [
+      6,
+      6,
+      6
+    ],
+    "skillFilter": true,
+    "search": true,
+    "emptySearchState": true,
+    "quizWrongThenCorrect": true,
+    "progressStartCompleteReload": true,
+    "lateStartPreservesCompleted": "COMPLETED",
+    "referencesVisible": true,
+    "mobileWidth": 390,
+    "mobileScrollWidth": 375,
+    "mobileLessonNavigation": true,
+    "ownedQaSessionsRemoved": [
+      "cmusbm73800ahfa1og2qwhrxm",
+      "cmusbmdmp00alfa1ompp8f2f7",
+      "lesson-roadmap-local-learner-roadmap-s3-grammar"
+    ]
+  },
+  "database": {
+    "counts": {
+      "ContentSource": 144,
+      "Lesson": 91,
+      "Exercise": 607,
+      "ContentCitation": 348,
+      "StudySession": 1,
+      "Attempt": 0,
+      "Assessment": 0,
+      "SkillState": 6,
+      "SkillAssessmentHistory": 0,
+      "SpeakingRecording": 0,
+      "WritingSubmission": 0,
+      "ErrorPattern": 0,
+      "VocabularyItem": 0
+    },
+    "existingTablesUnchanged": [
+      "ContentSource",
+      "Lesson",
+      "Exercise",
+      "ContentCitation",
+      "StudySession",
+      "Attempt",
+      "Assessment",
+      "SkillState",
+      "SkillAssessmentHistory",
+      "SpeakingRecording",
+      "WritingSubmission",
+      "ErrorPattern",
+      "VocabularyItem"
+    ],
+    "integrity": "ok",
+    "foreignKeyErrors": 0,
+    "latestReadingRepairImported": true,
+    "backupCreated": false
+  },
+  "repairs": [
+    {
+      "module": "roadmap-s1-writing",
+      "issue": "q04 had two arithmetically correct options",
+      "repair": "changed dance difference distractor to 16 instead of 17; converted all question prompts to English with explicit chart data, removed raw markdown emphasis"
+    },
+    {
+      "module": "roadmap-s1-listening",
+      "issue": "q02 inferred age group without evidence",
+      "repair": "eligible person/group answer category"
+    },
+    {
+      "module": "roadmap-s1-reading",
+      "issue": "whole-key MCQ scoring described as per-item; P1 unsupported noise/contradictory timing",
+      "repair": "removed automatic per-pair scoring, retained manual checking, corrected timing and key to activity/schedules"
+    },
+    {
+      "module": "roadmap-s1-speaking",
+      "issue": "corrupted Vietnamese, missing Part1 coverage, q03 multiple complete cue answers, q05 inferred duration from outline",
+      "repair": "restored readable original teaching, added Part1 question, made missing reaction unique, stated 130 spoken words/minute hypothetical calculation and require real timing"
+    },
+    {
+      "module": "roadmap-s1-vocabulary",
+      "issue": "q03 furniture/hallway distractors also natural",
+      "repair": "replaced with unambiguously mismatched temperature/weather collocations"
+    },
+    {
+      "module": "roadmap-s2-reading",
+      "issue": "P5 did not establish resource differences, S2 reason relation unclear",
+      "repair": "made contrasted food resources explicit and stated safety tests as reason for delayed planting"
+    },
+    {
+      "module": "roadmap-s2-writing",
+      "issue": "Vietnamese prompts and no self-contained process specification/purpose",
+      "repair": "English prompts with explicit original six-stage sequence and non-drinking purpose"
+    },
+    {
+      "module": "roadmap-s1-listening",
+      "issue": "MAF reviewer: q05 depended on q03 script",
+      "repair": "q05 now includes its own correction excerpt"
+    },
+    {
+      "module": "roadmap-s1-reading",
+      "issue": "MAF reviewer: q04 volunteer status not explicit",
+      "repair": "new evidence explicitly says local volunteers counted swifts"
+    },
+    {
+      "module": "roadmap-s2-speaking",
+      "issue": "MAF reviewer found malformed possessives in final worker rewrite of q01",
+      "repair": "children?s → children's; adults? views → adults' views in all affected key/options"
+    },
+    {
+      "module": "roadmap-s3-listening",
+      "issue": "first worker draft repeated basic predictions and mishandled word/time instruction",
+      "repair": "MAF architect revised to academic discourse, qualified conclusions, evidence notes and recovery with original self-contained lecture rehearsals"
+    },
+    {
+      "module": "roadmap-s3-writing",
+      "issue": "Vietnamese encoding corruption in production step and q03 explanation; question-mark quote corruption",
+      "repair": "restored readable Vietnamese and quotation punctuation"
+    },
+    {
+      "module": "roadmap-s3-vocabulary",
+      "issue": "all five step instructions corrupted",
+      "repair": "rewrote readable steps and tied checkpoint to 4/5 provided questions plus six original sentences"
+    },
+    {
+      "module": "roadmap-s3-speaking",
+      "issue": "coherent order can admit several narrative structures",
+      "repair": "q01 now specifies chronological class/preparation/activity/result/reaction order"
+    },
+    {
+      "module": "roadmap-s3-reading",
+      "issue": "MAF direct audit found standalone sentence role labels unsupported",
+      "repair": "Provided four paragraphs with supporting context; direct re-audit PASS"
+    }
+  ],
+  "bandPolicy": "Curriculum targets only; self-reported completion does not assess IELTS band. Printed Listening rehearals do not measure listening skill."
+}

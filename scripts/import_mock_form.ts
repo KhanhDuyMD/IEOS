@@ -1,12 +1,13 @@
-import { copyFile, readFile, realpath, stat } from 'node:fs/promises';
-import { constants } from 'node:fs';
+import { readFile, realpath, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { PrismaClient } from '@prisma/client';
+import { resolveSqliteTarget } from '../apps/server/src/db/sqlite-target';
 import { z } from 'zod';
+import { backupSqliteDatabase } from './import_verified_mock';
 
 const root = path.resolve(__dirname, '..');
 const sourceRoot = path.resolve('D:/IELTS');
-const databasePath = path.join(root, 'data', 'ielts.db');
+const { databaseFilePath: databasePath, databaseUrl } = resolveSqliteTarget();
 const manifestPath = path.join(root, 'content', 'forms', 'cambridge-11-test-1.json');
 const catalogPath = path.join(root, 'content', 'source_catalog.json');
 const rightsPath = path.join(root, 'content', 'rights_override.json');
@@ -223,14 +224,14 @@ function buildProvenance(manifest: Manifest, item: z.infer<typeof itemSchema>): 
 
 async function backupDatabase(): Promise<string> {
   const backupPath = path.join(path.dirname(databasePath), `ielts.db.backup-${stamp()}.sqlite`);
-  await copyFile(databasePath, backupPath, constants.COPYFILE_EXCL);
+  backupSqliteDatabase(databasePath, backupPath);
   return backupPath;
 }
 
 async function importForm(): Promise<void> {
   const { manifest, catalog, rights } = await loadManifest();
   const { externalIds } = await validateManifest(manifest, catalog);
-  const prisma = new PrismaClient({ datasources: { db: { url: `file:${databasePath.replace(/\\/g, '/')}` } } });
+  const prisma = new PrismaClient({ datasources: { db: { url: databaseUrl } } });
   try {
     const existing = await prisma.exercise.findMany({ where: { externalId: { in: externalIds } }, select: { externalId: true, source: true, provenanceJson: true } });
     for (const row of existing) {

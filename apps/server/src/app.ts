@@ -1,4 +1,5 @@
 import express from 'express';
+import { isIP } from 'node:net';
 import pinoHttp from 'pino-http';
 import { z } from 'zod';
 import { createProvider } from '@ielts/ai-core';
@@ -18,6 +19,7 @@ import {
   getPracticeExercises,
   getPracticeExerciseLesson,
   getWritingExercise,
+  PracticeExerciseError,
   addVocabulary,
   extractVocabulary,
   getVocabulary,
@@ -28,14 +30,17 @@ import {
   submitPracticeAttempt,
   updateProfile,
   resetLearningProgress,
+  saveWritingDraft,
+  WritingDraftError,
 } from './repositories';
-import { getDiagnosticPlanJob, refreshStudyPlan, updateDiagnosticPlanJob } from './planner-service';
+import { claimDiagnosticPlanJobRerun, getDiagnosticPlanJob, refreshStudyPlan } from './planner-service';
 import { answerTutorChat, createDiagnosticStudyPlan, enqueueDiagnosticStudyPlan } from './tutor-service';
 import { completeDiagnostic, completeDiagnosticRetest, getLatestDiagnosticResult, startDiagnostic, startDiagnosticRetest } from './diagnostic-service';
 import { mockRecordingMaxBytes, mockRecordingMimeTypes, transcribeLocalAudio } from './stt-service';
 import { getMockReadiness, getMockRecording, getMockSession, leaveMockSession, MockServiceError, prepareMockSession, saveMockRecording, saveMockResponses, startMockSession, startPreparedMockSession, submitMockSession } from './mock-service';
 import { createShadowingClip, getShadowingAttemptAudio, getShadowingClip, getShadowingClips, saveShadowingAttempt, ShadowingServiceError } from './shadowing-service';
 import { getVocabularyReview, submitVocabularyReview } from './vocabulary-review';
+import { VocabularyReviewConflictError, ErrorPatternReviewConflictError } from './vocabulary-review-conflict';
 import { completePlanTask, getDailyPlan, selectPersonalizedExercises, skipPlanTask, startPlanTask } from './plan-execution-service';
 import { enterMockSection, exitMockSection, getMockTimingAggregates, mockTimingSkillSchema, MockTimingServiceError } from './mock-timing-service';
 import { getProgressReport } from './progress-report-service';
@@ -43,16 +48,27 @@ import { getContentHealth } from './content-health-service';
 import { getDueQueue, getSpeakingEvidence, getTutorJobCenter, reviseSpeakingEvidence } from './learning-features-service';
 import { getAgentRunAggregates, getAgentRunDetail, listAgentRuns, agentRunFilterSchema, agentRunListQuerySchema } from './agent-run-service';
 import { getMockAnalytics } from './mock-analytics-service';
-import { alignShadowingTranscript } from './shadowing-alignment';
+import { alignShadowingTranscript, isShadowingAlignmentTooLarge, SHADOWING_ALIGNMENT_MAX_RAW_TEXT_LENGTH, SHADOWING_ALIGNMENT_TOO_LARGE_CODE, ShadowingAlignmentTooLargeError } from './shadowing-alignment';
 import { createMemoryItem, deleteMemoryItem, getMemoryItem, listMemoryItems, searchMemoryItems, updateMemoryItem } from './learner-memory-service';
-import { calibrateAssessment, localCalibrationInputSchema, localReviewInputSchema, reviewAssessment } from './assessment-review-service';
+import { AssessmentCalibrationUnavailableError, calibrateAssessment, localCalibrationInputSchema, localReviewInputSchema, reviewAssessment } from './assessment-review-service';
 import { config } from './config';
+import { getRoadmapLesson, lessonProgressInputSchema, lessonRoadmapIdSchema, LessonRoadmapError, listRoadmapLessons, saveLessonProgress } from './lesson-roadmap-service';
 import type { PrismaClient } from '@prisma/client';
 
 const writingSubmissionRequestSchema = z.object({
-  response: z.string().trim().min(50).max(20000),
+  response: z.string().min(50).max(20000).refine((response) => response.trim().length >= 50, 'String must contain at least 50 character(s)'),
   draftNumber: z.number().int().min(1).max(2).default(1),
-});
+  expectedRevision: z.number().int().min(0).max(2_147_483_646),
+}).strict();
+const writingDraftPathSchema = z.object({
+  sessionId: z.string().trim().min(1).max(120),
+  draftNumber: z.string().regex(/^[12]$/).transform(Number),
+}).strict();
+const writingDraftRequestSchema = z.object({
+  response: z.string().max(20000),
+  expectedRevision: z.number().int().min(0).max(2_147_483_646),
+}).strict();
+const writingSessionIdSchema = z.string().trim().min(1).max(120);
 const errorReviewSchema = z.object({ correct: z.boolean() });
 const vocabularyReviewSchema = z.object({ recalled: z.boolean(), used: z.boolean().default(false) });
 const vocabularyExtractSchema = z.object({ text: z.string().trim().min(10).max(20000) });
@@ -61,6 +77,9 @@ const mockRecordingQuerySchema = z.object({
   exerciseId: z.string().trim().min(1).max(120),
   part: z.enum(['PART_1', 'PART_2', 'PART_3']),
   transcribe: z.enum(['true', 'false']).default('false').transform((value) => value === 'true'),
+}).strict();
+const mockReadinessQuerySchema = z.object({
+  formId: z.string().trim().min(1).max(120).optional(),
 }).strict();
 const shadowingAttemptQuerySchema = z.object({
   captionId: z.string().trim().min(1).max(120),
@@ -80,9 +99,60 @@ const speakingAssessmentRequestSchema = z.object({
   context: z.record(z.unknown()).optional(),
 }).strict();
 const transcriptRevisionSchema = z.object({ transcript: z.string().trim().min(1).max(20000) }).strict();
-const shadowingAlignmentSchema = z.object({ targetText: z.string().trim().max(20000), transcript: z.string().nullable(), durationMs: z.number().finite().nonnegative().nullable().optional() }).strict();
+const shadowingAlignmentSchema = z.object({
+  targetText: z.string().max(SHADOWING_ALIGNMENT_MAX_RAW_TEXT_LENGTH, { message: SHADOWING_ALIGNMENT_TOO_LARGE_CODE }),
+  transcript: z.string().max(SHADOWING_ALIGNMENT_MAX_RAW_TEXT_LENGTH, { message: SHADOWING_ALIGNMENT_TOO_LARGE_CODE }).nullable(),
+  durationMs: z.number().finite().nonnegative().nullable().optional(),
+}).strict().superRefine((input, context) => {
+  if (isShadowingAlignmentTooLarge(input)) context.addIssue({ code: 'custom', message: SHADOWING_ALIGNMENT_TOO_LARGE_CODE });
+});
 const memoryQuerySchema = z.object({ kind: z.string().trim().min(1).max(80).optional(), active: z.enum(['true', 'false']).default('true').transform((value) => value === 'true'), limit: z.coerce.number().int().min(1).max(100).default(50) }).strict();
 const memorySearchQuerySchema = memoryQuerySchema.extend({ query: z.string().trim().min(1).max(200) }).strict();
+
+const trustedBrowserOrigins = new Set([
+  ...(['http:', 'https:'] as const).flatMap((protocol) =>
+    ['127.0.0.1', 'localhost'].map((hostname) => new URL(`${protocol}//${hostname}:${config.port}`).origin)),
+]);
+
+function isLoopbackHostname(hostname: string): boolean {
+  const value = hostname.replace(/^\[|\]$/g, '').toLowerCase();
+  if (value === 'localhost') return true;
+  if (isIP(value) === 4) return Number(value.split('.')[0]) === 127;
+  return isIP(value) === 6 && value === '::1';
+}
+
+function isLoopbackHost(host: string | undefined): boolean {
+  if (!host) return false;
+  try {
+    const url = new URL(`http://${host}`);
+    return !url.username && !url.password && !url.search && !url.hash && url.pathname === '/' && isLoopbackHostname(url.hostname);
+  } catch {
+    return false;
+  }
+}
+
+function isTrustedBrowserOrigin(origin: string): boolean {
+  try {
+    const url = new URL(origin);
+    return url.origin === origin && (trustedBrowserOrigins.has(url.origin)
+      || url.protocol === 'http:' && isLoopbackHostname(url.hostname) && Number(url.port) >= 5173);
+  } catch {
+    return false;
+  }
+}
+
+function providerDestinationChanged(
+  input: { providerType: string; baseUrl?: string | null },
+  current: { providerType: string; baseUrl?: string | null } | null,
+): boolean {
+  return current !== null && (input.providerType !== current.providerType || (input.baseUrl ?? null) !== current.baseUrl);
+}
+
+function rejectConfiguredProviderKeyReuse(res: express.Response) {
+  return res.status(400).json({
+    error: { code: 'PROVIDER_KEY_REQUIRED', message: 'Enter the API key again when changing provider type or base URL.' },
+  });
+}
 
 function sendMockSession(res: express.Response, snapshot: unknown, status = 200): void {
   const parsed = mockSessionSnapshotSchema.safeParse(snapshot);
@@ -92,6 +162,17 @@ function sendMockSession(res: express.Response, snapshot: unknown, status = 200)
 
 export function createApp(prisma: PrismaClient): express.Express {
   const app = express();
+  app.use((req, res, next) => {
+    if (!isLoopbackHost(req.get('host'))) {
+      return res.status(400).json({ error: { code: 'HOST_NOT_ALLOWED', message: 'Host must be localhost.' } });
+    }
+    const origin = req.get('origin');
+    const requestPath = req.path.toLowerCase();
+    if ((requestPath === '/api' || requestPath.startsWith('/api/')) && origin !== undefined && !isTrustedBrowserOrigin(origin)) {
+      return res.status(403).json({ error: { code: 'ORIGIN_NOT_ALLOWED', message: 'Origin is not allowed.' } });
+    }
+    next();
+  });
   app.use(express.json({ limit: '1mb' }));
   app.use(pinoHttp({ logger }));
 
@@ -193,7 +274,8 @@ export function createApp(prisma: PrismaClient): express.Express {
     await ensureLocalData(prisma);
     const job = await getDiagnosticPlanJob(prisma, diagnosticId);
     if (!job) return res.status(404).json({ error: { code: 'PLAN_JOB_NOT_FOUND', message: 'Tutor plan job not found.' } });
-    await updateDiagnosticPlanJob(prisma, job.id, { jobStatus: 'QUEUED', jobAttempts: 0, fallbackReason: null, allocationJson: '[]' });
+    const claim = await claimDiagnosticPlanJobRerun(prisma, job.id);
+    if (claim.count !== 1) return res.status(409).json({ error: { code: 'PLAN_JOB_NOT_RERUNNABLE', message: 'Only failed Tutor jobs without task progress can be rerun.' } });
     const next = await enqueueDiagnosticStudyPlan(prisma, diagnosticId);
     res.status(202).json({ id: next.id, diagnosticId, status: next.jobStatus ?? 'QUEUED', attempts: next.jobAttempts, fallbackReason: next.fallbackReason });
   });
@@ -258,9 +340,10 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json(await completeDiagnosticRetest(prisma, req.params.diagnosticId, input));
   });
 
-  app.get('/api/v1/mock/readiness', async (_req, res) => {
+  app.get('/api/v1/mock/readiness', async (req, res) => {
+    const query = mockReadinessQuerySchema.parse({ formId: req.query.formId });
     await ensureLocalData(prisma);
-    res.json(await getMockReadiness(prisma));
+    res.json(await getMockReadiness(prisma, query.formId ? { formId: query.formId } : {}));
   });
 
   app.post('/api/v1/mock/sessions', async (req, res) => {
@@ -310,19 +393,19 @@ export function createApp(prisma: PrismaClient): express.Express {
   app.put('/api/v1/mock/sessions/:sessionId/responses', async (req, res) => {
     const input = mockResponseRequestSchema.parse(req.body);
     await ensureLocalData(prisma);
-    sendMockSession(res, await saveMockResponses(prisma, req.params.sessionId, input.response));
+    sendMockSession(res, await saveMockResponses(prisma, req.params.sessionId, input.response, input.expectedRevision));
   });
 
   app.post('/api/v1/mock/sessions/:sessionId/submit', async (req, res) => {
     const input = mockResponseRequestSchema.parse(req.body);
     await ensureLocalData(prisma);
-    sendMockSession(res, await submitMockSession(prisma, req.params.sessionId, input.response));
+    sendMockSession(res, await submitMockSession(prisma, req.params.sessionId, input.response, input.expectedRevision));
   });
 
   app.post('/api/v1/mock/sessions/:sessionId/leave', async (req, res) => {
     const input = mockLeaveRequestSchema.parse(req.body ?? {});
     await ensureLocalData(prisma);
-    sendMockSession(res, await leaveMockSession(prisma, req.params.sessionId, input.response));
+    sendMockSession(res, await leaveMockSession(prisma, req.params.sessionId, input.expectedRevision, input.response));
   });
 
   app.get('/api/v1/mock/sessions/:sessionId/timing', async (req, res) => {
@@ -346,6 +429,23 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json(await getPracticeExercise(prisma, skill));
   });
 
+  app.get('/api/v1/lessons', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json({ lessons: await listRoadmapLessons(prisma) });
+  });
+  app.get('/api/v1/lessons/:id', async (req, res) => {
+    await ensureLocalData(prisma);
+    try { res.json(await getRoadmapLesson(prisma, lessonRoadmapIdSchema.parse(req.params.id))); }
+    catch (error) { if (error instanceof LessonRoadmapError) { res.status(error.status).json({ error: error.message }); return; } throw error; }
+  });
+  app.post('/api/v1/lessons/:id/progress', async (req, res) => {
+    const id = lessonRoadmapIdSchema.parse(req.params.id);
+    const input = lessonProgressInputSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    try { res.json(await saveLessonProgress(prisma, id, input.status)); }
+    catch (error) { if (error instanceof LessonRoadmapError) { res.status(error.status).json({ error: error.message }); return; } throw error; }
+  });
+
   app.get('/api/v1/practice/skills/:skill/exercises', async (req, res) => {
     const skill = practiceSkillSchema.parse(req.params.skill);
     await ensureLocalData(prisma);
@@ -362,8 +462,8 @@ export function createApp(prisma: PrismaClient): express.Express {
   app.post('/api/v1/practice/skills/:skill/exercises/:exerciseId/attempts', async (req, res) => {
     const skill = practiceSkillSchema.parse(req.params.skill);
     const input = practiceAnswerSchema.parse(req.body);
-    await ensureLocalData(prisma);
-    res.status(201).json(await submitPracticeAttempt(prisma, skill, req.params.exerciseId, input.answer));
+    if (input.sessionId === undefined) await ensureLocalData(prisma);
+    res.status(201).json(await submitPracticeAttempt(prisma, skill, req.params.exerciseId, input.answer, input.sessionId));
   });
 
   app.post('/api/v1/practice/writing/sessions', async (_req, res) => {
@@ -377,10 +477,31 @@ export function createApp(prisma: PrismaClient): express.Express {
     res.json(await getLatestWritingSession(prisma));
   });
 
+  app.put('/api/v1/practice/writing/sessions/:sessionId/drafts/:draftNumber', async (req, res) => {
+    const params = writingDraftPathSchema.parse(req.params);
+    const input = writingDraftRequestSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await saveWritingDraft(prisma, { ...params, ...input }));
+  });
+
   app.post('/api/v1/practice/writing/sessions/:sessionId/submit', async (req, res) => {
+    const sessionId = writingSessionIdSchema.parse(req.params.sessionId);
     const input = writingSubmissionRequestSchema.parse(req.body);
     await ensureLocalData(prisma);
-    res.status(201).json(await completeWritingSubmission(prisma, req.params.sessionId, input.response, input.draftNumber));
+    try {
+      res.status(201).json(await completeWritingSubmission(prisma, sessionId, input.response, input.draftNumber, input.expectedRevision));
+    } catch (error) {
+      if (error instanceof WritingDraftError || error instanceof PracticeExerciseError) {
+        return res.status(error.status).json({ error: { code: error.code, message: error.message } });
+      }
+      if (error instanceof Error && (error.message === 'Writing session not found' || 'code' in error && error.code === 'WRITING_SESSION_NOT_FOUND')) {
+        return res.status(404).json({ error: { code: 'WRITING_SESSION_NOT_FOUND', message: 'Writing session not found.' } });
+      }
+      if (error instanceof Error && 'code' in error && error.code === 'WRITING_DRAFT_STALE_REVISION') {
+        return res.status(409).json({ error: { code: 'WRITING_DRAFT_STALE_REVISION', message: 'Writing draft changed in another tab. Copy your unsaved text, then reload the saved draft before continuing.' } });
+      }
+      throw error;
+    }
   });
 
   app.post('/api/v1/assessments/speaking', async (req, res) => {
@@ -391,12 +512,12 @@ export function createApp(prisma: PrismaClient): express.Express {
 
   app.post('/api/v1/assessments/:id/review', async (req, res) => {
     await ensureLocalData(prisma);
-    res.json(await reviewAssessment(prisma, req.params.id, localReviewInputSchema.parse(req.body)));
+    res.json(await reviewAssessment(prisma, config.learnerId, req.params.id, localReviewInputSchema.parse(req.body)));
   });
 
   app.post('/api/v1/assessments/:id/calibrate', async (req, res) => {
     await ensureLocalData(prisma);
-    res.json(await calibrateAssessment(prisma, req.params.id, localCalibrationInputSchema.parse(req.body)));
+    res.json(await calibrateAssessment(prisma, config.learnerId, req.params.id, localCalibrationInputSchema.parse(req.body)));
   });
 
   app.get('/api/v1/speaking/evidence', async (_req, res) => {
@@ -575,6 +696,7 @@ export function createApp(prisma: PrismaClient): express.Express {
     const input = providerConfigSchema.parse(req.body);
     await ensureLocalData(prisma);
     const current = await getProviderConfig(prisma);
+    if (input.apiKey === 'configured' && providerDestinationChanged(input, current)) return rejectConfiguredProviderKeyReuse(res);
     const next = { ...input, apiKey: input.apiKey === 'configured' ? current?.apiKey ?? null : input.apiKey ?? null };
     await saveProviderConfig(prisma, next);
     res.json({ provider: { ...next, apiKey: next.apiKey ? 'configured' : null, apiKeyConfigured: Boolean(next.apiKey) } });
@@ -584,6 +706,7 @@ export function createApp(prisma: PrismaClient): express.Express {
     const input = providerConfigSchema.parse(req.body);
     await ensureLocalData(prisma);
     const current = await getProviderConfig(prisma);
+    if (input.apiKey === 'configured' && providerDestinationChanged(input, current)) return rejectConfiguredProviderKeyReuse(res);
     const apiKey = input.apiKey === 'configured' ? current?.apiKey ?? null : input.apiKey;
     const provider = createProvider({ providerType: input.providerType, strongModel: input.strongModel, baseUrl: input.baseUrl, apiKey });
     res.json(await provider.testConnection());
@@ -591,6 +714,9 @@ export function createApp(prisma: PrismaClient): express.Express {
 
   app.use((error: unknown, _req: express.Request, res: express.Response, next: express.NextFunction) => {
     void next;
+    if (error instanceof Error && (error as Error & { type?: unknown }).type === 'entity.parse.failed') {
+      return res.status(400).json({ error: { code: 'VALIDATION_ERROR', message: 'Invalid JSON request body.' } });
+    }
     if (error instanceof Error && (error as Error & { type?: unknown }).type === 'entity.too.large') {
       return res.status(413).json({ error: { code: 'AUDIO_TOO_LARGE', message: 'Audio exceeds the 25 MB limit.' } });
     }
@@ -603,8 +729,23 @@ export function createApp(prisma: PrismaClient): express.Express {
     if (error instanceof MockTimingServiceError) {
       return res.status(error.status).json({ error: { code: error.code, message: error.message } });
     }
-    if (error instanceof z.ZodError) {
-      return res.status(400).json({ error: { code: 'VALIDATION_ERROR', message: error.issues[0]?.message ?? 'Invalid request.' } });
+    if (error instanceof AssessmentCalibrationUnavailableError) {
+      return res.status(error.status).json({ error: { code: error.code, message: error.message } });
+    }
+    if (error instanceof WritingDraftError || error instanceof PracticeExerciseError) {
+      return res.status(error.status).json({ error: { code: error.code, message: error.message } });
+    }
+    if (error instanceof VocabularyReviewConflictError || error instanceof ErrorPatternReviewConflictError) {
+      return res.status(error.status).json({ error: { code: error.code, message: error.message } });
+    }
+    if (error instanceof ShadowingAlignmentTooLargeError
+      || error instanceof z.ZodError && error.issues.some((issue) => issue.message === SHADOWING_ALIGNMENT_TOO_LARGE_CODE)) {
+      const alignmentError = error instanceof ShadowingAlignmentTooLargeError ? error : new ShadowingAlignmentTooLargeError();
+      return res.status(alignmentError.status).json({ error: { code: alignmentError.code, message: alignmentError.message } });
+    }
+    if (error instanceof z.ZodError || error instanceof Error && error.name === 'ZodError') {
+      const issues = error instanceof z.ZodError ? error.issues : [];
+      return res.status(400).json({ error: { code: 'VALIDATION_ERROR', message: issues[0]?.message ?? 'Invalid request.' } });
     }
     const message = error instanceof Error ? error.message : 'Unexpected server error.';
     logger.error({ err: error }, 'Request failed');

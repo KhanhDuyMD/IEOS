@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "ieos-composite-mock-manifest-v1",
+  "formId": "ieos-composite-academic-mock-v1",
+  "title": "IEOS Composite IELTS Academic Mock",
+  "description": "Composite IEOS form: Cambridge 11 Test 1 Listening and Reading, plus original IEOS Writing and Speaking prompts. User-authored sections are not Cambridge content.",
+  "cambridgeSource": {
+    "formId": "cambridge-11-test-1",
+    "path": "content/forms/cambridge-11-test-1-prompts.json",
+    "sections": ["LISTENING", "READING"]
+  },
+  "userOwnedSourceId": "user-authored:ielts-compass",
+  "userOwnedExercises": [
+    {
+      "skill": "WRITING",
+      "part": "TASK_1",
+      "exerciseId": "open-w3-03",
+      "sourcePath": "content/derived/open-ielts-writing-3/writing-process-problem-solving.json",
+      "sourceSha256": "bc4cf54cb3692b67b7035afc44951722b7f4a847630948692ca880babc5ee21b",
+      "locator": "Original library-facilities table, report task and checklist authored for this lesson."
+    },
+    {
+      "skill": "WRITING",
+      "part": "TASK_2",
+      "exerciseId": "open-w2-06",
+      "sourcePath": "content/derived/open-ielts-writing-2/writing-outline-review.json",
+      "sourceSha256": "cf46e86359cfeaabf72fe7880161846c365c215b2bc158345ec3bb158da8d25c",
+      "locator": "Original parks-and-cultural-venues essay task, outline and checklist authored for this lesson."
+    },
+    {
+      "skill": "SPEAKING",
+      "part": "PART_1",
+      "exerciseId": "open-s2-01",
+      "sourcePath": "content/derived/open-ielts-speaking-2/speaking-cue-followup-transcript.json",
+      "sourceSha256": "8a3ceeef8bb48276804761c51f897164eaca03f4a4a75eeacdcd29c6e7dbf80a",
+      "locator": "Original Part 1 routine prompt, follow-up and transcript structure authored for this lesson."
+    },
+    {
+      "skill": "SPEAKING",
+      "part": "PART_2",
+      "exerciseId": "open-s2-03",
+      "sourcePath": "content/derived/open-ielts-speaking-2/speaking-cue-followup-transcript.json",
+      "sourceSha256": "8a3ceeef8bb48276804761c51f897164eaca03f4a4a75eeacdcd29c6e7dbf80a",
+      "locator": "Original Part 2 study-space cue card, follow-up and transcript structure authored for this lesson."
+    },
+    {
+      "skill": "SPEAKING",
+      "part": "PART_3",
+      "exerciseId": "open-s2-05",
+      "sourcePath": "content/derived/open-ielts-speaking-2/speaking-cue-followup-transcript.json",
+      "sourceSha256": "8a3ceeef8bb48276804761c51f897164eaca03f4a4a75eeacdcd29c6e7dbf80a",
+      "locator": "Original Part 3 workplace-learning follow-up chain and transcript structure authored for this lesson."
+    }
+  ],
+  "requirements": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  }
+}

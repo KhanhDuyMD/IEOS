@@ -13,7 +13,7 @@ ROOTS = {
     "ieos-data-audio": Path(__file__).parents[1] / "data" / "content" / "audio",
 }
 DOCUMENT_EXTENSIONS = {".pdf", ".docx", ".doc", ".epub", ".txt", ".md", ".pptx", ".xlsx"}
-AUDIO_EXTENSIONS = {".mp3", ".wav", ".wma", ".m4a", ".ogg"}
+AUDIO_EXTENSIONS = {".mp3", ".wav", ".wma", ".m4a", ".ogg", ".flac"}
 ARCHIVE_EXTENSIONS = {".zip", ".rar", ".7z"}
 
 
@@ -65,8 +65,8 @@ def copyright_risk(text: str) -> str:
     return "likely-third-party" if any(term in lowered for term in publisher_terms) else "unknown"
 
 
-def content_hash(path: Path) -> str | None:
-    if path.suffix.lower() in AUDIO_EXTENSIONS or path.stat().st_size > 250 * 1024 * 1024:
+def content_hash(path: Path, include_audio: bool = False) -> str | None:
+    if (path.suffix.lower() in AUDIO_EXTENSIONS and not include_audio) or path.stat().st_size > 250 * 1024 * 1024:
         return None
     digest = hashlib.sha256()
     with path.open("rb") as handle:
@@ -110,7 +110,7 @@ def record(root_id: str, root: Path, path: Path) -> dict[str, object]:
         "skills": infer_skills(context),
         "levels": infer_level(context),
         "copyrightRisk": copyright_risk(context),
-        "sha256": content_hash(path),
+        "sha256": content_hash(path, root_id == "ieos-data-audio"),
     }
     if kind == "pdf":
         result["pages"] = pdf_pages(path)
@@ -127,20 +127,25 @@ def record(root_id: str, root: Path, path: Path) -> dict[str, object]:
     return result
 
 
-def main() -> None:
+def catalog_files(roots: dict[str, Path]) -> list[dict[str, object]]:
     files = []
-    for root_id, root in ROOTS.items():
+    for root_id, root in roots.items():
         if not root.exists():
             continue
         for path in root.rglob("*"):
             if path.is_file() and not path.name.startswith("."):
                 files.append(record(root_id, root, path))
+    return sorted(files, key=lambda item: (str(item["rootId"]), str(item["relativePath"]).lower()))
+
+
+def main() -> None:
+    files = catalog_files(ROOTS)
     output = {
         "schemaVersion": "source-catalog-v1",
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "roots": {key: str(value) for key, value in ROOTS.items()},
         "copyrightPolicy": "Local extraction only. Store derived summaries/exercises with source/page provenance; do not redistribute verbatim third-party content.",
-        "files": sorted(files, key=lambda item: (str(item["rootId"]), str(item["relativePath"]).lower())),
+        "files": files,
     }
     destination = Path("content/source_catalog.json")
     destination.parent.mkdir(parents=True, exist_ok=True)

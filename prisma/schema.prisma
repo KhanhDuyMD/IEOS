@@ -4,7 +4,7 @@ generator client {
 
 datasource db {
   provider = "sqlite"
-  url      = "file:../data/ielts.db"
+  url      = env("DATABASE_URL")
 }
 
 enum ExamType {
@@ -432,6 +432,7 @@ model WritingSubmission {
   response    String
   wordCount   Int
   draftNumber Int      @default(1)
+  revision    Int      @default(0)
   createdAt   DateTime @default(now())
 
   session StudySession @relation(fields: [sessionId], references: [id], onDelete: Cascade)

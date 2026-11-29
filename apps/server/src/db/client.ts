@@ -1,10 +1,8 @@
 import { PrismaClient } from '@prisma/client';
-import path from 'node:path';
+import { resolveSqliteTarget } from './sqlite-target';
 
-const root = process.env.IEOS_ROOT
-  ? path.resolve(process.env.IEOS_ROOT)
-  : path.resolve(__dirname, '../../../../');
-const databasePath = path.join(root, 'data', 'ielts.db').replace(/\\/g, '/');
-const databaseUrl = process.env.DATABASE_URL ?? `file:${databasePath}`;
+const target = resolveSqliteTarget();
+export const databaseFilePath = target.databaseFilePath;
+const databaseUrl = target.databaseUrl;
 
 export const prisma = new PrismaClient({ datasources: { db: { url: databaseUrl } } });

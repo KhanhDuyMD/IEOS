@@ -2,8 +2,10 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { Prisma, PrismaClient } from '@prisma/client';
+import { resolveSqliteTarget } from '../apps/server/src/db/sqlite-target';
 
-const prisma = new PrismaClient();
+const { databaseUrl } = resolveSqliteTarget();
+const prisma = new PrismaClient({ datasources: { db: { url: databaseUrl } } });
 const root = path.resolve(__dirname, '..');
 const indexVersion = 'fts-v1';
 
@@ -63,6 +65,9 @@ async function main(): Promise<void> {
       const locator = pageLocator(chunk.text);
       const rowid = ftsRowid++;
       await tx.contentChunk.create({
+        // The migrated legacy table uses DATETIME defaults while the client
+        // models these timestamps as strings. This write needs only its ID.
+        select: { id: true },
         data: {
           id,
           contentSourceId: input.contentSourceId,

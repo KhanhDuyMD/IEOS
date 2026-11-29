@@ -4,6 +4,7 @@
   font-size: 17px;
   color: #122a45;
   background: #eff8fc;
+  color-scheme: light;
   font-synthesis: none;
   --canvas: #eff8fc;
   --surface: #f5fbfe;
@@ -20,6 +21,10 @@
   --coral: #e67058;
   --amber: #c98b24;
   --mist: #c7edf1;
+  --chart-axis: #8b9388;
+  --chart-line: #0f766e;
+  --chart-dot: #d97757;
+  --waveform: #0878d1;
   --mono: var(--font-family);
   --heading: var(--font-family);
   --shadow-sm: 0 2px 10px rgba(18, 52, 86, 0.08);
@@ -156,6 +161,7 @@ h2 { margin-bottom: 10px; font-size: 1.42rem; line-height: 1.12; }
   .plan-card { grid-column: span 12; }
   .progress-goal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+.mock-exam-question > p { white-space: pre-line; }
 @media (max-width: 800px) {
   .mobile-menu { display: grid; position: fixed; z-index: 12; top: 12px; right: 14px; width: 44px; height: 44px; place-items: center; color: var(--ink); background: var(--surface-strong); border: 1px solid var(--line); border-radius: 11px; }
   .sidebar { position: fixed; z-index: 11; inset: 0 auto 0 0; width: min(286px, 86vw); visibility: hidden; transform: translateX(-105%); box-shadow: 16px 0 40px rgba(10, 30, 24, 0.25); transition: transform 220ms ease, visibility 0s linear 220ms; }
@@ -308,4 +314,117 @@ body { font-size: 1rem; line-height: 1.5; }
 
 @media (max-width: 800px) {
   .plan-task { align-items: stretch; flex-direction: column; }.plan-task-actions { justify-content: flex-start; }.plan-task-actions .button { flex: 1 1 120px; }.progress-report-grid, .mock-feedback-grid { grid-template-columns: minmax(0, 1fr); }.plan-status-group { justify-content: flex-start; }.plan-metrics { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Dark palette and local surface overrides; default theme stays light. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #e8f2fa;
+  background: #091522;
+  --canvas: #091522;
+  --surface: #122333;
+  --surface-strong: #172b3e;
+  --ink: #e8f2fa;
+  --ink-soft: #c2d2df;
+  --muted: #98adbe;
+  --line: #2b4153;
+  --rail: #071a2b;
+  --rail-soft: #123653;
+  --teal: #45b9ea;
+  --teal-strong: #73d4f4;
+  --lime: #63dfca;
+  --coral: #ff8f7b;
+  --amber: #f2be61;
+  --mist: #183e4c;
+  --chart-axis: #98adbe;
+  --chart-line: #73d4f4;
+  --chart-dot: #ff8f7b;
+  --waveform: #73d4f4;
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.36);
+}
+:root[data-theme="dark"] body { background-image: linear-gradient(rgba(155, 197, 222, 0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(155, 197, 222, 0.035) 1px, transparent 1px); }
+:root[data-theme="dark"] .topbar { background: rgba(9, 21, 34, 0.92); border-bottom-color: rgba(43, 65, 83, 0.9); }
+:root[data-theme="dark"] .sidebar { border-right-color: #1b4e7d; }
+:root[data-theme="dark"] .sidebar-footer { border-top-color: #23527d; }
+:root[data-theme="dark"] .nav-item:hover { border-color: #285d91; }
+:root[data-theme="dark"] .provider-status { background: rgba(23, 43, 62, 0.88); }
+:root[data-theme="dark"] .topbar-settings:hover { background: #1b374b; border-color: #3d7189; }
+:root[data-theme="dark"] .button-secondary:hover:not(:disabled) { background: #1d3548; border-color: #45667b; }
+:root[data-theme="dark"] .panel, :root[data-theme="dark"] .skill-card, :root[data-theme="dark"] .practice-skill-panel { background-color: rgba(18, 35, 51, 0.96); }
+:root[data-theme="dark"] .skill-card:hover { background: var(--surface-strong); border-color: #416780; }
+:root[data-theme="dark"] .bottleneck { background: #332919; border-color: #705623; }
+:root[data-theme="dark"] .bottleneck h2 { color: #f5e7c2; }:root[data-theme="dark"] .bottleneck p { color: #d5c49b; }
+:root[data-theme="dark"] .progress-track, :root[data-theme="dark"] .progress-goal-track, :root[data-theme="dark"] .diagnostic-progress-track { background: #263b4b; }
+:root[data-theme="dark"] .tag { color: var(--ink-soft); background: #263b4b; }
+:root[data-theme="dark"] .tag-coral { color: #ffc0b4; background: #512c30; }
+:root[data-theme="dark"] .tag-green { color: #8de4d5; background: #123a36; }
+:root[data-theme="dark"] .tag-amber { color: #f3d18b; background: #42351e; }
+:root[data-theme="dark"] .session-icon { background: #193b4b; }
+:root[data-theme="dark"] .mobile-bottom-nav { background: rgba(9, 27, 45, 0.98); border-color: #285c8e; }
+:root[data-theme="dark"] .learn-options { background: rgba(18, 35, 51, 0.96); }
+:root[data-theme="dark"] .start-picker select, :root[data-theme="dark"] .editor-panel textarea, :root[data-theme="dark"] .form-panel input, :root[data-theme="dark"] .form-panel select, :root[data-theme="dark"] .vocabulary-capture textarea, :root[data-theme="dark"] .shadowing-import > input, :root[data-theme="dark"] .shadowing-caption-fallback textarea, :root[data-theme="dark"] .tutor-form textarea, :root[data-theme="dark"] .skill-practice-panel > textarea, :root[data-theme="dark"] .diagnostic-answer, :root[data-theme="dark"] .mock-config select, :root[data-theme="dark"] .vocabulary-letter { color: var(--ink); background: #0e1d2a; border-color: #40596c; }
+:root[data-theme="dark"] textarea::placeholder, :root[data-theme="dark"] input::placeholder { color: #91a8ba; opacity: 1; }
+:root[data-theme="dark"] .step-option, :root[data-theme="dark"] .skill-choice, :root[data-theme="dark"] .skill-demo-options label, :root[data-theme="dark"] .skill-demo-prompt, :root[data-theme="dark"] .skill-lesson-note, :root[data-theme="dark"] .practice-media, :root[data-theme="dark"] .shadowing-clip-button, :root[data-theme="dark"] .shadowing-caption-button { color: var(--ink-soft); background: #142a3b; }
+:root[data-theme="dark"] .step-option:hover, :root[data-theme="dark"] .skill-choice:hover, :root[data-theme="dark"] .skill-demo-options label:hover { background: #1a3548; border-color: #47738a; }
+:root[data-theme="dark"] .step-option-selected { background: #173a49; border-color: #43849a; }
+:root[data-theme="dark"] .skill-choice-active { color: #e8f2fa; background: #17433f; border-color: #63dfca; }
+:root[data-theme="dark"] .skill-choice-active small { color: #b7d8d2; }
+:root[data-theme="dark"] .skill-choice-active:hover { background: #1e5148; border-color: #73d4f4; }
+:root[data-theme="dark"] .step { background: rgba(18, 35, 51, 0.88); }:root[data-theme="dark"] .step .step-index { color: var(--muted); background: #263b4b; }
+:root[data-theme="dark"] .step-active { color: #a4e8fb; background: #173747; border-color: #39758c; }
+:root[data-theme="dark"] .step-status { color: #b0f0e4; background: #17433f; }
+:root[data-theme="dark"] .learn-start, :root[data-theme="dark"] .learn-stage { background: #142d3e; border-color: #315b70; }
+:root[data-theme="dark"] .principle-card { background: #183544; border-color: #315868; }:root[data-theme="dark"] .quote-mark { color: #315a69; }
+:root[data-theme="dark"] .provider-pill { color: #a9e7fa; background: #173747; border-color: #315f72; }
+:root[data-theme="dark"] .prompt-panel { background: #172f3b; border-color: #315564; }
+:root[data-theme="dark"] .prompt-note { color: #c1d9d0; background: rgba(9, 21, 34, 0.58); }
+:root[data-theme="dark"] .result-score span { color: #3d201e; }
+:root[data-theme="dark"] .quote { color: #c5d2dc; background: #172b38; border-left-color: #496578; }
+:root[data-theme="dark"] .offline-note { color: #c4d6d0; background: #172d34; border-color: #35524e; }
+:root[data-theme="dark"] .reset-panel { background: #301e24; border-color: #75434b; }
+:root[data-theme="dark"] .button-danger:disabled { color: #b89998; background: #493137; }
+:root[data-theme="dark"] .skeleton { background: linear-gradient(90deg, #1d3040 25%, #2a4051 50%, #1d3040 75%); background-size: 200% 100%; }
+:root[data-theme="dark"] .tutor-message { color: var(--ink-soft); background: #172d3e; }
+:root[data-theme="dark"] .skill-practice-panel { background: #142d3e; border-color: #315b70; }
+:root[data-theme="dark"] .skill-demo-result { color: #f3d18b; background: #382d1c; }
+:root[data-theme="dark"] .skill-demo-result.skill-demo-correct, :root[data-theme="dark"] .vocabulary-review-notice.is-correct { color: #8de4d5; background: #123a36; }
+:root[data-theme="dark"] .skill-lesson-before { background: #142a3b; border-color: #315b70; }
+:root[data-theme="dark"] .skill-lesson-before .markdown-lite { background: rgba(9, 21, 34, 0.62); }
+:root[data-theme="dark"] .speech-stt-panel, :root[data-theme="dark"] .diagnostic-stt, :root[data-theme="dark"] .diagnostic-submit-row { background: #142d3e; border-color: #315b70; }
+:root[data-theme="dark"] .practice-media, :root[data-theme="dark"] .shadowing-waveform, :root[data-theme="dark"] .shadowing-transcript, :root[data-theme="dark"] .diagnostic-speaking-guide { background: #142a3b; }
+:root[data-theme="dark"] .diagnostic-stt-error { background: #351f24; border-color: #75434b; }
+:root[data-theme="dark"] .diagnostic-stt-error .diagnostic-stt-copy p { color: #ffaaa0; }
+:root[data-theme="dark"] .mock-section, :root[data-theme="dark"] .mock-config, :root[data-theme="dark"] .mock-submit-bar, :root[data-theme="dark"] .mock-question-nav, :root[data-theme="dark"] .mock-exam-question, :root[data-theme="dark"] .mock-section-tab, :root[data-theme="dark"] .mock-exam-instructions { color: var(--ink-soft); background: #142a3b; border-color: #30495b; }
+:root[data-theme="dark"] .mock-submit-bar { background: rgba(18, 35, 51, 0.97); }
+:root[data-theme="dark"] .mock-blockers, :root[data-theme="dark"] .vocabulary-review-notice, :root[data-theme="dark"] .shadowing-warning, :root[data-theme="dark"] .plan-contract-note { color: #f3d18b; background: #332919; }
+:root[data-theme="dark"] .mock-assessment-detail { color: var(--ink-soft); background: #172f3b; }
+:root[data-theme="dark"] .mock-section-tab:hover, :root[data-theme="dark"] .mock-section-tab.is-active { color: #a9e7fa; background: #173747; border-color: #43849a; }
+:root[data-theme="dark"] .mock-section-tab.is-active strong, :root[data-theme="dark"] .mock-section-tab.is-active small { color: #a9e7fa; }
+:root[data-theme="dark"] .mock-question-number, :root[data-theme="dark"] .mock-question-legend span { color: var(--ink-soft); background: #1a3041; border-color: #3b5365; }
+:root[data-theme="dark"] .mock-question-number:hover, :root[data-theme="dark"] .mock-question-number.is-answered { color: #e8f2fa; background: #17433f; border-color: #63dfca; }
+:root[data-theme="dark"] .mock-question-legend span.is-answered { background: #63dfca; border-color: #63dfca; }
+:root[data-theme="dark"] .mock-exam-shell { background: #101f2d; border-color: #2b4153; }
+:root[data-theme="dark"] .mock-exam-instructions { border-bottom-color: #30495b; }
+:root[data-theme="dark"] .mock-exam-question:focus-within { border-color: #73d4f4; box-shadow: 0 0 0 3px rgba(115, 212, 244, 0.2); }
+:root[data-theme="dark"] .vocabulary-review-prompt { background: #142a3b; }
+:root[data-theme="dark"] .shadowing-clip-button:hover, :root[data-theme="dark"] .shadowing-caption-button:hover, :root[data-theme="dark"] .shadowing-clip-button.active, :root[data-theme="dark"] .shadowing-caption-button.active { color: #b7efff; background: #173747; border-color: #43849a; }
+:root[data-theme="dark"] .shadowing-video-frame { background: #061321; }
+:root[data-theme="dark"] .plan-metrics span, :root[data-theme="dark"] .progress-report-card { background: #142a3b; }
+:root[data-theme="dark"] :focus-visible { outline-color: #9be8ff; box-shadow: 0 0 0 6px #122333; }
+
+.topbar-theme-toggle { display: grid; width: 44px; height: 44px; flex: 0 0 44px; place-items: center; color: var(--ink-soft); background: var(--surface-strong); border: 1px solid var(--line); border-radius: 10px; transition: color 200ms ease, border-color 200ms ease, background 200ms ease; }
+.topbar-theme-toggle:hover { color: var(--teal-strong); background: #e4f6fb; border-color: #9ccfe0; }
+:root[data-theme="dark"] .topbar-theme-toggle { color: var(--ink-soft); background: var(--surface-strong); border-color: var(--line); }
+:root[data-theme="dark"] .topbar-theme-toggle:hover { color: #a9e7fa; background: #1b374b; border-color: #3d7189; }
+@media (max-width: 800px) {
+  .topbar-actions { gap: 6px; }
+  .topbar-actions .provider-status { flex: 1 1 0; }
+  .topbar-actions .topbar-settings, .topbar-actions .topbar-theme-toggle { flex: 0 0 44px; }
+}
+@media (max-width: 480px) {
+  .topbar { gap: 8px; }
+  .topbar-actions { max-width: 65%; gap: 6px; }
+  .topbar-actions .provider-status { max-width: none; padding-right: 8px; padding-left: 8px; }
+  .topbar-actions .topbar-theme-toggle { width: 42px; height: 42px; flex-basis: 42px; }
 }

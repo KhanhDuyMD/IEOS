@@ -1,4 +1,6 @@
-import { randomInt, randomUUID } from 'node:crypto';
+import { createHash, randomInt, randomUUID } from 'node:crypto';
+import { readFile, realpath, stat } from 'node:fs/promises';
+import path from 'node:path';
 import type { Prisma, PrismaClient, Skill as PrismaSkill } from '@prisma/client';
 import { z } from 'zod';
 import type {
@@ -14,12 +16,13 @@ import type {
   MockStimulusRef,
   SpeakingAssessment,
 } from '@ielts/shared';
-import { mockResponseSchema, mockResultSchema, mockSessionOptionsSchema, mockSkills } from '@ielts/shared';
+import { mockResponseSchema, mockResultSchema, mockSessionOptionsSchema, mockSessionRevisionSchema, mockSkills } from '@ielts/shared';
 import { assessSpeakingTranscript } from './assessment-service';
 import { config } from './config';
 import { assertMockRecordingFile, mockRecordingMaxBytes, persistMockRecordingFile, recordingFormatFor, removeMockRecordingFile, resolveMockRecordingFile, transcribeLocalAudio } from './stt-service';
 
 const durationSeconds = 165 * 60;
+const userAuthoredMockSourceId = 'user-authored:ielts-compass';
 const requiredBySkill: Record<MockSkill, number> = { LISTENING: 40, READING: 40, WRITING: 2, SPEAKING: 3 };
 const prismaMockSkills: PrismaSkill[] = [...mockSkills];
 const partOrder: MockPart[] = ['TASK_1', 'TASK_2', 'PART_1', 'PART_2', 'PART_3'];
@@ -40,6 +43,7 @@ const mockQuestionOptionsSchema = z.object({
   SPEAKING: z.record(z.string(), z.array(z.string())).default({}),
 });
 const mockSessionIdSchema = z.string().trim().min(1).max(120).regex(/^[A-Za-z0-9_-]+$/, 'Invalid Mock session ID.');
+const submittedRequestSchema = z.object({ expectedRevision: mockSessionRevisionSchema, response: mockResponseSchema });
 const mockRecordingTargetSchema = z.object({
   sessionId: mockSessionIdSchema,
   exerciseId: z.string().trim().min(1).max(120).regex(/^[A-Za-z0-9_-]+$/, 'Invalid Mock exercise ID.'),
@@ -56,6 +60,42 @@ const mockRecordingSnapshotSchema = z.object({
   contentType: z.enum(['audio/webm', 'audio/wav', 'audio/ogg', 'audio/mp4']),
   bytes: z.number().int().positive(),
 });
+const mockExerciseSnapshotSchema = z.object({
+  id: z.string().min(1),
+  skill: z.enum(mockSkills),
+  exerciseType: z.string().min(1),
+  title: z.string(),
+  promptMarkdown: z.string(),
+  payloadJson: z.string().refine((value) => { try { const parsed = JSON.parse(value); return typeof parsed === 'object' && parsed !== null && !Array.isArray(parsed); } catch { return false; } }),
+  answerKeyJson: z.string().refine((value) => { try { JSON.parse(value); return true; } catch { return false; } }),
+  provenanceJson: z.string().refine((value) => { try { const parsed = JSON.parse(value); return typeof parsed === 'object' && parsed !== null && !Array.isArray(parsed); } catch { return false; } }),
+  difficulty: z.number().optional(),
+  optionOrder: z.array(z.string()),
+  media: z.array(z.object({
+    kind: z.enum(['AUDIO', 'PASSAGE']),
+    ref: z.string().trim().min(1).max(1000),
+    sourceId: z.string().trim().min(1).max(120).nullable(),
+    sha256: z.string().regex(/^[0-9a-f]{64}$/i).nullable(),
+  })),
+});
+const mockExerciseSnapshotsSchema = z.object({
+  LISTENING: z.array(mockExerciseSnapshotSchema).max(40),
+  READING: z.array(mockExerciseSnapshotSchema).max(40),
+  WRITING: z.array(mockExerciseSnapshotSchema).max(2),
+  SPEAKING: z.array(mockExerciseSnapshotSchema).max(3),
+});
+const mockMediaCatalogSchema = z.object({
+  roots: z.record(z.string(), z.string()),
+  files: z.array(z.object({
+    sourceId: z.string(),
+    rootId: z.string(),
+    relativePath: z.string(),
+    absolutePath: z.string(),
+    kind: z.string(),
+    bytes: z.number().int().nonnegative().optional(),
+  })),
+});
+const mockMediaRootIds = new Set(['ielts', 'edmicro', 'ieos-data-audio']);
 
 export type MockRecordingSnapshot = z.infer<typeof mockRecordingSnapshotSchema>;
 export type MockRecordingUpload = {
@@ -88,9 +128,12 @@ type MockMetadata = {
   expiresAt: string | null;
   questionIds: Record<MockSkill, string[]>;
   questionOptions: Record<MockSkill, Record<string, string[]>>;
+  exerciseSnapshots?: z.infer<typeof mockExerciseSnapshotsSchema>;
+  revision: number;
   response: MockResponse;
   lastSavedAt: string | null;
   result?: MockResult;
+  submittedRequest?: z.infer<typeof submittedRequestSchema>;
   expiredAt?: string;
 };
 
@@ -190,7 +233,10 @@ function exercisePart(exercise: MockExercise): MockPart | null {
 }
 
 function hasAnswerKey(exercise: MockExercise): boolean {
-  return Object.prototype.hasOwnProperty.call(parseJson<Record<string, unknown>>(exercise.answerKeyJson, {}), 'answer');
+  const raw = parseJson<Record<string, unknown>>(exercise.answerKeyJson, {});
+  const value = raw.answer ?? raw.answers ?? raw.acceptedAnswers;
+  const values = Array.isArray(value) ? value : [value];
+  return values.length > 0 && values.every((item) => typeof item === 'string' ? Boolean(item.trim()) : typeof item === 'number' && Number.isFinite(item));
 }
 
 function normalizeAnswer(value: string): string {
@@ -211,11 +257,18 @@ function slashAlternatives(value: string): string[] {
   return [left, right];
 }
 
+function optionalAnswerFragments(value: string): string[] {
+  // shortcut: expansion grows exponentially with optional groups; use pattern matching if source keys gain many groups.
+  const match = value.match(/\(([^()]*)\)/);
+  return match
+    ? [...optionalAnswerFragments(value.replace(match[0], match[1] ?? '')), ...optionalAnswerFragments(value.replace(match[0], ''))]
+    : [value];
+}
+
 function answerAlternatives(value: string): string[] {
-  return value.split(/\s+\/\s+|\s+or\s+/i).flatMap((part) => {
-    const trimmed = part.trim();
-    return trimmed.includes('/') ? slashAlternatives(trimmed) : [trimmed];
-  }).map(normalizeAnswer).filter(Boolean);
+  return value.split(/\s+\/\s+|\s+or\s+/i).flatMap((part) => optionalAnswerFragments(part.trim())
+    .flatMap((alternative) => alternative.includes('/') ? slashAlternatives(alternative) : [alternative]))
+    .map(normalizeAnswer).filter(Boolean);
 }
 
 function answerKeyValues(exercise: MockExercise): string[] {
@@ -229,12 +282,37 @@ function answerKeyValues(exercise: MockExercise): string[] {
   });
 }
 
+function objectiveAnswerCorrectness(exercise: MockExercise, item: MockResponse['LISTENING'][number]): boolean | null {
+  const answer = item.answer?.trim() ?? '';
+  if (!answer) return null;
+  const keys = answerKeyValues(exercise);
+  return keys.length ? keys.includes(normalizeAnswer(answer)) : null;
+}
+
 function hasResponseContent(item: MockResponse['LISTENING'][number]): boolean {
   return [item.answer, item.transcript, item.recordingRef].some((value) => typeof value === 'string' && value.trim().length > 0);
 }
 
 function eligible(exercise: MockExercise, skill: MockSkill): boolean {
-  return skill === 'LISTENING' || skill === 'READING' ? hasAnswerKey(exercise) : exercisePart(exercise) !== null;
+  const payload = parseJson<Record<string, unknown>>(exercise.payloadJson, {});
+  if (payload.practiceOnly === true || isRecord(payload.payload) && payload.payload.practiceOnly === true) return false;
+  const provenance = parseJson<Record<string, unknown>>(exercise.provenanceJson, {});
+  const hash = provenance.sourceSha256 ?? provenance.sha256 ?? provenance.sourceHash;
+  const locator = provenance.locator ?? provenance.locators ?? provenance.page ?? provenance.pdfPage ?? provenance.section;
+  const sourceId = String(provenance.sourceId ?? '');
+  const sourceIdValid = /^src-[a-z0-9]+$/i.test(sourceId) || sourceId === userAuthoredMockSourceId && provenance.rightsStatus === 'USER_OWNED' && provenance.storagePolicy === 'FULL_TEXT_ALLOWED';
+  if (!exercise.promptMarkdown.trim() || !exerciseFormId(exercise) || !sourceIdValid || !/^[0-9a-f]{64}$/i.test(String(hash ?? '')) || !locator || !(provenance.sourcePath || provenance.relativePath)) return false;
+  if (skill === 'LISTENING') {
+    // ponytail: keep legacy rows with persisted audio hash eligible; backfill audioSourceId on verified re-import.
+    return hasAnswerKey(exercise) && stimulusRefs(exercise).some((ref) => ref.kind === 'AUDIO')
+      && /^[0-9a-f]{64}$/i.test(String(payload.audioSha256 ?? provenance.audioSha256 ?? ''));
+  }
+  if (skill === 'READING') {
+    return hasAnswerKey(exercise) && stimulusRefs(exercise).some((ref) => ref.kind === 'PASSAGE')
+      && /^src-[a-z0-9]+$/i.test(String(payload.passageSourceId ?? provenance.passageSourceId ?? provenance.sourceId ?? ''))
+      && /^[0-9a-f]{64}$/i.test(String(payload.passageSha256 ?? provenance.passageSha256 ?? provenance.sourceSha256 ?? ''));
+  }
+  return exercisePart(exercise) !== null;
 }
 
 function exerciseFormId(exercise: MockExercise): string | null {
@@ -332,7 +410,18 @@ async function loadExercises(prisma: PrismaClient): Promise<MockExercise[]> {
 }
 
 function candidatesBySkill(exercises: MockExercise[], options: MockSessionOptions): Record<MockSkill, MockExercise[]> {
-  const matching = exercises.filter((item) => sameForm(item, options.formId ?? options.form));
+  const eligibleExercises = exercises.filter((item) => sameForm(item, options.formId ?? options.form) && eligible(item, item.skill as MockSkill));
+  const groups = new Map<string, MockExercise[]>();
+  for (const item of eligibleExercises) {
+    const formId = exerciseFormId(item);
+    if (formId) groups.set(formId, [...(groups.get(formId) ?? []), item]);
+  }
+  const score = (items: MockExercise[]) => mockSkills.reduce((total, skill) => {
+    const candidates = items.filter((item) => item.skill === skill);
+    const parts = requiredPartsBySkill[skill];
+    return total + (parts ? parts.filter((part) => candidates.some((item) => exercisePart(item) === part)).length : Math.min(requiredBySkill[skill], candidates.length));
+  }, 0);
+  const matching = [...groups.entries()].sort(([leftId, left], [rightId, right]) => score(right) - score(left) || leftId.localeCompare(rightId))[0]?.[1] ?? [];
   return {
     LISTENING: orderMockCandidates(matching.filter((item) => item.skill === 'LISTENING' && eligible(item, 'LISTENING')), 'LISTENING'),
     READING: orderMockCandidates(matching.filter((item) => item.skill === 'READING' && eligible(item, 'READING')), 'READING'),
@@ -366,15 +455,53 @@ function evaluateReadiness(exercises: MockExercise[], options: MockSessionOption
     }
     return messages;
   });
+  const title = mockSkills.flatMap((skill) => candidates[skill]).map((item) => parseJson<Record<string, unknown>>(item.payloadJson, {}).formTitle).find((value): value is string => typeof value === 'string' && Boolean(value.trim()));
   return {
     candidates,
-    snapshot: { id: 'academic-mock-v1', title: 'IELTS Academic Mock Test', status: blockers.length ? 'DRAFT' : 'READY', durationSeconds, sections, blockers },
+    snapshot: {
+      id: options.formId === 'ieos-composite-mock-2'
+        ? 'academic-mock-v2'
+        : options.formId === 'ieos-composite-academic-mock-1' || !options.formId
+          ? 'academic-mock-v1'
+          : options.formId,
+      title: title ?? 'IELTS Academic Mock Test',
+      status: blockers.length ? 'DRAFT' : 'READY',
+      durationSeconds,
+      sections,
+      blockers,
+    },
   };
 }
 
 function questionOptions(exercise: MockExercise): string[] {
   const payload = parseJson<{ options?: unknown }>(exercise.payloadJson, {});
   return Array.isArray(payload.options) ? payload.options.filter((item): item is string => typeof item === 'string') : [];
+}
+
+function snapshotExercise(exercise: MockExercise): z.infer<typeof mockExerciseSnapshotSchema> {
+  const payload = parseJson<Record<string, unknown>>(exercise.payloadJson, {});
+  const provenance = parseJson<Record<string, unknown>>(exercise.provenanceJson, {});
+  const media = stimulusRefs(exercise).map((stimulus) => {
+    const sourceId = stimulus.kind === 'AUDIO'
+      ? payload.audioSourceId ?? provenance.audioSourceId
+      : payload.passageSourceId ?? provenance.passageSourceId ?? provenance.sourceId;
+    const sha256 = stimulus.kind === 'AUDIO'
+      ? payload.audioSha256 ?? provenance.audioSha256
+      : payload.passageSha256 ?? provenance.passageSha256 ?? provenance.sourceSha256;
+    return { ...stimulus, sourceId: typeof sourceId === 'string' ? sourceId : null, sha256: typeof sha256 === 'string' ? sha256 : null };
+  });
+  if (media.some((item) => !item.sha256 || !/^[0-9a-f]{64}$/i.test(item.sha256))) throw new MockServiceError(409, 'MOCK_MEDIA_UNAVAILABLE', 'Mock media reference or SHA-256 is unavailable.');
+  const parsed = mockExerciseSnapshotSchema.safeParse({
+    ...exercise,
+    optionOrder: questionOptions(exercise),
+    media,
+  });
+  if (!parsed.success) throw new MockServiceError(409, 'MOCK_CONTENT_INVALID', 'Mock content could not be snapshotted.');
+  return parsed.data;
+}
+
+function snapshotExercises(form: MockForm): z.infer<typeof mockExerciseSnapshotsSchema> {
+  return mockExerciseSnapshotsSchema.parse(Object.fromEntries(mockSkills.map((skill) => [skill, form.exercises[skill].map(snapshotExercise)])));
 }
 
 function questionSnapshot(exercise: MockExercise, lockedOptions?: string[]): MockQuestionSnapshot {
@@ -395,7 +522,7 @@ function questionOptionsBySkill(form: MockForm): Record<MockSkill, Record<string
 }
 
 export function buildForm(candidates: Record<MockSkill, MockExercise[]>, options: MockSessionOptions = {}, random: () => number = secureRandom): MockForm {
-  const matching = Object.fromEntries(mockSkills.map((skill) => [skill, candidates[skill].filter((exercise) => sameForm(exercise, options.formId ?? options.form))])) as Record<MockSkill, MockExercise[]>;
+  const matching = candidatesBySkill(mockSkills.flatMap((skill) => candidates[skill]), options);
   const exercises = Object.fromEntries(mockSkills.map((skill) => [skill, selectRequiredExercises(matching, skill, options, random)])) as Record<MockSkill, MockExercise[]>;
   if (mockSkills.some((skill) => exercises[skill].length !== requiredBySkill[skill])) throw new MockServiceError(409, 'MOCK_FORM_INVALID', 'Mock form does not contain the exact required section composition.');
   return {
@@ -404,8 +531,8 @@ export function buildForm(candidates: Record<MockSkill, MockExercise[]>, options
   };
 }
 
-export async function getMockReadiness(prisma: PrismaClient): Promise<MockReadinessSnapshot> {
-  return evaluateReadiness(await loadExercises(prisma)).snapshot;
+export async function getMockReadiness(prisma: PrismaClient, input: MockSessionOptions = {}): Promise<MockReadinessSnapshot> {
+  return evaluateReadiness(await loadExercises(prisma), parseSessionOptions(input)).snapshot;
 }
 
 function emptyResponse(): MockResponse {
@@ -418,10 +545,13 @@ function metadataFromJson(value: string): MockMetadata {
   const questionIds = mockQuestionIdsSchema.safeParse(raw.questionIds);
   const options = mockSessionOptionsSchema.safeParse(raw.options ?? {});
   const questionOptions = mockQuestionOptionsSchema.safeParse(raw.questionOptions ?? {});
+  const exerciseSnapshots = raw.exerciseSnapshots === undefined ? undefined : mockExerciseSnapshotsSchema.safeParse(raw.exerciseSnapshots);
+  const submittedRequest = raw.submittedRequest === undefined ? undefined : submittedRequestSchema.safeParse(raw.submittedRequest);
   const duration = raw.durationSeconds === undefined ? durationSeconds : raw.durationSeconds;
   const startedAt = raw.startedAt === null || raw.startedAt === undefined ? null : z.string().datetime().safeParse(raw.startedAt);
   const expiresAt = raw.expiresAt === null || raw.expiresAt === undefined ? null : z.string().datetime().safeParse(raw.expiresAt);
   const lastSavedAt = raw.lastSavedAt === null || raw.lastSavedAt === undefined ? null : z.string().datetime().safeParse(raw.lastSavedAt);
+  const revision = mockSessionRevisionSchema.safeParse(raw.revision === undefined ? 0 : raw.revision);
   if (
     raw.kind !== 'mock'
     || raw.version !== 'mock-v1'
@@ -433,7 +563,10 @@ function metadataFromJson(value: string): MockMetadata {
     || !questionIds.success
     || !options.success
     || !questionOptions.success
+    || (exerciseSnapshots !== undefined && !exerciseSnapshots.success)
+    || (submittedRequest !== undefined && !submittedRequest.success)
     || (lastSavedAt !== null && !lastSavedAt.success)
+    || !revision.success
   ) throw new MockServiceError(500, 'MOCK_METADATA_INVALID', 'Mock session metadata is invalid.');
   let result: MockResult | undefined;
   if (raw.result != null) {
@@ -450,9 +583,12 @@ function metadataFromJson(value: string): MockMetadata {
     expiresAt: expiresAt === null ? null : expiresAt.data,
     questionIds: questionIds.data,
     questionOptions: questionOptions.data,
+    ...(exerciseSnapshots?.success ? { exerciseSnapshots: exerciseSnapshots.data } : {}),
+    revision: revision.data,
     response: response.data,
     lastSavedAt: lastSavedAt === null ? null : lastSavedAt.data,
     ...(result ? { result } : {}),
+    ...(submittedRequest?.success ? { submittedRequest: submittedRequest.data } : {}),
     ...(typeof raw.expiredAt === 'string' ? { expiredAt: raw.expiredAt } : {}),
   };
 }
@@ -472,6 +608,15 @@ export function mergeMockResponses(current: MockResponse, incoming: MockResponse
   return mockResponseSchema.parse(merged);
 }
 
+function staleRevisionError(): MockServiceError {
+  return new MockServiceError(409, 'MOCK_STALE_REVISION', 'Mock session changed since this tab last loaded it. Copy your unsaved answers, then reload the saved session before continuing.');
+}
+
+function nextRevision(revision: number): number {
+  if (revision === Number.MAX_SAFE_INTEGER) throw new MockServiceError(409, 'MOCK_REVISION_EXHAUSTED', 'Mock session revision limit reached. Start a new Mock session.');
+  return revision + 1;
+}
+
 async function findSession(prisma: PrismaClient, sessionId: string) {
   const parsedSessionId = mockSessionIdSchema.safeParse(sessionId);
   if (!parsedSessionId.success) throw new MockServiceError(400, 'INVALID_SESSION_ID', 'Mock session ID is invalid.');
@@ -480,21 +625,90 @@ async function findSession(prisma: PrismaClient, sessionId: string) {
   return { session, metadata: metadataFromJson(session.metadataJson) };
 }
 
-async function sessionForm(prisma: PrismaClient, metadata: MockMetadata): Promise<MockForm> {
-  const ids = mockSkills.flatMap((skill) => metadata.questionIds[skill]);
-  const exercises = await prisma.exercise.findMany({
-    where: { id: { in: ids }, source: 'USER_IMPORTED', skill: { in: prismaMockSkills } },
-    select: { id: true, skill: true, exerciseType: true, title: true, promptMarkdown: true, payloadJson: true, answerKeyJson: true, difficulty: true, provenanceJson: true },
-  });
-  const byId = new Map(exercises.map((exercise) => [exercise.id, exercise]));
-  if (ids.some((id) => !byId.has(id))) throw new MockServiceError(409, 'MOCK_CONTENT_MISSING', 'Mock content changed after session start.');
-  const ordered = Object.fromEntries(mockSkills.map((skill) => [skill, metadata.questionIds[skill].map((id) => byId.get(id)!)])) as Record<MockSkill, MockExercise[]>;
+function unavailableMockContent(): MockServiceError {
+  return new MockServiceError(409, 'MOCK_CONTENT_UNAVAILABLE', 'Original Mock content is unavailable for this session.');
+}
+
+function pathInside(root: string, candidate: string): boolean {
+  const relative = path.relative(root, candidate);
+  return relative !== '' && relative !== '..' && !relative.startsWith(`..${path.sep}`) && !path.isAbsolute(relative);
+}
+
+function samePath(left: string, right: string): boolean {
+  return path.normalize(left).toLowerCase() === path.normalize(right).toLowerCase();
+}
+
+async function assertSnapshotMedia(snapshots: z.infer<typeof mockExerciseSnapshotsSchema>): Promise<void> {
+  const media = mockSkills.flatMap((skill) => snapshots[skill].flatMap((exercise) => exercise.media));
+  if (!media.length) return;
+  const checked = new Set<string>();
+
+  const root = process.env.IEOS_ROOT ? path.resolve(process.env.IEOS_ROOT) : path.resolve(__dirname, '../../../');
+  let catalog: z.infer<typeof mockMediaCatalogSchema>;
+  try {
+    catalog = mockMediaCatalogSchema.parse(JSON.parse(await readFile(path.join(root, 'content', 'source_catalog.json'), 'utf8')));
+  } catch {
+    throw new MockServiceError(409, 'MOCK_MEDIA_UNAVAILABLE', 'Mock media referenced by this session is unavailable.');
+  }
+
+  for (const item of media) {
+    if (!item.sha256 || !/^[0-9a-f]{64}$/i.test(item.sha256)) throw new MockServiceError(409, 'MOCK_MEDIA_UNAVAILABLE', 'Mock media reference or SHA-256 is unavailable.');
+    const cacheKey = `${item.kind}\0${item.ref}\0${item.sourceId ?? ''}\0${item.sha256.toLowerCase()}`;
+    if (checked.has(cacheKey)) continue;
+    const ref = item.ref.trim().replaceAll('\\', '/');
+    if (!ref || ref.startsWith('/') || /^[A-Za-z]:\//.test(ref) || ref.split('/').some((segment) => segment === '.' || segment === '..')) {
+      throw new MockServiceError(409, 'MOCK_MEDIA_UNAVAILABLE', 'Mock media reference is unavailable.');
+    }
+    const matches = catalog.files.filter((file) => file.relativePath.replaceAll('\\', '/') === ref || file.sourceId === ref);
+    const file = matches.length === 1 ? matches[0] : undefined;
+    if (!file || item.sourceId && item.sourceId !== file.sourceId || !mockMediaRootIds.has(file.rootId) || file.kind.toLowerCase() !== (item.kind === 'AUDIO' ? 'audio' : 'pdf')) {
+      throw new MockServiceError(409, 'MOCK_MEDIA_UNAVAILABLE', 'Mock media referenced by this session is unavailable.');
+    }
+
+    const rootPath = path.resolve(catalog.roots[file.rootId]!);
+    const filePath = path.resolve(file.absolutePath);
+    if (!samePath(filePath, path.resolve(rootPath, file.relativePath)) || !pathInside(rootPath, filePath)) throw new MockServiceError(409, 'MOCK_MEDIA_UNAVAILABLE', 'Mock media referenced by this session is unavailable.');
+    let bytes: Buffer;
+    try {
+      const [rootRealPath, fileRealPath] = await Promise.all([realpath(rootPath), realpath(filePath)]);
+      const fileStats = await stat(fileRealPath);
+      if (!fileStats.isFile() || !pathInside(rootRealPath, fileRealPath)) throw new Error('Invalid media file.');
+      bytes = await readFile(fileRealPath);
+    } catch {
+      throw new MockServiceError(409, 'MOCK_MEDIA_UNAVAILABLE', 'Mock media referenced by this session is unavailable.');
+    }
+    if (file.bytes !== undefined && bytes.length !== file.bytes || createHash('sha256').update(bytes).digest('hex') !== item.sha256.toLowerCase()) {
+      throw new MockServiceError(409, 'MOCK_MEDIA_CHANGED', 'Mock media changed after this session started.');
+    }
+    checked.add(cacheKey);
+  }
+}
+
+async function sessionForm(metadata: MockMetadata): Promise<MockForm> {
+  const snapshots = metadata.exerciseSnapshots;
+  if (!snapshots) throw unavailableMockContent();
+  for (const skill of mockSkills) {
+    const ids = snapshots[skill].map((exercise) => exercise.id);
+    if (snapshots[skill].some((exercise) => exercise.skill !== skill) || ids.length !== metadata.questionIds[skill].length || ids.some((id, index) => id !== metadata.questionIds[skill][index])) {
+      throw unavailableMockContent();
+    }
+    for (const snapshot of snapshots[skill]) {
+      const { optionOrder, media, ...exercise } = snapshot;
+      const current = snapshotExercise(exercise);
+      if (JSON.stringify(current.optionOrder) !== JSON.stringify(optionOrder)) throw unavailableMockContent();
+      if (current.media.length !== media.length || current.media.some((item, index) => item.kind !== media[index]?.kind || item.ref !== media[index]?.ref || item.sourceId !== media[index]?.sourceId)) {
+        throw new MockServiceError(409, 'MOCK_MEDIA_UNAVAILABLE', 'Mock media snapshot is incomplete.');
+      }
+      if (current.media.some((item, index) => item.sha256 !== media[index]?.sha256)) {
+        throw new MockServiceError(409, 'MOCK_MEDIA_CHANGED', 'Mock media hash changed in this session snapshot.');
+      }
+    }
+  }
+  await assertSnapshotMedia(snapshots);
+  const exercises = Object.fromEntries(mockSkills.map((skill) => [skill, snapshots[skill]])) as unknown as Record<MockSkill, MockExercise[]>;
   return {
-    exercises: ordered,
-    questions: Object.fromEntries(mockSkills.map((skill) => [
-      skill,
-      ordered[skill].map((exercise) => questionSnapshot(exercise, metadata.questionOptions[skill][exercise.id])),
-    ])) as Record<MockSkill, MockQuestionSnapshot[]>,
+    exercises,
+    questions: Object.fromEntries(mockSkills.map((skill) => [skill, snapshots[skill].map((exercise) => questionSnapshot(exercise, exercise.optionOrder))])) as Record<MockSkill, MockQuestionSnapshot[]>,
   };
 }
 
@@ -529,7 +743,7 @@ export async function saveMockRecording(prisma: PrismaClient, input: MockRecordi
 
   const found = await findSession(prisma, target.sessionId);
   await assertActive(prisma, found.session, found.metadata);
-  const form = await sessionForm(prisma, found.metadata);
+  const form = await sessionForm(found.metadata);
   const exercise = form.exercises.SPEAKING.find((item) => item.id === target.exerciseId && exercisePart(item) === target.part);
   if (!exercise) throw new MockServiceError(400, 'MOCK_RECORDING_TARGET_INVALID', 'Recording exercise and speaking part do not belong to this Mock session.');
 
@@ -602,20 +816,32 @@ export async function getMockRecording(prisma: PrismaClient, sessionId: string, 
   return stored;
 }
 
-async function expireSession(prisma: PrismaClient, sessionId: string, metadata: MockMetadata): Promise<boolean> {
-  const expiredAt = new Date().toISOString();
-  const result = await prisma.studySession.updateMany({
-    where: { id: sessionId, learnerId: config.learnerId, mode: 'MOCK', status: 'ACTIVE' },
-    data: { status: 'ABANDONED', completedAt: new Date(expiredAt), summary: 'Mock session expired', metadataJson: JSON.stringify({ ...metadata, expiredAt }) },
+async function expireSession(prisma: PrismaClient, session: { id: string; status: 'ACTIVE' | 'ABANDONED'; metadataJson: string }, metadata: MockMetadata): Promise<boolean> {
+  const expiredAt = new Date();
+  const form = await sessionForm(metadata);
+  const expiredMetadata: MockMetadata = { ...metadata, revision: nextRevision(metadata.revision), expiredAt: expiredAt.toISOString(), result: buildMockResult(form.exercises, metadata.response, expiredAt) };
+  return prisma.$transaction(async (tx) => {
+    const claimed = await tx.studySession.updateMany({
+      where: { id: session.id, learnerId: config.learnerId, mode: 'MOCK', status: session.status, metadataJson: session.metadataJson },
+      data: { status: 'ABANDONED', completedAt: expiredAt, summary: 'Mock session expired', metadataJson: JSON.stringify(expiredMetadata) },
+    });
+    if (claimed.count !== 1) return false;
+    await persistAttempts(tx, session.id, metadata.response, metadata.questionIds, expiredAt, form.exercises);
+    return true;
   });
-  return result.count === 1;
 }
 
-async function assertActive(prisma: PrismaClient, session: { id: string; status: string }, metadata: MockMetadata): Promise<void> {
+async function assertActive(prisma: PrismaClient, session: { id: string; status: string; metadataJson: string }, metadata: MockMetadata): Promise<void> {
   if (session.status === 'COMPLETED') throw new MockServiceError(409, 'MOCK_ALREADY_SUBMITTED', 'Mock session is already submitted.');
+  if (session.status === 'ABANDONED') {
+    if (metadata.expiredAt && !metadata.result) await expireSession(prisma, { ...session, status: 'ABANDONED' }, metadata);
+    throw new MockServiceError(409, 'MOCK_EXPIRED', 'Mock session has expired.');
+  }
   if (session.status !== 'ACTIVE') throw new MockServiceError(409, 'MOCK_EXPIRED', 'Mock session has expired.');
   if (metadata.expiresAt && mockSessionExpired(metadata.expiresAt)) {
-    if (!(await expireSession(prisma, session.id, metadata))) throw new MockServiceError(409, 'MOCK_SESSION_CHANGED', 'Mock session was finalized by another request.');
+    if (!(await expireSession(prisma, { ...session, status: 'ACTIVE' }, metadata)) && (await getMockSession(prisma, session.id)).status === 'SUBMITTED') {
+      throw new MockServiceError(409, 'MOCK_ALREADY_SUBMITTED', 'Mock session is already submitted.');
+    }
     throw new MockServiceError(409, 'MOCK_EXPIRED', 'Mock session has expired.');
   }
 }
@@ -644,13 +870,13 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
           if (hasResponseContent(item)) invalid += 1;
           continue;
         }
-        const keys = answerKeyValues(exercise);
-        if (keys.length === 0) {
+        const score = objectiveAnswerCorrectness(exercise, item);
+        if (score === null) {
           invalid += 1;
           continue;
         }
         answered += 1;
-        if (keys.includes(normalizeAnswer(answer))) correct += 1;
+        if (score) correct += 1;
         else incorrect += 1;
       } else if (hasResponseContent(item)) {
         answered += 1;
@@ -665,7 +891,7 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
     sections[skill] = sectionStatus === 'SCORED'
       ? { status: 'SCORED', total, answered, unanswered: total - answered - invalid, invalid, correct, incorrect }
       : sectionStatus === 'ASSESSED'
-        ? { status: 'ASSESSED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null, assessment: speakingAssessment! }
+        ? { status: 'ASSESSED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null, assessment: { ...speakingAssessment!, overallBand: null, fluencyCoherence: null, pronunciation: null } }
         : { status: 'UNGRADED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null };
   }
   return mockResultSchema.parse({
@@ -686,15 +912,18 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
   });
 }
 
-async function persistAttempts(tx: Prisma.TransactionClient, sessionId: string, response: MockResponse, questionIds: Record<MockSkill, string[]>, submittedAt: Date | null): Promise<void> {
+async function persistAttempts(tx: Prisma.TransactionClient, sessionId: string, response: MockResponse, questionIds: Record<MockSkill, string[]>, submittedAt: Date | null, exercises: Record<MockSkill, MockExercise[]>): Promise<void> {
   const order = mockSkills.flatMap((skill) => questionIds[skill]);
+  const byId = new Map(mockSkills.flatMap((skill) => exercises[skill].map((exercise) => [exercise.id, exercise] as const)));
   for (const skill of mockSkills) {
     for (const item of response[skill]) {
       const draftNumber = order.indexOf(item.exerciseId) + 1;
+      const exercise = byId.get(item.exerciseId);
+      const isCorrect = (skill === 'LISTENING' || skill === 'READING') && exercise ? objectiveAnswerCorrectness(exercise, item) : null;
       await tx.attempt.upsert({
         where: { sessionId_draftNumber: { sessionId, draftNumber } },
-        update: { answerText: item.answer ?? item.transcript ?? null, answerJson: JSON.stringify(item), submittedAt, metadataJson: JSON.stringify({ mock: true, skill }) },
-        create: { sessionId, exerciseId: item.exerciseId, draftNumber, answerText: item.answer ?? item.transcript ?? null, answerJson: JSON.stringify(item), startedAt: new Date(), submittedAt, metadataJson: JSON.stringify({ mock: true, skill }) },
+        update: { answerText: item.answer ?? item.transcript ?? null, answerJson: JSON.stringify(item), isCorrect, submittedAt, metadataJson: JSON.stringify({ mock: true, skill }) },
+        create: { sessionId, exerciseId: item.exerciseId, draftNumber, answerText: item.answer ?? item.transcript ?? null, answerJson: JSON.stringify(item), isCorrect, startedAt: new Date(), submittedAt, metadataJson: JSON.stringify({ mock: true, skill }) },
       });
     }
   }
@@ -704,8 +933,14 @@ function sessionSnapshot(session: { id: string; status: string; startedAt: Date 
   const status = session.status === 'CREATED' ? 'CREATED' : session.status === 'COMPLETED' ? 'SUBMITTED' : session.status === 'ABANDONED' ? 'EXPIRED' : 'ACTIVE';
   const startedAt = session.startedAt?.toISOString() ?? metadata.startedAt;
   if (status === 'ACTIVE' && !startedAt) throw new MockServiceError(500, 'MOCK_START_TIME_MISSING', 'Mock session start time is missing.');
+  const result = metadata.result;
+  const speaking = result?.sections.SPEAKING;
+  const safeResult = result && speaking?.status === 'ASSESSED'
+    ? { ...result, sections: { ...result.sections, SPEAKING: { ...speaking, assessment: { ...speaking.assessment, overallBand: null, fluencyCoherence: null, pronunciation: null } } } }
+    : result;
   return {
     id: session.id,
+    revision: metadata.revision,
     status,
     options: metadata.options,
     startedAt,
@@ -715,7 +950,7 @@ function sessionSnapshot(session: { id: string; status: string; startedAt: Date 
     lastSavedAt: metadata.lastSavedAt,
     questions: form.questions,
     response: metadata.response,
-    result: metadata.result ?? null,
+    result: safeResult ?? null,
   };
 }
 
@@ -741,6 +976,8 @@ export async function startMockSession(prisma: PrismaClient, input: MockSessionO
     expiresAt,
     questionIds: Object.fromEntries(mockSkills.map((skill) => [skill, form.exercises[skill].map((exercise) => exercise.id)])) as Record<MockSkill, string[]>,
     questionOptions: questionOptionsBySkill(form),
+    exerciseSnapshots: snapshotExercises(form),
+    revision: 0,
     response: emptyResponse(),
     lastSavedAt: null,
   };
@@ -762,6 +999,8 @@ export async function prepareMockSession(prisma: PrismaClient, input: MockSessio
     expiresAt: null,
     questionIds: Object.fromEntries(mockSkills.map((skill) => [skill, form.exercises[skill].map((exercise) => exercise.id)])) as Record<MockSkill, string[]>,
     questionOptions: questionOptionsBySkill(form),
+    exerciseSnapshots: snapshotExercises(form),
+    revision: 0,
     response: emptyResponse(),
     lastSavedAt: null,
   };
@@ -773,9 +1012,10 @@ export async function startPreparedMockSession(prisma: PrismaClient, sessionId: 
   const found = await findSession(prisma, sessionId);
   if (found.session.status === 'ACTIVE') return getMockSession(prisma, sessionId);
   if (found.session.status !== 'CREATED') throw new MockServiceError(409, 'MOCK_NOT_STARTABLE', 'Mock form is no longer waiting to start.');
+  await sessionForm(found.metadata);
   const startedAt = new Date();
   const expiresAt = new Date(startedAt.getTime() + found.metadata.durationSeconds * 1000).toISOString();
-  const metadata: MockMetadata = { ...found.metadata, startedAt: startedAt.toISOString(), expiresAt };
+  const metadata: MockMetadata = { ...found.metadata, revision: nextRevision(found.metadata.revision), startedAt: startedAt.toISOString(), expiresAt };
   const claimed = await prisma.studySession.updateMany({
     where: { id: sessionId, learnerId: config.learnerId, mode: 'MOCK', status: 'CREATED' },
     data: { status: 'ACTIVE', startedAt, metadataJson: JSON.stringify(metadata) },
@@ -785,13 +1025,15 @@ export async function startPreparedMockSession(prisma: PrismaClient, sessionId: 
 }
 
 export async function getMockSession(prisma: PrismaClient, sessionId: string): Promise<MockSessionSnapshot> {
-  const found = await findSession(prisma, sessionId);
-  let session = found.session;
-  if (session.status === 'ACTIVE' && found.metadata.expiresAt && mockSessionExpired(found.metadata.expiresAt)) {
-    await expireSession(prisma, session.id, found.metadata);
-    session = { ...session, status: 'ABANDONED', completedAt: new Date() };
+  let found = await findSession(prisma, sessionId);
+  while (true) {
+    const expiredActive = found.session.status === 'ACTIVE' && Boolean(found.metadata.expiresAt && mockSessionExpired(found.metadata.expiresAt));
+    const unscoredExpired = found.session.status === 'ABANDONED' && Boolean(found.metadata.expiredAt && !found.metadata.result);
+    if (!expiredActive && !unscoredExpired) break;
+    await expireSession(prisma, { ...found.session, status: expiredActive ? 'ACTIVE' : 'ABANDONED' }, found.metadata);
+    found = await findSession(prisma, sessionId);
   }
-  return sessionSnapshot(session, found.metadata, await sessionForm(prisma, found.metadata));
+  return sessionSnapshot(found.session, found.metadata, await sessionForm(found.metadata));
 }
 
 function speakingTranscript(response: MockResponse): string {
@@ -806,7 +1048,7 @@ function speakingTranscript(response: MockResponse): string {
 
 function speakingFeedback(assessment: SpeakingAssessment): string {
   return [
-    `Estimated Speaking band: ${assessment.overallBand.toFixed(1)}`,
+    'Speaking transcript feedback; overall band, fluency and pronunciation are ungraded.',
     `Confidence: ${Math.round(assessment.confidence * 100)}%`,
     'Strengths:',
     ...assessment.strengths.map((item) => `- ${item}`),
@@ -818,86 +1060,130 @@ function speakingFeedback(assessment: SpeakingAssessment): string {
   ].join('\n');
 }
 
-async function save(prisma: PrismaClient, sessionId: string, incoming: MockResponse, submit: boolean): Promise<MockSessionSnapshot> {
-  const found = await findSession(prisma, sessionId);
-  await assertActive(prisma, found.session, found.metadata);
-  const form = await sessionForm(prisma, found.metadata);
-  validateResponse(incoming, form);
-  const response = mergeMockResponses(found.metadata.response, incoming);
-  const savedAt = new Date();
-  let speakingResult: Awaited<ReturnType<typeof assessSpeakingTranscript>> | null = null;
-  if (submit) {
-    const transcript = speakingTranscript(response);
-    if (transcript) {
-      try {
-        speakingResult = await assessSpeakingTranscript(prisma, { sessionId, transcript });
-      } catch {
-        // Preserve submitted transcript; result remains explicitly UNGRADED when examiner fails.
-      }
+function isSubmittedRetry(metadata: MockMetadata, response: MockResponse, expectedRevision: number): boolean {
+  return Boolean(metadata.submittedRequest
+    && JSON.stringify(metadata.submittedRequest.response) === JSON.stringify(response)
+    && (metadata.submittedRequest.expectedRevision === expectedRevision || metadata.revision === expectedRevision));
+}
+
+async function save(prisma: PrismaClient, sessionId: string, incoming: MockResponse, expectedRevision: number, submit: boolean): Promise<MockSessionSnapshot> {
+  while (true) {
+    const found = await findSession(prisma, sessionId);
+    if (submit && found.session.status === 'COMPLETED') {
+      if (isSubmittedRetry(found.metadata, incoming, expectedRevision)) return getMockSession(prisma, sessionId);
+      throw staleRevisionError();
     }
-  }
-  const result = submit ? buildMockResult(form.exercises, response, savedAt, speakingResult?.assessment) : found.metadata.result;
-  const metadata: MockMetadata = { ...found.metadata, response, lastSavedAt: savedAt.toISOString(), result };
-  try {
-    await prisma.$transaction(async (tx) => {
-      const claimed = await tx.studySession.updateMany({
-        where: { id: sessionId, learnerId: config.learnerId, mode: 'MOCK', status: 'ACTIVE' },
-        data: submit ? { status: 'COMPLETED', completedAt: savedAt, summary: 'Mock response submitted', metadataJson: JSON.stringify(metadata) } : { metadataJson: JSON.stringify(metadata) },
-      });
-      if (claimed.count !== 1) throw new MockServiceError(409, 'MOCK_SESSION_CHANGED', 'Mock session was finalized by another request.');
-      await persistAttempts(tx, sessionId, response, found.metadata.questionIds, submit ? savedAt : null);
-      if (speakingResult) {
-        const { assessment, provider } = speakingResult;
-        await tx.assessment.create({
-          data: {
-            sessionId,
-            draftNumber: 1,
-            assessmentType: 'SPEAKING',
-            overallBand: assessment.overallBand,
-            confidence: assessment.confidence,
-            subscoresJson: JSON.stringify({ fluencyCoherence: assessment.fluencyCoherence, lexicalResource: assessment.lexicalResource, grammaticalRangeAccuracy: assessment.grammaticalRangeAccuracy, pronunciation: assessment.pronunciation }),
-            findingsJson: JSON.stringify({ strengths: assessment.strengths, priorityProblems: assessment.priorityProblems, evidence: assessment.evidence }),
-            feedbackMarkdown: speakingFeedback(assessment),
-            modelProvider: provider.type,
-            modelName: provider.model,
-            promptVersion: provider.promptVersion,
-          },
+    await assertActive(prisma, found.session, found.metadata);
+    if (found.metadata.revision !== expectedRevision) throw staleRevisionError();
+    const form = await sessionForm(found.metadata);
+    validateResponse(incoming, form);
+    const response = mergeMockResponses(found.metadata.response, incoming);
+    const acceptedAt = new Date();
+    const result = submit ? buildMockResult(form.exercises, response, acceptedAt) : found.metadata.result;
+    const metadata: MockMetadata = {
+      ...found.metadata,
+      revision: nextRevision(found.metadata.revision),
+      response,
+      lastSavedAt: acceptedAt.toISOString(),
+      result,
+      ...(submit ? { submittedRequest: { expectedRevision, response: incoming } } : {}),
+    };
+    const metadataJson = JSON.stringify(metadata);
+    let outcome: 'saved' | 'changed' | 'expired';
+    try {
+      outcome = await prisma.$transaction(async (tx) => {
+        if (found.metadata.expiresAt && mockSessionExpired(found.metadata.expiresAt, acceptedAt)) return 'expired';
+        const claimed = await tx.studySession.updateMany({
+          where: { id: sessionId, learnerId: config.learnerId, mode: 'MOCK', status: 'ACTIVE', metadataJson: found.session.metadataJson },
+          data: submit ? { status: 'COMPLETED', completedAt: acceptedAt, summary: 'Mock response submitted', metadataJson } : { metadataJson },
         });
-      }
-    });
-  } catch (error) {
-    if (error instanceof MockServiceError && error.code === 'MOCK_SESSION_CHANGED') {
+        if (claimed.count !== 1) return 'changed';
+        await persistAttempts(tx, sessionId, response, found.metadata.questionIds, submit ? acceptedAt : null, form.exercises);
+        return 'saved';
+      });
+    } catch (error) {
+      if (!(error instanceof MockServiceError) || error.code !== 'MOCK_EXPIRED') throw error;
+      outcome = 'expired';
+    }
+    if (outcome === 'expired') {
       const current = await getMockSession(prisma, sessionId);
-      if (current.status === 'SUBMITTED' || (!submit && current.status === 'EXPIRED')) return current;
-      throw new MockServiceError(409, current.status === 'EXPIRED' ? 'MOCK_EXPIRED' : 'MOCK_SESSION_CHANGED', current.status === 'EXPIRED' ? 'Mock session has expired.' : 'Mock session changed; retry with current responses.');
+      if (current.status === 'SUBMITTED') {
+        const submitted = await findSession(prisma, sessionId);
+        if (submit && isSubmittedRetry(submitted.metadata, incoming, expectedRevision)) return current;
+        throw staleRevisionError();
+      }
+      throw new MockServiceError(409, 'MOCK_EXPIRED', 'Mock session has expired.');
+    }
+    if (outcome === 'changed') continue;
+    if (submit) {
+      const transcript = speakingTranscript(response);
+      if (transcript) {
+        try {
+          const speakingResult = await assessSpeakingTranscript(prisma, { sessionId, transcript });
+          const assessedMetadata: MockMetadata = { ...metadata, result: buildMockResult(form.exercises, response, acceptedAt, speakingResult.assessment) };
+          const assessedMetadataJson = JSON.stringify(assessedMetadata);
+          await prisma.$transaction(async (tx) => {
+            const claimed = await tx.studySession.updateMany({
+              where: { id: sessionId, learnerId: config.learnerId, mode: 'MOCK', status: 'COMPLETED', metadataJson },
+              data: { metadataJson: assessedMetadataJson },
+            });
+            if (claimed.count !== 1) return;
+            const { assessment, provider } = speakingResult;
+            await tx.assessment.create({
+              data: {
+                sessionId,
+                draftNumber: 1,
+                assessmentType: 'SPEAKING',
+                overallBand: assessment.overallBand,
+                confidence: assessment.confidence,
+                subscoresJson: JSON.stringify({ fluencyCoherence: assessment.fluencyCoherence, lexicalResource: assessment.lexicalResource, grammaticalRangeAccuracy: assessment.grammaticalRangeAccuracy, pronunciation: assessment.pronunciation }),
+                findingsJson: JSON.stringify({ strengths: assessment.strengths, priorityProblems: assessment.priorityProblems, evidence: assessment.evidence }),
+                feedbackMarkdown: speakingFeedback(assessment),
+                modelProvider: provider.type,
+                modelName: provider.model,
+                promptVersion: provider.promptVersion,
+              },
+            });
+          });
+        } catch {
+          // Objective answers stay committed; Speaking remains ungraded when its optional assessment fails.
+        }
+      }
+    }
+    return getMockSession(prisma, sessionId);
+  }
+}
+
+export async function saveMockResponses(prisma: PrismaClient, sessionId: string, response: MockResponse, expectedRevision: number): Promise<MockSessionSnapshot> {
+  try {
+    return await save(prisma, sessionId, response, expectedRevision, false);
+  } catch (error) {
+    if (error instanceof MockServiceError && error.code === 'MOCK_ALREADY_SUBMITTED') {
+      const current = await getMockSession(prisma, sessionId);
+      if (current.revision !== expectedRevision) throw staleRevisionError();
+      return current;
     }
     throw error;
   }
-  return getMockSession(prisma, sessionId);
 }
 
-export async function saveMockResponses(prisma: PrismaClient, sessionId: string, response: MockResponse): Promise<MockSessionSnapshot> {
+export async function submitMockSession(prisma: PrismaClient, sessionId: string, response: MockResponse, expectedRevision: number): Promise<MockSessionSnapshot> {
   try {
-    return await save(prisma, sessionId, response, false);
+    return await save(prisma, sessionId, response, expectedRevision, true);
   } catch (error) {
-    if (error instanceof MockServiceError && error.code === 'MOCK_ALREADY_SUBMITTED') return getMockSession(prisma, sessionId);
+    if (error instanceof MockServiceError && error.code === 'MOCK_ALREADY_SUBMITTED') {
+      const current = await getMockSession(prisma, sessionId);
+      if (current.revision !== expectedRevision) throw staleRevisionError();
+      return current;
+    }
     throw error;
   }
 }
 
-export async function submitMockSession(prisma: PrismaClient, sessionId: string, response: MockResponse): Promise<MockSessionSnapshot> {
-  try {
-    return await save(prisma, sessionId, response, true);
-  } catch (error) {
-    if (error instanceof MockServiceError && error.code === 'MOCK_ALREADY_SUBMITTED') return getMockSession(prisma, sessionId);
-    throw error;
-  }
-}
-
-export async function leaveMockSession(prisma: PrismaClient, sessionId: string, response?: MockResponse): Promise<MockSessionSnapshot> {
-  if (response) return submitMockSession(prisma, sessionId, response);
+export async function leaveMockSession(prisma: PrismaClient, sessionId: string, expectedRevision: number, response?: MockResponse): Promise<MockSessionSnapshot> {
+  if (response) return submitMockSession(prisma, sessionId, response, expectedRevision);
   const found = await findSession(prisma, sessionId);
-  return submitMockSession(prisma, sessionId, found.metadata.response);
+  return submitMockSession(prisma, sessionId, found.metadata.response, expectedRevision);
 }
 
 export { enterMockSection, exitMockSection, getMockTimingAggregates, MockTimingServiceError } from './mock-timing-service';

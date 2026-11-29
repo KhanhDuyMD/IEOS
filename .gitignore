@@ -12,3 +12,37 @@ test-results/
 *.exe
 data/content/
 _a2_extract/
+
+# Ruflo local secrets and runtime data
+.env.local
+.env.*.local
+.claude-flow/
+.swarm/
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Local backups, recordings, and SQLite sidecars
+data/backups/
+data/recordings/
+data/*.sqlite
+data/*.sqlite3
+data/*.db.backup-*
+data/*.db.bak-*
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/*.sqlite-journal
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+data/*.sqlite3-journal
+
+# Temp, scratch, and local tooling artifacts
+tmp/
+output/
+.playwright-cli/
+graphify-out/
+__pycache__/
+*.py[cod]
+.superpowers/
+debug.log

@@ -1,0 +1,428 @@
+{
+  "schemaVersion": "cambridge-mock-eligibility-audit-v1",
+  "auditId": "source-expansion-20261020-cambridge7-audit",
+  "auditDate": "2026-10-20",
+  "scope": "Fail-fast full Mock eligibility screen for Cambridge IELTS 7 Tests 1-4.",
+  "method": {
+    "plan": [
+      "Verify source hashes and check for an existing Cambridge 7 mockCandidateReviews entry.",
+      "Locate and visually review answer-key pages; stop each test at its first unsupported joint key group.",
+      "For key-clean tests, verify same-test Writing/Speaking coverage and inventory archive audio metadata.",
+      "Record evidence and next steps without importing content or changing shared catalogs, status, or DB."
+    ],
+    "pdfReview": "The PDF is image-only. Tesseract OCR located candidate pages; Poppler-rendered PNGs were visually reviewed.",
+    "audioDuration": "FFprobe packet duration_time values summed from each ZIP member streamed through stdin. No audio files were persisted."
+  },
+  "sourceChecks": [
+    {
+      "role": "bookPdf",
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "path": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "expectedSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "actualSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "bytes": 24880674,
+      "sha256Match": true,
+      "catalogCopyrightRisk": "likely-third-party"
+    },
+    {
+      "role": "audioArchive",
+      "sourceId": "src-3913988c40e72e14",
+      "path": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Audio Cam 7.zip",
+      "expectedSha256": "45c4a3c5941f68421325d0d73085c555d981772a7d99c755e4774143c598f149",
+      "actualSha256": "45c4a3c5941f68421325d0d73085c555d981772a7d99c755e4774143c598f149",
+      "bytes": 104028673,
+      "sha256Match": true,
+      "catalogCopyrightRisk": "likely-third-party"
+    }
+  ],
+  "existingReviewCheck": {
+    "mockCandidateReviewsEntryExists": false,
+    "sourceReviewStatusChanged": false,
+    "sourceCatalogChanged": false,
+    "databaseTouched": false
+  },
+  "rights": {
+    "handling": "Local-only",
+    "redistribution": "None",
+    "sourceCatalogPolicy": "Local extraction only; do not redistribute verbatim third-party content."
+  },
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "scorerConstraint": "Current per-question scorer cannot represent joint IN EITHER/ANY ORDER groups or BOTH FOR ONE MARK groups.",
+  "tests": [
+    {
+      "test": 1,
+      "status": "HOLD_AUDIO_CONTENT_IDENTITY",
+      "eligibleForMock": false,
+      "answerKeys": {
+        "status": "PASS_NO_UNSUPPORTED_GROUP_FOUND",
+        "listeningQuestions": 40,
+        "readingQuestions": 40,
+        "unsupportedGroupFound": false,
+        "evidence": [
+          {
+            "skill": "LISTENING",
+            "locator": "pdf-page=153;printed-page=152;test=1;skill=LISTENING;sections=1-4;questions=1-40",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/answer-key-153.png"
+          },
+          {
+            "skill": "ACADEMIC_READING",
+            "locator": "pdf-page=154;printed-page=153;test=1;skill=ACADEMIC_READING;passages=1-3;questions=1-40",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/answer-key-154.png"
+          }
+        ]
+      },
+      "sameTestWritingSpeaking": {
+        "status": "PASS",
+        "writingTaskCount": 2,
+        "speakingPartCount": 3,
+        "evidence": [
+          {
+            "skill": "WRITING",
+            "task": 1,
+            "locator": "pdf-page=31;printed-page=30;test=1;skill=WRITING;task=1",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/form-031.png"
+          },
+          {
+            "skill": "WRITING",
+            "task": 2,
+            "locator": "pdf-page=32;printed-page=31;test=1;skill=WRITING;task=2",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/form-032.png"
+          },
+          {
+            "skill": "SPEAKING",
+            "parts": [
+              1,
+              2,
+              3
+            ],
+            "locator": "pdf-page=33;printed-page=32;test=1;skill=SPEAKING;parts=1-3",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/form-033.png"
+          }
+        ]
+      },
+      "audioSectionIdentity": "UNVERIFIED",
+      "remainingEvidence": "Match actual track content against Test 1 listening scripts/prompts. Archive member names and metadata do not establish section identity."
+    },
+    {
+      "test": 2,
+      "status": "NO_GO_SCORER_CANNOT_REPRESENT_ORDER_FREE_GROUP",
+      "eligibleForMock": false,
+      "reviewStoppedAtFirstBlocker": true,
+      "firstBlockingGroup": {
+        "skill": "LISTENING",
+        "section": 3,
+        "questions": [
+          29,
+          30
+        ],
+        "groupWords": "IN EITHER ORDER",
+        "answerKeyValues": [
+          "A",
+          "D"
+        ],
+        "locator": "pdf-page=155;printed-page=154;test=2;skill=LISTENING;section=3;questions=29-30",
+        "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/answer-key-155.png"
+      }
+    },
+    {
+      "test": 3,
+      "status": "HOLD_AUDIO_CONTENT_IDENTITY",
+      "eligibleForMock": false,
+      "answerKeys": {
+        "status": "PASS_NO_UNSUPPORTED_GROUP_FOUND",
+        "listeningQuestions": 40,
+        "readingQuestions": 40,
+        "unsupportedGroupFound": false,
+        "evidence": [
+          {
+            "skill": "LISTENING",
+            "locator": "pdf-page=157;printed-page=156;test=3;skill=LISTENING;sections=1-4;questions=1-40",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/answer-key-157.png"
+          },
+          {
+            "skill": "ACADEMIC_READING",
+            "locator": "pdf-page=158;printed-page=157;test=3;skill=ACADEMIC_READING;passages=1-3;questions=1-40",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/answer-key-158.png"
+          }
+        ]
+      },
+      "sameTestWritingSpeaking": {
+        "status": "PASS",
+        "writingTaskCount": 2,
+        "speakingPartCount": 3,
+        "evidence": [
+          {
+            "skill": "WRITING",
+            "task": 1,
+            "locator": "pdf-page=79;printed-page=78;test=3;skill=WRITING;task=1",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/form-079.png"
+          },
+          {
+            "skill": "WRITING",
+            "task": 2,
+            "locator": "pdf-page=80;printed-page=79;test=3;skill=WRITING;task=2",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/form-080.png"
+          },
+          {
+            "skill": "SPEAKING",
+            "parts": [
+              1,
+              2,
+              3
+            ],
+            "locator": "pdf-page=81;printed-page=80;test=3;skill=SPEAKING;parts=1-3",
+            "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/form-081.png"
+          }
+        ]
+      },
+      "audioSectionIdentity": "UNVERIFIED",
+      "remainingEvidence": "Match actual track content against Test 3 listening scripts/prompts. Archive member names and metadata do not establish section identity."
+    },
+    {
+      "test": 4,
+      "status": "NO_GO_SCORER_CANNOT_REPRESENT_ORDER_FREE_GROUP",
+      "eligibleForMock": false,
+      "reviewStoppedAtFirstBlocker": true,
+      "firstBlockingGroup": {
+        "skill": "LISTENING",
+        "section": 4,
+        "questions": [
+          35,
+          36
+        ],
+        "groupWords": "IN EITHER ORDER",
+        "answerKeyValues": [
+          "meat",
+          "cheese"
+        ],
+        "locator": "pdf-page=159;printed-page=158;test=4;skill=LISTENING;section=4;questions=35-36",
+        "renderedImage": "tmp/source-expansion-20261020-round6/cambridge7/answer-key-159.png"
+      }
+    }
+  ],
+  "audioInventory": {
+    "archiveMemberCount": 16,
+    "archiveCrcCheck": "PASS",
+    "contentToTestSectionMapping": "UNVERIFIED",
+    "filenamePattern": "CD1-AudioTrack NN.mp3 and CD2-AudioTrack NN.mp3; no test/section labels",
+    "containerCodec": "MP3",
+    "expectedMimeType": "audio/mpeg",
+    "mimeEvidence": "apps/server/src/main.ts:96-104 maps .mp3 to audio/mpeg; apps/server/src/app.test.ts:226-235 covers MIME and byte-range behavior for an .mp3 fixture.",
+    "browserPlaybackVerified": false,
+    "memberEvidence": [
+      {
+        "member": "CD1-AudioTrack 01.mp3",
+        "bytes": 8839296,
+        "crc32": "a53cd052",
+        "sha256": "d21f9d1ec2d135cdc3a1e257947aa915a763e2e7c0521e27d1fac20778a83748",
+        "durationSeconds": 555.615,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD1-AudioTrack 02.mp3",
+        "bytes": 6467712,
+        "crc32": "e9d69f7f",
+        "sha256": "36e71877f50cd350f23b81d231919ba46e4b76b8c4023ed06e5193ab8abd524f",
+        "durationSeconds": 406.772,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD1-AudioTrack 03.mp3",
+        "bytes": 7278720,
+        "crc32": "c78cf2cd",
+        "sha256": "864db440b101fe1ff12288fd5bb1c87c37d4f1e91a39953a0e347027b4226877",
+        "durationSeconds": 454.105,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD1-AudioTrack 04.mp3",
+        "bytes": 6514688,
+        "crc32": "553759d6",
+        "sha256": "1509680454f2c6a83f901b5ebebf64a5ba87d2f18d73d404d81f6c002d59a895",
+        "durationSeconds": 407.164,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD1-AudioTrack 05.mp3",
+        "bytes": 6635520,
+        "crc32": "262a8023",
+        "sha256": "41cb4ce4a9be3afce606172ccb1bb3d9810913dc017050db93a25faf20de084c",
+        "durationSeconds": 418.474,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD1-AudioTrack 06.mp3",
+        "bytes": 5036032,
+        "crc32": "639d24fd",
+        "sha256": "793379d73813ca5cac90fe2b0e99f9b0c46753c02eaa7cd0f7754fce265bf7df",
+        "durationSeconds": 315.214,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD1-AudioTrack 07.mp3",
+        "bytes": 6848512,
+        "crc32": "beabdd48",
+        "sha256": "3c7e0fdee1770ccd8b670b88c71192459ffd1f8e55a54fe3fb1facca3b947d37",
+        "durationSeconds": 428.401,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD1-AudioTrack 08.mp3",
+        "bytes": 7055360,
+        "crc32": "17b94a83",
+        "sha256": "ef1bd406cd987ceb9f38ade337c8d1510d546c49d658a36b62794645c74bb341",
+        "durationSeconds": 443.865,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD2-AudioTrack 01.mp3",
+        "bytes": 7297152,
+        "crc32": "70e02844",
+        "sha256": "d4169c581e59d1b40ac7ebed14a1db66490ce3c65c4557c64dbabb4ab1dc133f",
+        "durationSeconds": 458.363,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD2-AudioTrack 02.mp3",
+        "bytes": 6201344,
+        "crc32": "f27914ee",
+        "sha256": "aab6bd252a392973db2f46975e4645bea6dd0936aeeb97548017da45896973f0",
+        "durationSeconds": 385.9,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD2-AudioTrack 03.mp3",
+        "bytes": 6135808,
+        "crc32": "fbbc5163",
+        "sha256": "f9a11414bbc7c14b26f804b95ea7ff533cd37f39953cf8b74d584b0228ee272e",
+        "durationSeconds": 383.654,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD2-AudioTrack 04.mp3",
+        "bytes": 6338560,
+        "crc32": "5f6a127b",
+        "sha256": "d8299d21d549d97a2f31cbf86d730c76084b5eb9703e772d8aa4ed0a075d7f58",
+        "durationSeconds": 396.95,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD2-AudioTrack 05.mp3",
+        "bytes": 6744064,
+        "crc32": "cc1cc641",
+        "sha256": "7b70399273a021bd1df239b47c2fc77cf1c0fb770c53a609e37e3a485c16304e",
+        "durationSeconds": 425.684,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD2-AudioTrack 06.mp3",
+        "bytes": 6133760,
+        "crc32": "48ab85e7",
+        "sha256": "d00c9ac2b43afdc9516368139f123de53332e30f3387863282e96faf3331e59f",
+        "durationSeconds": 384.673,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD2-AudioTrack 07.mp3",
+        "bytes": 4937728,
+        "crc32": "6a1385c8",
+        "sha256": "13ec7a5a02e5f20d5308c7088dd8c60d9b7c9d3a1b11dd1a8a567982e3cb0ddc",
+        "durationSeconds": 311.061,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      },
+      {
+        "member": "CD2-AudioTrack 08.mp3",
+        "bytes": 5543936,
+        "crc32": "b832a9e8",
+        "sha256": "74f9ad74bcddd3f4c3b5c52a044aee97773df904427af84ce6da9488b87c5044",
+        "durationSeconds": 348.441,
+        "container": "mp3",
+        "codec": "mp3",
+        "sampleRate": 44100,
+        "channels": 2
+      }
+    ]
+  },
+  "conclusion": "No test fully qualifies for Mock. Tests 2 and 4 fail on unsupported order-free keys. Tests 1 and 3 have structurally clear L40/R40/W2/S3 source coverage, but audio content-to-section identity is unverified. No candidate staged or imported.",
+  "workerModel": "cx/gpt-6-luna(max)",
+  "parentAudit": {
+    "checkedAt": "2026-10-20T12:00:15.148559+00:00",
+    "sourceHashesMatch": true,
+    "all16MemberHashesAndCodecsMatchIndependentProbe": true,
+    "referencedEvidenceImagesExist": 12,
+    "independentVisualReview": {
+      "keyPhysicalPages": [
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160
+      ],
+      "writingSpeakingPhysicalPages": [
+        31,
+        32,
+        33,
+        79,
+        80,
+        81
+      ],
+      "renderDirectory": "tmp/source-expansion-20261020-round6/parent-key-review"
+    },
+    "findingsAgree": true,
+    "audioContentIdentityVerified": false,
+    "browserPlaybackVerified": false
+  }
+}

@@ -1,4 +1,5 @@
 import type { PrismaClient } from '@prisma/client';
+import { mockResultSchema } from '@ielts/shared';
 import { config } from './config';
 
 export const mockAnalyticsSections = ['LISTENING', 'READING'] as const;
@@ -22,14 +23,20 @@ export type MockAnalyticsSessionInput = {
   status: string;
   completedAt: Date | null;
   createdAt: Date;
+  metadataJson: string;
   attempts: MockAnalyticsAttemptInput[];
 };
+
+type ResultType = 'CORRECT' | 'INCORRECT' | 'UNANSWERED' | 'INVALID' | 'UNKNOWN';
 
 type Counts = {
   correct: number;
   incorrect: number;
+  unanswered: number;
+  invalid: number;
   total: number;
   accuracy: number | null;
+  rateLabel: string;
 };
 
 type ExerciseTypeCounts = Counts & { exerciseType: string };
@@ -40,6 +47,7 @@ export type MockAnalyticsSectionSummary = Counts & {
 
 export type MockAnalyticsHistoryItem = {
   sessionId: string;
+  status: 'COMPLETED' | 'EXPIRED';
   submittedAt: string | null;
   sections: Record<MockAnalyticsSection, MockAnalyticsSectionSummary>;
 };
@@ -75,6 +83,15 @@ export type MockAnalytics = {
   comparison: MockAnalyticsComparison | null;
 };
 
+type ScoredSectionSnapshot = {
+  total: number;
+  answered: number;
+  unanswered: number;
+  invalid: number;
+  correct: number;
+  incorrect: number;
+};
+
 function parseJson(value: string): Record<string, unknown> {
   try {
     const parsed: unknown = JSON.parse(value);
@@ -84,88 +101,128 @@ function parseJson(value: string): Record<string, unknown> {
   }
 }
 
-function normalizeAnswer(value: string): string {
-  return value.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
+function scoredResultSnapshot(metadataJson: string): Record<MockAnalyticsSection, ScoredSectionSnapshot> | null {
+  const metadata = parseJson(metadataJson);
+  const result = mockResultSchema.safeParse(metadata.result);
+  if (!result.success) return null;
+  const listening = result.data.sections.LISTENING;
+  const reading = result.data.sections.READING;
+  if (listening.status !== 'SCORED' || reading.status !== 'SCORED') return null;
+  return { LISTENING: listening, READING: reading };
 }
 
-function slashAlternatives(value: string): string[] {
-  const parts = value.split('/').map((part) => part.trim());
-  if (parts.length > 2 && !/\s/.test(value)) return parts;
-  if (parts.length !== 2) return [value];
-  const left = parts[0];
-  const right = parts[1];
-  if (!left || !right) return [value];
-  const leftWords = left.split(/\s+/);
-  const rightWords = right.split(/\s+/);
-  if (leftWords.length === 1 && rightWords.length > 1) return [`${left} ${rightWords.slice(1).join(' ')}`, right];
-  if (leftWords.length > 1 && rightWords.length === 1) return [left, `${leftWords.slice(0, -1).join(' ')} ${right}`];
-  return [left, right];
+function hasExpiredObjectiveResult(session: MockAnalyticsSessionInput): boolean {
+  if (session.status !== 'ABANDONED') return false;
+  const metadata = parseJson(session.metadataJson);
+  if (typeof metadata.expiredAt !== 'string' || !metadata.expiredAt.trim()) return false;
+  return scoredResultSnapshot(session.metadataJson) !== null;
 }
 
-function answerAlternatives(value: string): string[] {
-  return value.split(/\s+\/\s+|\s+or\s+/i).flatMap((part) => {
-    const trimmed = part.trim();
-    return trimmed.includes('/') ? slashAlternatives(trimmed) : [trimmed];
-  }).map(normalizeAnswer).filter(Boolean);
-}
-
-function answerKeyValues(value: string): string[] {
-  const raw = parseJson(value);
-  const answer = raw.answer ?? raw.answers ?? raw.acceptedAnswers;
-  const values = Array.isArray(answer) ? answer : [answer];
-  return values.flatMap((item) => {
-    if (typeof item === 'string') return answerAlternatives(item);
-    if (typeof item === 'number') return [normalizeAnswer(String(item))];
-    return [];
-  });
+function hasAttemptContent(attempt: MockAnalyticsAttemptInput): boolean {
+  if (attempt.answerText?.trim()) return true;
+  const raw = parseJson(attempt.answerJson);
+  return [raw.answer, raw.transcript, raw.recordingRef].some(
+    (value) => (typeof value === 'string' && value.trim().length > 0) || (typeof value === 'number' && Number.isFinite(value)),
+  );
 }
 
 function answerFromAttempt(attempt: MockAnalyticsAttemptInput): string | null {
-  if (attempt.answerText?.trim()) return attempt.answerText;
+  if (attempt.answerText?.trim()) return attempt.answerText.trim();
   const answer = parseJson(attempt.answerJson).answer;
-  return typeof answer === 'string' || typeof answer === 'number' ? String(answer) : null;
-}
-
-function scoreAttempt(attempt: MockAnalyticsAttemptInput): boolean | null {
-  if (typeof attempt.isCorrect === 'boolean') return attempt.isCorrect;
-  const answer = answerFromAttempt(attempt);
-  const keys = answerKeyValues(attempt.exercise.answerKeyJson);
-  return answer && keys.length > 0 ? keys.includes(normalizeAnswer(answer)) : null;
+  if (typeof answer === 'string' && answer.trim()) return answer.trim();
+  if (typeof answer === 'number' && Number.isFinite(answer)) return String(answer);
+  return null;
 }
 
 function emptyCounts(): Counts {
-  return { correct: 0, incorrect: 0, total: 0, accuracy: null };
+  return { correct: 0, incorrect: 0, unanswered: 0, invalid: 0, total: 0, accuracy: null, rateLabel: 'accuracy' };
 }
 
-function addScore(counts: Counts, isCorrect: boolean): void {
+function addAttemptScore(counts: Counts, result: ResultType): void {
   counts.total += 1;
-  if (isCorrect) counts.correct += 1;
-  else counts.incorrect += 1;
-  counts.accuracy = counts.correct / counts.total;
+  if (result === 'CORRECT') counts.correct += 1;
+  else if (result === 'INCORRECT') counts.incorrect += 1;
+  else if (result === 'UNANSWERED') counts.unanswered += 1;
+  else if (result === 'INVALID') counts.invalid += 1;
 }
 
-function summarize(attempts: MockAnalyticsAttemptInput[]): Record<MockAnalyticsSection, MockAnalyticsSectionSummary> {
+function finalizeExerciseTypeCounts(counts: Counts, fullCoverage: boolean): void {
+  counts.rateLabel = fullCoverage ? 'accuracy' : 'graded-answer rates';
+  if (fullCoverage) {
+    counts.accuracy = counts.total > 0 ? counts.correct / counts.total : null;
+    return;
+  }
+  const graded = counts.correct + counts.incorrect;
+  counts.accuracy = graded > 0 && graded === counts.total ? counts.correct / graded : null;
+}
+
+function scoreAttempt(attempt: MockAnalyticsAttemptInput, hasReliableSnapshot: boolean): ResultType {
+  if (typeof attempt.isCorrect === 'boolean') return attempt.isCorrect ? 'CORRECT' : 'INCORRECT';
+
+  const answer = answerFromAttempt(attempt);
+  if (!answer) {
+    return hasAttemptContent(attempt) ? 'INVALID' : 'UNANSWERED';
+  }
+
+  // Never regrade historical Mock attempts against current answer keys.
+  return hasReliableSnapshot ? 'INVALID' : 'UNKNOWN';
+}
+
+function summarize(
+  attempts: MockAnalyticsAttemptInput[],
+  metadataJson: string,
+): Record<MockAnalyticsSection, MockAnalyticsSectionSummary> {
+  const snapshotBySection = scoredResultSnapshot(metadataJson);
+  const hasReliableSnapshot = snapshotBySection !== null;
   const sections = {} as Record<MockAnalyticsSection, MockAnalyticsSectionSummary>;
-  for (const section of mockAnalyticsSections) sections[section] = { ...emptyCounts(), byExerciseType: [] };
   const groups = new Map<MockAnalyticsSection, Map<string, Counts>>();
-  for (const section of mockAnalyticsSections) groups.set(section, new Map());
+  for (const section of mockAnalyticsSections) {
+    sections[section] = { ...emptyCounts(), byExerciseType: [] };
+    groups.set(section, new Map());
+  }
 
   for (const attempt of attempts) {
     if (!attempt.submittedAt || !mockAnalyticsSections.includes(attempt.exercise.skill as MockAnalyticsSection)) continue;
     const section = attempt.exercise.skill as MockAnalyticsSection;
-    const score = scoreAttempt(attempt);
-    if (score === null) continue;
+    const result = scoreAttempt(attempt, hasReliableSnapshot);
     const group = groups.get(section)!;
     const counts = group.get(attempt.exercise.exerciseType) ?? emptyCounts();
-    addScore(counts, score);
+    addAttemptScore(counts, result);
     group.set(attempt.exercise.exerciseType, counts);
-    addScore(sections[section], score);
+    addAttemptScore(sections[section], result);
   }
 
   for (const section of mockAnalyticsSections) {
-    sections[section].byExerciseType = [...groups.get(section)!.entries()]
+    const sectionSnapshot = snapshotBySection?.[section] ?? null;
+    const group = groups.get(section)!;
+    const fullTypeCoverage = sectionSnapshot !== null
+      && sections[section].total === sectionSnapshot.total
+      && sections[section].correct === sectionSnapshot.correct
+      && sections[section].incorrect === sectionSnapshot.incorrect
+      && sections[section].unanswered === sectionSnapshot.unanswered
+      && sections[section].invalid === sectionSnapshot.invalid;
+
+    if (sectionSnapshot) {
+      sections[section] = {
+        correct: sectionSnapshot.correct,
+        incorrect: sectionSnapshot.incorrect,
+        unanswered: sectionSnapshot.unanswered,
+        invalid: sectionSnapshot.invalid,
+        total: sectionSnapshot.total,
+        accuracy: sectionSnapshot.total > 0 ? sectionSnapshot.correct / sectionSnapshot.total : null,
+        byExerciseType: [],
+        rateLabel: 'accuracy',
+      };
+    } else {
+      sections[section].accuracy = null;
+    }
+
+    sections[section].byExerciseType = [...group.entries()]
       .sort(([left], [right]) => left < right ? -1 : left > right ? 1 : 0)
-      .map(([exerciseType, counts]) => ({ exerciseType, ...counts }));
+      .map(([exerciseType, counts]) => {
+        finalizeExerciseTypeCounts(counts, fullTypeCoverage);
+        return { exerciseType, ...counts };
+      });
   }
   return sections;
 }
@@ -173,9 +230,14 @@ function summarize(attempts: MockAnalyticsAttemptInput[]): Record<MockAnalyticsS
 function historyItem(session: MockAnalyticsSessionInput): MockAnalyticsHistoryItem {
   return {
     sessionId: session.id,
+    status: session.status === 'ABANDONED' ? 'EXPIRED' : 'COMPLETED',
     submittedAt: session.completedAt?.toISOString() ?? null,
-    sections: summarize(session.attempts),
+    sections: summarize(session.attempts, session.metadataJson),
   };
+}
+
+function compatibleDenominator(before: Counts, after: Counts): boolean {
+  return before.accuracy !== null && after.accuracy !== null && before.total > 0 && before.total === after.total;
 }
 
 function change(before: Counts, after: Counts): Change {
@@ -183,7 +245,7 @@ function change(before: Counts, after: Counts): Change {
     correctDelta: after.correct - before.correct,
     incorrectDelta: after.incorrect - before.incorrect,
     totalDelta: after.total - before.total,
-    accuracyDelta: before.accuracy === null || after.accuracy === null ? null : after.accuracy - before.accuracy,
+    accuracyDelta: compatibleDenominator(before, after) ? after.accuracy! - before.accuracy! : null,
   };
 }
 
@@ -207,7 +269,7 @@ function compare(previous: MockAnalyticsHistoryItem, latest: MockAnalyticsHistor
 
 export function buildMockAnalytics(sessions: MockAnalyticsSessionInput[]): MockAnalytics {
   const submitted = sessions
-    .filter((session) => session.mode === 'MOCK' && session.status === 'COMPLETED')
+    .filter((session) => session.mode === 'MOCK' && (session.status === 'COMPLETED' || hasExpiredObjectiveResult(session)))
     .sort((left, right) => (left.completedAt ?? left.createdAt).getTime() - (right.completedAt ?? right.createdAt).getTime() || (left.id < right.id ? -1 : left.id > right.id ? 1 : 0));
   const history = submitted.map(historyItem);
   const latest = history.at(-1) ?? null;
@@ -224,7 +286,7 @@ export function buildMockAnalytics(sessions: MockAnalyticsSessionInput[]): MockA
 
 export async function getMockAnalytics(prisma: PrismaClient): Promise<MockAnalytics> {
   const sessions = await prisma.studySession.findMany({
-    where: { learnerId: config.learnerId, mode: 'MOCK', status: 'COMPLETED' },
+    where: { learnerId: config.learnerId, mode: 'MOCK', status: { in: ['COMPLETED', 'ABANDONED'] } },
     orderBy: [{ completedAt: 'asc' }, { createdAt: 'asc' }, { id: 'asc' }],
     select: {
       id: true,
@@ -232,6 +294,7 @@ export async function getMockAnalytics(prisma: PrismaClient): Promise<MockAnalyt
       status: true,
       completedAt: true,
       createdAt: true,
+      metadataJson: true,
       attempts: {
         where: { submittedAt: { not: null } },
         orderBy: [{ submittedAt: 'asc' }, { draftNumber: 'asc' }, { id: 'asc' }],

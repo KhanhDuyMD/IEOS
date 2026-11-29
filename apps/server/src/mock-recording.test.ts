@@ -45,20 +45,21 @@ function makeSession(status = 'ACTIVE') {
       durationSeconds: 100,
       expiresAt: '2099-01-01T00:00:00.000Z',
       questionIds: { LISTENING: ['l1'], READING: ['r1'], WRITING: ['w1', 'w2'], SPEAKING: ['s1', 's2', 's3'] },
+      exerciseSnapshots: Object.fromEntries((['LISTENING', 'READING', 'WRITING', 'SPEAKING'] as const).map((skill) => [skill, exercises.filter((exercise) => exercise.skill === skill).map((exercise) => ({ ...exercise, optionOrder: [], media: [] }))])),
       response: mockResponseSchema.parse({}),
       lastSavedAt: null,
     }),
   };
 }
 
-function makePrisma(session = makeSession()) {
+function makePrisma(session = makeSession(), content: MockExercise[] = exercises) {
   let recording: RecordingRow | null = null;
   const prisma = {
     learnerProfile: { upsert: async () => ({ id: 'local-learner', targetListeningBand: 7, targetReadingBand: 7, targetWritingBand: 7, targetSpeakingBand: 7 }) },
     skillState: { upsert: async () => ({}) },
     modelProfile: { upsert: async () => ({}) },
     studySession: { findFirst: async ({ where }: { where: { id: string; learnerId: string; mode: string } }) => where.id === session.id && where.learnerId === 'local-learner' && where.mode === 'MOCK' ? session : null },
-    exercise: { findMany: async () => exercises },
+    exercise: { findMany: async () => content },
     speakingRecording: {
       create: async ({ data }: { data: RecordingRow }) => { recording = data; return data; },
       findFirst: async ({ where }: { where: { id: string; sessionId: string } }) => recording?.id === where.id && recording.sessionId === where.sessionId ? recording : null,
@@ -81,6 +82,20 @@ async function withRoot<T>(callback: (root: string) => Promise<T>): Promise<T> {
 }
 
 describe('durable Mock Speaking recordings', () => {
+  it('validates recording target against the session snapshot after live Exercise content changes', async () => {
+    await withRoot(async () => {
+      const changedContent = structuredClone(exercises);
+      changedContent.find((item) => item.id === 's1')!.exerciseType = 'PART_2';
+      const fixture = makePrisma(makeSession(), changedContent);
+
+      const recording = await saveMockRecording(fixture.prisma, {
+        sessionId: 'mock-session', exerciseId: 's1', part: 'PART_1', audio: Buffer.from('snapshot-audio'), mimeType: 'audio/webm',
+      });
+
+      expect(recording).toMatchObject({ exerciseId: 's1', part: 'PART_1' });
+    });
+  });
+
   it('accepts Safari iOS audio/mp4 recordings', async () => {
     await withRoot(async (root) => {
       const fixture = makePrisma();

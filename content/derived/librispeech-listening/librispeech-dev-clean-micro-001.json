@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "librispeech-listening-dev-clean-micro-001",
+  "title": "Micro-listening: Rain and pedestrians",
+  "level": "Single-utterance listening practice",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Narrated fiction; weather and clothing",
+  "objectives": [
+    "Identify two explicitly named details in one source-verified audiobook utterance."
+  ],
+  "steps": [
+    { "type": "independent", "instruction": "Listen to the complete clip once and answer the detail question." },
+    { "type": "review", "instruction": "Replay the clip and verify both items against the utterance anchor." }
+  ],
+  "exercises": [
+    {
+      "id": "librispeech-2277-149896-0026-q1",
+      "type": "short-answer",
+      "prompt": "What two items had the pedestrians turned up?",
+      "answer": "collars and trousers",
+      "explanation": "The matched transcript explicitly names both items; no inference beyond the clip is needed.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Micro-listening: one audiobook excerpt; not a full IELTS mock",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "openslr:slr12",
+          "title": "LibriSpeech ASR corpus (OpenSLR SLR12)",
+          "url": "https://www.openslr.org/12",
+          "locator": "dev-clean; utterance 2277-149896-0026; stored at data/content/audio/librispeech-listening/2277-149896-0026.flac; SHA-256 3909a6c5ae93112518681fcbf0a74df43615a4f88bd6d5cd788775255296e3f6"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "FULL_TEXT_ALLOWED",
+          "licenseName": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "transcript",
+          "sourceLocator": "LibriSpeech/dev-clean/2277/149896/2277-149896.trans.txt, utterance 2277-149896-0026; full 0-4920 ms clip; anchor: TURNED UP COLLARS AND TROUSERS"
+        },
+        "explanation": "The supplied transcript for this exact utterance contains the two answer items.",
+        "media": {
+          "kind": "audio",
+          "url": "/api/v1/local-content?ref=librispeech-listening/2277-149896-0026.flac",
+          "transcript": "THE LONG DRIZZLE HAD BEGUN PEDESTRIANS HAD TURNED UP COLLARS AND TROUSERS AT THE BOTTOM",
+          "startMs": 0,
+          "endMs": 4920
+        }
+      }
+    },
+    {
+      "id": "librispeech-2277-149896-0026-q2",
+      "type": "short-answer",
+      "prompt": "What does the utterance say had begun?",
+      "answer": "the long drizzle",
+      "explanation": "The supplied transcript says the long drizzle had begun, a detail distinct from the clothing question.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Micro-listening: one audiobook excerpt; not a full IELTS mock",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "openslr:slr12",
+          "title": "LibriSpeech ASR corpus (OpenSLR SLR12)",
+          "url": "https://www.openslr.org/12",
+          "locator": "dev-clean; utterance 2277-149896-0026; stored at data/content/audio/librispeech-listening/2277-149896-0026.flac; SHA-256 3909a6c5ae93112518681fcbf0a74df43615a4f88bd6d5cd788775255296e3f6"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "FULL_TEXT_ALLOWED",
+          "licenseName": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "transcript",
+          "sourceLocator": "LibriSpeech/dev-clean/2277/149896/2277-149896.trans.txt, utterance 2277-149896-0026; full 0-4920 ms clip; answer span: THE LONG DRIZZLE HAD BEGUN"
+        },
+        "explanation": "The supplied transcript for this exact utterance states that the long drizzle had begun.",
+        "media": {
+          "kind": "audio",
+          "url": "/api/v1/local-content?ref=librispeech-listening/2277-149896-0026.flac",
+          "transcript": "THE LONG DRIZZLE HAD BEGUN PEDESTRIANS HAD TURNED UP COLLARS AND TROUSERS AT THE BOTTOM",
+          "startMs": 0,
+          "endMs": 4920
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openslr:slr12"],
+    "locators": [
+      "OpenSLR SLR12: https://www.openslr.org/12",
+      "Archive member: LibriSpeech/dev-clean/2277/149896/2277-149896-0026.flac; paired transcript member: LibriSpeech/dev-clean/2277/149896/2277-149896.trans.txt; utterance 2277-149896-0026",
+      "CC BY 4.0 attribution: LibriSpeech ASR corpus, prepared by Vassil Panayotov with assistance from Daniel Povey; OpenSLR SLR12. Adaptation: retained one utterance and its supplied transcript; added two original questions and answers. Stored audio SHA-256: 3909a6c5ae93112518681fcbf0a74df43615a4f88bd6d5cd788775255296e3f6."
+    ],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "FULL_TEXT_ALLOWED",
+    "method": "manual",
+    "extractorVersion": "librispeech-pilot-v1"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "librispeech-listening-dev-clean-micro-002",
+  "title": "Micro-listening: A regular demand",
+  "level": "Intermediate",
+  "practiceOnly": true,
+  "topic": "money and consequences",
+  "skills": ["LISTENING"],
+  "objectives": [
+    "Identify a stated payment obligation in a short read-aloud passage."
+  ],
+  "concepts": [
+    {
+      "name": "Listen for the obligation",
+      "explanation": "Track who must pay, to whom, and what is being demanded. Do not add a reason that the clip does not state."
+    }
+  ],
+  "steps": [
+    { "type": "recall", "instruction": "Listen once; note who must pay whom.", "minutes": 1 },
+    { "type": "guided", "instruction": "Answer the detail question using only information stated in the clip.", "minutes": 1 },
+    { "type": "review", "instruction": "Replay once, then compare your answer with the supplied transcript.", "minutes": 1 }
+  ],
+  "exercises": [
+    {
+      "id": "librispeech-2277-149896-0001-q1",
+      "type": "short-answer",
+      "prompt": "What would Hurstwood have to pay his wife?",
+      "answer": "the money she would now regularly demand",
+      "explanation": "The utterance directly states that he would have to pay her the money she would now regularly demand.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Micro-listening: one audiobook utterance; not a full IELTS mock",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "openslr:slr12",
+          "title": "LibriSpeech ASR corpus (OpenSLR SLR12)",
+          "url": "https://www.openslr.org/12",
+          "locator": "dev-clean; utterance 2277-149896-0001"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "FULL_TEXT_ALLOWED",
+          "licenseName": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "transcript",
+          "sourceLocator": "LibriSpeech/dev-clean/2277/149896/2277-149896.trans.txt, utterance 2277-149896-0001"
+        },
+        "explanation": "The matched transcript explicitly names the payment; no inference is needed.",
+        "media": {
+          "kind": "audio",
+          "url": "/api/v1/local-content?ref=librispeech-listening/2277-149896-0001.flac",
+          "transcript": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+          "startMs": 0,
+          "endMs": 7145
+        }
+      }
+    },
+    {
+      "id": "librispeech-2277-149896-0001-q2",
+      "type": "short-answer",
+      "prompt": "What consequence does the speaker explicitly mention?",
+      "answer": "there would be trouble",
+      "explanation": "The utterance explicitly states, ‘or there would be trouble’; no further consequence is inferred.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Micro-listening: one audiobook utterance; not a full IELTS mock",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "openslr:slr12",
+          "title": "LibriSpeech ASR corpus (OpenSLR SLR12)",
+          "url": "https://www.openslr.org/12",
+          "locator": "dev-clean; utterance 2277-149896-0001; stored at data/content/audio/librispeech-listening/2277-149896-0001.flac; SHA-256 f9c3371b4d1c6e95e7c01298a26215c2be97bee22c5408885d8d29b6e0e4171c"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "FULL_TEXT_ALLOWED",
+          "licenseName": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "transcript",
+          "sourceLocator": "LibriSpeech/dev-clean/2277/149896/2277-149896.trans.txt, utterance 2277-149896-0001; full 0-7145 ms clip; answer span: OR THERE WOULD BE TROUBLE"
+        },
+        "explanation": "The supplied transcript for this exact utterance explicitly names trouble as the consequence.",
+        "media": {
+          "kind": "audio",
+          "url": "/api/v1/local-content?ref=librispeech-listening/2277-149896-0001.flac",
+          "transcript": "HE WOULD HAVE TO PAY HER THE MONEY WHICH SHE WOULD NOW REGULARLY DEMAND OR THERE WOULD BE TROUBLE IT DID NOT MATTER WHAT HE DID",
+          "startMs": 0,
+          "endMs": 7145
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openslr:slr12"],
+    "locators": [
+      "OpenSLR SLR12: https://www.openslr.org/12",
+      "Archive member: LibriSpeech/dev-clean/2277/149896/2277-149896-0001.flac; paired transcript member: LibriSpeech/dev-clean/2277/149896/2277-149896.trans.txt; utterance 2277-149896-0001",
+      "CC BY 4.0 attribution: LibriSpeech ASR corpus, prepared by Vassil Panayotov with assistance from Daniel Povey; OpenSLR SLR12. Adaptation: retained one utterance and its supplied transcript; added two original questions and answers. Audio SHA-256: f9c3371b4d1c6e95e7c01298a26215c2be97bee22c5408885d8d29b6e0e4171c."
+    ],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "FULL_TEXT_ALLOWED",
+    "method": "manual",
+    "extractorVersion": "librispeech-pilot-v1"
+  }
+}

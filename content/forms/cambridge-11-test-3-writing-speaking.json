@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "ielts-writing-speaking-prompt-manifest-v1",
+  "formId": "cambridge-11-test-3",
+  "title": "Cambridge IELTS 11 Academic Test 3 Writing and Speaking Prompts (local extraction)",
+  "status": "LOCAL_ONLY",
+  "readyForImport": false,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "requirements": {
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sourcePdf": {
+    "sourceId": "src-9c0de2efd4c7d4dc",
+    "path": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+    "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f"
+  },
+  "description": "Prompt-only manifest for local Cambridge IELTS 11 Academic Test 3 Writing and Speaking. Source page references identify prompt locations; graph visual remains in the source PDF. No official Writing or Speaking answer keys or scored rubrics are included.",
+  "passages": {
+    "cambridge-11-test-3-writing-task-1-graph": {
+      "ref": "cambridge-11-test-3-writing-task-1-graph",
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "sourcePath": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+      "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pdfPages": [78],
+      "printedPages": [77],
+      "locator": "pdf-page=78;printed-page=77;test=3;writing-task=1;graph"
+    }
+  },
+  "items": [
+    {
+      "id": "cambridge-11-test-3-writing-task-1",
+      "skill": "WRITING",
+      "part": "TASK_1",
+      "passageRef": "cambridge-11-test-3-writing-task-1-graph",
+      "passageSourceId": "src-9c0de2efd4c7d4dc",
+      "passageSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "provenance": {
+        "sourceId": "src-9c0de2efd4c7d4dc",
+        "sourcePath": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+        "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+        "pdfPage": 78,
+        "printedPage": 77,
+        "locator": "pdf-page=78;printed-page=77;test=3;skill=WRITING;part=TASK_1"
+      },
+      "promptMarkdown": "The line graph shows average carbon dioxide (CO2) emissions per person in the United Kingdom, Sweden, Italy and Portugal between 1967 and 2007.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nThe graph is on source PDF page 78 (printed page 77)."
+    },
+    {
+      "id": "cambridge-11-test-3-writing-task-2",
+      "skill": "WRITING",
+      "part": "TASK_2",
+      "provenance": {
+        "sourceId": "src-9c0de2efd4c7d4dc",
+        "sourcePath": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+        "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+        "pdfPage": 79,
+        "printedPage": 78,
+        "locator": "pdf-page=79;printed-page=78;test=3;skill=WRITING;part=TASK_2"
+      },
+      "promptMarkdown": "Some people believe that learning a foreign language is only necessary for travel or work in another country. Others believe there are additional reasons to learn a foreign language.\n\nDiscuss both views and give your own opinion. Give reasons for your answer and include relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+    },
+    {
+      "id": "cambridge-11-test-3-speaking-part-1",
+      "skill": "SPEAKING",
+      "part": "PART_1",
+      "provenance": {
+        "sourceId": "src-9c0de2efd4c7d4dc",
+        "sourcePath": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+        "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+        "pdfPage": 80,
+        "printedPage": 79,
+        "locator": "pdf-page=80;printed-page=79;test=3;skill=SPEAKING;part=PART_1;topic=Photographs"
+      },
+      "promptMarkdown": "### Photographs\n\n1. What type of photos do you like taking? Why or why not?\n2. What do you do with photos you take? Why or why not?\n3. When you visit other places, do you take photos or buy postcards? Why or why not?\n4. Do you like people taking photos of you? Why or why not?"
+    },
+    {
+      "id": "cambridge-11-test-3-speaking-part-2",
+      "skill": "SPEAKING",
+      "part": "PART_2",
+      "provenance": {
+        "sourceId": "src-9c0de2efd4c7d4dc",
+        "sourcePath": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+        "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+        "pdfPage": 80,
+        "printedPage": 79,
+        "locator": "pdf-page=80;printed-page=79;test=3;skill=SPEAKING;part=PART_2"
+      },
+      "promptMarkdown": "Describe a day when you thought the weather was perfect.\n\nYou should say:\n- where you were on this day\n- what the weather was like\n- what you did during the day\n- and explain why you thought the weather was perfect on this day.\n\nYou have one minute to prepare. Talk for one to two minutes."
+    },
+    {
+      "id": "cambridge-11-test-3-speaking-part-3",
+      "skill": "SPEAKING",
+      "part": "PART_3",
+      "provenance": {
+        "sourceId": "src-9c0de2efd4c7d4dc",
+        "sourcePath": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+        "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+        "pdfPage": 80,
+        "printedPage": 79,
+        "locator": "pdf-page=80;printed-page=79;test=3;skill=SPEAKING;part=PART_3"
+      },
+      "promptMarkdown": "### Types of weather\n\n1. What types of weather do people in your country dislike most? Why is that?\n2. What jobs can be affected by different weather conditions? Why?\n3. Are there any important festivals in your country that celebrate a season or type of weather?\n\n### Weather forecasts\n\n4. How important do you think it is for everyone to check what the next day's weather will be? Why?\n5. What is the best way to get accurate information about the weather?\n6. How easy or difficult is it to predict the weather in your country? Why is that?"
+    }
+  ]
+}

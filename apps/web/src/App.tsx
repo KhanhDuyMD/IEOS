@@ -1,7 +1,9 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { MarkdownFeedback } from './MarkdownFeedback';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { NavLink, Route, Routes, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import {
   BookOpen,
+  GraduationCap,
   BrainCircuit,
   ChartNoAxesCombined,
   ClipboardCheck,
@@ -13,6 +15,8 @@ import {
   Headphones,
   Languages,
   Menu,
+  Moon,
+  Sun,
   Mic,
   MessageCircle,
   NotebookPen,
@@ -24,7 +28,6 @@ import {
   Target,
   X,
 } from 'lucide-react';
-import { Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import type {
   DashboardSnapshot,
   DiagnosticResultSnapshot,
@@ -49,11 +52,32 @@ import type {
   VocabularyReviewResult,
   WritingAssessment,
 } from '@ielts/shared';
-import { getPersistedMockSessionId, type LocalAssessmentReviewInput, type PlanTaskAction, type PlanWorkspaceTask, type TutorPlanRunStatus, type WritingAssessmentReview, useAppStore } from './store';
+import { getPersistedMockSessionId, mockResponseAfterAcknowledgement, mockResponseToSave, preserveSavedMockRecordingRefs, shouldReplaceSavedMockResponse, TutorPlanFailedError, type LocalAssessmentReviewInput, type MockAnalytics, type MockPendingResponse, type PlanTaskAction, type PlanWorkspaceTask, type TutorPlanRunStatus, type WritingAssessmentReview, useAppStore } from './store';
+import { dailyGuidance } from './daily-guidance';
+
+const BandHistoryChart = lazy(async () => {
+  const { Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } = await import('recharts');
+  return {
+    default: function BandHistoryChart({ data }: { data: Array<{ date: string; band: number }> }) {
+      return (
+        <ResponsiveContainer width="100%" height={240}>
+          <LineChart data={data}>
+            <XAxis dataKey="date" stroke="var(--chart-axis)" />
+            <YAxis domain={[0, 9]} stroke="var(--chart-axis)" />
+            <Tooltip />
+            <Line type="monotone" dataKey="band" stroke="var(--chart-line)" strokeWidth={3} dot={{ r: 4, fill: 'var(--chart-dot)' }} />
+          </LineChart>
+        </ResponsiveContainer>
+      );
+    },
+  };
+});
+const LessonPage = lazy(() => import('./LessonPage'));
 
 const navItems = [
   { to: '/', label: 'Tổng quan', icon: Gauge },
   { to: '/learn', label: 'Học hôm nay', icon: BookOpen },
+  { to: '/lessons', label: 'Lesson', icon: GraduationCap },
   { to: '/diagnostic', label: 'Diagnostic', icon: ClipboardCheck },
   { to: '/mock', label: 'Mock test', icon: ClipboardList },
   { to: '/practice', label: 'Luyện tập', icon: NotebookPen },
@@ -86,8 +110,15 @@ const mockFormOptions = [
   { value: 'ACADEMIC', label: 'IELTS Academic', enabled: true },
 ] as const;
 
+const mockTestSetOptions = [
+  { value: 'ieos-composite-academic-mock-1', label: 'Mock 1 · Cambridge 11 Test 1' },
+  { value: 'ieos-composite-mock-2', label: 'Mock 2 · Cambridge 11 Test 3' },
+  { value: 'cambridge-12-test-8', label: 'Mock 3 · Cambridge 12 Test 8' },
+] as const;
+
 type MockDifficulty = (typeof mockDifficultyOptions)[number]['value'];
 type MockForm = (typeof mockFormOptions)[number]['value'];
+type MockTestSet = (typeof mockTestSetOptions)[number]['value'];
 
 const practiceSkills = Object.keys(skillLabel) as Skill[];
 
@@ -275,13 +306,33 @@ function AgentRunPanel() {
   </section>;
 }
 
+function formatMockAccuracyPercent(accuracy: number | null | undefined): string {
+  if (accuracy === null || accuracy === undefined) return 'Chưa rõ tỷ lệ';
+  const percent = Number((accuracy * 100).toFixed(1));
+  return `${percent}%`;
+}
+
+function formatMockDeltaPercent(delta: number | null | undefined): string {
+  if (delta === null || delta === undefined) return '—';
+  const percent = Number((delta * 100).toFixed(1));
+  return `${percent > 0 ? '+' : ''}${percent}%`;
+}
+
 function MockAnalyticsPanel() {
-  const [data, setData] = useState<{ latest: Record<string, { correct: number; incorrect: number; total: number; accuracy: number | null; byExerciseType: Array<{ exerciseType: string; accuracy: number | null }> }> | null; comparison: { sections: Record<string, { accuracyDelta: number | null }> } | null; timing: { reason: string }; calibration: Record<string, string> } | null>(null);
+  const [data, setData] = useState<MockAnalytics | null>(null);
   useEffect(() => { void fetch('/api/v1/mock/analytics').then((response) => response.json()).then(setData).catch(() => setData(null)); }, []);
   if (!data) return null;
   return <section className="panel progress-report" aria-labelledby="mock-analytics-title">
-    <div className="panel-heading"><div><span className="section-label">Mock analytics</span><h2 id="mock-analytics-title">L/R tiến bộ</h2></div><span className="tag tag-amber">W/S UNCALIBRATED</span></div>
-    <div className="progress-report-grid">{(['LISTENING', 'READING'] as const).map((skill) => { const item = data.latest?.[skill]; return <div className="progress-report-card" key={skill}><span className="section-label">{skill}</span><strong className="progress-report-number">{item?.accuracy === null || item?.accuracy === undefined ? '—' : `${Math.round(item.accuracy * 100)}%`}</strong><p className="muted small">{item?.correct ?? 0} đúng · {item?.incorrect ?? 0} sai · Δ {data.comparison?.sections[skill]?.accuracyDelta === null || data.comparison?.sections[skill]?.accuracyDelta === undefined ? '—' : `${Math.round(data.comparison.sections[skill].accuracyDelta * 100)}%`}</p>{item?.byExerciseType.map((type) => <span className="muted small" key={type.exerciseType}>{type.exerciseType}: {type.accuracy === null ? '—' : `${Math.round(type.accuracy * 100)}%`}</span>)}</div>; })}</div>
+    <div className="panel-heading"><div><span className="section-label">Mock analytics</span><h2 id="mock-analytics-title">L/R tiến bộ</h2></div><div>{data.latest && <span className={`tag ${data.latest.status === 'EXPIRED' ? 'tag-amber' : 'tag-green'}`}>{data.latest.status === 'EXPIRED' ? 'HẾT GIỜ · ĐÁP ÁN ĐÃ LƯU' : 'ĐÃ NỘP'}</span>} <span className="tag tag-amber">W/S UNCALIBRATED</span></div></div>
+    <div className="progress-report-grid">{(['LISTENING', 'READING'] as const).map((skill) => {
+      const item = data.latest?.sections[skill];
+      return <div className="progress-report-card" key={skill}>
+        <span className="section-label">{skill}</span>
+        <strong className="progress-report-number">{formatMockAccuracyPercent(item?.accuracy)}</strong>
+        <p className="muted small">{item?.correct ?? 0}/{item?.total ?? 0} đúng · {item?.incorrect ?? 0} sai · {item?.unanswered ?? 0} bỏ trống · {item?.invalid ?? 0} không hợp lệ · Δ {formatMockDeltaPercent(data.comparison?.sections[skill]?.accuracyDelta)}</p>
+        {item?.byExerciseType.map((type) => <span className="muted small" key={type.exerciseType}>{type.exerciseType} ({type.rateLabel}): {type.accuracy === null ? 'Chưa rõ' : `${Number((type.accuracy * 100).toFixed(1))}%`} ({type.correct}/{type.total})</span>)}
+      </div>;
+    })}</div>
     <p className="muted small">Section timing: {data.timing.reason}. Writing/Speaking không dùng để tính band.</p>
   </section>;
 }
@@ -308,7 +359,7 @@ function LearnerMemoryPanel() {
   </section>;
 }
 
-function MockResultPanel({ result }: { result: MockResult }) {
+function MockResultPanel({ result, expired }: { result: MockResult; expired: boolean }) {
   const tutorFeedback = typeof (result as MockResult & { tutorFeedback?: unknown }).tutorFeedback === 'string'
     ? (result as MockResult & { tutorFeedback: string }).tutorFeedback.trim()
     : '';
@@ -319,10 +370,10 @@ function MockResultPanel({ result }: { result: MockResult }) {
           <span className="section-label">Kết quả đã lưu</span>
           <h3 id="mock-result-title">Mock Test result</h3>
         </div>
-        <span className="tag tag-green">SUBMITTED</span>
+        <span className="tag tag-green">{expired ? 'HẾT GIỜ' : 'SUBMITTED'}</span>
       </div>
       <p className="muted">
-        Nộp lúc {new Date(result.submittedAt).toLocaleString('vi-VN')}. Writing chưa chấm; Speaking dùng transcript qua examiner và chỉ hiển thị band khi agent trả output hợp lệ.
+        {expired ? 'Chấm phần đã lưu lúc' : 'Nộp lúc'} {new Date(result.submittedAt).toLocaleString('vi-VN')}. Writing chưa chấm; Speaking dựa trên transcript, chưa chấm phát âm hay band tổng.
       </p>
       <div className="mock-sections">
         {mockSkills.map((skill) => {
@@ -332,7 +383,7 @@ function MockResultPanel({ result }: { result: MockResult }) {
           return (
             <article className="mock-section" key={skill}>
               <strong>{skillLabel[skill]}</strong>
-              <span className="mono">{scored ? `${section.correct} đúng · ${section.incorrect} sai` : assessed ? `Band ${section.assessment.overallBand.toFixed(1)}` : 'UNGRADED'}</span>
+              <span className="mono">{scored ? `${section.correct} đúng · ${section.incorrect} sai` : assessed ? 'Phản hồi transcript' : 'UNGRADED'}</span>
               <small>
                 Đã trả lời {section.answered} · Chưa trả lời {section.unanswered} · Không hợp lệ {section.invalid}
               </small>
@@ -345,8 +396,8 @@ function MockResultPanel({ result }: { result: MockResult }) {
           <strong>Examiner estimate</strong>
           {result.sections.SPEAKING.status === 'ASSESSED' ? (
             <>
-              <span>Speaking · band {result.sections.SPEAKING.assessment.overallBand.toFixed(1)} · confidence {Math.round(result.sections.SPEAKING.assessment.confidence * 100)}%</span>
-              <small>Fluency {result.sections.SPEAKING.assessment.fluencyCoherence.toFixed(1)} · Lexical {result.sections.SPEAKING.assessment.lexicalResource.toFixed(1)} · Grammar {result.sections.SPEAKING.assessment.grammaticalRangeAccuracy.toFixed(1)} · Pronunciation {result.sections.SPEAKING.assessment.pronunciation.toFixed(1)}</small>
+              <span>Speaking · phản hồi transcript, chưa có band tổng</span>
+              <small>Lexical {result.sections.SPEAKING.assessment.lexicalResource.toFixed(1)} · Grammar {result.sections.SPEAKING.assessment.grammaticalRangeAccuracy.toFixed(1)} · Phát âm và lưu loát âm thanh chưa được chấm</small>
             </>
           ) : <span>UNGRADED — chưa có output Examiner hợp lệ.</span>}
         </div>
@@ -372,6 +423,18 @@ function App() {
   const restoreFocusRef = useRef<HTMLElement | null>(null);
   const dashboard = useAppStore((state) => state.dashboard);
   const provider = useAppStore((state) => state.provider);
+  const [theme, setTheme] = useState<'light' | 'dark'>(() => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
+  function updateTheme(value: 'light' | 'dark') {
+    setTheme(value);
+    if (value === 'dark') document.documentElement.dataset.theme = 'dark';
+    else delete document.documentElement.dataset.theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', value === 'dark' ? '#091522' : '#eff8fc');
+    try {
+      window.localStorage.setItem('ieos-theme', value);
+    } catch {
+      // Keep current-tab theme switching available when storage is unavailable.
+    }
+  }
   const location = useLocation();
   const currentPage = location.pathname === '/vocabulary/review'
     ? 'Vocabulary review'
@@ -502,11 +565,12 @@ function App() {
       <main ref={mainRef} id="main-content" tabIndex={-1} className="main-content">
         <header className="topbar">
           <div className="breadcrumb"><span className="topbar-kicker">STUDY OS</span><span className="breadcrumb-slash">/</span><strong>{currentPage}</strong></div>
-          <div className="topbar-actions"><span className="provider-status"><span className="status-dot" /> {provider?.name ?? 'Local Mock'}</span><NavLink className="topbar-settings" to="/settings" aria-label="Mở cài đặt"><Settings size={17} /></NavLink></div>
+          <div className="topbar-actions"><span className="provider-status"><span className="status-dot" /> {provider?.name ?? 'Local Mock'}</span><button className="topbar-theme-toggle" type="button" title={theme === 'dark' ? 'Bật giao diện sáng' : 'Bật giao diện tối'} aria-label={theme === 'dark' ? 'Bật giao diện sáng' : 'Bật giao diện tối'} aria-pressed={theme === 'dark'} onClick={() => updateTheme(theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}</button><NavLink className="topbar-settings" to="/settings" aria-label="Mở cài đặt"><Settings size={17} /></NavLink></div>
         </header>
         <Routes>
           <Route path="/" element={<DashboardPage />} />
           <Route path="/learn" element={<LearnPage />} />
+          <Route path="/lessons" element={<Suspense fallback={<p role="status">Đang tải Lesson…</p>}><LessonPage /></Suspense>} />
           <Route path="/diagnostic" element={<DiagnosticPage />} />
           <Route path="/mock" element={<MockPage />} />
           <Route path="/practice" element={<PracticePage />} />
@@ -519,7 +583,7 @@ function App() {
         </Routes>
       </main>
       <nav ref={mobileNavRef} className="mobile-bottom-nav" aria-label="Điều hướng nhanh">
-        {navItems.slice(0, 5).map(({ to, label, icon: Icon }) => <NavLink key={to} to={to} className={({ isActive }) => `mobile-nav-item ${isActive ? 'active' : ''}`}><Icon size={18} /><span>{label}</span></NavLink>)}
+        {navItems.filter((item) => ['/', '/learn', '/lessons', '/mock', '/practice'].includes(item.to)).map(({ to, label, icon: Icon }) => <NavLink key={to} to={to} className={({ isActive }) => `mobile-nav-item ${isActive ? 'active' : ''}`}><Icon size={18} /><span>{label}</span></NavLink>)}
       </nav>
     </div>
   );
@@ -716,16 +780,40 @@ function planModeStatus(mode: 'TUTOR' | 'DETERMINISTIC_FALLBACK' | undefined | n
   return mode === 'TUTOR' ? 'TUTOR' : mode === 'DETERMINISTIC_FALLBACK' ? 'FALLBACK' : null;
 }
 
+export function tutorPlanStatusForError(error: unknown): TutorPlanRunStatus | null {
+  return error instanceof TutorPlanFailedError ? 'FAILED' : null;
+}
+
+export function canRerunTutorJob(job: { status: TutorPlanRunStatus; canRerun: boolean }): boolean {
+  return job.status === 'FAILED' && job.canRerun;
+}
+
+type WritingDraftAck = { key: string; response: string | null; revision: number; wordCount: number };
+
+export function reconcileWritingDraftAck(
+  saved: WritingDraftAck | null,
+  pending: { key: string; response: string } | null,
+  key: string,
+  response: string,
+): WritingDraftAck | null {
+  return saved?.key === key && saved.response === response
+    && pending?.key === key && pending.response !== response
+    ? { ...saved, response: null }
+    : saved;
+}
+
 function PlanStatusTag({ status }: { status: TutorPlanRunStatus | null }) {
   if (!status) return <span className="tag">CHƯA CÓ TRẠNG THÁI</span>;
   const className = status === 'TUTOR' ? 'tag-green' : status === 'FALLBACK' || status === 'FAILED' ? 'tag-coral' : 'tag-amber';
   return <span className={`tag ${className}`}>{status}</span>;
 }
 
-function planTasksFromAllocations(allocations: PlanAllocation[]): PlanWorkspaceTask[] {
+export function planTasksFromAllocations(allocations: PlanAllocation[]): PlanWorkspaceTask[] {
   return allocations.flatMap((allocation) => allocation.taskId ? [{
     id: allocation.taskId,
     kind: allocation.lesson ? 'LESSON' as const : 'EXERCISE' as const,
+    lessonId: allocation.lesson?.id,
+    exerciseIds: allocation.exercises?.flatMap(({ id }) => id.trim() ? [id.trim()] : []) ?? [],
     skill: allocation.skill,
     title: allocation.objective,
     minutes: allocation.minutes,
@@ -738,8 +826,31 @@ function planTaskStatusLabel(status: PlanWorkspaceTask['status']): string {
   return status ? status : 'CHƯA ĐỒNG BỘ';
 }
 
+export function planTaskPath(task: PlanWorkspaceTask, sessionId: string): string {
+  const roadmapLessonId = task.kind === 'LESSON' && task.lessonId && /^roadmap-s[123]-(listening|reading|writing|speaking|grammar|vocabulary)$/.test(task.lessonId)
+    ? task.lessonId
+    : null;
+  const params = new URLSearchParams({ mode: 'independent', sessionId });
+  if (roadmapLessonId) {
+    params.set('lesson', roadmapLessonId);
+    params.set('planLessonId', roadmapLessonId);
+  } else {
+    params.set('skill', task.skill);
+  }
+  for (const id of task.exerciseIds ?? []) params.append('exerciseId', id);
+  return `${roadmapLessonId ? '/lessons' : '/practice'}?${params.toString()}`;
+}
+
+export function planTaskPathAfterStart(task: PlanWorkspaceTask, tasks: PlanWorkspaceTask[], sessionId: string): string {
+  return planTaskPath(tasks.find((candidate) => candidate.id === task.id) ?? task, sessionId);
+}
+
 function nullableMetric(value: number | null | undefined, suffix = ''): string {
   return typeof value === 'number' && Number.isFinite(value) ? `${value}${suffix}` : 'Chưa có dữ liệu';
+}
+
+export function formatAccuracy(value: number | null | undefined): string {
+  return typeof value === 'number' && Number.isFinite(value) ? `${Math.round(value * 100)}%` : 'Chưa có dữ liệu';
 }
 
 function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['plan']> }) {
@@ -748,11 +859,14 @@ function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['pla
   const workspaceError = useAppStore((state) => state.planWorkspaceError);
   const loadPlanWorkspace = useAppStore((state) => state.loadPlanWorkspace);
   const updatePlanTask = useAppStore((state) => state.updatePlanTask);
+  const navigate = useNavigate();
   const [message, setMessage] = useState('');
+  const [showTutor, setShowTutor] = useState(false);
   useEffect(() => {
     void loadPlanWorkspace(plan.id);
   }, [loadPlanWorkspace, plan.id]);
   const tasks = workspace ? workspace.tasks : planTasksFromAllocations(plan.allocations);
+  const guidance = workspace && workspace.status !== 'QUEUED' && workspace.status !== 'RUNNING' ? dailyGuidance(tasks) : null;
   const recommendations = workspace?.recommendations.length
     ? workspace.recommendations
     : plan.allocations.map((allocation) => ({ id: allocation.skill, skill: allocation.skill, title: allocation.objective, reason: allocation.reason }));
@@ -766,10 +880,15 @@ function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['pla
   async function act(task: PlanWorkspaceTask, action: PlanTaskAction) {
     setMessage(`${action === 'start' ? 'Đang bắt đầu' : action === 'complete' ? 'Đang hoàn tất' : 'Đang bỏ qua'}: ${task.title}`);
     const result = await updatePlanTask(plan.id, task.id, action);
+    if (action === 'start' && result?.sessionId) {
+      navigate(planTaskPathAfterStart(task, result.tasks, result.sessionId));
+      return;
+    }
     setMessage(result ? 'Đã cập nhật checklist.' : useAppStore.getState().planWorkspaceError ?? 'Chưa cập nhật được checklist.');
   }
 
   return (
+    <>
     <section className="panel plan-execution" aria-labelledby="plan-execution-title">
       <div className="panel-heading">
         <div>
@@ -786,16 +905,23 @@ function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['pla
       {(workspace?.fallbackReason || workspaceError) && <p className="plan-contract-note" role="status">{workspace?.fallbackReason ?? workspaceError}</p>}
       <div className="plan-metrics" aria-label="Chỉ số học hôm nay">
         <span><strong>{nullableMetric(workspace?.minutes)}</strong><small>phút đã học</small></span>
-        <span><strong>{nullableMetric(workspace?.accuracy, '%')}</strong><small>độ chính xác</small></span>
+        <span><strong>{formatAccuracy(workspace?.accuracy)}</strong><small>độ chính xác</small></span>
         <span><strong>{nullableMetric(workspace?.streak)}</strong><small>ngày streak</small></span>
       </div>
+      {guidance && <div className="recommendation-row">
+        <strong>{guidance.task.status === 'IN_PROGRESS' ? 'Tiếp tục' : 'Bước tiếp theo'}: {guidance.task.title}</strong>
+        <p>{skillLabel[guidance.task.skill]} · {nullableMetric(guidance.task.minutes, ' phút')}</p>
+        <button className="button button-secondary button-compact" type="button" onClick={() => setShowTutor((current) => !current)} aria-expanded={showTutor}>
+          {showTutor ? 'Ẩn Tutor' : 'Nhờ Tutor hướng dẫn'}
+        </button>
+      </div>}
       <div className="plan-task-list">
         {tasks.length ? tasks.map((task) => (
           <article className="plan-task" key={`${task.kind}:${task.id}`}>
             <div className="plan-task-copy">
               <span className="tag tag-amber">{task.kind === 'LESSON' ? 'BÀI HỌC' : 'BÀI TẬP'} · {skillLabel[task.skill]}</span>
               <strong>{task.title}</strong>
-              <small>{planTaskStatusLabel(task.status)} · {nullableMetric(task.minutes, ' phút')} · {nullableMetric(task.accuracy, '%')}</small>
+              <small>{planTaskStatusLabel(task.status)} · {nullableMetric(task.minutes, ' phút')} · {formatAccuracy(task.accuracy)}</small>
             </div>
             <div className="plan-task-actions">
               <button className="button button-secondary button-compact" type="button" onClick={() => void act(task, 'start')} disabled={workspaceLoading || task.status === 'IN_PROGRESS' || task.status === 'COMPLETED' || task.status === 'SKIPPED'}>Bắt đầu</button>
@@ -816,12 +942,15 @@ function PlanExecutionPanel({ plan }: { plan: NonNullable<DashboardSnapshot['pla
       </div>
       {message && <p className="live-message" role="status" aria-live="polite">{message}</p>}
     </section>
+    {showTutor && guidance && <TutorChat key={guidance.task.id} skill={guidance.task.skill} promptSeed={guidance.prompt} />}
+    </>
   );
 }
 
 function DueQueuePanel() {
   const items = useAppStore((state) => state.dueQueue);
-  const planId = useAppStore((state) => state.dashboard?.plan?.id);
+  const plan = useAppStore((state) => state.dashboard?.plan);
+  const planId = plan?.id;
   const planWorkspaceLoading = useAppStore((state) => state.planWorkspaceLoading);
   const planWorkspaceError = useAppStore((state) => state.planWorkspaceError);
   const loadDueQueue = useAppStore((state) => state.loadDueQueue);
@@ -833,7 +962,8 @@ function DueQueuePanel() {
     if (item.kind === 'PLAN') {
       if (!planId) return;
       const workspace = await updatePlanTask(planId, item.id, 'start');
-      if (workspace) navigate(item.skill ? `/practice?skill=${item.skill}` : '/practice');
+      const task = workspace?.tasks.find((candidate) => candidate.id === item.id);
+      if (workspace?.sessionId && task) navigate(planTaskPath(task, workspace.sessionId));
       return;
     }
     if (item.kind === 'ERROR') {
@@ -1031,6 +1161,7 @@ function MockPage() {
   const readinessLoading = useAppStore((state) => state.mockReadinessLoading);
   const readinessError = useAppStore((state) => state.mockReadinessError);
   const mockSession = useAppStore((state) => state.mockSession);
+  const mockPendingResponses = useAppStore((state) => state.mockPendingResponses);
   const mockSessionLoading = useAppStore((state) => state.mockSessionLoading);
   const mockSessionError = useAppStore((state) => state.mockSessionError);
   const loadMockReadiness = useAppStore((state) => state.loadMockReadiness);
@@ -1039,7 +1170,9 @@ function MockPage() {
   const loadMockSession = useAppStore((state) => state.loadMockSession);
   const saveMockResponses = useAppStore((state) => state.saveMockResponses);
   const submitMockSession = useAppStore((state) => state.submitMockSession);
+  const discardMockRecovery = useAppStore((state) => state.discardMockRecovery);
   const [response, setResponse] = useState<MockResponse>(emptyMockResponse);
+  const [mockSaveAcknowledgement, setMockSaveAcknowledgement] = useState(0);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
   const [clock, setClock] = useState(() => Date.now());
@@ -1048,8 +1181,11 @@ function MockPage() {
   const [mockSttStatus, setMockSttStatus] = useState('');
   const [mockDifficulty, setMockDifficulty] = useState<MockDifficulty>('ANY');
   const [mockForm, setMockForm] = useState<MockForm>('ACADEMIC');
+  const [mockSet, setMockSet] = useState<MockTestSet>('ieos-composite-academic-mock-1');
   const [mockActiveSkill, setMockActiveSkill] = useState<MockSkill>('LISTENING');
   const hydratedSessionId = useRef<string | null>(null);
+  const lastMockSaveAcknowledgementRef = useRef(0);
+  const skipNextMockAutosave = useRef(false);
   const mockRecorderRef = useRef<MediaRecorder | null>(null);
   const mockMediaStreamRef = useRef<MediaStream | null>(null);
   const mockAudioChunksRef = useRef<Blob[]>([]);
@@ -1061,6 +1197,24 @@ function MockPage() {
   const mockHistoryRef = useRef<{ href: string; state: unknown } | null>(null);
   const saveTimerRef = useRef<number | null>(null);
   const latestResponseRef = useRef(response);
+  const pendingMockResponsesRef = useRef<Array<{ sessionId: string; response: MockResponse }>>([]);
+  const saveMockResponse = useCallback((sessionId: string, responseToSave: MockResponse, keepalive = false) => {
+    pendingMockResponsesRef.current.push({ sessionId, response: responseToSave });
+    return saveMockResponses(sessionId, responseToSave, keepalive).then((session) => {
+      if (!mockDisposedRef.current && useAppStore.getState().mockSession?.id === sessionId) {
+        const reconciled = mockResponseAfterAcknowledgement(latestResponseRef.current, responseToSave, session.response);
+        if (reconciled) {
+          latestResponseRef.current = reconciled;
+          setResponse(reconciled);
+        }
+        setMockSaveAcknowledgement((current) => current + 1);
+      }
+      return session;
+    }).finally(() => {
+      const pendingIndex = pendingMockResponsesRef.current.findIndex((draft) => draft.sessionId === sessionId && draft.response === responseToSave);
+      if (pendingIndex >= 0) pendingMockResponsesRef.current.splice(pendingIndex, 1);
+    });
+  }, [saveMockResponses]);
   const stopMockRecording = useCallback(() => {
     const recorder = mockRecorderRef.current;
     if (recorder && recorder.state !== 'inactive') recorder.stop();
@@ -1080,7 +1234,9 @@ function MockPage() {
   }, [mockSession?.id, mockSession?.status, stopMockRecording, submitMockSession]);
 
   useEffect(() => {
-    void loadMockReadiness();
+    void loadMockReadiness(mockSet);
+  }, [loadMockReadiness, mockSet]);
+  useEffect(() => {
     const sessionId = getPersistedMockSessionId();
     if (!sessionId) return;
     void loadMockSession(sessionId)
@@ -1088,14 +1244,16 @@ function MockPage() {
         if (session.status === 'ACTIVE') setMessage('Đã khôi phục phiên Mock.');
       })
       .catch((error) => setMessage(error instanceof Error ? error.message : 'Không khôi phục được phiên Mock đã lưu.'));
-  }, [loadMockReadiness, loadMockSession]);
+  }, [loadMockSession]);
   useEffect(() => {
     if (!mockSession || hydratedSessionId.current === mockSession.id) return;
     hydratedSessionId.current = mockSession.id;
+    skipNextMockAutosave.current = true;
     setResponse(mockSession.response);
   }, [mockSession]);
   useEffect(() => {
     latestResponseRef.current = response;
+    setMessage('');
   }, [response]);
   useEffect(() => {
     if (!mockSession || mockSession.status !== 'ACTIVE') return;
@@ -1110,12 +1268,25 @@ function MockPage() {
   }, [loadMockSession, mockSession?.id, mockSession?.status]);
   useEffect(() => {
     if (!mockSession || mockSession.status !== 'ACTIVE' || hydratedSessionId.current !== mockSession.id) return;
+    const event = lastMockSaveAcknowledgementRef.current === mockSaveAcknowledgement ? 'local-change' : 'save-ack';
+    lastMockSaveAcknowledgementRef.current = mockSaveAcknowledgement;
+    if (skipNextMockAutosave.current) {
+      skipNextMockAutosave.current = false;
+      return;
+    }
+      const pending = pendingMockResponsesRef.current.filter((draft) => draft.sessionId === mockSession.id).at(-1)?.response;
+      if (!mockResponseToSave(response, mockSession.response, pending, event)) return;
     if (saveTimerRef.current !== null) window.clearTimeout(saveTimerRef.current);
     saveTimerRef.current = window.setTimeout(() => {
       saveTimerRef.current = null;
-      void saveMockResponses(mockSession.id, latestResponseRef.current)
-        .then(() => setMessage('Đã tự động lưu câu trả lời.'))
-        .catch((error) => setMessage(error instanceof Error ? error.message : 'Không tự động lưu được câu trả lời.'));
+      const latestSession = useAppStore.getState().mockSession;
+      const savedResponse = latestSession?.id === mockSession.id ? latestSession.response : mockSession.response;
+      const pending = pendingMockResponsesRef.current.filter((draft) => draft.sessionId === mockSession.id).at(-1)?.response;
+      const responseToSave = mockResponseToSave(latestResponseRef.current, savedResponse, pending, event);
+      if (!responseToSave) return;
+      void saveMockResponse(mockSession.id, responseToSave)
+        .then(() => { if (useAppStore.getState().mockSession?.id === mockSession.id && latestResponseRef.current === responseToSave) setMessage('Đã tự động lưu câu trả lời.'); })
+        .catch((error) => { if (useAppStore.getState().mockSession?.id === mockSession.id) setMessage(error instanceof Error ? error.message : 'Không tự động lưu được câu trả lời.'); });
     }, 700);
     return () => {
       if (saveTimerRef.current !== null) {
@@ -1123,10 +1294,10 @@ function MockPage() {
         saveTimerRef.current = null;
       }
     };
-  }, [response, saveMockResponses, mockSession?.id, mockSession?.status]);
+  }, [response, mockSaveAcknowledgement, saveMockResponse, mockSession?.id, mockSession?.status]);
   useEffect(() => {
     if (!mockSession || mockSession.status !== 'ACTIVE') return;
-    const warning = 'Bạn đang làm Mock Test. Rời trang sẽ nộp phần thi hiện tại.';
+    const warning = 'Bạn đang làm Mock Test. Lần tự động lưu cuối có thể chưa được máy chủ ghi nhận.';
     const warnBeforeUnload = (event: BeforeUnloadEvent) => {
       if (leavingMockRef.current) return;
       event.preventDefault();
@@ -1139,7 +1310,10 @@ function MockPage() {
         saveTimerRef.current = null;
       }
       void stopMockRecording();
-      void submitMockSession(mockSession.id, latestResponseRef.current, true).catch(() => undefined);
+      const pending = pendingMockResponsesRef.current.filter((draft) => draft.sessionId === mockSession.id).at(-1)?.response;
+      const responseToSave = mockResponseToSave(latestResponseRef.current, mockSession.response, pending, 'pagehide');
+      if (!responseToSave) return;
+      void saveMockResponse(mockSession.id, responseToSave, true).catch((error) => { if (useAppStore.getState().mockSession?.id === mockSession.id) setMessage(error instanceof Error ? error.message : 'Không tự động lưu được câu trả lời.'); });
     };
     window.addEventListener('beforeunload', warnBeforeUnload);
     window.addEventListener('pagehide', flushOnPageHide);
@@ -1147,7 +1321,7 @@ function MockPage() {
       window.removeEventListener('beforeunload', warnBeforeUnload);
       window.removeEventListener('pagehide', flushOnPageHide);
     };
-  }, [mockSession?.id, mockSession?.status, saveMockResponses, stopMockRecording, submitMockSession]);
+  }, [mockSession?.id, mockSession?.response, mockSession?.status, saveMockResponse, stopMockRecording]);
   useEffect(() => {
     if (!mockSession || mockSession.status !== 'ACTIVE') return;
     const handleInternalNavigation = (event: MouseEvent) => {
@@ -1219,7 +1393,7 @@ function MockPage() {
 
   function retryMockLoad() {
     if (readinessError) {
-      void loadMockReadiness();
+      void loadMockReadiness(mockSet);
       return;
     }
     const sessionId = getPersistedMockSessionId();
@@ -1227,7 +1401,30 @@ function MockPage() {
       void loadMockSession(sessionId);
       return;
     }
-    void loadMockReadiness();
+    void loadMockReadiness(mockSet);
+  }
+
+  async function reloadSavedMockAnswers() {
+    if (!mockSession) return;
+    try {
+      const session = await loadMockSession(mockSession.id, true);
+      const replaced = shouldReplaceSavedMockResponse(latestResponseRef.current, session.response);
+      if (replaced) {
+        skipNextMockAutosave.current = true;
+        latestResponseRef.current = session.response;
+        setResponse(session.response);
+      }
+      setMessage(replaced ? 'Đã tải đáp án đã lưu; đáp án chưa lưu trên tab này đã bị thay thế.' : 'Đáp án trên tab này đã khớp với bản đã lưu.');
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : 'Không tải được đáp án đã lưu.');
+    }
+  }
+
+  function recoverMockResponse(draft: MockPendingResponse) {
+    if (!mockSession || draft.sessionId !== mockSession.id || draft.baseRevision !== mockSession.revision) return;
+    const response = preserveSavedMockRecordingRefs(draft.response, mockSession.response);
+    latestResponseRef.current = response;
+    setResponse(response);
   }
 
   function answerFor(skill: MockSkill, exerciseId: string): string {
@@ -1385,8 +1582,10 @@ function MockPage() {
   }
 
   async function createForm() {
+    if (mockSessionLoading) return;
     const selected = mockDifficultyOptions.find((option) => option.value === mockDifficulty);
     const options: MockSessionOptions = {
+      formId: mockSet,
       form: mockForm,
       ...(selected?.difficulty === undefined ? {} : { difficulty: selected.difficulty }),
     };
@@ -1420,7 +1619,7 @@ function MockPage() {
     }
   }
 
-  if (readinessError) return <ErrorState message={readinessError} onRetry={() => void loadMockReadiness()} />;
+  if (readinessError) return <ErrorState message={readinessError} onRetry={() => void loadMockReadiness(mockSet)} />;
   if (mockSessionError && !mockSession) return <ErrorState message={mockSessionError} onRetry={retryMockLoad} />;
   if (!readiness && readinessLoading) return <Loading />;
 
@@ -1443,6 +1642,17 @@ function MockPage() {
           <p className="muted">Thời lượng dự kiến: {Math.round(readiness.durationSeconds / 60)} phút.</p>
           <div className="mock-config" aria-label="Cấu hình Mock Test">
             <div className="mock-config-grid">
+              <label htmlFor="mock-test-set">
+                Bộ đề
+                <select
+                  id="mock-test-set"
+                  value={mockSet}
+                  disabled={busy || readinessLoading || mockSession?.status === 'ACTIVE' || mockSession?.status === 'CREATED'}
+                  onChange={(event) => setMockSet(event.target.value as MockTestSet)}
+                >
+                  {mockTestSetOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
+                </select>
+              </label>
               <label htmlFor="mock-difficulty">
                 Độ khó
                 <select
@@ -1473,7 +1683,7 @@ function MockPage() {
               <div className="mock-section" key={section.skill}>
                 <strong>{skillLabel[section.skill]}</strong>
                 <span>{section.available}/{section.required} câu</span>
-                <small>{section.hasStimulus ? 'Stimulus đã có' : 'Thiếu stimulus'}</small>
+                  <small>{section.skill === 'LISTENING' || section.skill === 'READING' ? section.hasStimulus ? 'Stimulus đã có' : 'Thiếu stimulus' : 'Không cần stimulus'}</small>
               </div>
             ))}
           </div>
@@ -1492,7 +1702,7 @@ function MockPage() {
                 <button
                   className="button button-primary"
                   type="button"
-                  disabled={busy || readiness.status !== 'READY'}
+                  disabled={busy || mockSessionLoading || readiness.status !== 'READY'}
                   title={readiness.status === 'READY' ? 'Tạo bộ đề, chưa chạy timer' : 'Form chưa đạt readiness gate'}
                   onClick={() => void createForm()}
                 >
@@ -1523,16 +1733,30 @@ function MockPage() {
             <span>{mockSession.status === 'CREATED' ? 'Bộ đề đã khóa. Bấm Bắt đầu làm bài để chạy timer.' : 'Làm từng section như bài thi IELTS. Chuyển section không xóa câu trả lời.'}</span>
             <span className="mock-exam-duration">{mockDurationMinutes} min</span>
           </div>
-          {mockSession.result && <MockResultPanel result={mockSession.result} />}
+          {mockSession.result && <MockResultPanel result={mockSession.result} expired={mockSession.status === 'EXPIRED'} />}
           <MockAnalyticsPanel />
           {mockSessionError && (
             <div className="mock-blockers" role="alert">
               <p>{mockSessionError}</p>
-              <button className="button button-secondary" type="button" onClick={() => void loadMockSession(mockSession.id)} disabled={mockSessionLoading}>
-                {mockSessionLoading ? 'Đang tải…' : 'Thử lại'}
+              <button className="button button-secondary" type="button" onClick={() => void reloadSavedMockAnswers()} disabled={mockSessionLoading}>
+                {mockSessionLoading ? 'Đang tải…' : 'Tải đáp án đã lưu (thay thế trên tab này)'}
               </button>
             </div>
           )}
+          {mockPendingResponses.filter((draft) => draft.sessionId === mockSession.id).map((draft) => {
+            const responseId = `mock-pending-response-${draft.tabId}-${draft.order}-${draft.baseRevision ?? 'unknown'}`;
+            return <div className="mock-blockers" role="group" aria-label={`Nháp Mock chưa xác nhận đã lưu, thứ tự ${draft.order}`} key={`${draft.tabId}:${draft.order}:${draft.baseRevision}`}>
+              <p>{draft.baseRevision === mockSession.revision
+                ? 'Có nháp cục bộ chưa xác nhận đã lưu. Bạn có thể sao chép hoặc khôi phục vào biểu mẫu.'
+                : 'Phiên máy chủ đã đổi sau nháp này. Sao chép nháp nếu cần; khôi phục bị khóa để tránh ghi đè đáp án mới hơn.'}</p>
+              <label className="sr-only" htmlFor={responseId}>Đáp án Mock chưa lưu, có thể sao chép</label>
+              <textarea id={responseId} readOnly rows={4} value={JSON.stringify(draft.response, null, 2)} />
+              {draft.baseRevision === mockSession.revision && mockSession.status === 'ACTIVE' && (
+                <button className="button button-secondary" type="button" onClick={() => recoverMockResponse(draft)}>Khôi phục nháp vào biểu mẫu</button>
+              )}
+              <button className="button button-secondary" type="button" onClick={() => discardMockRecovery(draft)}>Bỏ nháp cục bộ</button>
+            </div>;
+          })}
           {mockSession.status === 'ACTIVE' && <div className="mock-submit-bar mock-exam-submit" aria-live="polite">
             <div className="mock-submit-copy">
               <strong>Hoàn thành phần thi</strong>
@@ -1848,6 +2072,11 @@ function DiagnosticPage() {
     try {
       setPlanStatus('RUNNING');
       const plan = await createDiagnosticStudyPlan(diagnosticId);
+      if (!plan) {
+        setPlanStatus('RUNNING');
+        setPlanMessage('Tutor vẫn đang xử lý kế hoạch. Hãy kiểm tra lại sau.');
+        return;
+      }
       await loadTutorJobCenter(diagnosticId);
       const status = plan.jobStatus === 'TUTOR' || plan.jobStatus === 'FALLBACK'
         ? plan.jobStatus
@@ -1856,9 +2085,26 @@ function DiagnosticPage() {
       setPlanFallbackReason(plan.fallbackReason ?? null);
       setPlanMessage(status === 'FALLBACK' ? 'Tutor đã tạo kế hoạch bằng fallback xác định.' : 'Tutor đã tạo kế hoạch học hằng ngày từ kết quả Diagnostic.');
     } catch (error) {
-      setPlanStatus('FAILED');
-      setPlanFallbackReason(error instanceof Error ? error.message : 'Không tạo được kế hoạch Tutor.');
-      setPlanMessage(error instanceof Error ? error.message : 'Không tạo được kế hoạch Tutor.');
+      const status = tutorPlanStatusForError(error);
+      const message = error instanceof Error ? error.message : 'Không tạo được kế hoạch Tutor.';
+      setPlanStatus(status);
+      setPlanFallbackReason(status ? message : null);
+      setPlanMessage(status ? message : `Không xác nhận được trạng thái Tutor: ${message}`);
+    } finally {
+      setPlanBusy(false);
+    }
+  }
+
+  async function rerunFailedTutorJob(diagnosticId: string) {
+    setPlanBusy(true);
+    setPlanFallbackReason(null);
+    setPlanMessage('Đang gửi lại Tutor job…');
+    try {
+      await rerunTutorJob(diagnosticId);
+      setPlanStatus('QUEUED');
+      setPlanMessage('Tutor job đã được gửi lại.');
+    } catch (error) {
+      setPlanMessage(error instanceof Error ? error.message : 'Không chạy lại được Tutor job.');
     } finally {
       setPlanBusy(false);
     }
@@ -1878,7 +2124,7 @@ function DiagnosticPage() {
           <h2>Baseline trước khi học</h2>
           <p>Diagnostic chọn bộ câu hỏi đã xác minh cho từng skill, lưu từng câu trả lời và cập nhật evidence count cho câu objective.</p>
           <ul>
-            <li>Listening, Reading, Grammar, Vocabulary: chấm objective.</li>
+            <li>Reading, Grammar, Vocabulary: chấm objective. Listening hiện chỉ ôn chiến lược, chưa cập nhật band nghe.</li>
             <li>Writing: lưu câu trả lời, chờ đánh giá mở rộng.</li>
             <li>Speaking: ghi âm, chuyển thành transcript rồi lưu câu trả lời; chưa tự kết luận band.</li>
             <li>Không xóa lịch sử Practice.</li>
@@ -1896,10 +2142,10 @@ function DiagnosticPage() {
             </button>
             {studyPlan?.diagnosticId === latestDiagnostic.groupId && <button className="button button-secondary" onClick={() => navigate('/learn')}>Mở kế hoạch học</button>}
           </div>
-          {planStatus && <div className="diagnostic-plan-status"><span>Trạng thái Tutor plan</span><PlanStatusTag status={planStatus} /></div>}
+          {planMessage && <div className="diagnostic-plan-status"><span>Trạng thái Tutor plan</span><PlanStatusTag status={planStatus} /></div>}
           {planFallbackReason && <p className="plan-contract-note">{planFallbackReason}</p>}
            {planMessage && <p className="live-message" role="status" aria-live="polite">{planMessage}</p>}
-           {tutorJobCenter?.diagnosticId === latestDiagnostic.groupId && <div className="diagnostic-job-center"><strong>Job center</strong><span>{tutorJobCenter.status} · attempt {tutorJobCenter.attempts}</span><small>{tutorJobCenter.provider ?? 'provider chưa có'} / {tutorJobCenter.model ?? 'model chưa có'} · {tutorJobCenter.latencyMs ?? '—'} ms</small><button className="text-button" type="button" onClick={() => void rerunTutorJob(latestDiagnostic.groupId)}>Chạy lại job</button></div>}
+           {tutorJobCenter?.diagnosticId === latestDiagnostic.groupId && <div className="diagnostic-job-center"><strong>Job center</strong><span>{tutorJobCenter.status} · attempt {tutorJobCenter.attempts}</span><small>{tutorJobCenter.provider ?? 'provider chưa có'} / {tutorJobCenter.model ?? 'model chưa có'} · {tutorJobCenter.latencyMs ?? '—'} ms</small>{canRerunTutorJob(tutorJobCenter) && <button className="text-button" type="button" disabled={planBusy} onClick={() => void rerunFailedTutorJob(latestDiagnostic.groupId)}>Chạy lại job</button>}</div>}
            <button className="button button-secondary" onClick={() => void start()} disabled={busy || planBusy}>Chạy lại Diagnostic</button>
         </section>
       )}
@@ -2001,7 +2247,7 @@ function DiagnosticPage() {
             </button>
             {studyPlan?.diagnosticId === result.groupId && <button className="button button-secondary" onClick={() => navigate('/learn')}>Mở kế hoạch học</button>}
           </div>
-          {planStatus && <div className="diagnostic-plan-status"><span>Trạng thái Tutor plan</span><PlanStatusTag status={planStatus} /></div>}
+          {planMessage && <div className="diagnostic-plan-status"><span>Trạng thái Tutor plan</span><PlanStatusTag status={planStatus} /></div>}
           {planFallbackReason && <p className="plan-contract-note">{planFallbackReason}</p>}
           {planMessage && <p className="live-message" role="status" aria-live="polite">{planMessage}</p>}
           <button className="button button-secondary" onClick={() => { setSnapshot(null); setResult(null); setMessage(''); }}>Chạy lại Diagnostic</button>
@@ -2015,6 +2261,10 @@ function PracticePage() {
   const [searchParams] = useSearchParams();
   const routeSkill = searchParams.get('skill');
   const routeMode = searchParams.get('mode');
+  const planSessionId = searchParams.get('sessionId')?.trim() || null;
+  const planExerciseIds = useMemo(() => planSessionId
+    ? [...new Set(searchParams.getAll('exerciseId').map((id) => id.trim()).filter(Boolean))]
+    : undefined, [planSessionId, searchParams]);
   const [selectedSkill, setSelectedSkill] = useState<Skill>(() => isSkill(routeSkill) ? routeSkill : 'WRITING');
   const [tutorPrompt, setTutorPrompt] = useState('');
   const [sessionId, setSessionId] = useState<string | null>(null);
@@ -2029,7 +2279,14 @@ function PracticePage() {
   } | null>(null);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
+  const [draftSaveMessage, setDraftSaveMessage] = useState('');
+  const draftSaveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const savedWritingDraftRef = useRef<WritingDraftAck | null>(null);
+  const writingSaveInFlightRef = useRef<{ key: string; response: string; promise: Promise<{ sessionId: string; draftNumber: number; revision: number; wordCount: number }> } | null>(null);
+  const currentWritingDraftRef = useRef({ sessionId, draftNumber, response });
+  currentWritingDraftRef.current = { sessionId, draftNumber, response };
   const writingSession = useAppStore((state) => state.writingSession);
+  const writingPending = useAppStore((state) => state.writingPending);
   const loadWritingSession = useAppStore((state) => state.loadWritingSession);
   const clearWritingSession = useAppStore((state) => state.clearWritingSession);
   const provider = useAppStore((state) => state.provider);
@@ -2038,6 +2295,7 @@ function PracticePage() {
   const loadWritingExercise = useAppStore((state) => state.loadWritingExercise);
   const startWriting = useAppStore((state) => state.startWriting);
   const submitWriting = useAppStore((state) => state.submitWriting);
+  const saveWritingDraft = useAppStore((state) => state.saveWritingDraft);
   const practiceExercise = useAppStore((state) => state.practiceExercise);
   const practiceExercises = useAppStore((state) => state.practiceExercises);
   const practiceLoading = useAppStore((state) => state.practiceLoading);
@@ -2051,19 +2309,66 @@ function PracticePage() {
   const learningMode = isPracticeMode(routeMode) ? routeMode : null;
   const practiceMode = learningMode ?? 'independent';
   const showWritingAssessment = selectedSkill === 'WRITING' && (!learningMode || learningMode === 'assessment');
+  const loadSelectedPracticeExercises = useCallback(
+    () => loadPracticeExercises(selectedSkill, planExerciseIds),
+    [loadPracticeExercises, planExerciseIds, selectedSkill],
+  );
   const words = useMemo(() => response.trim().split(/\s+/).filter(Boolean).length, [response]);
+  const saveWritingDraftNow = useCallback((targetSessionId: string | null, targetDraftNumber: number, text: string) => {
+    if (!targetSessionId) return Promise.resolve(null);
+    const key = `${targetSessionId}:${targetDraftNumber}`;
+    const pending = writingSaveInFlightRef.current;
+    const saved = reconcileWritingDraftAck(savedWritingDraftRef.current, pending, key, text);
+    if (saved?.key === key && saved.response === text) return Promise.resolve({ sessionId: targetSessionId, draftNumber: targetDraftNumber, revision: saved.revision, wordCount: saved.wordCount });
+    if (!text.trim() && saved?.key !== key) return Promise.resolve(null);
+    if (pending?.key === key && pending.response === text) return pending.promise;
+    if (draftSaveTimerRef.current) {
+      clearTimeout(draftSaveTimerRef.current);
+      draftSaveTimerRef.current = null;
+    }
+    setDraftSaveMessage('Đang lưu');
+    const promise = saveWritingDraft(targetSessionId, targetDraftNumber, text)
+      .then((snapshot) => {
+        savedWritingDraftRef.current = { key, response: text, revision: snapshot.revision, wordCount: snapshot.wordCount };
+        const current = currentWritingDraftRef.current;
+        if (current.sessionId === targetSessionId && current.draftNumber === targetDraftNumber && current.response === text) setDraftSaveMessage('Đã lưu');
+        return snapshot;
+      })
+      .catch((error: unknown) => {
+        const current = currentWritingDraftRef.current;
+        if (current.sessionId === targetSessionId && current.draftNumber === targetDraftNumber && current.response === text) {
+          setDraftSaveMessage(`Lưu lỗi: ${error instanceof Error ? error.message : 'Không lưu được nháp.'}`);
+        }
+        throw error;
+      })
+      .finally(() => {
+        if (writingSaveInFlightRef.current?.promise === promise) writingSaveInFlightRef.current = null;
+      });
+    writingSaveInFlightRef.current = { key, response: text, promise };
+    return promise;
+  }, [saveWritingDraft]);
+  const [writingRecoveryKnown, setWritingRecoveryKnown] = useState(false);
   useEffect(() => {
     void loadProvider();
     if (!showWritingAssessment) return;
+    setWritingRecoveryKnown(false);
     void loadWritingExercise();
-    void loadWritingSession();
+    void loadWritingSession().finally(() => setWritingRecoveryKnown(true));
   }, [loadProvider, loadWritingExercise, loadWritingSession, showWritingAssessment]);
   useEffect(() => {
-    if (!showWritingAssessment || !writingSession || sessionId) return;
+    if (!showWritingAssessment || !writingSession) return;
+    if (sessionId && (sessionId !== writingSession.id || draftNumber === writingSession.draftNumber)) return;
     setSessionId(writingSession.id);
     setDraftNumber(writingSession.draftNumber);
     setResponse(writingSession.response);
-    if (writingSession.assessment)
+    savedWritingDraftRef.current = {
+      key: `${writingSession.id}:${writingSession.draftNumber}`,
+      response: writingSession.response,
+      revision: writingSession.revision,
+      wordCount: writingSession.wordCount,
+    };
+    setDraftSaveMessage(writingSession.response ? 'Đã lưu' : '');
+    if (writingSession.assessment) {
       setResult({
         assessment: writingSession.assessment,
         findings: writingSession.findings,
@@ -2071,15 +2376,40 @@ function PracticePage() {
         wordCount: writingSession.wordCount,
         comparison: writingSession.comparison,
       });
-  }, [showWritingAssessment, writingSession, sessionId]);
+    } else {
+      setResult(null);
+    }
+  }, [showWritingAssessment, writingSession, sessionId, draftNumber]);
+  useEffect(() => {
+    if (!showWritingAssessment || !sessionId || busy || writingPending || writingSession?.status === 'ASSESSING') {
+      if (draftSaveTimerRef.current) {
+        clearTimeout(draftSaveTimerRef.current);
+        draftSaveTimerRef.current = null;
+      }
+      return;
+    }
+    const key = `${sessionId}:${draftNumber}`;
+    const pending = writingSaveInFlightRef.current;
+    const saved = reconcileWritingDraftAck(savedWritingDraftRef.current, pending, key, response);
+    if (saved?.key === key && saved.response === response) return;
+    if (!response.trim() && saved?.key !== key) return;
+    const timer = setTimeout(() => {
+      void saveWritingDraftNow(sessionId, draftNumber, response).catch(() => undefined);
+    }, 500);
+    draftSaveTimerRef.current = timer;
+    return () => {
+      clearTimeout(timer);
+      if (draftSaveTimerRef.current === timer) draftSaveTimerRef.current = null;
+    };
+  }, [busy, draftNumber, response, saveWritingDraftNow, sessionId, showWritingAssessment, writingPending, writingSession?.status]);
   useEffect(() => {
     setExerciseIndex(0);
-    if (!showWritingAssessment) void loadPracticeExercises(selectedSkill);
-  }, [selectedSkill, loadPracticeExercises, showWritingAssessment]);
+    if (!showWritingAssessment) void loadSelectedPracticeExercises();
+  }, [loadSelectedPracticeExercises, showWritingAssessment]);
   useEffect(() => {
     if (isSkill(routeSkill)) setSelectedSkill(routeSkill);
   }, [routeSkill]);
-  const activePracticeExercise = practiceExercises[exerciseIndex] ?? practiceExercise;
+  const activePracticeExercise = practiceExercises[exerciseIndex] ?? (planSessionId ? null : practiceExercise);
   useEffect(() => {
     if (!activePracticeExercise || activePracticeExercise.lesson || lessonLoadAttemptRef.current.has(activePracticeExercise.id)) return;
     lessonLoadAttemptRef.current.add(activePracticeExercise.id);
@@ -2087,11 +2417,14 @@ function PracticePage() {
     void loadPracticeLesson(selectedSkill, activePracticeExercise.id).finally(() => setLessonLoading(false));
   }, [activePracticeExercise?.id, activePracticeExercise?.lesson, loadPracticeLesson, selectedSkill]);
   async function start() {
+    if (!writingRecoveryKnown || busy || writingPending) return;
     setBusy(true);
     setMessage('');
     try {
-      clearWritingSession();
       const session = await startWriting();
+      clearWritingSession();
+      savedWritingDraftRef.current = null;
+      setDraftSaveMessage('');
       setSessionId(session.id);
       setDraftNumber(1);
       setResponse('');
@@ -2103,13 +2436,21 @@ function PracticePage() {
     }
   }
   async function submit() {
-    if (!sessionId) return;
+    if (!sessionId || busy || writingPending || writingSession?.status === 'ASSESSING') return;
+    const targetSessionId = sessionId;
+    const targetDraftNumber = draftNumber;
+    const targetResponse = response;
+    if (draftSaveTimerRef.current) {
+      clearTimeout(draftSaveTimerRef.current);
+      draftSaveTimerRef.current = null;
+    }
     setBusy(true);
-    setMessage(`Đang chấm ${provider?.name ?? 'Mock Examiner'} · draft ${draftNumber}…`);
+    setMessage(`Đang chấm ${provider?.name ?? 'Mock Examiner'} · draft ${targetDraftNumber}…`);
     try {
-      const submitted = await submitWriting(sessionId, response, draftNumber);
+      const saved = await saveWritingDraftNow(targetSessionId, targetDraftNumber, targetResponse);
+      const submitted = await submitWriting(targetSessionId, targetResponse, targetDraftNumber, saved?.revision ?? 0);
       setResult(submitted);
-      setMessage(`Đã lưu assessment draft ${draftNumber}, error events và learner state.`);
+      setMessage(`Đã lưu assessment draft ${targetDraftNumber}, error events và learner state.`);
     } catch (error) {
       setMessage(error instanceof Error ? error.message : 'Assessment thất bại.');
     } finally {
@@ -2183,28 +2524,44 @@ function PracticePage() {
           <textarea
             id="essay"
             value={response}
-            onChange={(event) => setResponse(event.target.value)}
+            onChange={(event) => {
+              const nextResponse = event.target.value;
+              savedWritingDraftRef.current = reconcileWritingDraftAck(
+                savedWritingDraftRef.current,
+                writingSaveInFlightRef.current,
+                `${sessionId}:${draftNumber}`,
+                nextResponse,
+              );
+              setResponse(nextResponse);
+            }}
+            onBlur={() => !busy && !writingPending && writingSession?.status !== 'ASSESSING' && void saveWritingDraftNow(sessionId, draftNumber, response).catch(() => undefined)}
             placeholder="Write your essay in English…"
-            disabled={(Boolean(result) && draftNumber === 1) || Boolean(result?.comparison)}
+            disabled={!writingRecoveryKnown || !sessionId || busy || writingPending || writingSession?.status === 'ASSESSING' || (Boolean(result) && draftNumber === 1) || Boolean(result?.comparison)}
           />
           <div className="editor-footer">
             <span className="muted small">Tối thiểu 50 từ cho Mock Provider · lưu local</span>
+            {draftSaveMessage && <span className="muted small" role="status" aria-live="polite">{draftSaveMessage}</span>}
             {result && draftNumber === 1 ? (
               <button
                 className="button button-secondary"
                 onClick={() => {
+                  setDraftSaveMessage('');
                   setDraftNumber(2);
                   setResponse('');
+                  setResult(null);
+                  savedWritingDraftRef.current = null;
                   setMessage('Draft 2 độc lập với assessment draft 1.');
                 }}
               >
                 Viết draft 2
               </button>
-            ) : result && draftNumber === 2 ? (
+            ) : result?.comparison ? (
               <button
                 className="button button-secondary"
                 onClick={() => {
                   clearWritingSession();
+                  savedWritingDraftRef.current = null;
+                  setDraftSaveMessage('');
                   setSessionId(null);
                   setResponse('');
                   setResult(null);
@@ -2218,7 +2575,7 @@ function PracticePage() {
               <button
                 className="button button-primary"
                 onClick={() => void submit()}
-                disabled={busy || words < 50}
+                disabled={busy || words < 50 || writingPending || writingSession?.status === 'ASSESSING'}
               >
                 {busy ? 'Đang chấm…' : `Nộp draft ${draftNumber}`}
               </button>
@@ -2226,7 +2583,7 @@ function PracticePage() {
               <button
                 className="button button-primary"
                 onClick={() => void start()}
-                disabled={busy}
+                disabled={!writingRecoveryKnown || busy || writingPending}
               >
                 {busy ? 'Đang mở phiên…' : 'Bắt đầu phiên'}
               </button>
@@ -2239,7 +2596,15 @@ function PracticePage() {
           )}
         </section>
           </div>
-          {result && <AssessmentResult result={result} review={writingSession?.assessmentReview ?? null} />}
+          {result && <>
+            <AssessmentResult result={result} review={writingSession?.assessmentReview ?? null} />
+            <button className="button button-secondary" type="button" onClick={() => setTutorPrompt([
+              'Giúp tôi hiểu phản hồi Writing dưới đây và thực hành viết lại. Đây là nhận xét chưa được hiệu chuẩn, không phải điểm IELTS chính thức.',
+              ...result.assessment.priorityProblems.slice(0, 2).map((problem) => `Vấn đề: ${problem.slice(0, 300)}`),
+              ...result.assessment.evidence.slice(0, 2).map((item) => `Trích đoạn: ${item.excerpt.slice(0, 250)}. Nhận xét: ${item.explanation.slice(0, 300)}`),
+              'Giải thích ngắn, đưa ví dụ và đề nghị một bài tập viết lại; không khẳng định lỗi nếu bằng chứng không đủ.',
+            ].join('\n'))}>Trao đổi với Tutor về phản hồi Writing</button>
+          </>}
         </>
       ) : (
           <PracticeExercisePanel
@@ -2250,9 +2615,9 @@ function PracticePage() {
             loading={practiceLoading}
             lessonLoading={lessonLoading}
           error={practiceError}
-          onRetry={() => void loadPracticeExercises(selectedSkill)}
+          onRetry={() => void loadSelectedPracticeExercises()}
           onNext={() => setExerciseIndex((current) => Math.min(current + 1, Math.max(0, practiceExercises.length - 1)))}
-          onSubmit={(answer) => submitPracticeAnswer(selectedSkill, activePracticeExercise?.id ?? '', { answer })}
+          onSubmit={(answer) => submitPracticeAnswer(selectedSkill, activePracticeExercise?.id ?? '', { answer, ...(planSessionId ? { sessionId: planSessionId } : {}) })}
           onAskTutor={(answer) => setTutorPrompt(answer)}
         />
       )}
@@ -2397,7 +2762,7 @@ function PracticeExercisePanel({
         </div>
         <span className="tag tag-green">Bài {position}/{total}</span>
       </div>
-      <p className="skill-demo-instruction">{practiceModeMeta[mode].label} · {practiceModeMeta[mode].instruction}</p>
+      {mode !== 'independent' && <p className="skill-demo-instruction">{practiceModeMeta[mode].label} · {practiceModeMeta[mode].instruction}</p>}
       <section className={`skill-lesson-before ${lessonRead ? 'is-read' : ''}`} aria-labelledby="practice-lesson-title">
         <div className="panel-heading">
           <div>
@@ -2408,7 +2773,6 @@ function PracticeExercisePanel({
         </div>
         {lesson ? (
           <>
-            {lesson.objectives.length > 0 && <p className="muted small">Mục tiêu: {lesson.objectives.join(' · ')}</p>}
             <MarkdownFeedback value={lessonBodyWithoutDuplicateTitle(lesson.bodyMarkdown, lesson.title)} labelledBy="practice-lesson-title" />
             {lesson.referenceOnly && <p className="muted small">Nội dung lấy từ kho local theo nguồn và vị trí hiển thị; không tự tạo kiến thức.</p>}
             <button className="button button-primary" type="button" onClick={() => setLessonRead(true)} disabled={lessonRead}>
@@ -2504,6 +2868,7 @@ function TutorChat({ skill, promptSeed }: { skill: Skill; promptSeed: string }) 
   ]);
   const [draft, setDraft] = useState('');
   const [busy, setBusy] = useState(false);
+  const [sendError, setSendError] = useState('');
   const provider = useAppStore((state) => state.provider);
   useEffect(() => {
     if (promptSeed) setDraft(promptSeed);
@@ -2517,18 +2882,18 @@ function TutorChat({ skill, promptSeed }: { skill: Skill; promptSeed: string }) 
     const nextMessages = [...messages, userMessage];
     setMessages(nextMessages);
     setDraft('');
+    setSendError('');
     setBusy(true);
     try {
       const result = await sendTutorMessage(skill, nextMessages.slice(-10));
       const sourceNote = result.citations?.length
-        ? `\n\nNguồn tham khảo:\n${result.citations.map((citation) => `- ${citation.sourceTitle}${citation.locator ? ` · ${citation.locator}` : ''}`).join('\n')}`
+        ? `\n\nTài liệu được tìm thấy (chưa xác minh từng nhận định):\n${result.citations.map((citation) => `- ${citation.sourceTitle}${citation.locator ? ` · ${citation.locator}` : ''}`).join('\n')}`
         : '';
       setMessages((current) => [...current, { role: 'assistant', content: `${result.reply}${sourceNote}` }]);
     } catch (error) {
-      setMessages((current) => [
-        ...current,
-        { role: 'assistant', content: `Tutor chưa trả lời: ${error instanceof Error ? error.message : 'request failed'}` },
-      ]);
+      setMessages((current) => current.slice(0, -1));
+      setDraft(text);
+      setSendError(error instanceof Error ? error.message : 'Không gửi được yêu cầu.');
     } finally {
       setBusy(false);
     }
@@ -2550,6 +2915,9 @@ function TutorChat({ skill, promptSeed }: { skill: Skill; promptSeed: string }) 
           </p>
         ))}
       </div>
+      {(!provider || provider.providerType === 'MOCK') && <p className="muted small">Local Mock chỉ tạo câu trả lời minh họa. Chọn nhà cung cấp AI trong Settings để nhận hướng dẫn từ mô hình.</p>}
+      <p className="muted small">Khi gửi, Tutor dùng câu hỏi, tài liệu tìm được, mục tiêu, tối đa ba nhóm lỗi và số câu đúng trong năm lượt chấm gần nhất của kỹ năng này; band ước tính chỉ được cung cấp nếu có dữ liệu đánh giá. Các dữ liệu này được gửi tới nhà cung cấp AI đã chọn.</p>
+      {sendError && <p className="live-message" role="alert">Tutor chưa trả lời: {sendError}. Nội dung câu hỏi đã được giữ để thử lại.</p>}
       <form className="tutor-form" onSubmit={(event) => void send(event)}>
         <label className="sr-only" htmlFor="tutor-input">Câu hỏi cho tutor</label>
         <textarea
@@ -2669,7 +3037,7 @@ function AssessmentReviewPanel({ review }: { review: WritingAssessmentReview | n
   const status = currentReview.calibrationStatus;
   const ready = Boolean(reviewer.trim() && note.trim() && reference.trim());
   const canReview = status === 'UNGRADED' && ready && busy === null;
-  const canCalibrate = status === 'REVIEWED' && ready && busy === null;
+  const canCalibrate = false;
   const evidenceItems = currentReview.evidence.map((value, index) => {
     const entry = value && typeof value === 'object' && !Array.isArray(value) ? value as Record<string, unknown> : {};
     const provenanceValue = entry.provenance;
@@ -2740,8 +3108,9 @@ function AssessmentReviewPanel({ review }: { review: WritingAssessmentReview | n
         </fieldset>
         <div className="form-actions">
           <button className="button button-secondary" type="submit" disabled={!canReview}>{busy === 'review' ? 'Đang lưu…' : 'Lưu review'}</button>
-          <button className="button button-primary" type="button" onClick={() => void submit('calibrate')} disabled={!canCalibrate}>{busy === 'calibrate' ? 'Đang lưu…' : 'Calibrate'}</button>
+          <button className="button button-primary" type="button" onClick={() => void submit('calibrate')} disabled>{'Calibration khóa'}</button>
         </div>
+        {status === 'REVIEWED' && <p className="muted small" role="status">Calibration khóa: chưa có rubric độc lập đã xác thực.</p>}
       </form>
       <div aria-labelledby="assessment-evidence-title">
         <h4 id="assessment-evidence-title" className="eyebrow">Evidence đã lưu</h4>
@@ -2750,14 +3119,6 @@ function AssessmentReviewPanel({ review }: { review: WritingAssessmentReview | n
       {notice && <p className="live-message" role={notice.kind === 'error' ? 'alert' : 'status'} aria-live="polite">{notice.text}</p>}
     </section>
   );
-}
-
-function renderMarkdownInline(value: string): ReactNode[] {
-  return value.split(/(\*\*[^*]+\*\*|_[^_]+_)/g).filter(Boolean).map((part, index) => {
-    if (part.startsWith('**') && part.endsWith('**')) return <strong key={index}>{part.slice(2, -2)}</strong>;
-    if (part.startsWith('_') && part.endsWith('_')) return <em key={index}>{part.slice(1, -1)}</em>;
-    return <span key={index}>{part}</span>;
-  });
 }
 
 function lessonBodyWithoutDuplicateTitle(body: string, title: string): string {
@@ -2769,44 +3130,6 @@ function lessonBodyWithoutDuplicateTitle(body: string, title: string): string {
     return lines.slice(first + 1).join('\n').trimStart();
   }
   return body;
-}
-
-function MarkdownFeedback({ value, labelledBy }: { value: string; labelledBy: string }) {
-  const nodes: ReactNode[] = [];
-  const listItems: string[] = [];
-  const flushList = () => {
-    if (!listItems.length) return;
-    nodes.push(
-      <ul key={`list-${nodes.length}`}>
-        {listItems.splice(0).map((item, index) => <li key={`${index}-${item}`}>{renderMarkdownInline(item)}</li>)}
-      </ul>,
-    );
-  };
-
-  value.replaceAll('\r\n', '\n').split('\n').forEach((line, index) => {
-    const trimmed = line.trim();
-    if (!trimmed) {
-      flushList();
-      return;
-    }
-    const heading = trimmed.match(/^(#{1,6})\s+(.+)$/);
-    if (heading) {
-      flushList();
-      const Heading = `h${heading[1]!.length}` as 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
-      nodes.push(<Heading key={`heading-${index}`}>{renderMarkdownInline(heading[2]!)}</Heading>);
-      return;
-    }
-    const listItem = trimmed.match(/^[-*]\s+(.+)$/);
-    if (listItem) {
-      listItems.push(listItem[1]!);
-      return;
-    }
-    flushList();
-    nodes.push(<p key={`paragraph-${index}`}>{renderMarkdownInline(trimmed.replace(/\s{2,}$/, ''))}</p>);
-  });
-  flushList();
-
-  return <div className="markdown-lite" aria-labelledby={labelledBy}>{nodes}</div>;
 }
 
 function ProgressPage() {
@@ -2871,20 +3194,9 @@ function ProgressPage() {
                   aria-labelledby="band-history-title"
                   aria-describedby="band-history-summary"
                 >
-                  <ResponsiveContainer width="100%" height={240}>
-                    <LineChart data={chartData}>
-                      <XAxis dataKey="date" stroke="#8b9388" />
-                      <YAxis domain={[0, 9]} stroke="#8b9388" />
-                      <Tooltip />
-                      <Line
-                        type="monotone"
-                        dataKey="band"
-                        stroke="#0f766e"
-                        strokeWidth={3}
-                        dot={{ r: 4, fill: '#d97757' }}
-                      />
-                    </LineChart>
-                  </ResponsiveContainer>
+                  <Suspense fallback={null}>
+                    <BandHistoryChart data={chartData} />
+                  </Suspense>
                 </div>
                 <details>
                   <summary>Xem bảng dữ liệu band</summary>
@@ -3008,17 +3320,18 @@ function DiagnosticRetestPanel() {
     const next = await start(skill);
     setSnapshot(next);
     setAnswers({});
-    setNotice('');
+    setNotice(next.items.length ? '' : 'Không có câu hỏi phù hợp để đánh giá kỹ năng này; band không được cập nhật.');
   }
   async function finish() {
     if (!snapshot || snapshot.items.some((item) => !answers[item.exercise.id]?.trim())) return;
     const result = await complete(snapshot.groupId, { answers: snapshot.items.map((item) => ({ skill: item.skill, exerciseId: item.exercise.id, answer: answers[item.exercise.id] ?? '' })) });
-    setNotice(`Retest đã lưu: ${result.scored}/${result.total} objective.`);
+    const limitations = [...new Set(result.items.filter((item) => item.isCorrect === null).map((item) => item.feedback))];
+    setNotice(`Retest đã lưu: ${result.scored}/${result.total} objective. ${limitations.join(' ')}`);
   }
   return <section className="panel progress-report" aria-labelledby="diagnostic-retest-title">
     <div className="panel-heading"><div><span className="section-label">Diagnostic retest</span><h2 id="diagnostic-retest-title">Đo lại một kỹ năng</h2></div></div>
     <div className="form-actions"><select aria-label="Kỹ năng retest" value={skill} onChange={(event) => setSkill(event.target.value as Skill)}>{practiceSkills.map((item) => <option key={item} value={item}>{skillLabel[item]}</option>)}</select><button className="button button-secondary button-compact" type="button" onClick={() => void begin()}>Bắt đầu retest</button></div>
-    {snapshot && <div className="diagnostic-list">{snapshot.items.map((item) => <label key={item.exercise.id}>{item.exercise.promptMarkdown}{item.exercise.options.length ? <select value={answers[item.exercise.id] ?? ''} onChange={(event) => setAnswers((current) => ({ ...current, [item.exercise.id]: event.target.value }))}><option value="">Chọn đáp án</option>{item.exercise.options.map((option) => <option key={option}>{option}</option>)}</select> : <textarea value={answers[item.exercise.id] ?? ''} onChange={(event) => setAnswers((current) => ({ ...current, [item.exercise.id]: event.target.value }))} />}</label>)}<button className="button button-primary" type="button" onClick={() => void finish()}>Lưu retest</button></div>}
+    {snapshot && snapshot.items.length > 0 && <div className="diagnostic-list">{snapshot.items.map((item) => <label key={item.exercise.id}>{item.exercise.promptMarkdown}{item.exercise.options.length ? <select value={answers[item.exercise.id] ?? ''} onChange={(event) => setAnswers((current) => ({ ...current, [item.exercise.id]: event.target.value }))}><option value="">Chọn đáp án</option>{item.exercise.options.map((option) => <option key={option}>{option}</option>)}</select> : <textarea value={answers[item.exercise.id] ?? ''} onChange={(event) => setAnswers((current) => ({ ...current, [item.exercise.id]: event.target.value }))} />}</label>)}<button className="button button-primary" type="button" onClick={() => void finish()}>Lưu retest</button></div>}
     {notice && <p className="live-message" role="status">{notice}</p>}
   </section>;
 }
@@ -3284,7 +3597,7 @@ function VocabularyReviewPage() {
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!item || busy || letters.some((letter) => !letter.trim())) return;
+    if (!item || busy || letters.some((letter) => !letter)) return;
     setBusy(true);
     setNotice('Đang lưu kết quả…');
     try {
@@ -3351,7 +3664,7 @@ function VocabularyReviewPage() {
           </div>
           <div className="editor-footer">
             <span className="muted small">Nhấn Tab hoặc mũi tên để di chuyển giữa các ô.</span>
-            <button className="button button-primary" type="submit" disabled={busy || letters.some((letter) => !letter.trim())}>
+            <button className="button button-primary" type="submit" disabled={busy || letters.some((letter) => !letter)}>
               {busy ? 'Đang lưu…' : 'Kiểm tra đáp án'}
             </button>
           </div>
@@ -3389,7 +3702,7 @@ function AudioWaveform({ audio }: { audio: Blob | null }) {
         const height = canvas.height;
         const samples = decoded.getChannelData(0);
         drawingContext.clearRect(0, 0, width, height);
-        drawingContext.strokeStyle = '#0878d1';
+        drawingContext.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--waveform').trim();
         drawingContext.lineWidth = 2;
         for (let x = 0; x < width; x += 1) {
           const start = Math.floor((x / width) * samples.length);

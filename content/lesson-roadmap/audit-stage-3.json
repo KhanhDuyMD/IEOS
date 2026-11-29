@@ -1,0 +1,20 @@
+{
+  "directAudit": {
+    "content": [
+      {
+        "type": "text",
+        "text": "[Worker result: verifier_2 | cx/gpt-6-luna[1m](max)]\n**Overall: FAIL — 1 defect in 30.**\n\n- **FAIL — unique supported answer and self-containment:** `roadmap-s3-reading/q02`. Classifying sentence role requires passage context, but prompt gives standalone statements. Statements 4 (“A brief safety check decides whether a donated device can enter repair”), 7 (“Monthly workshops teach residents basic device maintenance”), and 10 (“A shared parts cabinet gives partner repair shops access to standard components”) could be main ideas or supporting details depending on their paragraphs. Key’s “main idea” labels are not established by supplied text.\n- **PASS — other 29 questions:** no further correctness defects found. Speaking q01 follows explicitly required chronology. Listening prompts identify printed reading practice, not real listening.\n- **PASS — arithmetic and grammar:** checked counts and changes are consistent; no answer-key grammar defect found.\n- **NOT VERIFIED — sources/browser:** not checked.\n\n[Independent audit (cx/gpt-6.1-sol(low); completed)]\nVERDICT: PASS\n\nFINDINGS: None found in worker audit. `roadmap-s3-reading/q02` defect supported: standalone statements do not establish passage-level roles. Statements 4, 7, 10 could serve as main ideas or supporting details; keyed labels lack context. Worker identifies module/qID and quotes, covers remaining 29 questions, and respects read-only scope.\n\nEVIDENCE GAPS: No item-by-item reasoning supplied for remaining 29 questions or arithmetic/grammar checks. Sources/browser explicitly unverified; outside task scope."
+      }
+    ],
+    "isError": false
+  },
+  "repairAudit": {
+    "content": [
+      {
+        "type": "text",
+        "text": "[Worker result: verifier_2 | cx/gpt-6-luna[1m](max)]\nPASS — Option 1 is unique full key. Sentences 1, 4, 7, and 10 state each paragraph’s main idea; 2, 5, and 8 give examples; 3, 6, and 9 state results. P4’s unnumbered details support sentence 10.\n\n[Independent audit (cx/gpt-6.1-sol(low); completed)]\nVERDICT: PASS\nFINDINGS: None found. Option 1 uniquely matches all ten roles. Paragraph context supports main ideas 1, 4, 7, 10; examples 2, 5, 8; results 3, 6, 9. P4’s unnumbered details support sentence 10.\nEVIDENCE GAPS: None within supplied question. No external checks required or claimed."
+      }
+    ],
+    "isError": false
+  }
+}

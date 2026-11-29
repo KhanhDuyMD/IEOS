@@ -1,0 +1,1041 @@
+{
+  "course": {
+    "courseId": "ielts-5-to-7",
+    "title": "IELTS Academic: curriculum target 5.0–7.0",
+    "stages": [
+      {
+        "stage": 1,
+        "fromBand": 5,
+        "toBand": 5.5
+      },
+      {
+        "stage": 2,
+        "fromBand": 5.5,
+        "toBand": 6.5
+      },
+      {
+        "stage": 3,
+        "fromBand": 6.5,
+        "toBand": 7
+      }
+    ],
+    "policy": "Band ranges are curriculum targets, not score certification. Practice-only; local-only. Teach in Vietnamese; write all exercise prompts and examples in English. Grammar and Vocabulary support four IELTS skills. Recommend prerequisites; never gate stage viewing."
+  },
+  "lessonPage": {
+    "route": "/lessons",
+    "features": [
+      "List all 18 modules",
+      "Filter by stage and skill",
+      "Show detail, objectives, sections, checkpoints, and source citations",
+      "Show five objective exercises and three independent practice steps",
+      "Save explicit completion through existing LEARN StudySession"
+    ],
+    "architecture": "Reuse derived-lesson-v1 and existing SQLite Lesson, Exercise, and ContentCitation tables. Store optional roadmap metadata in Lesson.provenanceJson: {courseId,stage,order,fromBand,toBand,minutes,prerequisites,checkpoint}. No migration. React uses HTTP only. Codex owns app edits, import, and final tests."
+  },
+  "modules": [
+    {
+      "id": "roadmap-s1-listening",
+      "courseId": "ielts-5-to-7",
+      "stage": 1,
+      "skill": "LISTENING",
+      "order": 1,
+      "fromBand": 5,
+      "toBand": 5.5,
+      "minutes": 45,
+      "title": "Dự đoán thông tin trong thông báo về hội chợ khoa học",
+      "objectives": [
+        "Dự đoán đúng loại thông tin cần nghe ở ít nhất 5/6 câu hỏi.",
+        "Ghi đúng ít nhất 4/5 chi tiết trong bài nói một người về sự kiện.",
+        "Phân biệt thông tin chính với chi tiết gây nhiễu ở ít nhất 4/5 trường hợp."
+      ],
+      "sections": [
+        "Đọc câu hỏi và dự đoán loại đáp án trước khi nghe.",
+        "Bám từ khóa, nghe ý diễn đạt lại và ghi chi tiết cần thiết.",
+        "Kiểm tra giới hạn từ, chính tả và đáp án theo ngữ cảnh."
+      ],
+      "checkpoint": "Đạt ít nhất 8/10 câu trong bài nghe mới; nêu được loại thông tin cần nghe cho 5/6 câu.",
+      "prerequisites": [],
+      "references": [
+        {
+          "sourceId": "src-4db2875fb56ce7d6",
+          "sha256": "f934a69ce2e7bfe4fe16c8572ce668272e330d9c3cf5c9aef329f3c9d103cbd1",
+          "locator": "sourceId=src-4db2875fb56ce7d6;fulltext-char=0-1500;file=src-4db2875fb56ce7d6.txt"
+        },
+        {
+          "sourceId": "src-b93a30224997f293",
+          "sha256": "3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd",
+          "locator": "sourceId=src-b93a30224997f293;fulltext-char=5000-6500;file=src-b93a30224997f293.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "MCQ: Predict answer types for six original science-fair announcement questions.",
+        "Matching: Match five question stems to answer categories.",
+        "Gap-fill: Complete five details from an original one-speaker script.",
+        "Error check: Select the correctly spelled event details from four options.",
+        "Distractor choice: Identify which corrected detail matches the speaker's final statement."
+      ],
+      "independentPractice": {
+        "writing": "Write an 80-word English summary of five details from a new local event announcement.",
+        "speaking": "Give a one-minute English briefing about the event using five accurate details.",
+        "listening": "Listen to a fresh local English announcement, read offline by a partner or from a local recording; answer before viewing its script."
+      }
+    },
+    {
+      "id": "roadmap-s1-reading",
+      "courseId": "ielts-5-to-7",
+      "stage": 1,
+      "skill": "READING",
+      "order": 2,
+      "fromBand": 5,
+      "toBand": 5.5,
+      "minutes": 45,
+      "title": "Đọc nhanh tiêu đề và tìm ý chính về động vật đô thị",
+      "objectives": [
+        "Ghép đúng ít nhất 5/6 tiêu đề với đoạn văn mới.",
+        "Xác định chủ đề của đoạn dựa trên tiêu đề và câu mở đầu ở 4/5 câu hỏi.",
+        "Phân biệt chủ đề khái quát với một chi tiết riêng ở 4/5 lựa chọn."
+      ],
+      "sections": [
+        "Dùng tiêu đề và câu phụ đề để dự đoán phạm vi bài đọc.",
+        "Đọc lướt để tìm chủ đề từng đoạn, không dịch từng từ.",
+        "Đối chiếu tiêu đề với ý bao quát thay vì từ trùng lặp đơn lẻ."
+      ],
+      "checkpoint": "Ghép đúng ít nhất 5/6 tiêu đề và chọn đúng ý chính cho ít nhất 4/5 đoạn mới.",
+      "prerequisites": [],
+      "references": [
+        {
+          "sourceId": "src-4fb713eff6300b35",
+          "sha256": "78424bd0f6bf4f8db7846c087cf6af77ba4effb133ccf66acd09eeed93a5d43d",
+          "locator": "sourceId=src-4fb713eff6300b35;fulltext-char=0-1500;file=src-4fb713eff6300b35.txt"
+        },
+        {
+          "sourceId": "src-c6823dcead373d36",
+          "sha256": "5a34f82f4d7a40f5362e1b7234d75611d7adaf1cede7460c04ae52ccd18d9a93",
+          "locator": "sourceId=src-c6823dcead373d36;fulltext-char=28721-30221;file=src-c6823dcead373d36.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Matching: Match six original passage headings to six urban-wildlife summaries.",
+        "MCQ: Choose the best prediction from a title and subtitle.",
+        "Classification: Label five paragraph topics as habitat, behavior, or human response.",
+        "Paraphrase match: Match five heading ideas to differently worded evidence.",
+        "Main-idea choice: Select the broadest accurate summary for each of four short paragraphs."
+      ],
+      "independentPractice": {
+        "writing": "Write a 100-word English summary of a new short text about urban wildlife.",
+        "speaking": "Explain the main idea of three paragraphs aloud, in English, without reading full sentences.",
+        "listening": "Listen to a fresh local English wildlife report, read offline by a partner or from a local recording; note its main topic and three details."
+      }
+    },
+    {
+      "id": "roadmap-s1-writing",
+      "courseId": "ielts-5-to-7",
+      "stage": 1,
+      "skill": "WRITING",
+      "order": 3,
+      "fromBand": 5,
+      "toBand": 5.5,
+      "minutes": 60,
+      "title": "Task 1: Mở bài và tổng quan biểu đồ lượt tham gia hoạt động",
+      "objectives": [
+        "Viết câu mở bài nêu đúng loại biểu đồ, chủ đề, thời gian và đơn vị.",
+        "Chọn ít nhất hai đặc điểm chính và một so sánh chính xác từ dữ liệu mới.",
+        "Hoàn thành báo cáo Academic Task 1 tối thiểu 150 từ trong 20 phút."
+      ],
+      "sections": [
+        "Đọc biểu đồ và xác định thời gian, đơn vị, nhóm dữ liệu.",
+        "Viết mở bài diễn đạt lại đề và tổng quan xu hướng chính.",
+        "Chọn số liệu hỗ trợ, so sánh chính xác và tự rà soát."
+      ],
+      "checkpoint": "Viết báo cáo mới từ 150 từ trong 20 phút; có mở bài, tổng quan hai đặc điểm chính và hai số liệu chính xác.",
+      "prerequisites": [],
+      "references": [
+        {
+          "sourceId": "src-251157b0efe26ede",
+          "sha256": "0582fb189891238f68fb1038c510cbfd192985f8a66df49f774a3658f351a408",
+          "locator": "sourceId=src-251157b0efe26ede;fulltext-char=0-1500;file=src-251157b0efe26ede.txt"
+        },
+        {
+          "sourceId": "src-a24d5d6b85a48c6f",
+          "sha256": "b868f017739fb25a70b4ed7f76b31c3249fe23f3ceffa62157f0071edd1cbefc",
+          "locator": "sourceId=src-a24d5d6b85a48c6f;fulltext-char=10304-11804;file=src-a24d5d6b85a48c6f.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Labeling: Identify chart type, topic, time period, and units in a new recreation-center chart.",
+        "MCQ: Select the complete paraphrased introduction.",
+        "Selection: Choose two main features supported by the displayed values.",
+        "Comparison check: Identify the sentence that compares two groups accurately.",
+        "Editing: Correct four original errors in a short Task 1 opening and overview."
+      ],
+      "independentPractice": {
+        "writing": "Write a 150-word English report from a new weekly recreation-center chart; time yourself for 20 minutes.",
+        "speaking": "Describe the chart's two main trends in English for 90 seconds, using accurate comparisons.",
+        "listening": "Listen to a fresh local English spoken description of a chart, read offline by a partner or from a local recording; record its two main features."
+      }
+    },
+    {
+      "id": "roadmap-s1-speaking",
+      "courseId": "ielts-5-to-7",
+      "stage": 1,
+      "skill": "SPEAKING",
+      "order": 4,
+      "fromBand": 5,
+      "toBand": 5.5,
+      "minutes": 45,
+      "title": "Speaking Parts 1–2: trả lời trực tiếp và kể trải nghiệm",
+      "objectives": [
+        "Lập ghi chú từ khóa trong một phút, không viết nguyên bài.",
+        "Trình bày mạch lạc ít nhất 1 phút 45 giây và hướng tới hai phút.",
+        "Bao quát đủ bốn gợi ý của thẻ và đưa ít nhất một chi tiết cụ thể."
+      ],
+      "sections": [
+        "Part 1: trả lời trực tiếp, bổ sung lý do và chi tiết thật.",
+        "Part 2: ghi từ khóa cho cue card trong một phút.",
+        "Luyện nối ý và tự kiểm tra độ rõ ràng bằng bản ghi âm."
+      ],
+      "checkpoint": "Ghi chú trong một phút rồi nói 1:45–2:00; bao quát đủ gợi ý, có ví dụ cụ thể và trình tự rõ.",
+      "prerequisites": [],
+      "references": [
+        {
+          "sourceId": "src-da88427610c408d6",
+          "sha256": "2c2efb4e8490c6d14bb8026227c7c4b19938fd348fc9bde5147433e5b0915196",
+          "locator": "sourceId=src-da88427610c408d6;fulltext-char=0-1500;file=src-da88427610c408d6.txt"
+        },
+        {
+          "sourceId": "src-64bf05664e640859",
+          "sha256": "420a9267da6c6ab4ae2c57a945615077aba375c9727d23848fc379f81d26909c",
+          "locator": "sourceId=src-64bf05664e640859;fulltext-char=5482-6982;file=src-64bf05664e640859.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Ordering: Put five original notes about solving a practical problem into a logical order.",
+        "MCQ: Choose the best one-minute keyword notes for a new cue card.",
+        "Coverage check: Identify which of four sample talks misses a cue-card point.",
+        "Development choice: Select the detail that best supports a stated event.",
+        "Timing choice: Match three talk outlines to the most plausible speaking duration."
+      ],
+      "independentPractice": {
+        "writing": "Write English keyword notes for the cue card 'Describe a practical problem you solved'; use no full sentences.",
+        "speaking": "Use one minute of preparation, then record a 1:45–2:00 English long turn on the cue card.",
+        "listening": "Listen to a fresh local English long-turn recording, made offline by a partner; mark the cue-card points and one supporting example."
+      }
+    },
+    {
+      "id": "roadmap-s1-grammar",
+      "courseId": "ielts-5-to-7",
+      "stage": 1,
+      "skill": "GRAMMAR",
+      "order": 5,
+      "fromBand": 5,
+      "toBand": 5.5,
+      "minutes": 45,
+      "title": "Hiện tại đơn, tiếp diễn và động từ trạng thái",
+      "objectives": [
+        "Giải thích đúng lựa chọn trong 4/5 bài tập về hiện tại đơn, tiếp diễn và động từ trạng thái.",
+        "Viết năm câu mới phù hợp ngữ cảnh và tự sửa lỗi theo checkpoint."
+      ],
+      "sections": [
+        "Phân biệt thói quen và tình huống đang diễn ra.",
+        "Động từ trạng thái và thay đổi nghĩa trong ngữ cảnh.",
+        "Sửa hòa hợp chủ-vị và câu hỏi hiện tại."
+      ],
+      "checkpoint": "Đạt ít nhất 4/5 câu tự kiểm tra và sửa chính xác ít nhất bốn câu trong đoạn mới; giải thích lựa chọn bằng nghĩa trong ngữ cảnh.",
+      "prerequisites": [],
+      "references": [
+        {
+          "sourceId": "src-b711499e667d63e3",
+          "sha256": "875001b8152edc850c17332be020db87475e7bbe70748e34d5918e79ae832cb5",
+          "locator": "sourceId=src-b711499e667d63e3;fulltext-char=3600-5100;file=src-b711499e667d63e3.txt"
+        },
+        {
+          "sourceId": "src-d220e4abe7aca74c",
+          "sha256": "57067491d55a74276aef08f8c13d7609b36ec0425d4aae1d8b43b95b498e0b80",
+          "locator": "sourceId=src-d220e4abe7aca74c;fulltext-char=7810-9310;file=src-d220e4abe7aca74c.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "MCQ: Choose the correctly agreed verb in ten original sleep-habit sentences.",
+        "Error correction: Repair five subject–verb agreement errors.",
+        "Classification: Mark five examples as complete sentence, fragment, or run-on.",
+        "Sentence combining: Select the grammatical because/although combination.",
+        "Proofreading: Find and correct agreement and boundary errors in a new short paragraph."
+      ],
+      "independentPractice": {
+        "writing": "Write eight English sentences about sleep habits; include four accurate subject–verb agreements and two dependent clauses.",
+        "speaking": "Explain two sleep habits and their causes in English for one minute using complete sentences.",
+        "listening": "Listen to a fresh local English sleep-habit account, read offline by a partner or from a local recording; transcribe five verb phrases."
+      }
+    },
+    {
+      "id": "roadmap-s1-vocabulary",
+      "courseId": "ielts-5-to-7",
+      "stage": 1,
+      "skill": "VOCABULARY",
+      "order": 6,
+      "fromBand": 5,
+      "toBand": 5.5,
+      "minutes": 45,
+      "title": "Từ vựng nhà ở và mô tả không gian sống",
+      "objectives": [
+        "Ghép đúng ít nhất 8/10 từ nhà ở với định nghĩa mới.",
+        "Chọn đúng từ mô tả không gian, tình trạng hoặc cách sắp xếp ở 8/10 câu.",
+        "Dùng chính xác ít nhất sáu từ mục tiêu trong câu tiếng Anh tự viết."
+      ],
+      "sections": [
+        "Phân biệt loại hình nhà ở và tên các phòng.",
+        "Học cụm từ mô tả kích thước, tình trạng và cách bố trí.",
+        "Ôn nghĩa qua ngữ cảnh, kết hợp từ và câu tự tạo."
+      ],
+      "checkpoint": "Đạt ít nhất 8/10 câu chọn từ và viết sáu câu dùng đúng từ mục tiêu.",
+      "prerequisites": [],
+      "references": [
+        {
+          "sourceId": "src-b711499e667d63e3",
+          "sha256": "875001b8152edc850c17332be020db87475e7bbe70748e34d5918e79ae832cb5",
+          "locator": "sourceId=src-b711499e667d63e3;fulltext-char=0-1500;file=src-b711499e667d63e3.txt"
+        },
+        {
+          "sourceId": "src-336d082be2c7403b",
+          "sha256": "41f30eb13caca908da9214962f63b01709990120420e00f82c1008c263f2c0ee",
+          "locator": "sourceId=src-336d082be2c7403b;fulltext-char=308103-309603;file=src-336d082be2c7403b.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Matching: Match ten original housing words to concise English definitions.",
+        "MCQ: Choose the best room or housing term for eight new contexts.",
+        "Collocation choice: Select the natural adjective–noun pairing in six items.",
+        "Odd-one-out: Identify the word that does not fit each of five room sets.",
+        "Gap-fill: Complete eight original sentences with the most precise housing descriptor."
+      ],
+      "independentPractice": {
+        "writing": "Write an 80-word English description of an imaginary home using six target words.",
+        "speaking": "Describe an imaginary home and compare two rooms aloud in English for one minute.",
+        "listening": "Listen to a fresh local English home description, read offline by a partner or from a local recording; note eight housing words."
+      }
+    },
+    {
+      "id": "roadmap-s2-listening",
+      "courseId": "ielts-5-to-7",
+      "stage": 2,
+      "skill": "LISTENING",
+      "order": 7,
+      "fromBand": 5.5,
+      "toBand": 6.5,
+      "minutes": 45,
+      "title": "Theo dõi hội thoại đăng ký ca tình nguyện",
+      "objectives": [
+        "Dự đoán bối cảnh và mục đích cuộc hội thoại ở ít nhất 4/5 tình huống.",
+        "Ghi đúng ít nhất 5/6 chi tiết trong hội thoại hai hoặc ba người.",
+        "Nhận ra ít nhất 4/5 trường hợp người nói sửa hoặc làm rõ thông tin."
+      ],
+      "sections": [
+        "Đọc nhanh bảng câu hỏi và dự đoán bối cảnh, mục tiêu.",
+        "Theo dõi lượt lời, tên, thời gian và thông tin được xác nhận.",
+        "Nhận diện sửa đổi, từ đồng nghĩa và chi tiết cuối cùng."
+      ],
+      "checkpoint": "Đạt ít nhất 8/10 câu trong hội thoại mới và nhận diện đúng 4/5 chi tiết đã được người nói sửa.",
+      "prerequisites": [
+        "roadmap-s1-listening",
+        "roadmap-s1-vocabulary"
+      ],
+      "references": [
+        {
+          "sourceId": "src-f6835714cd6f1337",
+          "sha256": "a260d79155597a64e07c78c85f6a21704c47e7dbfea2e40a3ab299908cf4eebd",
+          "locator": "sourceId=src-f6835714cd6f1337;fulltext-char=0-1500;file=src-f6835714cd6f1337.txt"
+        },
+        {
+          "sourceId": "src-b93a30224997f293",
+          "sha256": "3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd",
+          "locator": "sourceId=src-b93a30224997f293;fulltext-char=26155-27655;file=src-b93a30224997f293.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Context choice: Identify the goal and setting of five original volunteer conversations.",
+        "Matching: Match six questions to the information type required.",
+        "Gap-fill: Complete six shift details from an original two-speaker script.",
+        "Correction choice: Select the final confirmed time after a speaker changes an earlier time.",
+        "Paraphrase match: Match five question keywords to their spoken equivalents."
+      ],
+      "independentPractice": {
+        "writing": "Write a 100-word English confirmation message listing a volunteer shift's time, place, and duties.",
+        "speaking": "Role-play an English volunteer-shift booking call; confirm six details and ask one clarification question.",
+        "listening": "Listen to a fresh local English booking conversation, read offline by a partner or from a local recording; answer without seeing its script."
+      }
+    },
+    {
+      "id": "roadmap-s2-reading",
+      "courseId": "ielts-5-to-7",
+      "stage": 2,
+      "skill": "READING",
+      "order": 8,
+      "fromBand": 5.5,
+      "toBand": 6.5,
+      "minutes": 45,
+      "title": "Nhận diện lập luận về phục hồi loài thụ phấn bản địa",
+      "objectives": [
+        "Đọc lướt và ghép đúng ý chính cho ít nhất 5/6 đoạn.",
+        "Phân loại đúng chức năng nêu lý do, so sánh hoặc phản biện ở 5/6 câu.",
+        "Chọn bằng chứng hỗ trợ cho một nhận định ở ít nhất 4/5 câu."
+      ],
+      "sections": [
+        "Đọc lướt để lập bản đồ ý chính theo đoạn.",
+        "Nhận diện mục đích của câu và tín hiệu lập luận.",
+        "Đối chiếu nhận định với bằng chứng, tránh suy diễn."
+      ],
+      "checkpoint": "Đạt ít nhất 8/10 câu về ý chính, chức năng câu và bằng chứng trong bài mới.",
+      "prerequisites": [
+        "roadmap-s1-reading",
+        "roadmap-s1-vocabulary"
+      ],
+      "references": [
+        {
+          "sourceId": "src-d68cac083e48f722",
+          "sha256": "9b9390cf7cec4d022e09ab2308f88ec309397495e9a4a5b0c356bc96e09ae1d4",
+          "locator": "sourceId=src-d68cac083e48f722;fulltext-char=0-1500;file=src-d68cac083e48f722.txt"
+        },
+        {
+          "sourceId": "src-c6823dcead373d36",
+          "sha256": "5a34f82f4d7a40f5362e1b7234d75611d7adaf1cede7460c04ae52ccd18d9a93",
+          "locator": "sourceId=src-c6823dcead373d36;fulltext-char=18805-20305;file=src-c6823dcead373d36.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Matching: Match six original pollinator-research paragraphs to summaries.",
+        "Function choice: Classify six sentences as giving a reason, comparing, or challenging a claim.",
+        "Evidence match: Link five claims to the sentence that supports each one.",
+        "Inference check: Choose the conclusion supported by a short passage, not outside knowledge.",
+        "Distractor choice: Identify the summary that is too narrow or contradicts the paragraph."
+      ],
+      "independentPractice": {
+        "writing": "Write a 120-word English summary of a new short text about pollinator restoration, with one supported conclusion.",
+        "speaking": "Explain the author's main claim and one piece of evidence in English for 90 seconds.",
+        "listening": "Listen to a fresh local English report on pollinator restoration, read offline by a partner or from a local recording; identify its claim and evidence."
+      }
+    },
+    {
+      "id": "roadmap-s2-writing",
+      "courseId": "ielts-5-to-7",
+      "stage": 2,
+      "skill": "WRITING",
+      "order": 9,
+      "fromBand": 5.5,
+      "toBand": 6.5,
+      "minutes": 60,
+      "title": "Task 1: Mô tả quy trình thu gom và xử lý nước mưa",
+      "objectives": [
+        "Viết mở bài xác định đúng quy trình và tổng quan điểm bắt đầu, kết thúc.",
+        "Sắp xếp đúng ít nhất 6 bước của quy trình mới.",
+        "Viết báo cáo tối thiểu 150 từ, dùng liên từ trình tự và câu bị động phù hợp."
+      ],
+      "sections": [
+        "Đọc sơ đồ và xác định điểm đầu, điểm cuối, các giai đoạn.",
+        "Lập dàn ý trình tự và viết mở bài cùng tổng quan.",
+        "Mô tả bước chính bằng cấu trúc bị động, liên từ và thông tin chính xác."
+      ],
+      "checkpoint": "Viết Task 1 từ 150 từ trong 20 phút; có mở bài, tổng quan đầu–cuối và trình tự chính xác.",
+      "prerequisites": [
+        "roadmap-s1-writing",
+        "roadmap-s1-grammar"
+      ],
+      "references": [
+        {
+          "sourceId": "src-031c873015e44f98",
+          "sha256": "56b9453e4511037a5248d9f8ea6e0e19125f010a933a9cb180024c9270c050ff",
+          "locator": "sourceId=src-031c873015e44f98;fulltext-char=590-2090;file=src-031c873015e44f98.txt"
+        },
+        {
+          "sourceId": "src-a24d5d6b85a48c6f",
+          "sha256": "b868f017739fb25a70b4ed7f76b31c3249fe23f3ceffa62157f0071edd1cbefc",
+          "locator": "sourceId=src-a24d5d6b85a48c6f;fulltext-char=6115-7615;file=src-a24d5d6b85a48c6f.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Ordering: Arrange six original rainwater-treatment stages.",
+        "MCQ: Select the introduction that identifies the process without adding an opinion.",
+        "Overview choice: Select the accurate start-to-finish summary.",
+        "Form choice: Choose the correct passive verb form for five process steps.",
+        "Editing: Correct sequence-linking and process-description errors in a new paragraph."
+      ],
+      "independentPractice": {
+        "writing": "Write a 150-word English report for a new process diagram; time yourself for 20 minutes.",
+        "speaking": "Explain the process aloud in English using six stages and accurate sequence markers.",
+        "listening": "Listen to a fresh local English process explanation, read offline by a partner or from a local recording; order six steps."
+      }
+    },
+    {
+      "id": "roadmap-s2-speaking",
+      "courseId": "ielts-5-to-7",
+      "stage": 2,
+      "skill": "SPEAKING",
+      "order": 10,
+      "fromBand": 5.5,
+      "toBand": 6.5,
+      "minutes": 45,
+      "title": "Speaking Part 3: Thảo luận quyền riêng tư trực tuyến",
+      "objectives": [
+        "Diễn đạt lại đúng ít nhất 5/6 câu hỏi theo cách dùng từ khác.",
+        "Trả lời ít nhất 4/5 câu hỏi khái quát bằng ý kiến và một lý do phù hợp.",
+        "So sánh hai góc nhìn và đưa ví dụ liên quan trong ít nhất 3/4 lượt trả lời."
+      ],
+      "sections": [
+        "Nhận diện chủ đề và từ khóa trong câu hỏi Part 3.",
+        "Diễn đạt lại câu hỏi để xác nhận ý, không học thuộc mẫu.",
+        "Phát triển ý kiến bằng lý do, ví dụ và so sánh."
+      ],
+      "checkpoint": "Trả lời bốn câu Part 3 mới; mỗi câu có lập trường rõ và lý do hoặc ví dụ phù hợp.",
+      "prerequisites": [
+        "roadmap-s1-speaking",
+        "roadmap-s1-vocabulary"
+      ],
+      "references": [
+        {
+          "sourceId": "src-9ee033b2b63c9743",
+          "sha256": "59db8b67e9486c12838c48f6dc5e2f32ebce37043c03b77f6c0d1a7292b5176f",
+          "locator": "sourceId=src-9ee033b2b63c9743;fulltext-char=1922-3422;file=src-9ee033b2b63c9743.txt"
+        },
+        {
+          "sourceId": "src-64bf05664e640859",
+          "sha256": "420a9267da6c6ab4ae2c57a945615077aba375c9727d23848fc379f81d26909c",
+          "locator": "sourceId=src-64bf05664e640859;fulltext-char=5491-6991;file=src-64bf05664e640859.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Paraphrase match: Match six original online-privacy questions to equivalent wording.",
+        "MCQ: Choose the response that answers the whole question, not just its topic.",
+        "Reason selection: Match five claims to relevant supporting reasons.",
+        "Example choice: Select the example that best supports a stated view.",
+        "Response diagnosis: Identify the missing viewpoint or unsupported claim in four short responses."
+      ],
+      "independentPractice": {
+        "writing": "Write 120 English words answering whether apps should collect location data; include a reason and example.",
+        "speaking": "Answer four new English Part 3 questions about online privacy; give a reason or example in each answer.",
+        "listening": "Listen to fresh local English Part 3-style answers, read offline by a partner or from a local recording; note each view and reason."
+      }
+    },
+    {
+      "id": "roadmap-s2-grammar",
+      "courseId": "ielts-5-to-7",
+      "stage": 2,
+      "skill": "GRAMMAR",
+      "order": 11,
+      "fromBand": 5.5,
+      "toBand": 6.5,
+      "minutes": 45,
+      "title": "Kể chuỗi sự kiện: while, during và meanwhile",
+      "objectives": [
+        "Giải thích đúng lựa chọn trong 4/5 bài tập về kể chuỗi sự kiện: while, during và meanwhile.",
+        "Viết năm câu mới phù hợp ngữ cảnh và tự sửa lỗi theo checkpoint."
+      ],
+      "sections": [
+        "Chọn mệnh đề sau while và cụm danh từ sau during.",
+        "Dùng meanwhile, first và in the end theo quan hệ thời gian.",
+        "Biên tập đoạn tường thuật để liên kết ý và dấu câu đúng."
+      ],
+      "checkpoint": "Đạt ít nhất 4/5 câu tự kiểm tra và sửa chính xác ít nhất bốn câu trong đoạn mới; giải thích lựa chọn bằng nghĩa trong ngữ cảnh.",
+      "prerequisites": [
+        "roadmap-s1-grammar",
+        "roadmap-s1-writing"
+      ],
+      "references": [
+        {
+          "sourceId": "src-9ca4f5c8cabe616c",
+          "sha256": "4cbb58e6cb9be1eaa0eec53b700860f9bdc7777d382c54281b00e1295600ae11",
+          "locator": "sourceId=src-9ca4f5c8cabe616c;fulltext-char=10800-12300;file=src-9ca4f5c8cabe616c.txt"
+        },
+        {
+          "sourceId": "src-d220e4abe7aca74c",
+          "sha256": "57067491d55a74276aef08f8c13d7609b36ec0425d4aae1d8b43b95b498e0b80",
+          "locator": "sourceId=src-d220e4abe7aca74c;fulltext-char=79990-81490;file=src-d220e4abe7aca74c.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Relation choice: Classify ten original clauses as cause, result, contrast, or concession.",
+        "MCQ: Choose the connector that preserves meaning in each flexible-work sentence.",
+        "Sentence combining: Join five sentence pairs using the specified relationship.",
+        "Punctuation choice: Select correctly punctuated although/because examples.",
+        "Proofreading: Repair five connector or sentence-boundary errors in an original paragraph."
+      ],
+      "independentPractice": {
+        "writing": "Write a 120-word English paragraph on flexible schedules; use one accurate cause link and one concession link.",
+        "speaking": "Explain one benefit and one drawback of flexible schedules in English, using because and although.",
+        "listening": "Listen to a fresh local English opinion on flexible schedules, read offline by a partner or from a local recording; identify cause and concession."
+      }
+    },
+    {
+      "id": "roadmap-s2-vocabulary",
+      "courseId": "ielts-5-to-7",
+      "stage": 2,
+      "skill": "VOCABULARY",
+      "order": 12,
+      "fromBand": 5.5,
+      "toBand": 6.5,
+      "minutes": 45,
+      "title": "Từ vựng quy trình sản xuất và kiểm chứng tin tức",
+      "objectives": [
+        "Phân biệt đúng ít nhất 8/10 thuật ngữ về tin tức và quy trình báo chí.",
+        "Chọn đúng kết hợp từ trong ít nhất 8/10 ngữ cảnh.",
+        "Diễn đạt lại ít nhất năm thuật ngữ bằng từ hoặc cụm từ tiếng Anh tương đương."
+      ],
+      "sections": [
+        "Phân biệt thuật ngữ về bản tin, tiêu đề, phỏng vấn và nguồn tin.",
+        "Học kết hợp từ theo ngữ cảnh đưa tin và xác minh.",
+        "Ôn diễn đạt lại, sắc thái nghĩa và lỗi dùng từ."
+      ],
+      "checkpoint": "Đạt ít nhất 8/10 câu nghĩa và kết hợp từ; diễn đạt lại chính xác 5/6 thuật ngữ.",
+      "prerequisites": [
+        "roadmap-s1-vocabulary"
+      ],
+      "references": [
+        {
+          "sourceId": "src-9ca4f5c8cabe616c",
+          "sha256": "4cbb58e6cb9be1eaa0eec53b700860f9bdc7777d382c54281b00e1295600ae11",
+          "locator": "sourceId=src-9ca4f5c8cabe616c;fulltext-char=0-1500;file=src-9ca4f5c8cabe616c.txt"
+        },
+        {
+          "sourceId": "src-336d082be2c7403b",
+          "sha256": "41f30eb13caca908da9214962f63b01709990120420e00f82c1008c263f2c0ee",
+          "locator": "sourceId=src-336d082be2c7403b;fulltext-char=26986-28486;file=src-336d082be2c7403b.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Matching: Match ten original news terms to English definitions.",
+        "MCQ: Choose the correct term for six new newsroom contexts.",
+        "Collocation choice: Select the natural verb–noun pairing in eight items.",
+        "Paraphrase match: Match six news expressions to equivalent phrases.",
+        "Gap-fill: Complete an original short report using the most precise terms."
+      ],
+      "independentPractice": {
+        "writing": "Write an 100-word English news brief using six target terms accurately.",
+        "speaking": "Explain how a local story could be checked before publication; use five target terms.",
+        "listening": "Listen to a fresh local English newsroom report, read offline by a partner or from a local recording; note six terms and their context."
+      }
+    },
+    {
+      "id": "roadmap-s3-listening",
+      "courseId": "ielts-5-to-7",
+      "stage": 3,
+      "skill": "LISTENING",
+      "order": 13,
+      "fromBand": 6.5,
+      "toBand": 7,
+      "minutes": 45,
+      "title": "Nghe ghi chú học thuật: liên kết ý và phục hồi sau khi bỏ lỡ",
+      "objectives": [
+        "Dự đoán đúng loại đáp án cho ít nhất 8/10 chỗ trống.",
+        "Ghi đúng ít nhất 8/10 chi tiết trong hội thoại đăng ký chuyến đi.",
+        "Tuân thủ giới hạn ONE WORD ONLY ở 9/10 câu và nhận ra ít nhất 4/5 chi tiết gây nhiễu."
+      ],
+      "sections": [
+        "Theo dõi mục đích và cấu trúc của đoạn bài giảng.",
+        "Đối chiếu paraphrase, sửa đổi và giới hạn của kết luận.",
+        "Giữ nhịp làm bài và kiểm tra ghi chú dựa trên audio mới."
+      ],
+      "checkpoint": "Đạt ít nhất 8/10 câu trên bài nghe mới; không quá một lỗi giới hạn từ.",
+      "prerequisites": [
+        "roadmap-s2-listening",
+        "roadmap-s2-vocabulary"
+      ],
+      "references": [
+        {
+          "sourceId": "src-2ce6ff9a678f2977",
+          "sha256": "7d6f64c7b6350ade34b9c6732d6f91205926fa0de2c3c7a621967aa88f396a52",
+          "locator": "sourceId=src-2ce6ff9a678f2977;fulltext-char=0-1500;file=src-2ce6ff9a678f2977.txt"
+        },
+        {
+          "sourceId": "src-b93a30224997f293",
+          "sha256": "3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd",
+          "locator": "sourceId=src-b93a30224997f293;fulltext-char=63550-65050;file=src-b93a30224997f293.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Prediction: Label ten original one-word gaps by expected answer type.",
+        "MCQ: Identify the purpose and context of a new reserve-trip conversation.",
+        "Gap-fill: Complete ten trip details from an original local script.",
+        "Word-limit check: Select answers that obey ONE WORD ONLY.",
+        "Distractor choice: Identify the final correct instruction after a speaker correction."
+      ],
+      "independentPractice": {
+        "writing": "Write an English checklist of ten one-word details needed for a new field trip.",
+        "speaking": "Give a 90-second English safety briefing for a coastal field trip using six accurate instructions.",
+        "listening": "Listen to a fresh local English trip-registration conversation, read offline by a partner or from a local recording; answer under a one-word limit."
+      }
+    },
+    {
+      "id": "roadmap-s3-reading",
+      "courseId": "ielts-5-to-7",
+      "stage": 3,
+      "skill": "READING",
+      "order": 14,
+      "fromBand": 6.5,
+      "toBand": 7,
+      "minutes": 45,
+      "title": "Tóm tắt đoạn văn về mạng lưới sửa chữa và tái sử dụng rác điện tử",
+      "objectives": [
+        "Ghép đúng ít nhất 6/7 đoạn với câu tóm tắt mới.",
+        "Phân biệt ý chính, ví dụ và kết quả ở ít nhất 8/10 câu.",
+        "Chọn đúng suy luận được hỗ trợ bởi văn bản ở ít nhất 4/5 câu."
+      ],
+      "sections": [
+        "Đọc lướt để xác định chức năng và ý chính từng đoạn.",
+        "Tách luận điểm khỏi ví dụ, số liệu và chi tiết bổ trợ.",
+        "Tóm tắt bằng diễn đạt mới và kiểm tra suy luận với văn bản."
+      ],
+      "checkpoint": "Đạt ít nhất 8/10 câu về tóm tắt, chức năng đoạn và suy luận trong bài mới.",
+      "prerequisites": [
+        "roadmap-s2-reading",
+        "roadmap-s2-vocabulary"
+      ],
+      "references": [
+        {
+          "sourceId": "src-9fd4beba7b9f3ab7",
+          "sha256": "5af5a3e8a7851802d7fb3939f924df375ed406d3792671f8599b8ccaba7d571f",
+          "locator": "sourceId=src-9fd4beba7b9f3ab7;fulltext-char=0-1500;file=src-9fd4beba7b9f3ab7.txt"
+        },
+        {
+          "sourceId": "src-c6823dcead373d36",
+          "sha256": "5a34f82f4d7a40f5362e1b7234d75611d7adaf1cede7460c04ae52ccd18d9a93",
+          "locator": "sourceId=src-c6823dcead373d36;fulltext-char=16023-17523;file=src-c6823dcead373d36.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Matching: Match seven original e-waste paragraphs to paraphrased summaries.",
+        "Classification: Label ten statements as main idea, example, or result.",
+        "Inference choice: Select the conclusion supported by a new passage.",
+        "Paraphrase choice: Choose the accurate summary that avoids copied wording.",
+        "Distractor check: Identify summaries that add unsupported claims or omit the paragraph's point."
+      ],
+      "independentPractice": {
+        "writing": "Write a 150-word English summary of a new e-waste passage using original wording.",
+        "speaking": "Explain three paragraph roles and the passage's overall conclusion in English for two minutes.",
+        "listening": "Listen to a fresh local English report on e-waste, read offline by a partner or from a local recording; record its claim, example, and result."
+      }
+    },
+    {
+      "id": "roadmap-s3-writing",
+      "courseId": "ielts-5-to-7",
+      "stage": 3,
+      "skill": "WRITING",
+      "order": 15,
+      "fromBand": 6.5,
+      "toBand": 7,
+      "minutes": 60,
+      "title": "Task 2: Thanh toán số và khả năng tiếp cận dịch vụ",
+      "objectives": [
+        "Đáp ứng đủ hai quan điểm và nêu lập trường rõ ràng, nhất quán.",
+        "Phát triển ít nhất hai luận điểm liên quan bằng lý do và ví dụ.",
+        "Viết bài tối thiểu 250 từ, chia đoạn có tiến triển logic, trong 40 phút."
+      ],
+      "sections": [
+        "Phân tích đủ các phần của đề và lập trường cần trả lời.",
+        "Lập dàn ý hai quan điểm, luận điểm, lý do và ví dụ.",
+        "Viết bài theo đoạn, kết luận phù hợp và rà soát bốn tiêu chí Writing."
+      ],
+      "checkpoint": "Viết bài mới từ 250 từ trong 40 phút; bao quát cả hai quan điểm, có lập trường rõ và ít nhất hai luận điểm được hỗ trợ.",
+      "prerequisites": [
+        "roadmap-s2-writing",
+        "roadmap-s2-grammar"
+      ],
+      "references": [
+        {
+          "sourceId": "src-12e29977be7460ea",
+          "sha256": "aa1b158ee1098f55fc7bf5dc7596fb9d76b09cd70a5d389f9ffb1575da058e26",
+          "locator": "sourceId=src-12e29977be7460ea;fulltext-char=0-1500;file=src-12e29977be7460ea.txt"
+        },
+        {
+          "sourceId": "src-a24d5d6b85a48c6f",
+          "sha256": "b868f017739fb25a70b4ed7f76b31c3249fe23f3ceffa62157f0071edd1cbefc",
+          "locator": "sourceId=src-a24d5d6b85a48c6f;fulltext-char=41180-42680;file=src-a24d5d6b85a48c6f.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Prompt analysis: Identify both sides and the required opinion in five original prompts.",
+        "Position choice: Select the thesis that answers every part of a digital-payments prompt.",
+        "Paragraph ordering: Arrange four original paragraphs into a logical essay.",
+        "Support match: Match claims to relevant reasons and examples.",
+        "Editing: Identify missing prompt coverage, unclear position, or irrelevant support in a new response."
+      ],
+      "independentPractice": {
+        "writing": "Write a 250-word English essay on digital payments and access to services; time yourself for 40 minutes.",
+        "speaking": "Discuss both views on cashless payments in English for two minutes and state your position.",
+        "listening": "Listen to two fresh local English views on cashless payments, read offline by a partner or from local recordings; note each claim and reason."
+      }
+    },
+    {
+      "id": "roadmap-s3-speaking",
+      "courseId": "ielts-5-to-7",
+      "stage": 3,
+      "skill": "SPEAKING",
+      "order": 16,
+      "fromBand": 6.5,
+      "toBand": 7,
+      "minutes": 45,
+      "title": "Speaking: Kể về môn khoa học thực hành và thảo luận cách học",
+      "objectives": [
+        "Chuẩn bị ghi chú trong một phút và nói Part 2 trong 1:45–2:00.",
+        "Bao quát đủ gợi ý của thẻ, có chi tiết minh họa và trình tự rõ.",
+        "Trả lời ít nhất 3/4 câu Part 3 bằng lập luận, ví dụ hoặc suy đoán phù hợp."
+      ],
+      "sections": [
+        "Lập dàn ý cho trải nghiệm học tập bằng từ khóa.",
+        "Phát triển lượt nói với chi tiết, ví dụ và chuyển ý rõ.",
+        "Mở rộng sang câu hỏi khái quát về thực hành và giáo dục."
+      ],
+      "checkpoint": "Hoàn thành lượt Part 2 đúng thời lượng và trả lời 3/4 câu Part 3 có lý do phù hợp.",
+      "prerequisites": [
+        "roadmap-s2-speaking",
+        "roadmap-s2-vocabulary"
+      ],
+      "references": [
+        {
+          "sourceId": "src-f85223607dbcdc07",
+          "sha256": "f750a145633c136fb70b3c8de41124481b3666c4804a2a99b99c6a30bd2e06f4",
+          "locator": "sourceId=src-f85223607dbcdc07;fulltext-char=79-1579;file=src-f85223607dbcdc07.txt"
+        },
+        {
+          "sourceId": "src-64bf05664e640859",
+          "sha256": "420a9267da6c6ab4ae2c57a945615077aba375c9727d23848fc379f81d26909c",
+          "locator": "sourceId=src-64bf05664e640859;fulltext-char=5503-7003;file=src-64bf05664e640859.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Ordering: Put five original practical-science notes into a coherent talk plan.",
+        "Word-form choice: Select the correct form in six new education-related sentences.",
+        "Coverage check: Identify which talk omits a required cue-card point.",
+        "Part 3 response choice: Select the answer that explains and supports its view.",
+        "Follow-up match: Match four abstract education questions to relevant response plans."
+      ],
+      "independentPractice": {
+        "writing": "Write English keyword notes for 'Describe a practical science class you enjoyed'; use no full sentences.",
+        "speaking": "Record the cue card for 1:45–2:00, then answer four English Part 3 questions about practical learning.",
+        "listening": "Listen to a fresh local English long turn and follow-up discussion, read offline by a partner or from local recordings; note the examples and views."
+      }
+    },
+    {
+      "id": "roadmap-s3-grammar",
+      "courseId": "ielts-5-to-7",
+      "stage": 3,
+      "skill": "GRAMMAR",
+      "order": 17,
+      "fromBand": 6.5,
+      "toBand": 7,
+      "minutes": 45,
+      "title": "Modal verbs: nghĩa vụ, lời khuyên và nuối tiếc",
+      "objectives": [
+        "Giải thích đúng lựa chọn trong 4/5 bài tập về modal verbs: nghĩa vụ, lời khuyên và nuối tiếc.",
+        "Viết năm câu mới phù hợp ngữ cảnh và tự sửa lỗi theo checkpoint."
+      ],
+      "sections": [
+        "Phân biệt mustn’t với don’t have to.",
+        "Diễn đạt nghĩa vụ trong quá khứ và lựa chọn tự do.",
+        "Dùng should have để nói về lựa chọn và đánh giá có điều kiện."
+      ],
+      "checkpoint": "Đạt ít nhất 4/5 câu tự kiểm tra và sửa chính xác ít nhất bốn câu trong đoạn mới; giải thích lựa chọn bằng nghĩa trong ngữ cảnh.",
+      "prerequisites": [
+        "roadmap-s2-grammar",
+        "roadmap-s2-writing"
+      ],
+      "references": [
+        {
+          "sourceId": "src-18284f322d40d469",
+          "sha256": "c11fb759ced717c6371e0964734235f80e655e7362bc7e3a29b14b256de334f5",
+          "locator": "sourceId=src-18284f322d40d469;fulltext-char=8400-9900;file=src-18284f322d40d469.txt"
+        },
+        {
+          "sourceId": "src-d220e4abe7aca74c",
+          "sha256": "57067491d55a74276aef08f8c13d7609b36ec0425d4aae1d8b43b95b498e0b80",
+          "locator": "sourceId=src-d220e4abe7aca74c;fulltext-char=146498-147998;file=src-d220e4abe7aca74c.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "MCQ: Choose a, an, the, or zero article in ten original research-method sentences.",
+        "Classification: Mark ten research nouns as countable or uncountable in context.",
+        "Error correction: Repair eight article and noun-form errors.",
+        "Context choice: Select the article that matches whether a study item is new or known.",
+        "Proofreading: Edit a new short research paragraph and identify each corrected rule."
+      ],
+      "independentPractice": {
+        "writing": "Write a 120-word English description of a fictional study; check every article and noun form.",
+        "speaking": "Explain a fictional research method aloud in English, using accurate articles in ten noun phrases.",
+        "listening": "Listen to a fresh local English research-method description, read offline by a partner or from a local recording; transcribe ten noun phrases and check articles."
+      }
+    },
+    {
+      "id": "roadmap-s3-vocabulary",
+      "courseId": "ielts-5-to-7",
+      "stage": 3,
+      "skill": "VOCABULARY",
+      "order": 18,
+      "fromBand": 6.5,
+      "toBand": 7,
+      "minutes": 45,
+      "title": "Từ vựng tuyển sinh đại học và họ từ học thuật",
+      "objectives": [
+        "Phân biệt đúng ít nhất 8/10 thuật ngữ về hồ sơ, bằng cấp và tuyển sinh.",
+        "Chọn đúng dạng từ trong ít nhất 8/10 câu mới.",
+        "Dùng chính xác sáu thuật ngữ hoặc họ từ trong đoạn tiếng Anh ngắn."
+      ],
+      "sections": [
+        "Phân biệt thuật ngữ về hồ sơ, lựa chọn khóa học và điều kiện nhập học.",
+        "Nhận diện biến đổi từ loại trong ngữ cảnh học thuật.",
+        "Luyện kết hợp từ và diễn đạt chính xác về quá trình học."
+      ],
+      "checkpoint": "Đạt ít nhất 8/10 câu nghĩa và dạng từ; viết đoạn ngắn dùng đúng sáu mục tiêu.",
+      "prerequisites": [
+        "roadmap-s2-vocabulary",
+        "roadmap-s2-reading"
+      ],
+      "references": [
+        {
+          "sourceId": "src-18284f322d40d469",
+          "sha256": "c11fb759ced717c6371e0964734235f80e655e7362bc7e3a29b14b256de334f5",
+          "locator": "sourceId=src-18284f322d40d469;fulltext-char=3646-5146;file=src-18284f322d40d469.txt"
+        },
+        {
+          "sourceId": "src-336d082be2c7403b",
+          "sha256": "41f30eb13caca908da9214962f63b01709990120420e00f82c1008c263f2c0ee",
+          "locator": "sourceId=src-336d082be2c7403b;fulltext-char=65007-66507;file=src-336d082be2c7403b.txt"
+        }
+      ],
+      "objectiveExercises": [
+        "Matching: Match ten original university-admission terms to English definitions.",
+        "MCQ: Choose the correct term for six fictional application scenarios.",
+        "Word formation: Select the correct noun, verb, adjective, or adverb form.",
+        "Collocation choice: Complete eight application and study phrases naturally.",
+        "Gap-fill: Complete a new admissions email using precise target vocabulary."
+      ],
+      "independentPractice": {
+        "writing": "Write a 120-word English guide to a fictional university application using six target terms.",
+        "speaking": "Explain an imaginary course application and qualification path in English for 90 seconds.",
+        "listening": "Listen to a fresh local English admissions briefing, read offline by a partner or from a local recording; note eight terms and their meanings."
+      }
+    }
+  ],
+  "acceptanceChecks": [
+    "Exactly 18 modules; exactly three stages × six skills; each stage has one LISTENING, READING, WRITING, SPEAKING, GRAMMAR, and VOCABULARY module.",
+    "IDs are unique; order runs 1–18; band ranges match stage targets; every module has exactly three teaching sections, measurable objectives, one checkpoint, five objective exercise blueprints, and writing, speaking, and listening practice.",
+    "Workers author five original objective exercises and answer keys per module; no copied source questions, examples, or answer keys. Exercise and example text is English; instruction and teaching text is Vietnamese.",
+    "All citations resolve to catalog source IDs with matching hashes and exact fulltext-char locators. Display citations on lesson detail.",
+    "All stage lists and details remain viewable regardless of prerequisites; prerequisites are recommendations only.",
+    "Store roadmap metadata in Lesson.provenanceJson; no schema migration. React calls existing HTTP APIs only.",
+    "Lesson completion requires explicit learner action and persists through existing LEARN StudySession after reload. Do not treat completion or checkpoints as official IELTS scores.",
+    "Practice uses only locally available content or offline partner recordings; no remote media or tracking.",
+    "Writing guidance reflects official Academic task minimums and suggested timing; Speaking guidance covers Parts 1–3. Do not infer pronunciation performance from transcripts.",
+    "Test /lessons filters, detail navigation, objectives, citation rendering, all 18 modules, exercise counts, explicit completion persistence, and local-only behavior."
+  ],
+  "workerAssignments": [
+    {
+      "worker": "worker-01",
+      "moduleId": "roadmap-s1-listening",
+      "path": "content/derived/roadmap-5-7/roadmap-s1-listening.json"
+    },
+    {
+      "worker": "worker-02",
+      "moduleId": "roadmap-s1-reading",
+      "path": "content/derived/roadmap-5-7/roadmap-s1-reading.json"
+    },
+    {
+      "worker": "worker-03",
+      "moduleId": "roadmap-s1-writing",
+      "path": "content/derived/roadmap-5-7/roadmap-s1-writing.json"
+    },
+    {
+      "worker": "worker-04",
+      "moduleId": "roadmap-s1-speaking",
+      "path": "content/derived/roadmap-5-7/roadmap-s1-speaking.json"
+    },
+    {
+      "worker": "worker-05",
+      "moduleId": "roadmap-s1-grammar",
+      "path": "content/derived/roadmap-5-7/roadmap-s1-grammar.json"
+    },
+    {
+      "worker": "worker-06",
+      "moduleId": "roadmap-s1-vocabulary",
+      "path": "content/derived/roadmap-5-7/roadmap-s1-vocabulary.json"
+    },
+    {
+      "worker": "worker-07",
+      "moduleId": "roadmap-s2-listening",
+      "path": "content/derived/roadmap-5-7/roadmap-s2-listening.json"
+    },
+    {
+      "worker": "worker-08",
+      "moduleId": "roadmap-s2-reading",
+      "path": "content/derived/roadmap-5-7/roadmap-s2-reading.json"
+    },
+    {
+      "worker": "worker-09",
+      "moduleId": "roadmap-s2-writing",
+      "path": "content/derived/roadmap-5-7/roadmap-s2-writing.json"
+    },
+    {
+      "worker": "worker-10",
+      "moduleId": "roadmap-s2-speaking",
+      "path": "content/derived/roadmap-5-7/roadmap-s2-speaking.json"
+    },
+    {
+      "worker": "worker-11",
+      "moduleId": "roadmap-s2-grammar",
+      "path": "content/derived/roadmap-5-7/roadmap-s2-grammar.json"
+    },
+    {
+      "worker": "worker-12",
+      "moduleId": "roadmap-s2-vocabulary",
+      "path": "content/derived/roadmap-5-7/roadmap-s2-vocabulary.json"
+    },
+    {
+      "worker": "worker-13",
+      "moduleId": "roadmap-s3-listening",
+      "path": "content/derived/roadmap-5-7/roadmap-s3-listening.json"
+    },
+    {
+      "worker": "worker-14",
+      "moduleId": "roadmap-s3-reading",
+      "path": "content/derived/roadmap-5-7/roadmap-s3-reading.json"
+    },
+    {
+      "worker": "worker-15",
+      "moduleId": "roadmap-s3-writing",
+      "path": "content/derived/roadmap-5-7/roadmap-s3-writing.json"
+    },
+    {
+      "worker": "worker-16",
+      "moduleId": "roadmap-s3-speaking",
+      "path": "content/derived/roadmap-5-7/roadmap-s3-speaking.json"
+    },
+    {
+      "worker": "worker-17",
+      "moduleId": "roadmap-s3-grammar",
+      "path": "content/derived/roadmap-5-7/roadmap-s3-grammar.json"
+    },
+    {
+      "worker": "worker-18",
+      "moduleId": "roadmap-s3-vocabulary",
+      "path": "content/derived/roadmap-5-7/roadmap-s3-vocabulary.json"
+    }
+  ],
+  "coordination": "One worker owns one JSON path only; workers create no app code, database changes, migrations, or backups. Codex owns app edits, import, and final tests.",
+  "officialReferences": [
+    {
+      "url": "https://ielts.org/take-a-test/preparation-resources/writing-test-resources",
+      "verified": "Four Writing criteria: Task achievement/response, Coherence and cohesion, Lexical resource, Grammatical range and accuracy. Academic Task 1: at least 150 words, around 20 minutes. Task 2: at least 250 words, around 40 minutes. Task 2 has greater marking weight."
+    },
+    {
+      "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking",
+      "verified": "Speaking has Parts 1, 2, and 3; Part 2 includes one-minute preparation and a long turn. Do not infer pronunciation band from transcript."
+    }
+  ],
+  "evidenceReview": {
+    "path": "D:\\IEOS\\tmp\\lesson-roadmap-20261003\\source-evidence.json",
+    "inspected": "Read supplied excerpt records, catalog IDs, hashes, and fulltext-char locators for Mindset Units 1, 3, and 7; Collins Grammar; Collins Speaking; Achieve IELTS Grammar and Vocabulary; Basic IELTS Reading; and Improve Your Skills Writing.",
+    "limits": "Inspected supplied excerpts, not complete source books. Evidence JSON reports raw-file hashes verified by Codex; this worker did not independently hash raw files. Some excerpts are title pages, tables of contents, or quiz options. Treat quiz statements/options as neither facts nor answer keys. Use paraphrased concepts, new examples, and newly authored keys."
+  },
+  "codexRevisions": [
+    "Added Speaking Part 1; no duration inferred from outlines.",
+    "Matched Grammar topics to inspected explanatory sections.",
+    "Separated Stage 3 Listening discourse/recovery from basic prediction.",
+    "Checkpoints are study checks, never automatic IELTS band certification."
+  ]
+}

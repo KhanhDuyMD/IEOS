@@ -1,6 +1,8 @@
 import { PrismaClient, Skill } from '@prisma/client';
+import { resolveSqliteTarget } from '../apps/server/src/db/sqlite-target';
 
-const prisma = new PrismaClient();
+const { databaseUrl } = resolveSqliteTarget();
+const prisma = new PrismaClient({ datasources: { db: { url: databaseUrl } } });
 const learnerId = 'local-learner';
 
 async function main(): Promise<void> {

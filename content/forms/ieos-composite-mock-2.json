@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "ieos-composite-mock-v1",
+  "formId": "ieos-composite-mock-2",
+  "title": "IELTS Compass Academic Mock 2 (Cambridge 11 Test 3, local adaptation)",
+  "baseFormId": "cambridge-11-test-3",
+  "status": "LOCAL_ONLY",
+  "localOnly": true,
+  "readyForImport": false,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "durationSeconds": 9900,
+  "requirements": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "source": {
+    "sourceId": "src-9c0de2efd4c7d4dc",
+    "path": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+    "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+    "localOnlyNote": "Local manifest for source material stored under D:\\IELTS. Not an imported or ready form."
+  },
+  "sourcePageSpans": {
+    "LISTENING": {
+      "pdfPages": [58, 65],
+      "printedPages": [57, 64]
+    },
+    "READING": {
+      "pdfPages": [66, 77],
+      "printedPages": [65, 76]
+    },
+    "WRITING": {
+      "pdfPages": [78, 79],
+      "printedPages": [77, 78]
+    },
+    "SPEAKING": {
+      "pdfPages": [80],
+      "printedPages": [79]
+    }
+  },
+  "sectionFiles": {
+    "LISTENING": [
+      "content/forms/cambridge-11-test-3-listening-01-20.json",
+      "content/forms/cambridge-11-test-3-listening-21-40.json"
+    ],
+    "READING": [
+      "content/forms/cambridge-11-test-3-reading-01-20.json",
+      "content/forms/cambridge-11-test-3-reading-21-40.json"
+    ]
+  },
+  "writingSpeakingFile": "content/forms/cambridge-11-test-3-writing-speaking.json",
+  "editorialNotes": [
+    "Local adaptation: Reading Question 8 wording omits conflicting source date. Passage states 660 AD; prompt states 550 AD. Answer remains monks."
+  ]
+}

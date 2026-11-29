@@ -10,6 +10,7 @@ import {
 } from '@ielts/shared';
 import { buildVocabularyCloze, normalizeVocabularyAnswer, reviewVocabularyProgress, sortVocabularyForReview } from '@ielts/core';
 import { config } from './config';
+import { VocabularyReviewConflictError } from './vocabulary-review-conflict';
 
 function parseJson(value: string): Record<string, unknown> {
   try {
@@ -56,21 +57,41 @@ function isDue(nextReviewAt: Date | null, now: Date): boolean {
 }
 
 export async function getVocabularyReview(prisma: PrismaClient, limit = 10, now = new Date()): Promise<VocabularyReviewSnapshot> {
-  const rows = await prisma.vocabularyItem.findMany({ where: { learnerId: config.learnerId }, orderBy: [{ masteryScore: 'asc' }, { nextReviewAt: 'asc' }, { updatedAt: 'asc' }, { id: 'asc' }], take: 100 });
+  const rows = await prisma.vocabularyItem.findMany({ where: { learnerId: config.learnerId }, orderBy: [{ masteryScore: 'asc' }, { nextReviewAt: 'asc' }, { updatedAt: 'asc' }, { id: 'asc' }] });
   const ordered = sortVocabularyForReview(rows, now);
+  const due = ordered.filter((row) => isDue(row.nextReviewAt, now));
+  due.sort((left, right) => (left.nextReviewAt?.getTime() ?? Number.NEGATIVE_INFINITY) - (right.nextReviewAt?.getTime() ?? Number.NEGATIVE_INFINITY) || left.masteryScore - right.masteryScore || left.id.localeCompare(right.id));
+  const prioritized = [...due, ...ordered.filter((row) => !isDue(row.nextReviewAt, now))];
   const safeLimit = Math.max(1, Math.min(20, Math.floor(limit)));
   return vocabularyReviewSnapshotSchema.parse({
-    items: ordered.slice(0, safeLimit).map(reviewItem),
+    items: prioritized.slice(0, safeLimit).map(reviewItem),
     dueCount: rows.filter((row) => isDue(row.nextReviewAt, now)).length,
   });
 }
 
 export async function submitVocabularyReview(prisma: PrismaClient, id: string, input: unknown, now = new Date()): Promise<VocabularyReviewResult> {
   const answer = vocabularyReviewAnswerSchema.parse(input);
-  const row = await prisma.vocabularyItem.findFirst({ where: { id, learnerId: config.learnerId } });
-  if (!row) throw new Error('Vocabulary item not found');
-  const correct = normalizeVocabularyAnswer(answer.answer) === normalizeVocabularyAnswer(row.lemma);
-  const next = reviewVocabularyProgress(row.status, row.masteryScore, correct, now);
-  const updated = await prisma.vocabularyItem.update({ where: { id: row.id }, data: { status: next.status, masteryScore: next.masteryScore, timesRecalled: correct ? { increment: 1 } : undefined, nextReviewAt: next.nextReviewAt } });
-  return vocabularyReviewResultSchema.parse({ id: updated.id, correct, expected: updated.lemma, status: updated.status, masteryScore: updated.masteryScore, nextReviewAt: updated.nextReviewAt?.toISOString() });
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const row = await prisma.vocabularyItem.findFirst({ where: { id, learnerId: config.learnerId } });
+    if (!row) throw new Error('Vocabulary item not found');
+    const correct = normalizeVocabularyAnswer(answer.answer) === normalizeVocabularyAnswer(row.lemma);
+    const next = reviewVocabularyProgress(row.status, row.masteryScore, correct, now);
+    const update = await prisma.vocabularyItem.updateMany({
+      where: {
+        id: row.id,
+        learnerId: config.learnerId,
+        status: row.status,
+        masteryScore: row.masteryScore,
+        timesRecalled: row.timesRecalled,
+        timesUsedWriting: row.timesUsedWriting,
+        nextReviewAt: row.nextReviewAt,
+        updatedAt: row.updatedAt,
+      },
+      data: { status: next.status, masteryScore: next.masteryScore, timesRecalled: correct ? { increment: 1 } : undefined, nextReviewAt: next.nextReviewAt },
+    });
+    if (update.count === 1) {
+      return vocabularyReviewResultSchema.parse({ id: row.id, correct, expected: row.lemma, status: next.status, masteryScore: next.masteryScore, nextReviewAt: next.nextReviewAt.toISOString() });
+    }
+  }
+  throw new VocabularyReviewConflictError();
 }

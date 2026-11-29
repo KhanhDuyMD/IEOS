@@ -1,6 +1,16 @@
 import { describe, expect, it } from 'vitest';
 import { alignShadowingTranscript } from './shadowing-alignment';
 
+function expectAlignmentTooLarge(input: Parameters<typeof alignShadowingTranscript>[0]): void {
+  let error: unknown;
+  try {
+    alignShadowingTranscript(input);
+  } catch (caught) {
+    error = caught;
+  }
+  expect(error).toMatchObject({ code: 'SHADOWING_ALIGNMENT_TOO_LARGE', status: 422 });
+}
+
 describe('shadowing alignment', () => {
   it('matches exact text after token normalization', () => {
     expect(alignShadowingTranscript({ targetText: 'Hello, world!', transcript: 'hello world', durationMs: 60000 })).toEqual({
@@ -42,6 +52,48 @@ describe('shadowing alignment', () => {
       wpm: 0,
       pause: null,
     });
+  });
+
+  it('keeps Unicode normalization and accepts null transcript with empty target', () => {
+    expect(alignShadowingTranscript({ targetText: 'Cafe\u0301 — ＡＢＣ', transcript: 'CAFÉ abc' })).toEqual({
+      matchedWords: ['café', 'abc'],
+      omissions: [],
+      additions: [],
+      coverage: 1,
+      wpm: null,
+      pause: null,
+    });
+    expect(alignShadowingTranscript({ targetText: '', transcript: null })).toEqual({
+      matchedWords: [],
+      omissions: [],
+      additions: [],
+      coverage: 0,
+      wpm: null,
+      pause: null,
+    });
+  });
+
+  it('rejects either raw string above 20,000 characters and accepts the limit', () => {
+    expectAlignmentTooLarge({ targetText: '!'.repeat(20_001), transcript: null });
+    expectAlignmentTooLarge({ targetText: 'x', transcript: '!'.repeat(20_001) });
+    expect(alignShadowingTranscript({ targetText: '!'.repeat(20_000), transcript: null })).toEqual({
+      matchedWords: [],
+      omissions: [],
+      additions: [],
+      coverage: 0,
+      wpm: null,
+      pause: null,
+    });
+  });
+
+  it('rejects more than 2,000 normalized tokens and accepts 2,000', () => {
+    expect(alignShadowingTranscript({ targetText: 'word '.repeat(2_000), transcript: null }).omissions).toHaveLength(2_000);
+    expectAlignmentTooLarge({ targetText: 'word '.repeat(2_001), transcript: null });
+  });
+
+  it('caps the dynamic programming matrix at 1,000,000 cells', () => {
+    expect(alignShadowingTranscript({ targetText: 'word '.repeat(999), transcript: 'word '.repeat(999) }).matchedWords).toHaveLength(999);
+    expectAlignmentTooLarge({ targetText: 'word '.repeat(999), transcript: 'word '.repeat(1_000) });
   });
 
   it('leaves pause unavailable without segment timestamps', () => {

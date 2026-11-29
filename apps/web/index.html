@@ -4,6 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#eff8fc" />
+    <script>
+      try {
+        if (localStorage.getItem('ieos-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#091522');
+        }
+      } catch {}
+    </script>
     <link rel="icon" type="image/png" href="/ielts-study-icon.png" />
     <title>IELTS Compass</title>
   </head>

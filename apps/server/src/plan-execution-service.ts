@@ -1,6 +1,10 @@
 import type { PrismaClient, Skill as PrismaSkill } from '@prisma/client';
 import type { PlanAllocation, PlanTaskAction, Skill } from '@ielts/shared';
 import { config } from './config';
+import { activateNextDiagnosticPlanJob } from './planner-service';
+import { runDiagnosticStudyPlanJob } from './tutor-service';
+import { logger } from './logger';
+import { isPracticeEligible } from './repositories';
 
 type TaskStatus = 'PENDING' | 'ACTIVE' | 'COMPLETED' | 'SKIPPED';
 
@@ -36,18 +40,31 @@ async function taskAllocationsFor(prisma: PrismaClient, plan: { id: string; diag
   const exercises = await prisma.exercise.findMany({
     where: { source: 'USER_IMPORTED', skill: { in: skills } },
     orderBy: [{ difficulty: 'asc' }, { id: 'asc' }],
-    take: 100,
     include: { lesson: true, contentSource: true },
   });
+  const sourceIdFor = (exercise: typeof exercises[number]) => {
+    const parsed = parseJson<{ sourceIds?: unknown; sourceId?: unknown } | null>(exercise.provenanceJson, null);
+    return [parsed?.sourceId, ...(Array.isArray(parsed?.sourceIds) ? parsed.sourceIds : []), exercise.contentSource?.catalogSourceId]
+      .find((value): value is string => typeof value === 'string' && Boolean(value.trim()))?.trim() ?? null;
+  };
   const bySkill = new Map<PrismaSkill, typeof exercises>();
-  for (const exercise of exercises) bySkill.set(exercise.skill, [...(bySkill.get(exercise.skill) ?? []), exercise]);
+  for (const exercise of exercises) {
+    const payload = parseJson<Record<string, unknown> | null>(exercise.payloadJson, null);
+    const answerKey = parseJson<{ answer?: unknown } | null>(exercise.answerKeyJson, null);
+    const metadata = payload?.metadata && typeof payload.metadata === 'object' ? payload.metadata as Record<string, unknown> : {};
+    const media = metadata.media && typeof metadata.media === 'object' ? metadata.media as Record<string, unknown> : {};
+    const validTranscript = exercise.skill !== 'LISTENING'
+      || (['audio', 'audio-script'].includes(String(media.kind)) && typeof media.transcript === 'string' && Boolean(media.transcript.trim()));
+    if (!isPracticeEligible(exercise) || payload?.practiceOnly !== true || typeof answerKey?.answer !== 'string' || !answerKey.answer.trim() || !validTranscript || !sourceIdFor(exercise)) continue;
+    bySkill.set(exercise.skill, [...(bySkill.get(exercise.skill) ?? []), exercise]);
+  }
   return allocations.map((allocation) => {
     if (allocation.lesson || allocation.exercises?.length) return allocation;
     const candidates = bySkill.get(allocation.skill as PrismaSkill) ?? [];
     const provenance = (exercise: typeof candidates[number]) => {
       const parsed = parseJson<{ sourceIds?: string[]; sourceId?: string; locators?: string[] }>(exercise.provenanceJson, {});
       return {
-        sourceId: parsed.sourceId ?? parsed.sourceIds?.[0] ?? exercise.contentSource?.catalogSourceId ?? 'local',
+        sourceId: sourceIdFor(exercise)!,
         sourceTitle: exercise.contentSource?.title ?? 'Local derived content',
         rights: exercise.contentSource?.rightsStatus ?? 'UNKNOWN',
         locator: parsed.locators?.[0] ?? null,
@@ -117,14 +134,28 @@ export async function startPlanTask(prisma: PrismaClient, taskId: string) {
   const task = allocations.find((allocation) => allocation.taskId === taskId);
   if (!task) throw new Error('Plan task not found');
   if (task.taskStatus === 'COMPLETED' || task.taskStatus === 'SKIPPED') throw new Error('Plan task is already terminal');
-  const existing = await prisma.studySession.findFirst({ where: { studyPlanId: plan.id, learnerId: config.learnerId, status: 'ACTIVE', metadataJson: { contains: `"planTaskId":"${taskId}"` } } });
+  const existing = await prisma.studySession.findFirst({ where: { studyPlanId: plan.id, learnerId: config.learnerId, status: 'ACTIVE', metadataJson: { contains: '"planTaskId":"' + taskId + '"' } } });
   if (existing) return { task, sessionId: existing.id };
   if (task.taskStatus === 'ACTIVE') throw new Error('Active plan task session not found');
   const now = new Date();
   const next = updateTask(allocations, taskId, { taskStatus: 'ACTIVE', taskStartedAt: now.toISOString() });
-  const session = await prisma.$transaction(async (tx) => {
-    await tx.studyPlan.update({ where: { id: plan.id }, data: { allocationJson: JSON.stringify(next) } });
-    return tx.studySession.create({
+  return prisma.$transaction(async (tx) => {
+    const claim = await tx.studyPlan.updateMany({
+      where: { id: plan.id, learnerId: config.learnerId, status: 'ACTIVE', allocationJson: plan.allocationJson },
+      data: { allocationJson: JSON.stringify(next) },
+    });
+    if (claim.count !== 1) {
+      const current = await tx.studyPlan.findUnique({ where: { id: plan.id } });
+      const currentTask = current?.status === 'ACTIVE'
+        ? taskAllocations(current).find((allocation) => allocation.taskId === taskId)
+        : undefined;
+      const currentSession = await tx.studySession.findFirst({
+        where: { studyPlanId: plan.id, learnerId: config.learnerId, status: 'ACTIVE', metadataJson: { contains: '"planTaskId":"' + taskId + '"' } },
+      });
+      if (currentTask?.taskStatus === 'ACTIVE' && currentSession) return { task: currentTask, sessionId: currentSession.id };
+      throw new Error('Plan task changed during start');
+    }
+    const session = await tx.studySession.create({
       data: {
         learnerId: config.learnerId,
         studyPlanId: plan.id,
@@ -136,8 +167,8 @@ export async function startPlanTask(prisma: PrismaClient, taskId: string) {
         metadataJson: JSON.stringify({ planTaskId: taskId, exerciseIds: task.exercises?.map((exercise) => exercise.id) ?? [] }),
       },
     });
+    return { task: next.find((item) => item.taskId === taskId)!, sessionId: session.id };
   });
-  return { task: next.find((item) => item.taskId === taskId)!, sessionId: session.id };
 }
 
 async function finishPlanTask(prisma: PrismaClient, taskId: string, action: PlanTaskAction, status: 'COMPLETED' | 'SKIPPED') {
@@ -147,19 +178,69 @@ async function finishPlanTask(prisma: PrismaClient, taskId: string, action: Plan
   if (!task) throw new Error('Plan task not found');
   if (task.taskStatus === 'COMPLETED' || task.taskStatus === 'SKIPPED') return { task, sessionId: null, durationSeconds: task.taskDurationSeconds ?? 0, accuracy: task.taskAccuracy ?? null };
   if (task.taskStatus !== 'ACTIVE') throw new Error('Plan task must be started before completion');
-  const session = await prisma.studySession.findFirst({ where: { studyPlanId: plan.id, learnerId: config.learnerId, metadataJson: { contains: `"planTaskId":"${taskId}"` }, status: 'ACTIVE' }, include: { attempts: { select: { isCorrect: true } } } });
+  const session = await prisma.studySession.findFirst({ where: { studyPlanId: plan.id, learnerId: config.learnerId, metadataJson: { contains: `"planTaskId":"${taskId}"` }, status: 'ACTIVE' } });
   if (!session) throw new Error('Active plan task session not found');
   const now = new Date();
-  const durationSeconds = action.durationSeconds ?? (session?.startedAt ? Math.max(0, Math.round((now.getTime() - session.startedAt.getTime()) / 1000)) : 0);
-  const accuracy = action.accuracy === undefined ? accuracyFromAttempts(session?.attempts ?? []) : action.accuracy;
-  const next = updateTask(allocations, taskId, { taskStatus: status, taskCompletedAt: now.toISOString(), taskDurationSeconds: durationSeconds, taskAccuracy: accuracy });
+  const durationSeconds = action.durationSeconds ?? (session.startedAt ? Math.max(0, Math.round((now.getTime() - session.startedAt.getTime()) / 1000)) : 0);
+  let accuracy: number | null = null;
+  let planFinished = false;
+  let completed = false;
+  let resultTask = task;
+  let resultSessionId: string | null = session.id;
+  let resultDurationSeconds = durationSeconds;
+  let resultAccuracy: number | null = null;
   await prisma.$transaction(async (tx) => {
-    await tx.studyPlan.update({ where: { id: plan.id }, data: { allocationJson: JSON.stringify(next) } });
+    const sessionClaim = await tx.studySession.updateMany({
+      where: { id: session.id, learnerId: config.learnerId, studyPlanId: plan.id, status: 'ACTIVE', metadataJson: session.metadataJson },
+      data: { status: 'ACTIVE' },
+    });
+    if (sessionClaim.count !== 1) {
+      const current = await tx.studyPlan.findUnique({ where: { id: plan.id } });
+      const currentTask = current ? taskAllocations(current).find((allocation) => allocation.taskId === taskId) : undefined;
+      if (currentTask?.taskStatus === 'COMPLETED' || currentTask?.taskStatus === 'SKIPPED') {
+        resultTask = currentTask;
+        resultSessionId = null;
+        resultDurationSeconds = currentTask.taskDurationSeconds ?? 0;
+        resultAccuracy = currentTask.taskAccuracy ?? null;
+        return;
+      }
+      throw new Error('Plan task changed during finish');
+    }
+    const attempts = await tx.attempt.findMany({ where: { sessionId: session.id }, select: { isCorrect: true } });
+    accuracy = accuracyFromAttempts(attempts);
+    const next = updateTask(allocations, taskId, { taskStatus: status, taskCompletedAt: now.toISOString(), taskDurationSeconds: durationSeconds, taskAccuracy: accuracy });
+    planFinished = next.every((allocation) => allocation.taskStatus === 'COMPLETED' || allocation.taskStatus === 'SKIPPED');
+    resultTask = next.find((item) => item.taskId === taskId)!;
+    resultAccuracy = accuracy;
+    const claim = await tx.studyPlan.updateMany({
+      where: { id: plan.id, learnerId: config.learnerId, status: 'ACTIVE', allocationJson: plan.allocationJson },
+      data: { allocationJson: JSON.stringify(next), ...(planFinished ? { status: 'COMPLETED' } : {}) },
+    });
+    if (claim.count !== 1) {
+      const current = await tx.studyPlan.findUnique({ where: { id: plan.id } });
+      const currentTask = current ? taskAllocations(current).find((allocation) => allocation.taskId === taskId) : undefined;
+      if (currentTask?.taskStatus === 'COMPLETED' || currentTask?.taskStatus === 'SKIPPED') {
+        resultTask = currentTask;
+        resultSessionId = null;
+        resultDurationSeconds = currentTask.taskDurationSeconds ?? 0;
+        resultAccuracy = currentTask.taskAccuracy ?? null;
+        return;
+      }
+      throw new Error('Plan task changed during finish');
+    }
+    completed = true;
     if (session) {
       await tx.studySession.update({ where: { id: session.id }, data: { status: status === 'COMPLETED' ? 'COMPLETED' : 'ABANDONED', completedAt: now, durationSeconds, summary: status === 'COMPLETED' ? `Task completed; accuracy ${accuracy === null ? 'ungraded' : Math.round(accuracy * 100) + '%'}.` : 'Task skipped.' } });
     }
   });
-  return { task: next.find((item) => item.taskId === taskId)!, sessionId: session?.id ?? null, durationSeconds, accuracy };
+  if (planFinished && completed) {
+    const nextPlanId = await activateNextDiagnosticPlanJob(prisma);
+    if (nextPlanId) {
+      const nextPlan = await prisma.studyPlan.findUnique({ where: { id: nextPlanId }, select: { diagnosticId: true } });
+      if (nextPlan?.diagnosticId) void runDiagnosticStudyPlanJob(prisma, nextPlanId, nextPlan.diagnosticId).catch((error) => logger.warn({ err: error, planId: nextPlanId }, 'Could not start queued Diagnostic plan'));
+    }
+  }
+  return { task: resultTask, sessionId: resultSessionId, durationSeconds: resultDurationSeconds, accuracy: resultAccuracy };
 }
 
 export function completePlanTask(prisma: PrismaClient, taskId: string, input: PlanTaskAction) {
@@ -199,7 +280,7 @@ export function rankPersonalizedExercises(input: {
 
 export async function selectPersonalizedExercises(prisma: PrismaClient, skill: PrismaSkill, limit = 3) {
   const [candidates, states, wrongAttempts, patterns, vocabulary, attempts] = await Promise.all([
-    prisma.exercise.findMany({ where: { skill, source: 'USER_IMPORTED' }, orderBy: [{ difficulty: 'asc' }, { id: 'asc' }], take: 100 }),
+    prisma.exercise.findMany({ where: { skill, source: 'USER_IMPORTED' }, orderBy: [{ difficulty: 'asc' }, { id: 'asc' }] }),
     prisma.skillState.findUnique({ where: { learnerId_skill: { learnerId: config.learnerId, skill } } }),
     prisma.attempt.findMany({ where: { session: { learnerId: config.learnerId, mode: 'DIAGNOSTIC' }, isCorrect: false }, select: { exerciseId: true } }),
     prisma.errorPattern.findMany({ where: { learnerId: config.learnerId, skill, status: { not: 'MASTERED' } }, select: { category: true, subtype: true } }),

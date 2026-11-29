@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "cambridge-mock-eligibility-audit-v1",
+  "auditId": "source-expansion-20261020-cambridge8-audit",
+  "auditDate": "2026-10-20",
+  "scope": "Fail-fast full Mock eligibility screen for Cambridge IELTS 8 Tests 1-4.",
+  "method": {
+    "plan": [
+      "Verify the two supplied source hashes and check source-review-status for duplicate Cambridge 8 candidate names.",
+      "Use the contents and marking pages to locate answer keys, then visually inspect only needed key pages and stop each test at its first unsupported joint group.",
+      "Inspect same-test Writing/Speaking prompts and candidate audio only for tests whose keys pass.",
+      "Record local-only evidence; do not import content or change shared catalogs, review status, or DB."
+    ],
+    "contentsEvidence": {
+      "contentsPage": "pdf-page=2;renderedImage=tmp/source-expansion-20261020-round7/cambridge8/toc-002.png",
+      "answerKeyRange": "printed-pages=152-161;locatorPage=pdf-page=7;printed-page=8;renderedImage=tmp/source-expansion-20261020-round7/cambridge8/toc-007.png"
+    },
+    "pdfReview": "No PDF text extractor was available (pdftotext, pypdf, and pdfplumber unavailable). Tesseract OCR and visual review were used on locator probes (PDF pp.2-7 and p.149) and answer-key renders; the full book was not rendered or OCRed.",
+    "pageMapping": "Reviewed answer-key renders show printed page is PDF physical page plus one."
+  },
+  "sourceChecks": [
+    {
+      "role": "bookPdf",
+      "sourceId": "src-1b965fbb81eecf6b",
+      "path": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "expectedSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "catalogSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "actualSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "bytes": 5454503,
+      "sha256Match": true,
+      "catalogCopyrightRisk": "likely-third-party",
+      "usageState": "UNUSED",
+      "reviewState": "UNREVIEWED"
+    },
+    {
+      "role": "audioArchive",
+      "sourceId": "src-9031d994b571b7c4",
+      "path": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Audio cam 8.zip",
+      "expectedSha256": "f7f7ee842ef67f77176c296562568d14a2c1c649ed62a18387d76e58707092eb",
+      "catalogSha256": "f7f7ee842ef67f77176c296562568d14a2c1c649ed62a18387d76e58707092eb",
+      "actualSha256": "f7f7ee842ef67f77176c296562568d14a2c1c649ed62a18387d76e58707092eb",
+      "bytes": 105942674,
+      "sha256Match": true,
+      "catalogCopyrightRisk": "likely-third-party",
+      "usageState": "UNUSED",
+      "reviewState": "UNREVIEWED"
+    }
+  ],
+  "existingReviewCheck": {
+    "mockCandidateReviewsEntryExists": false,
+    "matchingCandidateNames": [],
+    "sourceReviewStatusChanged": false,
+    "sourceCatalogChanged": false,
+    "databaseTouched": false
+  },
+  "rights": {
+    "handling": "Local-only",
+    "redistribution": "None",
+    "sourceCatalogPolicy": "Do not redistribute verbatim third-party content."
+  },
+  "requiredCounts": {
+    "LISTENING": 40,
+    "ACADEMIC_READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "scorerConstraint": "Current per-question scorer cannot represent joint IN EITHER ORDER, IN ANY ORDER, or BOTH FOR ONE MARK groups.",
+  "tests": [
+    {
+      "test": 1,
+      "status": "NO_GO_SCORER_CANNOT_REPRESENT_ORDER_FREE_GROUP",
+      "eligibleForMock": false,
+      "reviewStoppedAtFirstBlocker": true,
+      "reviewedAnswerKeyPages": [
+        "pdf-page=151;printed-page=152;skill=LISTENING"
+      ],
+      "firstBlockingGroup": {
+        "skill": "LISTENING",
+        "section": 2,
+        "questions": [
+          16,
+          17,
+          18
+        ],
+        "groupWords": "IN ANY ORDER",
+        "answerKeyValues": [
+          "C",
+          "F",
+          "G"
+        ],
+        "locator": "pdf-page=151;printed-page=152;test=1;skill=LISTENING;section=2;questions=16-18",
+        "renderedImage": "tmp/source-expansion-20261020-round7/cambridge8/key-151.png"
+      }
+    },
+    {
+      "test": 2,
+      "status": "NO_GO_SCORER_CANNOT_REPRESENT_ORDER_FREE_GROUP",
+      "eligibleForMock": false,
+      "reviewStoppedAtFirstBlocker": true,
+      "reviewedAnswerKeyPages": [
+        "pdf-page=153;printed-page=154;skill=LISTENING",
+        "pdf-page=154;printed-page=155;skill=ACADEMIC_READING"
+      ],
+      "precedingKeyEvidence": {
+        "skill": "LISTENING",
+        "status": "NO_UNSUPPORTED_GROUP_FOUND",
+        "questions": 40,
+        "locator": "pdf-page=153;printed-page=154;test=2;skill=LISTENING;sections=1-4;questions=1-40",
+        "renderedImage": "tmp/source-expansion-20261020-round7/cambridge8/key-153.png"
+      },
+      "firstBlockingGroup": {
+        "skill": "ACADEMIC_READING",
+        "passage": 2,
+        "questions": [
+          18,
+          19
+        ],
+        "groupWords": "IN EITHER ORDER",
+        "answerKeyValues": [
+          "C",
+          "B"
+        ],
+        "locator": "pdf-page=154;printed-page=155;test=2;skill=ACADEMIC_READING;passage=2;questions=18-19",
+        "renderedImage": "tmp/source-expansion-20261020-round7/cambridge8/key-154.png"
+      }
+    },
+    {
+      "test": 3,
+      "status": "NO_GO_SCORER_CANNOT_REPRESENT_ORDER_FREE_GROUP",
+      "eligibleForMock": false,
+      "reviewStoppedAtFirstBlocker": true,
+      "reviewedAnswerKeyPages": [
+        "pdf-page=155;printed-page=156;skill=LISTENING"
+      ],
+      "firstBlockingGroup": {
+        "skill": "LISTENING",
+        "section": 1,
+        "questions": [
+          9,
+          10
+        ],
+        "groupWords": "IN EITHER ORDER",
+        "answerKeyValues": [
+          "B",
+          "E"
+        ],
+        "locator": "pdf-page=155;printed-page=156;test=3;skill=LISTENING;section=1;questions=9-10",
+        "renderedImage": "tmp/source-expansion-20261020-round7/cambridge8/key-155.png"
+      }
+    },
+    {
+      "test": 4,
+      "status": "NO_GO_SCORER_CANNOT_REPRESENT_ORDER_FREE_GROUP",
+      "eligibleForMock": false,
+      "reviewStoppedAtFirstBlocker": true,
+      "reviewedAnswerKeyPages": [
+        "pdf-page=157;printed-page=158;skill=LISTENING"
+      ],
+      "firstBlockingGroup": {
+        "skill": "LISTENING",
+        "section": 3,
+        "questions": [
+          21,
+          22
+        ],
+        "groupWords": "IN EITHER ORDER",
+        "answerKeyValues": [
+          "B",
+          "E"
+        ],
+        "locator": "pdf-page=157;printed-page=158;test=4;skill=LISTENING;section=3;questions=21-22",
+        "renderedImage": "tmp/source-expansion-20261020-round7/cambridge8/key-157.png"
+      }
+    }
+  ],
+  "postKeyGate": {
+    "keyCleanTestCount": 0,
+    "sameTestWritingSpeaking": "NOT_REVIEWED_NO_KEY_CLEAN_TESTS",
+    "archiveMemberCodecHashInventory": "NOT_RUN_NO_KEY_CLEAN_TESTS",
+    "audioContentToSectionIdentity": "NOT_VERIFIED",
+    "browserCompatiblePlayback": "NOT_VERIFIED",
+    "structuralSourceManifestsCreated": 0
+  },
+  "conclusion": "All four tests fail the current scorer gate on an unsupported joint answer group. No test reached Writing/Speaking or audio eligibility review. No structural candidate manifest, full form, or DB rows were created.",
+  "workerModel": "cx/gpt-6-luna(max)",
+  "primaryAudit": {
+    "status": "CONFIRMED",
+    "independentEvidence": "output/source-expansion-20261020-round7/cambridge8-parent-audit.json",
+    "allFourBlockersMatch": true,
+    "sourceReviewStateInWorkerReport": "Snapshot at worker start; parent updated shared review status after import."
+  }
+}

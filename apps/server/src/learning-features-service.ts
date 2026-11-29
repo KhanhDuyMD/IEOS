@@ -39,6 +39,7 @@ export async function getTutorJobCenter(prisma: PrismaClient, diagnosticId: stri
     diagnosticId,
     status: job.jobStatus ?? 'FAILED',
     attempts: job.jobAttempts,
+    canRerun: job.status === 'ACTIVE' && job.jobStatus === 'FAILED' && job.allocationJson === '[]',
     fallbackReason: job.fallbackReason,
     updatedAt: job.jobUpdatedAt?.toISOString() ?? null,
     provider: run?.provider ?? null,
@@ -57,8 +58,9 @@ export async function getDueQueue(prisma: PrismaClient) {
   ]);
   const items = [
     ...parseJson<Array<{ taskId?: string; skill?: Skill; objective?: string; reason?: string; minutes?: number; taskStatus?: string }>>(plan?.allocationJson ?? '[]', [])
+      .map((item, index) => ({ ...item, taskId: item.taskId ?? `${plan?.diagnosticId ?? plan?.id}:${item.skill}:${index + 1}` }))
       .filter((item) => item.taskStatus !== 'COMPLETED' && item.taskStatus !== 'SKIPPED')
-      .map((item) => ({ kind: 'PLAN', id: item.taskId ?? `${item.skill}:plan`, skill: item.skill ?? null, title: item.objective ?? 'Study plan task', reason: item.reason ?? 'Active study plan', minutes: item.minutes ?? 0, priority: 1 })),
+      .map((item) => ({ kind: 'PLAN', id: item.taskId, skill: item.skill ?? null, title: item.objective ?? 'Study plan task', reason: item.reason ?? 'Active study plan', minutes: item.minutes ?? 0, priority: 1 })),
     ...errors.map((item) => ({ kind: 'ERROR', id: item.id, skill: item.skill as Skill, title: `${item.category}: ${item.subtype}`, reason: parseJson<Array<{ correction?: string }>>(item.evidenceJson, [])[0]?.correction ?? item.subtype, minutes: 5, priority: 0.8 })),
     ...vocabulary.map((item) => ({ kind: 'VOCABULARY', id: item.id, skill: 'VOCABULARY' as const, title: item.lemma, reason: item.definition, minutes: 3, priority: 0.7 })),
   ];

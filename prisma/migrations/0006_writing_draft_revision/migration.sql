@@ -1,0 +1,1 @@
+ALTER TABLE "WritingSubmission" ADD COLUMN "revision" INTEGER NOT NULL DEFAULT 0;

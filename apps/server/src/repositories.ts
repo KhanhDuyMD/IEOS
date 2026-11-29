@@ -1,5 +1,6 @@
 import type { Prisma, PrismaClient, Skill as PrismaSkill } from '@prisma/client';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { randomUUID } from 'node:crypto';
+import { mkdir, rename, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import type {
   DashboardSnapshot,
@@ -18,8 +19,13 @@ import { calculateOverallBand, compareWritingAssessments, updateErrorMastery, up
 import { config } from './config';
 import { diagnosticIdFromPlan, ensureStudyPlan } from './planner-service';
 import { searchTutorContext } from './retrieval-service';
+import { VocabularyReviewConflictError, ErrorPatternReviewConflictError } from './vocabulary-review-conflict';
 
 const allSkills: PrismaSkill[] = ['LISTENING', 'READING', 'WRITING', 'SPEAKING', 'GRAMMAR', 'VOCABULARY'];
+const mockExerciseTypes = ['MOCK_LISTENING', 'MOCK_READING'];
+const mockCompositeFormMarker = 'ieos-composite-';
+const writingTask2ExerciseId = 'writing-task-2-environment';
+const legacyWritingTask2Goal = 'Practice Task 2';
 const localDataInitialization = new WeakMap<PrismaClient, Promise<void>>();
 const workspaceRoot = process.env.IEOS_ROOT ? path.resolve(process.env.IEOS_ROOT) : path.resolve(__dirname, '../../..');
 
@@ -28,6 +34,36 @@ function parseJson<T>(value: string, fallback: T): T {
     return JSON.parse(value) as T;
   } catch {
     return fallback;
+  }
+}
+
+function isMockFormId(value: unknown): boolean {
+  if (typeof value !== 'string') return false;
+  return value.toLowerCase().startsWith(mockCompositeFormMarker)
+    || /(?:^|[-_])mock(?:[-_]|$)/i.test(value);
+}
+
+export function isPracticeEligible(exercise: { exerciseType: string; payloadJson: string; tagsJson?: string; provenanceJson?: string }): boolean {
+  if (mockExerciseTypes.includes(exercise.exerciseType)) return false;
+  const tags = parseJson<unknown[]>(exercise.tagsJson ?? '[]', []);
+  if (tags.some((tag) => typeof tag === 'string' && tag.trim().toLowerCase() === 'mock')) return false;
+  const payload = parseJson<Record<string, unknown>>(exercise.payloadJson, {});
+  const provenance = parseJson<Record<string, unknown>>(exercise.provenanceJson ?? '{}', {});
+  return ![payload.formId, payload.sourceFormId, provenance.formId].some(isMockFormId);
+}
+
+export class WritingDraftError extends Error {
+  constructor(readonly status: number, readonly code: string, message: string) {
+    super(message);
+  }
+}
+
+export class PracticeExerciseError extends Error {
+  readonly status = 404;
+  readonly code = 'PRACTICE_EXERCISE_NOT_FOUND';
+
+  constructor() {
+    super('Practice exercise not found.');
   }
 }
 
@@ -139,6 +175,8 @@ export async function updateProfile(prisma: PrismaClient, input: ProfileUpdate):
       LISTENING: input.targetListeningBand,
       READING: input.targetReadingBand,
       WRITING: input.targetWritingBand,
+      GRAMMAR: input.targetWritingBand,
+      VOCABULARY: input.targetWritingBand,
       SPEAKING: input.targetSpeakingBand,
     };
     for (const [skill, targetBand] of Object.entries(targetBySkill)) {
@@ -238,33 +276,54 @@ function writingAssessmentFromRow(row: { overallBand: number | null; confidence:
 }
 
 export async function getLatestWritingSession(prisma: PrismaClient) {
-  const session = await prisma.studySession.findFirst({
-    where: { learnerId: config.learnerId, skill: 'WRITING', mode: 'PRACTICE' },
+  const sessions = await prisma.studySession.findMany({
+    where: {
+      learnerId: config.learnerId,
+      skill: 'WRITING',
+      mode: 'PRACTICE',
+      studyPlanId: null,
+      OR: [
+        { metadataJson: { contains: writingTask2ExerciseId } },
+        { goal: legacyWritingTask2Goal },
+      ],
+    },
     orderBy: { createdAt: 'desc' },
     include: {
       writingSubmissions: { orderBy: { draftNumber: 'asc' } },
       assessments: { where: { assessmentType: 'WRITING' }, orderBy: { draftNumber: 'asc' } },
     },
   });
+  const session = sessions.find((candidate) => {
+    const metadata = parseJson<{ exerciseId?: string }>(candidate.metadataJson, {});
+    return metadata.exerciseId === writingTask2ExerciseId
+      || (candidate.goal === legacyWritingTask2Goal && metadata.exerciseId === undefined);
+  });
   if (!session) return null;
   const metadata = parseJson<{ exerciseId?: string }>(session.metadataJson, {});
   const exercise = metadata.exerciseId ? await prisma.exercise.findUnique({ where: { id: metadata.exerciseId } }) : null;
   const latestSubmission = session.writingSubmissions.at(-1);
-  const latestAssessment = session.assessments.at(-1);
-  const assessment = latestAssessment ? writingAssessmentFromRow(latestAssessment) : null;
-  const assessmentReview = latestAssessment
+  const draftNumber = latestSubmission?.draftNumber ?? 1;
+  const latestAssessment = session.assessments.find((a) => (a.draftNumber ?? 1) === draftNumber);
+
+  const draft1Assessment = session.assessments.find((a) => (a.draftNumber ?? 1) === 1);
+  const draft2Assessment = session.assessments.find((a) => a.draftNumber === 2);
+
+  const isDraft2Unassessed = draftNumber === 2 && !draft2Assessment;
+  const assessment = isDraft2Unassessed ? null : (latestAssessment ? writingAssessmentFromRow(latestAssessment) : null);
+  const assessmentReview = isDraft2Unassessed ? null : (latestAssessment
     ? {
         id: latestAssessment.id,
         calibrationStatus: latestAssessment.calibrationStatus ?? 'UNGRADED',
         evidence: parseJson<unknown[]>(latestAssessment.evidenceJson ?? '[]', []),
       }
-    : null;
+    : null);
   let comparison = null;
-  if (session.assessments.length > 1) {
-    const before = writingAssessmentFromRow(session.assessments[0]!);
-    const beforeFindings = parseJson<Array<{ fingerprint?: string }>>(session.assessments[0]!.findingsJson, []).map((item) => item.fingerprint ?? '').filter(Boolean);
-    const afterFindings = parseJson<Array<{ fingerprint?: string }>>(latestAssessment?.findingsJson ?? '[]', []).map((item) => item.fingerprint ?? '').filter(Boolean);
-    comparison = compareWritingAssessments(before, assessment!, beforeFindings, afterFindings);
+  if (draft1Assessment && draft2Assessment && draftNumber === 2) {
+    const before = writingAssessmentFromRow(draft1Assessment);
+    const after = writingAssessmentFromRow(draft2Assessment);
+    const beforeFindings = parseJson<Array<{ fingerprint?: string }>>(draft1Assessment.findingsJson, []).map((item) => item.fingerprint ?? '').filter(Boolean);
+    const afterFindings = parseJson<Array<{ fingerprint?: string }>>(draft2Assessment.findingsJson, []).map((item) => item.fingerprint ?? '').filter(Boolean);
+    comparison = compareWritingAssessments(before, after, beforeFindings, afterFindings);
   }
   return {
     id: session.id,
@@ -275,12 +334,13 @@ export async function getLatestWritingSession(prisma: PrismaClient) {
     draftNumber: latestSubmission?.draftNumber ?? 1,
     response: latestSubmission?.response ?? '',
     wordCount: latestSubmission?.wordCount ?? 0,
+    revision: latestSubmission?.revision ?? 0,
     assessment,
-    findings: latestAssessment ? parseJson(latestAssessment.findingsJson, []) : [],
-    feedback: latestAssessment?.feedbackMarkdown ?? '',
-    tutorFeedback: latestAssessment?.tutorFeedbackMarkdown ?? '',
+    findings: isDraft2Unassessed ? [] : (latestAssessment ? parseJson(latestAssessment.findingsJson, []) : []),
+    feedback: isDraft2Unassessed ? '' : (latestAssessment?.feedbackMarkdown ?? ''),
+    tutorFeedback: isDraft2Unassessed ? '' : (latestAssessment?.tutorFeedbackMarkdown ?? ''),
     assessmentReview,
-    examinerEstimate: latestAssessment
+    examinerEstimate: isDraft2Unassessed ? null : (latestAssessment
       ? {
           status: latestAssessment.calibrationStatus ?? 'UNGRADED',
           band: latestAssessment.overallBand,
@@ -290,17 +350,110 @@ export async function getLatestWritingSession(prisma: PrismaClient) {
           model: latestAssessment.modelName,
           promptVersion: latestAssessment.promptVersion,
         }
-      : null,
+      : null),
     comparison,
   };
 }
 
+export async function saveWritingDraft(
+  prisma: PrismaClient,
+  input: { sessionId: string; draftNumber: number; response: string; expectedRevision: number },
+) {
+  return prisma.$transaction(async (tx) => {
+    const session = await tx.studySession.findFirst({
+      where: { id: input.sessionId, learnerId: config.learnerId, skill: 'WRITING', mode: 'PRACTICE' },
+      select: { id: true, goal: true, metadataJson: true, status: true },
+    });
+    if (!session) throw new WritingDraftError(404, 'WRITING_SESSION_NOT_FOUND', 'Writing session not found.');
+    const where = { sessionId_draftNumber: { sessionId: input.sessionId, draftNumber: input.draftNumber } };
+    const [current, assessment] = await Promise.all([
+      tx.writingSubmission.findUnique({ where }),
+      tx.assessment.findUnique({ where, select: { id: true } }),
+    ]);
+    if (assessment) throw new WritingDraftError(409, 'WRITING_DRAFT_ALREADY_ASSESSED', 'Writing draft has already been assessed.');
+    if (!['CREATED', 'ACTIVE', 'WAITING_FOR_USER', 'FAILED'].includes(session.status)) {
+      if (session.status !== 'COMPLETED' || input.draftNumber !== 2) {
+        throw new WritingDraftError(409, 'WRITING_DRAFT_SESSION_CLOSED', 'Writing draft can no longer be changed.');
+      }
+      const firstAssessment = await tx.assessment.findFirst({ where: { sessionId: input.sessionId, assessmentType: 'WRITING', draftNumber: 1 }, select: { id: true } });
+      if (!firstAssessment) throw new WritingDraftError(409, 'WRITING_DRAFT_PREREQUISITE_REQUIRED', 'Draft 1 must be assessed before Draft 2.');
+    }
+    if (current && current.revision !== input.expectedRevision || !current && input.expectedRevision !== 0) {
+      throw new WritingDraftError(409, 'WRITING_DRAFT_STALE_REVISION', 'Writing draft changed in another tab. Copy your unsaved text, then reload the saved draft before continuing.');
+    }
+    if (session.status === 'FAILED') {
+      if (!current || current.response !== input.response) {
+        throw new WritingDraftError(409, 'WRITING_DRAFT_FAILED_RETRY_MISMATCH', 'Failed Writing submissions can only retry the saved response.');
+      }
+      return { sessionId: input.sessionId, draftNumber: input.draftNumber, revision: current.revision, wordCount: current.wordCount };
+    }
+
+    const metadata = parseJson<{ exerciseId?: string }>(session.metadataJson, {});
+    const exercise = metadata.exerciseId
+      ? await tx.exercise.findUnique({ where: { id: metadata.exerciseId }, select: { exerciseType: true, promptMarkdown: true } })
+      : null;
+    const wordCount = input.response.trim().split(/\s+/).filter(Boolean).length;
+    const revision = input.expectedRevision + 1;
+    if (current) {
+      const updated = await tx.writingSubmission.updateMany({
+        where: { sessionId: input.sessionId, draftNumber: input.draftNumber, revision: input.expectedRevision },
+        data: { response: input.response, wordCount, revision },
+      });
+      if (updated.count !== 1) throw new WritingDraftError(409, 'WRITING_DRAFT_STALE_REVISION', 'Writing draft changed in another tab. Copy your unsaved text, then reload the saved draft before continuing.');
+    } else {
+      try {
+        await tx.writingSubmission.create({
+          data: {
+            sessionId: input.sessionId,
+            taskType: exercise?.exerciseType ?? 'TASK_2',
+            prompt: exercise?.promptMarkdown ?? session.goal,
+            response: input.response,
+            wordCount,
+            draftNumber: input.draftNumber,
+            revision,
+          },
+        });
+      } catch (error) {
+        if (error instanceof Error && 'code' in error && error.code === 'P2002') {
+          throw new WritingDraftError(409, 'WRITING_DRAFT_STALE_REVISION', 'Writing draft changed in another tab. Copy your unsaved text, then reload the saved draft before continuing.');
+        }
+        throw error;
+      }
+    }
+    return { sessionId: input.sessionId, draftNumber: input.draftNumber, revision, wordCount };
+  });
+}
+
+export async function recoverExpiredWritingAssessments(prisma: PrismaClient, now = new Date()): Promise<number> {
+  const sessions = await prisma.studySession.findMany({
+    where: { learnerId: config.learnerId, skill: 'WRITING', mode: 'PRACTICE', status: 'ASSESSING' },
+    select: { id: true, metadataJson: true },
+  });
+  let recovered = 0;
+  for (const session of sessions) {
+    const metadata = parseJson<Record<string, unknown>>(session.metadataJson, {});
+    const lease = metadata.writingAssessmentLease;
+    if (!lease || typeof lease !== 'object' || Array.isArray(lease)) continue;
+    const { token, expiresAt } = lease as { token?: unknown; expiresAt?: unknown };
+    const expiry = typeof expiresAt === 'string' ? Date.parse(expiresAt) : Number.NaN;
+    if (typeof token !== 'string' || !token || !Number.isFinite(expiry) || expiry > now.getTime()) continue;
+    const recoveredMetadata = { ...metadata };
+    delete recoveredMetadata.writingAssessmentLease;
+    const result = await prisma.studySession.updateMany({
+      where: { id: session.id, status: 'ASSESSING', metadataJson: session.metadataJson },
+      data: { status: 'FAILED', summary: 'Writing assessment interrupted; saved response is ready to retry.', metadataJson: JSON.stringify(recoveredMetadata) },
+    });
+    recovered += result.count;
+  }
+  return recovered;
+}
+
 export async function getWritingExercise(prisma: PrismaClient) {
   return prisma.exercise.upsert({
-    where: { id: 'writing-task-2-environment' },
+    where: { id: writingTask2ExerciseId },
     update: {},
     create: {
-      id: 'writing-task-2-environment',
+      id: writingTask2ExerciseId,
       skill: 'WRITING',
       exerciseType: 'TASK_2',
       title: 'Environment and individual responsibility',
@@ -364,15 +517,20 @@ function practiceExerciseSnapshot(exercise: {
 
 export async function getPracticeExercises(prisma: PrismaClient, skill: PrismaSkill): Promise<PracticeExerciseSnapshot[]> {
   const exercises = await prisma.exercise.findMany({
-    where: { skill, source: 'USER_IMPORTED' },
+    where: {
+      skill,
+      source: 'USER_IMPORTED',
+      exerciseType: { notIn: mockExerciseTypes },
+      NOT: { payloadJson: { contains: mockCompositeFormMarker } },
+    },
     orderBy: [{ createdAt: 'asc' }, { id: 'asc' }],
-    take: 100,
     include: { lesson: true },
   });
   const preferredTypes = skill === 'SPEAKING'
     ? ['speaking-prompt', 'mcq', 'short-answer']
     : ['mcq', 'short-answer', 'error-correction', 'speaking-prompt'];
   return exercises
+    .filter(isPracticeEligible)
     .sort((left, right) => {
       const leftRank = preferredTypes.indexOf(left.exerciseType);
       const rightRank = preferredTypes.indexOf(right.exerciseType);
@@ -384,16 +542,22 @@ export async function getPracticeExercises(prisma: PrismaClient, skill: PrismaSk
 export async function getPracticeExercise(prisma: PrismaClient, skill: PrismaSkill): Promise<PracticeExerciseSnapshot> {
   const exercises = await getPracticeExercises(prisma, skill);
   const exercise = exercises[0];
-  if (!exercise) throw new Error(`No practice exercise found for ${skill}`);
+  if (!exercise) throw new PracticeExerciseError();
   return exercise;
 }
 
 export async function getPracticeExerciseLesson(prisma: PrismaClient, skill: PrismaSkill, exerciseId: string): Promise<PracticeExerciseSnapshot['lesson']> {
   const exercise = await prisma.exercise.findFirst({
-    where: { id: exerciseId, skill, source: 'USER_IMPORTED' },
+    where: {
+      id: exerciseId,
+      skill,
+      source: 'USER_IMPORTED',
+      exerciseType: { notIn: mockExerciseTypes },
+      NOT: { payloadJson: { contains: mockCompositeFormMarker } },
+    },
     include: { lesson: true },
   });
-  if (!exercise) throw new Error('Practice exercise not found');
+  if (!exercise || !isPracticeEligible(exercise)) throw new PracticeExerciseError();
   if (exercise.lesson) {
     return {
       title: exercise.lesson.title,
@@ -430,16 +594,68 @@ export async function submitPracticeAttempt(
   skill: PrismaSkill,
   exerciseId: string,
   answer: string,
+  sessionId?: string,
 ): Promise<PracticeAttemptSnapshot> {
   const exercise = await prisma.exercise.findFirst({
     where: { id: exerciseId, skill, source: 'USER_IMPORTED' },
   });
-  if (!exercise) throw new Error('Practice exercise not found');
-  const answerKey = parseJson<{ answer?: unknown }>(exercise.answerKeyJson, {});
-  const expected = typeof answerKey.answer === 'string' ? answerKey.answer.trim().toLowerCase() : null;
-  const normalized = answer.trim().toLowerCase();
-  const isOpenResponse = ['speaking-prompt', 'writing-prompt'].includes(exercise.exerciseType);
-  const isCorrect = isOpenResponse || expected === null ? null : normalized === expected;
+  if (!exercise || !isPracticeEligible(exercise)) throw new PracticeExerciseError();
+  const answerKey = parseJson<{ answer?: unknown; acceptedAnswers?: unknown }>(exercise.answerKeyJson, {});
+  const payload = parseJson<{ options?: unknown; explanation?: string; metadata?: unknown }>(exercise.payloadJson, {});
+  const contentMetadata = payload.metadata && typeof payload.metadata === 'object' && !Array.isArray(payload.metadata)
+    ? payload.metadata as Record<string, unknown>
+    : {};
+  const answerMetadata = contentMetadata.answerKey && typeof contentMetadata.answerKey === 'object' && !Array.isArray(contentMetadata.answerKey)
+    ? contentMetadata.answerKey as Record<string, unknown>
+    : {};
+  const answerKind = answerMetadata.kind;
+  const options = Array.isArray(payload.options) ? payload.options.filter((option): option is string => typeof option === 'string') : [];
+  const normalize = (value: string) => value.trim().replace(/\s+/g, ' ').toLowerCase();
+  const mapMcqOption = (value: unknown): string | null => {
+    if (typeof value !== 'string') return null;
+    const normalizedValue = normalize(value);
+    const label = normalizedValue.match(/^([a-z])\.?$/)?.[1];
+    if (label) {
+      const labeledOptions = options.filter((option) => option.trim().match(/^([a-z])[.)]\s*/i)?.[1]?.toLowerCase() === label);
+      return labeledOptions.length === 1 ? normalize(labeledOptions[0]!) : null;
+    }
+    const exactOptions = options.filter((option) => normalize(option) === normalizedValue);
+    return exactOptions.length === 1 ? normalize(exactOptions[0]!) : null;
+  };
+  const type = exercise.exerciseType.toLowerCase();
+  const isOpenResponse = ['speaking-prompt', 'writing-prompt'].includes(type)
+    || (['WRITING', 'SPEAKING'].includes(exercise.skill) && !['mcq', 'short-answer'].includes(type));
+  const isUnsupportedResponse = type.includes('matching') || type.includes('rubric');
+  const acceptedAnswers = [
+    ...(typeof answerKey.answer === 'string' ? [answerKey.answer] : []),
+    ...(Array.isArray(answerKey.acceptedAnswers)
+      ? answerKey.acceptedAnswers.filter((item): item is string => typeof item === 'string')
+      : []),
+  ];
+  const isCorrect = isOpenResponse || isUnsupportedResponse
+    ? null
+    : type === 'mcq'
+      ? (() => {
+          const expected = mapMcqOption(answerKey.answer);
+          const submitted = mapMcqOption(answer);
+          return expected === null || submitted === null ? null : expected === submitted;
+        })()
+      : type === 'short-answer'
+        ? Array.isArray(answerKey.answer)
+          ? answerKey.answer.length === 0 || answerKey.answer.some((item) => typeof item !== 'string')
+            ? null
+            : answerKind === 'accepted'
+              ? answerKey.answer.some((item) => normalize(item as string) === normalize(answer))
+              : answerKind === 'exact'
+                ? (() => {
+                    // shortcut: literal semicolons cannot appear within a part, add escaping if such keys are introduced.
+                    const parts = answer.split(';');
+                    return parts.length === answerKey.answer.length
+                      && answerKey.answer.every((item, index) => normalize(parts[index]!) === normalize(item as string));
+                  })()
+                : null
+          : acceptedAnswers.length ? acceptedAnswers.some((item) => normalize(item) === normalize(answer)) : null
+        : typeof answerKey.answer === 'string' ? normalize(answer) === normalize(answerKey.answer) : null;
   const feedback = isCorrect === null
     ? 'Đã lưu câu trả lời. Gửi câu trả lời cho tutor để nhận feedback chi tiết.'
     : isCorrect
@@ -447,20 +663,70 @@ export async function submitPracticeAttempt(
       : `Chưa đúng. ${parseJson<{ explanation?: string }>(exercise.payloadJson, {}).explanation ?? 'Xem lại câu hỏi và thử lại.'}`;
   const now = new Date();
   return prisma.$transaction(async (tx) => {
-    const session = await tx.studySession.create({
-      data: {
-        learnerId: config.learnerId,
-        skill,
-        mode: 'PRACTICE',
-        goal: exercise.title,
-        status: 'COMPLETED',
-        startedAt: now,
-        completedAt: now,
-        durationSeconds: 0,
-        summary: feedback,
-        metadataJson: JSON.stringify({ exerciseId: exercise.id, imported: true }),
-      },
-    });
+    let session: { id: string };
+    let draftNumber = 1;
+    if (sessionId !== undefined) {
+      const linkedSession = await tx.studySession.findFirst({
+        where: { id: sessionId, learnerId: config.learnerId, status: 'ACTIVE' },
+        select: { id: true, skill: true, mode: true, studyPlanId: true, metadataJson: true },
+      });
+      if (!linkedSession?.studyPlanId || linkedSession.skill !== skill) throw new PracticeExerciseError();
+      const sessionMetadata = parseJson<{ planTaskId?: unknown; exerciseIds?: unknown }>(linkedSession.metadataJson, {});
+      const plan = await tx.studyPlan.findFirst({
+        where: { id: linkedSession.studyPlanId, learnerId: config.learnerId, status: 'ACTIVE' },
+      });
+      const allocations = plan ? parseJson<Array<{
+        taskId?: unknown;
+        taskStatus?: unknown;
+        skill?: unknown;
+        lesson?: unknown;
+        exercises?: unknown;
+      }>>(plan.allocationJson, []) : [];
+      const task = allocations.find((allocation) => allocation.taskId === sessionMetadata.planTaskId);
+      const mode = task?.lesson ? 'LEARN' : 'PRACTICE';
+      const taskContainsExercise = Array.isArray(task?.exercises)
+        && task.exercises.some((item) => Boolean(item) && typeof item === 'object' && 'id' in item && item.id === exercise.id);
+      if (!plan || !task || task.taskStatus !== 'ACTIVE' || task.skill !== skill || linkedSession.mode !== mode
+        || !Array.isArray(sessionMetadata.exerciseIds) || !sessionMetadata.exerciseIds.includes(exercise.id) || !taskContainsExercise) {
+        throw new PracticeExerciseError();
+      }
+      const claim = await tx.studySession.updateMany({
+        where: {
+          id: linkedSession.id,
+          learnerId: config.learnerId,
+          studyPlanId: linkedSession.studyPlanId,
+          skill,
+          mode,
+          status: 'ACTIVE',
+          metadataJson: linkedSession.metadataJson,
+        },
+        data: { status: 'ACTIVE' },
+      });
+      if (claim.count !== 1) throw new PracticeExerciseError();
+      const planClaim = await tx.studyPlan.updateMany({
+        where: { id: plan.id, learnerId: config.learnerId, status: 'ACTIVE', allocationJson: plan.allocationJson },
+        data: { allocationJson: plan.allocationJson },
+      });
+      if (planClaim.count !== 1) throw new PracticeExerciseError();
+      session = linkedSession;
+      const latestAttempt = await tx.attempt.findFirst({ where: { sessionId: session.id }, orderBy: { draftNumber: 'desc' }, select: { draftNumber: true } });
+      draftNumber = (latestAttempt?.draftNumber ?? 0) + 1;
+    } else {
+      session = await tx.studySession.create({
+        data: {
+          learnerId: config.learnerId,
+          skill,
+          mode: 'PRACTICE',
+          goal: exercise.title,
+          status: 'COMPLETED',
+          startedAt: now,
+          completedAt: now,
+          durationSeconds: 0,
+          summary: feedback,
+          metadataJson: JSON.stringify({ exerciseId: exercise.id, imported: true }),
+        },
+      });
+    }
     const attempt = await tx.attempt.create({
       data: {
         sessionId: session.id,
@@ -470,7 +736,7 @@ export async function submitPracticeAttempt(
         isCorrect,
         submittedAt: now,
         startedAt: now,
-        draftNumber: 1,
+        draftNumber,
       },
     });
     return { attemptId: attempt.id, sessionId: session.id, isCorrect, feedback };
@@ -513,19 +779,28 @@ export async function getErrorPatterns(prisma: PrismaClient): Promise<ErrorPatte
 }
 
 export async function reviewErrorPattern(prisma: PrismaClient, id: string, correct: boolean) {
-  const pattern = await prisma.errorPattern.findFirst({ where: { id, learnerId: config.learnerId } });
-  if (!pattern) throw new Error('Error pattern not found');
-  const next = updateErrorMastery(pattern.masteryScore, pattern.status, correct);
-  const days = correct ? (next.status === 'MASTERED' ? 14 : 3) : 1;
-  return prisma.errorPattern.update({
-    where: { id: pattern.id },
-    data: {
-      masteryScore: next.masteryScore,
-      status: next.status,
-      nextReviewAt: new Date(Date.now() + days * 24 * 60 * 60 * 1000),
-    },
-    select: { id: true, masteryScore: true, status: true, nextReviewAt: true },
-  });
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const pattern = await prisma.errorPattern.findFirst({ where: { id, learnerId: config.learnerId } });
+    if (!pattern) throw new Error('Error pattern not found');
+    const next = updateErrorMastery(pattern.masteryScore, pattern.status, correct);
+    const days = correct ? (next.status === 'MASTERED' ? 14 : 3) : 1;
+    const nextReviewAt = new Date(Date.now() + days * 24 * 60 * 60 * 1000);
+    const update = await prisma.errorPattern.updateMany({
+      where: {
+        id: pattern.id,
+        learnerId: config.learnerId,
+        masteryScore: pattern.masteryScore,
+        status: pattern.status,
+        nextReviewAt: pattern.nextReviewAt,
+        updatedAt: pattern.updatedAt,
+      },
+      data: { masteryScore: next.masteryScore, status: next.status, nextReviewAt },
+    });
+    if (update.count === 1) {
+      return { id: pattern.id, masteryScore: next.masteryScore, status: next.status, nextReviewAt };
+    }
+  }
+  throw new ErrorPatternReviewConflictError();
 }
 
 function vocabularySnapshot(item: { id: string; lemma: string; definition: string; partOfSpeech: string | null; status: 'RECOGNISED' | 'UNDERSTOOD' | 'RETRIEVABLE' | 'USABLE' | 'MASTERED'; masteryScore: number; timesSeen: number; timesRecalled: number; nextReviewAt: Date | null }): VocabularyItemSnapshot {
@@ -557,12 +832,36 @@ export async function extractVocabulary(prisma: PrismaClient, text: string): Pro
 }
 
 export async function reviewVocabulary(prisma: PrismaClient, id: string, recalled: boolean, used: boolean): Promise<VocabularyItemSnapshot> {
-  const item = await prisma.vocabularyItem.findFirst({ where: { id, learnerId: config.learnerId } });
-  if (!item) throw new Error('Vocabulary item not found');
-  const next = updateVocabularyProgress(item.status, item.masteryScore, recalled, used);
-  const intervalDays = next.status === 'MASTERED' ? 21 : recalled ? 3 : 1;
-  const updated = await prisma.vocabularyItem.update({ where: { id }, data: { status: next.status, masteryScore: next.masteryScore, timesRecalled: recalled ? { increment: 1 } : undefined, timesUsedWriting: used ? { increment: 1 } : undefined, nextReviewAt: new Date(Date.now() + intervalDays * 24 * 60 * 60 * 1000) } });
-  return vocabularySnapshot(updated);
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const item = await prisma.vocabularyItem.findFirst({ where: { id, learnerId: config.learnerId } });
+    if (!item) throw new Error('Vocabulary item not found');
+    const next = updateVocabularyProgress(item.status, item.masteryScore, recalled, used);
+    const intervalDays = next.status === 'MASTERED' ? 21 : recalled ? 3 : 1;
+    const nextReviewAt = new Date(Date.now() + intervalDays * 24 * 60 * 60 * 1000);
+    const update = await prisma.vocabularyItem.updateMany({
+      where: {
+        id: item.id,
+        learnerId: config.learnerId,
+        status: item.status,
+        masteryScore: item.masteryScore,
+        timesRecalled: item.timesRecalled,
+        timesUsedWriting: item.timesUsedWriting,
+        nextReviewAt: item.nextReviewAt,
+        updatedAt: item.updatedAt,
+      },
+      data: { status: next.status, masteryScore: next.masteryScore, timesRecalled: recalled ? { increment: 1 } : undefined, timesUsedWriting: used ? { increment: 1 } : undefined, nextReviewAt },
+    });
+    if (update.count === 1) {
+      return vocabularySnapshot({
+        ...item,
+        status: next.status,
+        masteryScore: next.masteryScore,
+        timesRecalled: item.timesRecalled + (recalled ? 1 : 0),
+        nextReviewAt,
+      });
+    }
+  }
+  throw new VocabularyReviewConflictError();
 }
 
 export async function getProgress(prisma: PrismaClient) {
@@ -579,7 +878,7 @@ export async function getProgress(prisma: PrismaClient) {
   };
 }
 
-export async function exportBackup(prisma: PrismaClient) {
+export async function exportBackup(prisma: PrismaClient | Prisma.TransactionClient) {
   const [profile, skills, history, plans, sessions, attempts, recordings, errorEvents, errorPatterns, vocabulary, memories] = await Promise.all([
     prisma.learnerProfile.findUniqueOrThrow({ where: { id: config.learnerId }, select: { id: true, displayName: true, examType: true, nativeLanguage: true, targetOverallBand: true, targetListeningBand: true, targetReadingBand: true, targetWritingBand: true, targetSpeakingBand: true, targetDate: true } }),
     prisma.skillState.findMany({ where: { learnerId: config.learnerId } }),
@@ -613,12 +912,37 @@ export async function resetLearningProgressData(tx: Prisma.TransactionClient) {
 }
 
 export async function resetLearningProgress(prisma: PrismaClient) {
-  const backup = await exportBackup(prisma);
-  const timestamp = new Date().toISOString().replaceAll(':', '-').replaceAll('.', '-');
-  const backupPath = path.join('data', 'backups', `learning-reset-${timestamp}.json`);
-  const absoluteBackupPath = path.join(workspaceRoot, backupPath);
-  await mkdir(path.dirname(absoluteBackupPath), { recursive: true });
-  await writeFile(absoluteBackupPath, JSON.stringify(backup, null, 2), 'utf8');
-  const deleted = await prisma.$transaction(resetLearningProgressData);
+  const { backupPath, deleted } = await prisma.$transaction(async (tx) => {
+    // The no-op write takes SQLite's write lock before any backup reads.
+    await tx.$executeRaw`UPDATE "LearnerProfile" SET "id" = "id" WHERE "id" = ${config.learnerId}`;
+    const backup = {
+      ...await exportBackup(tx),
+      mockSectionTimings: await tx.mockSectionTiming.findMany({
+        where: { session: { learnerId: config.learnerId } },
+        orderBy: [{ enteredAt: 'asc' }, { id: 'asc' }],
+      }),
+    };
+    const timestamp = new Date().toISOString().replaceAll(':', '-').replaceAll('.', '-');
+    const backupPath = path.join('data', 'backups', `learning-reset-${timestamp}-${randomUUID()}.json`);
+    const absoluteBackupPath = path.join(workspaceRoot, backupPath);
+    const stagedBackupPath = `${absoluteBackupPath}.tmp`;
+    await mkdir(path.dirname(absoluteBackupPath), { recursive: true });
+    try {
+      await writeFile(stagedBackupPath, JSON.stringify(backup, null, 2), { encoding: 'utf8', flag: 'wx', flush: true });
+    } catch (error) {
+      if (!(error instanceof Error && 'code' in error && error.code === 'EEXIST')) {
+        await unlink(stagedBackupPath).catch(() => undefined);
+      }
+      throw error;
+    }
+    try {
+      await rename(stagedBackupPath, absoluteBackupPath);
+    } catch (error) {
+      await unlink(stagedBackupPath).catch(() => undefined);
+      throw error;
+    }
+    const deleted = await resetLearningProgressData(tx);
+    return { backupPath, deleted };
+  }, { timeout: 30_000 });
   return { resetAt: new Date().toISOString(), backupPath, deleted };
 }

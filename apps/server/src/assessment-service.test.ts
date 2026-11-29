@@ -4,42 +4,263 @@ const mocks = vi.hoisted(() => ({
   createProvider: vi.fn(),
   getProviderConfig: vi.fn(),
   getWritingExercise: vi.fn(),
+  recoverExpiredWritingAssessments: vi.fn(),
+  refreshStudyPlan: vi.fn(),
   recordAgentRun: vi.fn(),
   structured: vi.fn(),
 }));
 
 vi.mock('@ielts/ai-core', () => ({ createProvider: mocks.createProvider }));
 vi.mock('./agent-log', () => ({ recordAgentRun: mocks.recordAgentRun }));
-vi.mock('./repositories', () => ({ getProviderConfig: mocks.getProviderConfig, getWritingExercise: mocks.getWritingExercise }));
+vi.mock('./repositories', async (importOriginal) => ({
+  ...(await importOriginal()),
+  getProviderConfig: mocks.getProviderConfig,
+  getWritingExercise: mocks.getWritingExercise,
+  recoverExpiredWritingAssessments: mocks.recoverExpiredWritingAssessments,
+}));
+vi.mock('./planner-service', () => ({ refreshStudyPlan: mocks.refreshStudyPlan }));
 
 import { assessSpeakingTranscript, completeWritingSubmission } from './assessment-service';
 
 describe('completeWritingSubmission', () => {
   it('rejects non-practice or inactive sessions before any mutation', async () => {
     const findFirst = vi.fn().mockResolvedValue(null);
+    const transactionDb = { studySession: { findFirst } };
     const prisma = {
-      studySession: { findFirst, update: vi.fn() },
-      assessment: { findFirst: vi.fn(), findUnique: vi.fn() },
-      attempt: { create: vi.fn() },
-      writingSubmission: { create: vi.fn(), findUnique: vi.fn() },
-      $transaction: vi.fn(),
+      $transaction: vi.fn((callback: (tx: typeof transactionDb) => Promise<unknown>) => callback(transactionDb)),
     };
 
-    await expect(completeWritingSubmission(prisma as never, 'diagnostic-session', 'response', 1)).rejects.toThrow('Writing session not found');
+    await expect(completeWritingSubmission(prisma as never, 'diagnostic-session', 'response', 1, 0)).rejects.toThrow('Writing session not found');
 
-    expect(findFirst).toHaveBeenCalledWith({
-      where: {
-        id: 'diagnostic-session',
-        learnerId: 'local-learner',
-        skill: 'WRITING',
-        mode: 'PRACTICE',
-        status: { in: ['CREATED', 'ACTIVE', 'WAITING_FOR_USER'] },
-      },
+    expect(findFirst).toHaveBeenCalledWith({ where: { id: 'diagnostic-session', learnerId: 'local-learner', skill: 'WRITING', mode: 'PRACTICE' } });
+    expect(prisma.$transaction).toHaveBeenCalledOnce();
+  });
+
+  it('allows a completed session for draft 2, but not for draft 1', async () => {
+    const transactionDb = {
+      studySession: { findFirst: vi.fn().mockResolvedValue({ id: 'writing-session', status: 'COMPLETED', metadataJson: '{}', startedAt: new Date() }) },
+      assessment: { findFirst: vi.fn().mockResolvedValue(null) },
+    };
+    const prisma = {
+      $transaction: vi.fn((callback: (tx: typeof transactionDb) => Promise<unknown>) => callback(transactionDb)),
+    };
+
+    await expect(completeWritingSubmission(prisma as never, 'writing-session', 'draft one', 1, 0)).rejects.toThrow('Writing session not found');
+    await expect(completeWritingSubmission(prisma as never, 'writing-session', 'draft two', 2, 0)).rejects.toThrow('Draft 1 must be assessed');
+    expect(transactionDb.studySession.findFirst).toHaveBeenCalledTimes(2);
+  });
+
+  it('rejects a stale saved revision before changing session or assessment state', async () => {
+    vi.resetAllMocks();
+    const attemptFind = vi.fn();
+    const transactionDb = {
+      studySession: { findFirst: vi.fn().mockResolvedValue({ id: 'writing-session', status: 'ACTIVE', metadataJson: '{"exerciseId":"writing-exercise"}' }), updateMany: vi.fn() },
+      assessment: { findFirst: vi.fn().mockResolvedValue(null) },
+      exercise: { findUniqueOrThrow: vi.fn().mockResolvedValue({ id: 'writing-exercise', promptMarkdown: 'Discuss the topic.' }) },
+      writingSubmission: { findUnique: vi.fn().mockResolvedValue({ response: 'saved response', revision: 3 }) },
+      attempt: { findUnique: attemptFind },
+    };
+    const prisma = {
+      $transaction: vi.fn((callback: (tx: typeof transactionDb) => Promise<unknown>) => callback(transactionDb)),
+    };
+
+    await expect(completeWritingSubmission(prisma as never, 'writing-session', 'saved response', 1, 2))
+      .rejects.toMatchObject({ status: 409, code: 'WRITING_DRAFT_STALE_REVISION' });
+
+    expect(attemptFind).not.toHaveBeenCalled();
+    expect(prisma.$transaction).toHaveBeenCalledOnce();
+    expect(transactionDb.studySession.updateMany).not.toHaveBeenCalled();
+  });
+
+  it('retries failed assessment only at saved response revision and recomputes overall band', async () => {
+    vi.resetAllMocks();
+    const response = 'People is affected by pollution.';
+    const session = {
+      id: 'writing-session',
+      skill: 'WRITING',
+      mode: 'PRACTICE',
+      status: 'ACTIVE',
+      metadataJson: '{"exerciseId":"writing-exercise"}',
+      startedAt: new Date('2026-10-01T00:00:00.000Z'),
+    };
+    const submission = { id: 'submission-1', sessionId: session.id, draftNumber: 1, response, revision: 7 };
+    const state = { id: 'writing-state', estimatedBand: 5, confidence: 0.2, evidenceCount: 0 };
+    let attempt: { id: string; answerText: string; metadataJson: string } | null = null;
+    const assessments: Array<Record<string, unknown>> = [];
+    const attemptCreate = vi.fn(async ({ data }: { data: { answerText: string; metadataJson?: string } }) => {
+      attempt = { id: 'attempt-1', answerText: data.answerText, metadataJson: data.metadataJson ?? '{}' };
+      return attempt;
     });
-    expect(prisma.$transaction).not.toHaveBeenCalled();
-    expect(prisma.studySession.update).not.toHaveBeenCalled();
-    expect(prisma.attempt.create).not.toHaveBeenCalled();
-    expect(prisma.writingSubmission.create).not.toHaveBeenCalled();
+    const writingSubmissionCreate = vi.fn(async ({ data }: { data: typeof submission }) => Object.assign(submission, data));
+    const assessmentCreate = vi.fn(async ({ data }: { data: Record<string, unknown> }) => { assessments.push(data); return data; });
+    const errorEventCreate = vi.fn();
+    const errorPatternUpsert = vi.fn();
+    const historyCreate = vi.fn();
+    const skillStateUpdate = vi.fn();
+    const updateSession = vi.fn(async ({ where, data }: { where: { status: string; metadataJson: string }; data: Record<string, unknown> }) => {
+      if (session.status !== where.status || session.metadataJson !== where.metadataJson) return { count: 0 };
+      Object.assign(session, data);
+      return { count: 1 };
+    });
+    const transactionDb = {
+      studySession: {
+        findFirst: vi.fn().mockImplementation(async () => session),
+        updateMany: updateSession,
+      },
+      writingSubmission: {
+        findUnique: vi.fn().mockImplementation(async () => submission),
+        create: writingSubmissionCreate,
+      },
+      assessment: {
+        findFirst: vi.fn().mockImplementation(async ({ where }: { where: { draftNumber: number } }) => assessments.find((item) => item.draftNumber === where.draftNumber) ?? null),
+        create: assessmentCreate,
+      },
+      exercise: { findUniqueOrThrow: vi.fn().mockResolvedValue({ id: 'writing-exercise', promptMarkdown: 'Discuss pollution.' }) },
+      attempt: { create: attemptCreate, findUnique: vi.fn().mockImplementation(async () => attempt) },
+      errorEvent: { create: errorEventCreate },
+      errorPattern: { findUnique: vi.fn().mockResolvedValue(null), upsert: errorPatternUpsert },
+      skillState: { findUniqueOrThrow: vi.fn().mockResolvedValue(state), update: skillStateUpdate },
+      skillAssessmentHistory: { create: historyCreate },
+      agentRun: { create: vi.fn() },
+    };
+    const prisma = {
+      studySession: {
+        findFirst: vi.fn().mockImplementation(async ({ where }: { where: { id: string; status: string; metadataJson: string } }) => (
+          session.id === where.id && session.status === where.status && session.metadataJson === where.metadataJson ? { id: session.id } : null
+        )),
+        updateMany: updateSession,
+      },
+      assessment: {
+        findUnique: vi.fn().mockImplementation(async () => assessments.find((item) => item.draftNumber === 1) ?? null),
+      },
+      $transaction: vi.fn(async (callback: (tx: typeof transactionDb) => Promise<unknown>) => callback(transactionDb)),
+    };
+    mocks.getProviderConfig.mockRejectedValueOnce(new Error('provider configuration unavailable')).mockResolvedValue(null);
+    mocks.createProvider.mockReturnValue({ type: 'MOCK', model: 'writing-test', structured: mocks.structured });
+    mocks.createProvider.mockImplementationOnce(() => { throw new Error('provider creation unavailable'); });
+    mocks.recordAgentRun.mockResolvedValue(undefined);
+    mocks.refreshStudyPlan.mockResolvedValue({ id: 'plan-1' });
+    mocks.structured
+      .mockRejectedValueOnce(new Error('fetch failed'))
+      .mockResolvedValueOnce({
+        overallBand: 3,
+        taskResponse: 6,
+        coherenceCohesion: 6,
+        lexicalResource: 6.5,
+        grammaticalRangeAccuracy: 6.5,
+        confidence: 0.8,
+        strengths: ['Clear position'],
+        priorityProblems: ['Support claims'],
+        evidence: [],
+        recommendedFocus: ['Add examples'],
+      });
+
+    await expect(completeWritingSubmission(prisma as never, session.id, response, 1, 7)).rejects.toThrow('provider configuration unavailable');
+    expect(session.status).toBe('FAILED');
+    expect(attemptCreate).toHaveBeenCalledTimes(1);
+    expect(JSON.parse(attempt!.metadataJson)).toEqual({ writingRevision: 7 });
+
+    await expect(completeWritingSubmission(prisma as never, session.id, `${response} changed`, 1, 7)).rejects.toThrow('different response');
+    submission.revision = 8;
+    const updatesBeforeStaleSubmit = updateSession.mock.calls.length;
+    await expect(completeWritingSubmission(prisma as never, session.id, response, 1, 7))
+      .rejects.toMatchObject({ status: 409, code: 'WRITING_DRAFT_STALE_REVISION' });
+    expect(attemptCreate).toHaveBeenCalledTimes(1);
+    expect(updateSession).toHaveBeenCalledTimes(updatesBeforeStaleSubmit);
+    await expect(completeWritingSubmission(prisma as never, session.id, response, 1, 8)).rejects.toThrow('changed after assessment failed');
+    submission.revision = 7;
+
+    await expect(completeWritingSubmission(prisma as never, session.id, response, 1, 7)).rejects.toThrow('provider creation unavailable');
+    expect(session.status).toBe('FAILED');
+    expect(attemptCreate).toHaveBeenCalledTimes(1);
+
+    const result = await completeWritingSubmission(prisma as never, session.id, response, 1, 7);
+
+    expect(result.assessment.overallBand).toBe(6.5);
+    expect(result.feedback).toContain('6.5');
+    expect(assessments).toHaveLength(1);
+    expect(assessments[0]?.overallBand).toBe(6.5);
+    expect(assessments[0]?.attemptId).toBe('attempt-1');
+    expect(attemptCreate).toHaveBeenCalledTimes(1);
+    expect(writingSubmissionCreate).not.toHaveBeenCalled();
+    expect(result.findings).toHaveLength(3);
+    expect(errorEventCreate).toHaveBeenCalledTimes(result.findings.length);
+    expect(errorPatternUpsert).toHaveBeenCalledTimes(result.findings.length);
+    expect(historyCreate).toHaveBeenCalledTimes(1);
+    expect(skillStateUpdate.mock.calls[0]?.[0].data.estimatedBand).toBe(5.5);
+    const examinerPrompt = mocks.structured.mock.calls[1]![0].messages[0].content as string;
+    expect(examinerPrompt).toContain('"taskResponse":number');
+    expect(examinerPrompt).toContain('"grammaticalRangeAccuracy":number');
+    expect(examinerPrompt).toContain('"evidence":[{"criterion":string,"excerpt":string,"explanation":string}]');
+
+    await expect(completeWritingSubmission(prisma as never, session.id, response, 1, 7)).rejects.toThrow('Writing session not found');
+    expect(assessments).toHaveLength(1);
+    expect(errorEventCreate).toHaveBeenCalledTimes(result.findings.length);
+    expect(errorPatternUpsert).toHaveBeenCalledTimes(result.findings.length);
+    expect(historyCreate).toHaveBeenCalledTimes(1);
+  });
+
+  it('accepts direct submit only at revision zero and persists draft before provider lookup', async () => {
+    vi.resetAllMocks();
+    const response = 'A direct submission without an autosaved draft.';
+    const session = { id: 'writing-session', status: 'ACTIVE', metadataJson: '{"exerciseId":"writing-exercise"}', startedAt: new Date() };
+    const savedSubmission: { current: Record<string, unknown> | null } = { current: null };
+    const savedAttempt: { current: { id: string; answerText: string; metadataJson: string } | null } = { current: null };
+    const attemptCreate = vi.fn(async ({ data }: { data: { answerText: string; metadataJson: string } }) => {
+      const attempt = { id: 'attempt-1', ...data };
+      savedAttempt.current = attempt;
+      return attempt;
+    });
+    const submissionCreate = vi.fn(async ({ data }: { data: Record<string, unknown> }) => {
+      savedSubmission.current = { id: 'submission-1', ...data };
+      return savedSubmission.current;
+    });
+    const update = vi.fn(async ({ where, data }: { where: { status: string; metadataJson: string }; data: Record<string, unknown> }) => {
+      if (session.status !== where.status || session.metadataJson !== where.metadataJson) return { count: 0 };
+      Object.assign(session, data);
+      return { count: 1 };
+    });
+    const transactionDb = {
+      studySession: { findFirst: vi.fn().mockResolvedValue(session), updateMany: update },
+      assessment: { findFirst: vi.fn().mockResolvedValue(null) },
+      writingSubmission: {
+        findUnique: vi.fn().mockImplementation(async () => savedSubmission.current),
+        create: submissionCreate,
+      },
+      attempt: {
+        findUnique: vi.fn().mockImplementation(async () => savedAttempt.current),
+        create: attemptCreate,
+      },
+      exercise: { findUniqueOrThrow: vi.fn().mockResolvedValue({ id: 'writing-exercise', promptMarkdown: 'Discuss the topic.' }) },
+    };
+    const prisma = {
+      studySession: {
+        findFirst: vi.fn().mockImplementation(async ({ where }: { where: { id: string; status: string; metadataJson: string } }) => (
+          session.id === where.id && session.status === where.status && session.metadataJson === where.metadataJson ? { id: session.id } : null
+        )),
+        updateMany: update,
+      },
+      $transaction: vi.fn(async (callback: (tx: typeof transactionDb) => Promise<unknown>) => callback(transactionDb)),
+    };
+    const providerError = new Error('provider configuration unavailable');
+    mocks.getProviderConfig.mockRejectedValue(providerError);
+
+    await expect(completeWritingSubmission(prisma as never, session.id, response, 1, 1))
+      .rejects.toMatchObject({ status: 409, code: 'WRITING_DRAFT_STALE_REVISION' });
+    expect(prisma.$transaction).toHaveBeenCalledOnce();
+    expect(update).not.toHaveBeenCalled();
+
+    await expect(completeWritingSubmission(prisma as never, session.id, response, 1, 0)).rejects.toBe(providerError);
+
+    expect(savedSubmission.current).toMatchObject({ response, revision: 0 });
+    expect(savedAttempt.current?.answerText).toBe(response);
+    expect(JSON.parse(savedAttempt.current!.metadataJson)).toEqual({ writingRevision: 0 });
+    expect(update.mock.calls.map((call) => call[0].data.status)).toEqual(['ASSESSING', 'FAILED']);
+
+    await expect(completeWritingSubmission(prisma as never, session.id, response, 1, 0)).rejects.toBe(providerError);
+    expect(attemptCreate).toHaveBeenCalledTimes(1);
+    expect(submissionCreate).toHaveBeenCalledTimes(1);
+    expect(update.mock.calls.map((call) => call[0].data.status)).toEqual(['ASSESSING', 'FAILED', 'ASSESSING', 'FAILED']);
   });
 });
 
@@ -69,9 +290,9 @@ describe('assessSpeakingTranscript', () => {
     mocks.structured.mockRejectedValueOnce(new Error('temporary provider failure')).mockResolvedValueOnce(assessment);
 
     await expect(assessSpeakingTranscript({} as never, { transcript, prompt: 'Describe your studies.', sessionId: 'speaking-1' })).resolves.toEqual({
-      assessment,
+      assessment: { ...assessment, overallBand: null, fluencyCoherence: null, pronunciation: null },
       provider: { type: 'MOCK', model: 'mock-speaking', promptVersion: 'speaking-examiner-v1' },
-      examinerEstimate: { status: 'UNGRADED', band: 6, confidence: 0.8, evidence: assessment.evidence, provider: 'MOCK', model: 'mock-speaking', promptVersion: 'speaking-examiner-v1' },
+      examinerEstimate: { status: 'UNGRADED', band: null, confidence: 0.8, evidence: assessment.evidence, provider: 'MOCK', model: 'mock-speaking', promptVersion: 'speaking-examiner-v1' },
       tutorFeedback: { nextSteps: ['Extend answers'], strengths: ['Clear idea'] },
     });
     expect(mocks.structured).toHaveBeenCalledTimes(2);

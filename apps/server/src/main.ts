@@ -5,8 +5,9 @@ import path from 'node:path';
 import { z } from 'zod';
 import { createApp } from './app';
 import { config } from './config';
-import { prisma } from './db/client';
-import { ensureLocalData } from './repositories';
+import { databaseFilePath, prisma } from './db/client';
+import { ensureLocalData, recoverExpiredWritingAssessments } from './repositories';
+import { preflightDatabase } from './schema-preflight';
 import { resumeDiagnosticStudyPlanJobs } from './tutor-service';
 
 type CatalogFile = {
@@ -213,9 +214,11 @@ export function attachWebRoutes(app: express.Express, webRoot: string): void {
   });
 }
 
-async function main(): Promise<void> {
-  await prisma.$connect();
+export async function main(): Promise<void> {
+  await preflightDatabase(prisma, databaseFilePath);
   await ensureLocalData(prisma);
+  await recoverExpiredWritingAssessments(prisma);
+  await resumeDiagnosticStudyPlanJobs(prisma);
   const app = createApp(prisma);
   const root = process.env.IEOS_ROOT ? path.resolve(process.env.IEOS_ROOT) : path.resolve(__dirname, '../../../');
   attachLocalContentRoutes(app, path.join(root, 'content', 'source_catalog.json'));
@@ -229,7 +232,6 @@ async function main(): Promise<void> {
     : app.listen(config.port, config.host, () => {
       console.log(`IELTS server listening at http://${config.host}:${config.port}`);
     });
-  void resumeDiagnosticStudyPlanJobs(prisma).catch(() => console.error('Could not resume Tutor plan jobs'));
   const shutdown = async (): Promise<void> => {
     server.close();
     await prisma.$disconnect();

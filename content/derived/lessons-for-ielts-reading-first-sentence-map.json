@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lessons-for-ielts-reading-first-sentence-map",
+  "title": "Build a Paragraph Map by Skimming First Sentences",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Skimming, ordering paragraph summaries, and recognizing passage structure",
+  "objectives": [
+    "Use first-sentence clues to predict each paragraph's role.",
+    "Put short paragraph descriptions into the order used by a passage.",
+    "Distinguish a comparison from a sequence or a list of examples."
+  ],
+  "concepts": [
+    {
+      "name": "Skim first sentences to build a map",
+      "explanation": "Read only the opening sentence of each paragraph first. Record a short role label, such as problem, response, evidence or implication. Then arrange those labels in passage order. This gives you a map before detailed reading; it does not replace checking the paragraph when a question asks for evidence."
+    },
+    {
+      "name": "Follow topic shifts and linking words",
+      "explanation": "Compare each opening with the previous one. Words such as later, however, another group and as a result can signal sequence, contrast, a new example or an outcome. Do not decide from one signal word alone: the paragraph's subject and main action must support the label."
+    },
+    {
+      "name": "Identify the overall structure",
+      "explanation": "After mapping paragraphs, ask how their roles connect. A passage may describe a sequence, compare two situations, or present a claim with reasons. Similar topic words do not prove a comparison; look for two subjects discussed along the same dimension."
+    },
+    {
+      "name": "Worked example",
+      "explanation": "The following mini-text is newly authored. The first sentence of A introduces a problem, B reports a trial and its result, and C describes a possible next step. The role map is therefore problem, evidence, possible response.",
+      "examples": [
+        "A: A small town library found that few residents used its rooms after work.",
+        "B: During a six-week evening trial, attendance rose on four weekdays but stayed low on Fridays.",
+        "C: The library may keep the later schedule if the next term shows a similar pattern.",
+        "Map: unmet need → trial evidence → conditional future decision."
+      ]
+    },
+    {
+      "name": "Difficulty label",
+      "explanation": "Difficulty 5 is an editorial practice label, not an official IELTS band or a score inferred from the source."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall how a topic sentence can introduce a paragraph's main role."},
+    {"type": "teach", "minutes": 6, "instruction": "Use the worked example to label each opening sentence before reading supporting detail."},
+    {"type": "guided", "minutes": 6, "instruction": "Map the problem, evidence and next-step paragraphs, then check whether their order forms a clear chain."},
+    {"type": "independent", "minutes": 8, "instruction": "Answer the five original questions by using paragraph roles, subject shifts and structure clues."},
+    {"type": "review", "minutes": 3, "instruction": "For each answer, explain which opening sentence provides the clue and what detail would still require close reading."}
+  ],
+  "exercises": [
+    {
+      "id": "fm01",
+      "type": "mcq",
+      "prompt": "Read the first sentence of each paragraph. A: A coastal town's repair team wanted to reduce interruptions to the ferry timetable. B: For eight weeks, the team logged delays and found that most occurred during high winds. C: The council will compare next winter's records before choosing a permanent schedule. Which role sequence best maps A–C?",
+      "options": ["Aim → evidence from a trial period → conditional next decision.", "Final decision → background history → unrelated example.", "Two opposing opinions → supporting quotation → conclusion."],
+      "answer": "Aim → evidence from a trial period → conditional next decision.",
+      "explanation": "A states the goal, B reports a measured pattern over a defined period, and C describes a future decision that depends on later records.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING", "part": "Order paragraph descriptions", "difficulty": 5, "band": null,
+        "source": {"sourceId": "src-0d070741998ecb4d", "title": "IELTS Lessons for Reading", "locator": "Education unit, printed p.10: first-sentence skimming and paragraph-description order; skill reference only. Original mini-text and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và ví dụ là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key checked against the three first-sentence roles in this mini-text."},
+        "explanation": "Self-authored answer based only on this original mini-text."
+      }
+    },
+    {
+      "id": "fm02",
+      "type": "mcq",
+      "prompt": "Three first sentences read: A: The garden began with a shortage of shaded places. B: A volunteer group planted trees beside two walking paths. C: Summer counts later showed more visitors using one path, while the other changed little. Which description belongs to paragraph C?",
+      "options": ["A cause of the original shortage.", "A later observation with different results by location.", "A general definition of urban gardens."],
+      "answer": "A later observation with different results by location.",
+      "explanation": "The first sentence reports counts made later and contrasts the two paths. The plantings in B are the earlier action, not C's role.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING", "part": "Identify a paragraph role", "difficulty": 5, "band": null,
+        "source": {"sourceId": "src-0d070741998ecb4d", "title": "IELTS Lessons for Reading", "locator": "Education unit, printed p.10: first-sentence paragraph mapping; skill reference only. Original mini-text and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và ví dụ là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key checked against the first sentence in this mini-text."},
+        "explanation": "Self-authored answer based only on this original mini-text."
+      }
+    },
+    {
+      "id": "fm03",
+      "type": "mcq",
+      "prompt": "Mini-map: Paragraph A describes how a clinic scheduled patients in 2005. Paragraph B describes the same clinic's scheduling in 2025 using the same measure: average waiting time. Paragraph C lists the software training staff received. What is the overall structure of A and B?",
+      "options": ["A comparison of the same measure across two periods.", "A step-by-step procedure followed by its conclusion.", "A list of unrelated examples."],
+      "answer": "A comparison of the same measure across two periods.",
+      "explanation": "Both paragraphs discuss the same setting and measure at different times, which supports a comparison. Paragraph C's training detail is a separate topic.",
+      "difficulty": 5.5,
+      "metadata": {
+        "skill": "READING", "part": "Recognize passage structure", "difficulty": 5.5, "band": null,
+        "source": {"sourceId": "src-0d070741998ecb4d", "title": "IELTS Lessons for Reading", "locator": "Education unit, printed p.10: overall passage structure; skill reference only. Original mini-map and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và ví dụ là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key checked against the two paragraph summaries in this item."},
+        "explanation": "Self-authored answer based only on this original mini-map."
+      }
+    },
+    {
+      "id": "fm04",
+      "type": "mcq",
+      "prompt": "First sentences: A: Several residents supported adding a protected cycle lane. B: A count found that bicycle use rose on two streets after the lane opened. C: On a third street, the count showed little difference. Which description best labels B and C together?",
+      "options": ["Two local observations with different outcomes.", "Proof that every street became safer.", "A description of how the lane was designed."],
+      "answer": "Two local observations with different outcomes.",
+      "explanation": "The sentences give place-specific counts and distinguish two streets from a third. The broader claim about every street or safety is not stated.",
+      "difficulty": 5.5,
+      "metadata": {
+        "skill": "READING", "part": "Map evidence and limits", "difficulty": 5.5, "band": null,
+        "source": {"sourceId": "src-0d070741998ecb4d", "title": "IELTS Lessons for Reading", "locator": "Education unit, printed p.10: skimming for paragraph roles; skill reference only. Original mini-text and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và ví dụ là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key checked against the locations and outcomes stated in this item."},
+        "explanation": "Self-authored answer based only on this original mini-text."
+      }
+    },
+    {
+      "id": "fm05",
+      "type": "mcq",
+      "prompt": "A report's opening sentences describe: A: a fall in evening bus use, B: a timetable change tested on two routes, C: rider counts after the change. Which heading order preserves the text's likely logic?",
+      "options": ["Observed problem → response tested → later evidence.", "Final evidence → later response → original problem.", "Three examples with no connection."],
+      "answer": "Observed problem → response tested → later evidence.",
+      "explanation": "The sequence moves from an initial problem to a response and then to observations after the response. The word 'after' marks the later evidence.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING", "part": "Order paragraph descriptions", "difficulty": 5, "band": null,
+        "source": {"sourceId": "src-0d070741998ecb4d", "title": "IELTS Lessons for Reading", "locator": "Education unit, printed p.10: first-sentence paragraph-description order; skill reference only. Original mini-map and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và ví dụ là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key checked against the order given in this item."},
+        "explanation": "Self-authored answer based only on this original mini-map."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-0d070741998ecb4d"],
+    "locators": [
+      "source-sha256:384bfc38e3f844f5b666eb59f9fa4646cea8ebc1542288a91853546240bac03a",
+      "Lessons for IELTS Reading, Education unit, printed pp.9–10: first-sentence skimming, paragraph description order and passage structure. Skill reference only; all mini-texts, examples and answers in this lesson are newly authored."
+    ],
+    "rightsStatus": "LICENSED",
+    "storagePolicy": "FULL_TEXT_ALLOWED",
+    "method": "manual",
+    "extractorVersion": "local-ocr-pymupdf-tesseract-v1"
+  }
+}

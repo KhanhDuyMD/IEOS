@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "minilibrispeech-listening-dev-clean-micro-001",
+  "title": "Micro-listening: A direct question",
+  "level": "Single-utterance listening practice",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Narrated fiction; dialogue",
+  "objectives": [
+    "Identify the addressee named in one source-verified audiobook utterance."
+  ],
+  "steps": [
+    { "type": "independent", "instruction": "Listen to the complete clip once and answer the detail question." },
+    { "type": "review", "instruction": "Replay the clip and verify the answer against the utterance anchor." }
+  ],
+  "exercises": [
+    {
+      "id": "minilibrispeech-5694-64038-0001-q1",
+      "type": "short-answer",
+      "prompt": "Who does Yank address?",
+      "answer": "Johnny",
+      "explanation": "The matched transcript names Johnny at the end of the utterance; no inference beyond the clip is needed.",
+      "difficulty": 1,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Micro-listening: one audiobook utterance; not a full IELTS mock",
+        "difficulty": 1,
+        "band": null,
+        "source": {
+          "sourceId": "openslr:slr31",
+          "title": "Mini LibriSpeech ASR corpus (OpenSLR SLR31)",
+          "url": "https://www.openslr.org/31/",
+          "locator": "dev-clean-2; utterance 5694-64038-0001; stored at data/content/audio/minilibrispeech-listening/5694-64038-0001.flac; SHA-256 516a135f567b9ea824220da62909ab56b7f4451bd6f3e785503c773f7af0be02"
+        },
+        "rights": {
+          "status": "OPEN_LICENSE",
+          "storagePolicy": "FULL_TEXT_ALLOWED",
+          "licenseName": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "answerKey": {
+          "kind": "transcript",
+          "sourceLocator": "LibriSpeech/dev-clean-2/5694/64038/5694-64038.trans.txt; utterance 5694-64038-0001; full clip 0-3650 ms; anchor: YANK SAYS WHAT YOU DOING JOHNNY"
+        },
+        "explanation": "The addressee is explicitly named in the matching utterance transcript.",
+        "media": {
+          "kind": "audio",
+          "url": "/api/v1/local-content?ref=minilibrispeech-listening/5694-64038-0001.flac",
+          "transcript": "YANK SAYS WHAT YOU DOING JOHNNY",
+          "startMs": 0,
+          "endMs": 3650
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["openslr:slr31"],
+    "locators": [
+      "OpenSLR SLR31: https://www.openslr.org/31/; official info.txt declares license: CC BY 4.0 and lists dev-clean-2.tar.gz as the development archive.",
+      "Official archive: https://www.openslr.org/resources/31/dev-clean-2.tar.gz; official published MD5: 6d7ab67ac6a1d2c993d050e16d61080d (not locally recomputed; archive not fully downloaded).",
+      "Archive member: LibriSpeech/dev-clean-2/5694/64038/5694-64038-0001.flac; paired transcript member: LibriSpeech/dev-clean-2/5694/64038/5694-64038.trans.txt; exact utterance: 5694-64038-0001 YANK SAYS WHAT YOU DOING JOHNNY.",
+      "CC BY 4.0 attribution: Mini LibriSpeech ASR corpus, OpenSLR SLR31, a subset of the LibriSpeech ASR corpus by Vassil Panayotov, Guoguo Chen, Daniel Povey, and Sanjeev Khudanpur. Adaptation: retained one utterance and its supplied transcript; added one original question and answer. Practice item only; not an official IELTS item or full IELTS mock. Local audio SHA-256: 516a135f567b9ea824220da62909ab56b7f4451bd6f3e785503c773f7af0be02."
+    ],
+    "rightsStatus": "OPEN_LICENSE",
+    "storagePolicy": "FULL_TEXT_ALLOWED",
+    "method": "manual",
+    "extractorVersion": "minilibrispeech-pilot-v1"
+  }
+}

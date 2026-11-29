@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "mindset-unit2-reading-detail-practice",
+  "title": "Reading: Locate and Verify a Detail",
+  "level": "unclassified",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Finding stated details",
+  "objectives": [
+    "Locate a relevant passage section using a distinctive keyword.",
+    "Verify a short answer against an explicit statement in the passage."
+  ],
+  "concepts": [
+    {
+      "name": "Locate, then verify",
+      "explanation": "Scan the question for a distinctive term, find the matching section, then reread it closely and check that the answer is supported."
+    }
+  ],
+  "steps": [
+    {
+      "type": "teach",
+      "instruction": "Mark a distinctive name, date, or term in the question. Scan for it, then read the nearby sentences closely before answering.",
+      "minutes": 3
+    },
+    {
+      "type": "independent",
+      "instruction": "Answer the question in one phrase and verify it against the cited passage section.",
+      "minutes": 2
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u2-chocolate-detail-01",
+      "type": "short-answer",
+      "prompt": "Which ingredient did Daniel Peter identify as improving chocolate's flavour and texture?",
+      "answer": "Milk.",
+      "explanation": "The passage links Peter's change to milk; it states the answer directly, without requiring an inference.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Unit 2 Reading, stated-detail practice",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-bd92e743f0ce8055",
+          "title": "Mindset for IELTS Level 2 Skills Modules (2017), Unit 2 Reading",
+          "locator": "Unit 2: Exercise 8; The history of chocolate; final paragraph; 1874 Daniel Peter detail."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Not verified; source catalog marks likely-third-party."
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Unit 2: Exercise 8; The history of chocolate; final paragraph; 1874 Daniel Peter detail."
+        },
+        "explanation": "Original short-answer item; answer self-checked against the cited passage, not an official key."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-bd92e743f0ce8055"],
+    "locators": [
+      "source-sha256:b83011f21424fe0fb510f2845bcb687215d4ca0da33efdccee7c3931624cb392",
+      "sourceId=src-bd92e743f0ce8055; sha256=b83011f21424fe0fb510f2845bcb687215d4ca0da33efdccee7c3931624cb392; file=D:\\IELTS\\Mindset 2\\Mindset for IELTS Level 2 Skills Modules_2017\\Unit 2\\unit 2 - Reading.docx; locator=Unit 2: Exercise 8; The history of chocolate; final paragraph; 1874 Daniel Peter detail."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "hybrid",
+    "extractorVersion": "markitdown 0.1.5; direct DOCX verification",
+    "model": "cx/gpt-6-luna(max)",
+    "promptVersion": "mindset-unit2-reading-practice-v1"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "hacker-writing-task1-bar-chart-overview",
+  "title": "Task 1 Bar Charts: Select the Main Features",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["WRITING"],
+  "topic": "Task 1 bar charts: overview, comparisons, percentages and evidence limits",
+  "objectives": [
+    "Select the largest overall changes instead of listing every bar.",
+    "Compare categories using the values and units shown.",
+    "Avoid describing a trend that the available time points cannot establish."
+  ],
+  "concepts": [
+    {
+      "name": "Choose the main features first",
+      "explanation": "Scan the bars for the highest and lowest values, the biggest gaps and any clear change between periods. An overview should summarize the strongest patterns. Specific values belong in the supporting sentences, not in a list of every bar."
+    },
+    {
+      "name": "Compare like with like",
+      "explanation": "Name the categories being compared and use the unit printed on the chart. If a share rises from 20% to 32%, it increases by 12 percentage points; the relative increase is different. Keep these measures distinct."
+    },
+    {
+      "name": "Stay within the data",
+      "explanation": "Two time points show a difference between those points, not what happened continuously in between. Use 'rose between 2018 and 2023' unless intermediate data supports a description such as steadily or fluctuated."
+    },
+    {
+      "name": "Difficulty label",
+      "explanation": "Difficulty 5 is an editorial practice label, not an official IELTS band or a score inferred from the source."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Check the chart unit and identify the categories before comparing any bars."},
+    {"type": "teach", "minutes": 6, "instruction": "Use the highest, lowest, largest gap and clearest change to choose an overview."},
+    {"type": "guided", "minutes": 6, "instruction": "Compare two values and say whether the difference is a percentage point change or a relative change."},
+    {"type": "independent", "minutes": 8, "instruction": "Answer all five original chart-reading items, using only the displayed data."},
+    {"type": "review", "minutes": 3, "instruction": "Underline the data that supports each statement and remove any claim about unobserved values."}
+  ],
+  "exercises": [
+    {
+      "id": "bc01",
+      "type": "mcq",
+      "prompt": "A bar chart shows recycling rates in three districts (2019 → 2024): North 42% → 58%; South 56% → 54%; East 35% → 49%. Which overview selects the main features?",
+      "options": ["North and East rose, while South changed little; South started highest, but North finished highest.", "Every district rose steadily throughout all five years.", "South finished highest, and East had the largest rate in both years."],
+      "answer": "North and East rose, while South changed little; South started highest, but North finished highest.",
+      "explanation": "The endpoint data supports rises in North and East and a small fall in South. South is highest in 2019; North is highest in 2024. The chart does not show the intervening years.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "WRITING", "part": "Task 1: overview from bar-chart data", "difficulty": 5, "band": null,
+        "source": {"sourceId": "src-34b43d0f266fd9b1", "title": "Hacker IELTS Writing", "locator": "Task 1, Bar Graph section, printed p.62; strategy reference only. Data and item are original."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và dữ liệu là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key checked against the six values in this item."},
+        "explanation": "Self-authored answer based only on the synthetic data displayed in this item."
+      }
+    },
+    {
+      "id": "bc02",
+      "type": "mcq",
+      "prompt": "A bar chart gives the share of households using a service: 2018 = 20%; 2023 = 32%. What is the change in percentage points?",
+      "options": ["12 percentage points", "12 percent of households", "60 percentage points"],
+      "answer": "12 percentage points",
+      "explanation": "Subtract the first percentage from the second: 32 − 20 = 12 percentage points. A 60% relative increase is a different calculation.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "WRITING", "part": "Task 1: report percentage points", "difficulty": 5, "band": null,
+        "source": {"sourceId": "src-34b43d0f266fd9b1", "title": "Hacker IELTS Writing", "locator": "Task 1, Bar Graph section, printed p.62; data-language reference only. Original values and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và dữ liệu là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key calculated from 32% minus 20%."},
+        "explanation": "Self-authored calculation from the values in this item."
+      }
+    },
+    {
+      "id": "bc03",
+      "type": "mcq",
+      "prompt": "A grouped bar chart compares two repair methods: weekday jobs completed were 18 and 25; weekend jobs were 30 and 27. Which comparison is accurate?",
+      "options": ["Method 2 completed more weekday jobs, while Method 1 completed more weekend jobs.", "Method 2 completed more jobs in both periods.", "Both methods completed the same number of jobs on weekends."],
+      "answer": "Method 2 completed more weekday jobs, while Method 1 completed more weekend jobs.",
+      "explanation": "Compare the pair within each period: 25 is above 18 on weekdays, and 30 is above 27 on weekends. This preserves the category distinction.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "WRITING", "part": "Task 1: compare grouped bars", "difficulty": 5, "band": null,
+        "source": {"sourceId": "src-34b43d0f266fd9b1", "title": "Hacker IELTS Writing", "locator": "Task 1, Bar Graph section, printed p.62; category-comparison reference only. Original data and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và dữ liệu là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key checked against all four values in this item."},
+        "explanation": "Self-authored comparison based only on the synthetic values in this item."
+      }
+    },
+    {
+      "id": "bc04",
+      "type": "mcq",
+      "prompt": "A chart shows park visits in 2018 and 2023 only: 1.2 million and 1.8 million. Which sentence stays within the evidence?",
+      "options": ["Visits rose between 2018 and 2023.", "Visits rose steadily every year between 2018 and 2023.", "Visits fluctuated before reaching 1.8 million."],
+      "answer": "Visits rose between 2018 and 2023.",
+      "explanation": "The two endpoints establish an increase over the interval, but give no evidence about each intervening year.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "WRITING", "part": "Task 1: limit trend claims to the data", "difficulty": 5, "band": null,
+        "source": {"sourceId": "src-34b43d0f266fd9b1", "title": "Hacker IELTS Writing", "locator": "Task 1, Bar Graph section, printed p.62; trend-reporting reference only. Original values and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và dữ liệu là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key limited to the two observed endpoints."},
+        "explanation": "Self-authored answer based only on the two values in this item."
+      }
+    },
+    {
+      "id": "bc05",
+      "type": "mcq",
+      "prompt": "A chart records the number of library visits by three age groups in 2022: ages 12–17 = 420; ages 18–29 = 680; ages 30+ = 510. Which summary is best supported?",
+      "options": ["The 18–29 group recorded the most visits, while the 12–17 group recorded the fewest.", "Older people visited the library more often each year.", "Visits increased steadily as age rose."],
+      "answer": "The 18–29 group recorded the most visits, while the 12–17 group recorded the fewest.",
+      "explanation": "The 2022 categories support a highest/lowest comparison. One year's group counts cannot establish an increase over time or a steady age relationship.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "WRITING", "part": "Task 1: identify highest and lowest categories", "difficulty": 5, "band": null,
+        "source": {"sourceId": "src-34b43d0f266fd9b1", "title": "Hacker IELTS Writing", "locator": "Task 1, Bar Graph section, printed p.62; main-feature selection reference only. Original data and item."},
+        "rights": {"status": "RESTRICTED", "storagePolicy": "DERIVED_ONLY", "licenseName": "Nguồn được tham khảo theo quyền sử dụng cục bộ; bài tập và dữ liệu là nội dung mới, không tái phân phối.", "licenseUrl": null},
+        "answerKey": {"kind": "exact", "sourceLocator": "Self-authored key checked against the three 2022 counts in this item."},
+        "explanation": "Self-authored answer based only on the synthetic data displayed in this item."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-34b43d0f266fd9b1"],
+    "locators": [
+      "source-sha256:bb4bf43b175b9aad2cbd6006858d16a7c71937058b829f6cfff519f27a10ca37",
+      "Hacker IELTS Writing, Task 1 Bar Graph section, printed p.62: overview and comparison skill reference only. All chart values, prompts and answers in this lesson are newly authored."
+    ],
+    "rightsStatus": "LICENSED",
+    "storagePolicy": "FULL_TEXT_ALLOWED",
+    "method": "manual",
+    "extractorVersion": "local-ocr-pymupdf-tesseract-v1"
+  }
+}

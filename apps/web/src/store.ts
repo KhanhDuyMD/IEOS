@@ -21,13 +21,21 @@ export type TutorPlanRunStatus = 'QUEUED' | 'RUNNING' | 'TUTOR' | 'FALLBACK' | '
 export type PlanTaskStatus = 'PENDING' | 'IN_PROGRESS' | 'COMPLETED' | 'SKIPPED';
 export type PlanTaskAction = 'start' | 'complete' | 'skip';
 type DiagnosticPlanJob = { status?: unknown; fallbackReason?: unknown; plan?: unknown };
+export class TutorPlanFailedError extends Error {
+  constructor(message: string) {
+    super(message);
+    this.name = 'TutorPlanFailedError';
+  }
+}
 export type DueQueueItem = { kind: string; id: string; skill: Skill | null; title: string; reason: string; minutes: number; priority: number };
-export type TutorJobCenter = { id: string; diagnosticId: string; status: TutorPlanRunStatus; attempts: number; fallbackReason: string | null; provider: string | null; model: string | null; runStatus: string | null; latencyMs: number | null; runError: string | null };
+export type TutorJobCenter = { id: string; diagnosticId: string; status: TutorPlanRunStatus; attempts: number; canRerun: boolean; fallbackReason: string | null; provider: string | null; model: string | null; runStatus: string | null; latencyMs: number | null; runError: string | null };
 export type SpeakingEvidenceItem = { id: string; sessionId?: string; part?: string; clipId?: string; captionId?: string; targetText?: string; status?: string; audioRef?: string | null; transcript: string | null; originalTranscript: string | null; editedTranscript: string | null; wordCount: number; durationMs: number | null; wordsPerMinute: number | null; pronunciation: null | number; createdAt: string };
 
 export type PlanWorkspaceTask = {
   id: string;
   kind: 'LESSON' | 'EXERCISE';
+  lessonId?: string;
+  exerciseIds?: string[];
   skill: Skill;
   title: string;
   minutes: number | null;
@@ -37,6 +45,7 @@ export type PlanWorkspaceTask = {
 
 export type PlanWorkspaceSnapshot = {
   planId: string;
+  sessionId?: string;
   status: TutorPlanRunStatus | null;
   fallbackReason: string | null;
   tasks: PlanWorkspaceTask[];
@@ -85,9 +94,17 @@ export type AgentRunConsole = {
 };
 
 type MockAnalyticsSection = 'LISTENING' | 'READING';
-type MockAnalyticsCounts = { correct: number; incorrect: number; total: number; accuracy: number | null };
+type MockAnalyticsCounts = {
+  correct: number;
+  incorrect: number;
+  unanswered: number;
+  invalid: number;
+  total: number;
+  accuracy: number | null;
+  rateLabel: string;
+};
 type MockAnalyticsSummary = MockAnalyticsCounts & { byExerciseType: Array<MockAnalyticsCounts & { exerciseType: string }> };
-type MockAnalyticsHistoryItem = { sessionId: string; submittedAt: string | null; sections: Record<MockAnalyticsSection, MockAnalyticsSummary> };
+type MockAnalyticsHistoryItem = { sessionId: string; status: 'COMPLETED' | 'EXPIRED'; submittedAt: string | null; sections: Record<MockAnalyticsSection, MockAnalyticsSummary> };
 type MockAnalyticsChange = { correctDelta: number; incorrectDelta: number; totalDelta: number; accuracyDelta: number | null };
 
 export type MockAnalytics = {
@@ -112,7 +129,8 @@ export type LocalAssessmentReviewInput = {
   note: string;
   provenance: { reference: string; locator?: string; rubricVersion?: string };
 };
-type WritingSession = { id: string; status: string; goal: string; startedAt: string | null; exercise: WritingExercise | null; draftNumber: number; response: string; wordCount: number; assessment: WritingAssessment | null; findings: Array<Record<string, unknown>>; feedback: string; comparison: WritingComparison | null; assessmentReview: WritingAssessmentReview | null };
+type WritingSession = { id: string; status: string; goal: string; startedAt: string | null; exercise: WritingExercise | null; draftNumber: number; response: string; wordCount: number; revision: number; assessment: WritingAssessment | null; findings: Array<Record<string, unknown>>; feedback: string; comparison: WritingComparison | null; assessmentReview: WritingAssessmentReview | null };
+type WritingDraftSnapshot = { sessionId: string; draftNumber: number; revision: number; wordCount: number };
 class ApiRequestError extends Error {
   constructor(readonly status: number, readonly code: string, message: string) {
     super(message);
@@ -194,12 +212,22 @@ function normalizePlanWorkspace(planId: string, value: unknown): PlanWorkspaceSn
     const firstExercise = Array.isArray(task.exercises) ? record(task.exercises[0]) : {};
     const id = optionalString(task.id ?? task.taskId);
     const title = optionalString(task.title ?? lesson.title ?? firstExercise.title ?? task.objective);
+    const lessonId = optionalString(task.lessonId) ?? optionalString(lesson.id);
+    const exerciseIds = (Array.isArray(task.exerciseIds)
+      ? task.exerciseIds
+      : Array.isArray(task.exercises) ? task.exercises.map((exercise) => record(exercise).id) : [])
+      .flatMap((value) => {
+        const id = optionalString(value);
+        return id ? [id.trim()] : [];
+      });
     const skill = skillValues.includes(task.skill as Skill) ? task.skill as Skill : null;
-    const kind = task.kind === 'LESSON' || task.kind === 'EXERCISE' ? task.kind : Array.isArray(task.exercises) && task.exercises.length ? 'EXERCISE' : optionalString(lesson.id) ? 'LESSON' : 'EXERCISE';
+    const kind = task.kind === 'LESSON' || task.kind === 'EXERCISE' ? task.kind : lessonId ? 'LESSON' : 'EXERCISE';
     if (!id || !title || !skill || !kind) return [];
     return [{
       id,
       kind,
+      lessonId: lessonId ?? undefined,
+      exerciseIds,
       skill,
       title,
       minutes: optionalNumber(task.minutes),
@@ -257,7 +285,221 @@ function isMissingContract(error: unknown): boolean {
 }
 
 const mockSessionStorageKey = 'ieos.mock.sessionId';
+const mockPendingStoragePrefix = 'ieos.mock.pending.';
+const mockTabStorageKey = 'ieos.mock.tabId';
 const mockSaveQueues = new Map<string, Promise<MockSessionSnapshot>>();
+const mockDispatchedSaves = new Map<string, Promise<MockSessionSnapshot>>();
+const mockSaveGenerations = new Map<string, number>();
+const mockExplicitSessionLoads = new Map<string, Promise<MockSessionSnapshot>>();
+const mockSessionRevisions = new Map<string, number>();
+const mockDraftOrders = new Map<string, number>();
+const mockDraftProtection = new Map<string, { order: number; protected: boolean }>();
+const writingDraftSaveQueues = new Map<string, Promise<WritingDraftSnapshot>>();
+const writingDraftRevisions = new Map<string, number>();
+let writingPendingCount = 0;
+let writingRecoveryPromise: Promise<void> | null = null;
+let practiceExerciseListRequest = 0;
+let mockSessionLoadRequest = 0;
+let tutorJobCenterRequestGeneration = 0;
+let tutorJobCenterRequestOwner: string | null = null;
+let mockTabId: string | null = null;
+
+export type MockPendingResponse = { sessionId: string; tabId: string; baseRevision: number | null; order: number; response: MockResponse; protected: boolean };
+
+function isStoredMockResponse(value: unknown): value is MockResponse {
+  const response = record(value);
+  const limits = { LISTENING: 40, READING: 40, WRITING: 2, SPEAKING: 3 } as const;
+  const parts = ['TASK_1', 'TASK_2', 'PART_1', 'PART_2', 'PART_3'];
+  return (Object.keys(limits) as Array<keyof typeof limits>).every((skill) => {
+    const items = response[skill];
+    if (!Array.isArray(items) || items.length > limits[skill]) return false;
+    const ids = new Set<string>();
+    return items.every((entry) => {
+      const item = record(entry);
+      const id = item.exerciseId;
+      if (typeof id !== 'string' || !id.trim() || id.length > 120 || ids.has(id)) return false;
+      ids.add(id);
+      return (item.answer === undefined || (typeof item.answer === 'string' && item.answer.length <= 20000))
+        && (item.transcript === undefined || (typeof item.transcript === 'string' && item.transcript.length <= 20000))
+        && (item.part === undefined || parts.includes(item.part as string));
+    });
+  });
+}
+
+function safeMockResponse(response: MockResponse, includeRecordingRef = false): MockResponse {
+  const items = (entries: MockResponse['LISTENING']) => entries.map((item) => ({
+    exerciseId: item.exerciseId,
+    ...(item.answer === undefined ? {} : { answer: item.answer }),
+    ...(item.transcript === undefined ? {} : { transcript: item.transcript }),
+    ...(includeRecordingRef ? { recordingRef: item.recordingRef } : {}),
+    ...(item.part === undefined ? {} : { part: item.part }),
+  }));
+  return { LISTENING: items(response.LISTENING), READING: items(response.READING), WRITING: items(response.WRITING), SPEAKING: items(response.SPEAKING) };
+}
+
+function currentMockTabId(): string {
+  if (mockTabId) return mockTabId;
+  const createId = () => globalThis.crypto?.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+  try {
+    const existing = typeof window === 'undefined' ? null : window.sessionStorage.getItem(mockTabStorageKey);
+    if (existing && /^[\w-]{1,120}$/.test(existing)) return mockTabId = existing;
+  } catch {
+    // Restricted session storage still gets a per-page identifier.
+  }
+  mockTabId = createId();
+  try { if (typeof window !== 'undefined') window.sessionStorage.setItem(mockTabStorageKey, mockTabId); } catch { /* Tab ID remains in memory. */ }
+  return mockTabId;
+}
+
+function mockPendingSessionPrefix(sessionId: string): string {
+  return `${mockPendingStoragePrefix}${encodeURIComponent(sessionId)}.`;
+}
+
+function mockPendingStorageKey(draft: MockPendingResponse): string {
+  return `${mockPendingSessionPrefix(draft.sessionId)}${encodeURIComponent(draft.tabId)}.${draft.order}.${draft.baseRevision ?? 'null'}`;
+}
+
+function sameMockDraft(left: MockPendingResponse, right: MockPendingResponse): boolean {
+  return left.sessionId === right.sessionId && left.tabId === right.tabId && left.order === right.order && left.baseRevision === right.baseRevision;
+}
+
+function parseMockPendingResponse(value: string, sessionId: string, fallbackTabId?: string): MockPendingResponse | null {
+  try {
+    const draft = record(JSON.parse(value));
+    const tabId = typeof draft.tabId === 'string' && /^[\w-]{1,120}$/.test(draft.tabId) ? draft.tabId : fallbackTabId;
+    if (draft.sessionId !== sessionId || !tabId || !Number.isSafeInteger(draft.order) || Number(draft.order) < 1
+      || (draft.baseRevision !== null && (!Number.isSafeInteger(draft.baseRevision) || Number(draft.baseRevision) < 0))
+      || !isStoredMockResponse(draft.response)) return null;
+    return { sessionId, tabId, baseRevision: draft.baseRevision as number | null, order: Number(draft.order), response: safeMockResponse(draft.response as MockResponse), protected: true };
+  } catch {
+    return null;
+  }
+}
+
+function writeMockPendingResponse(draft: MockPendingResponse): boolean {
+  try {
+    if (typeof window === 'undefined') return false;
+    const { sessionId, tabId, baseRevision, order } = draft;
+    window.localStorage.setItem(mockPendingStorageKey(draft), JSON.stringify({ sessionId, tabId, baseRevision, order, response: safeMockResponse(draft.response) }));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function removeMockPendingResponse(draft: MockPendingResponse): boolean {
+  try {
+    if (typeof window === 'undefined') return false;
+    window.localStorage.removeItem(mockPendingStorageKey(draft));
+    return true;
+  } catch { return false; }
+}
+
+function readMockPendingResponses(sessionId: string): MockPendingResponse[] | undefined {
+  if (typeof window === 'undefined') return undefined;
+  try {
+    const storage = window.localStorage;
+    const prefix = mockPendingSessionPrefix(sessionId);
+    const drafts: MockPendingResponse[] = [];
+    const legacyKey = mockPendingStoragePrefix + encodeURIComponent(sessionId);
+    for (const getLegacyStorage of [() => window.sessionStorage, () => storage]) {
+      try {
+        const legacyStorage = getLegacyStorage();
+        const legacy = legacyStorage.getItem(legacyKey);
+        const parsed = legacy && parseMockPendingResponse(legacy, sessionId, currentMockTabId());
+        if (parsed && writeMockPendingResponse(parsed)) legacyStorage.removeItem(legacyKey);
+      } catch { /* Preserve readable local drafts when legacy storage is unavailable. */ }
+    }
+    for (let index = 0; index < storage.length; index += 1) {
+      const key = storage.key(index);
+      if (!key?.startsWith(prefix)) continue;
+      const value = storage.getItem(key);
+      const draft = value && parseMockPendingResponse(value, sessionId);
+      if (draft && mockPendingStorageKey(draft) === key) drafts.push(draft);
+    }
+    return drafts.sort((left, right) => left.order - right.order || left.tabId.localeCompare(right.tabId));
+  } catch { return undefined; }
+}
+
+export function sameMockResponse(left: MockResponse, right: MockResponse): boolean {
+  return JSON.stringify(safeMockResponse(left)) === JSON.stringify(safeMockResponse(right));
+}
+
+export function shouldReplaceSavedMockResponse(current: MockResponse, saved: MockResponse): boolean {
+  return !sameSavedMockResponse(current, saved);
+}
+
+export function sameSavedMockResponse(left: MockResponse, right: MockResponse): boolean {
+  return JSON.stringify(safeMockResponse(left, true)) === JSON.stringify(safeMockResponse(right, true));
+}
+
+export function preserveSavedMockRecordingRefs(draft: MockResponse, saved: MockResponse): MockResponse {
+  return {
+    ...draft,
+    SPEAKING: draft.SPEAKING.map((item) => {
+      const savedItem = saved.SPEAKING.find((candidate) => candidate.exerciseId === item.exerciseId);
+      return savedItem?.recordingRef && savedItem.answer === item.answer && savedItem.transcript === item.transcript
+        ? { ...item, recordingRef: savedItem.recordingRef }
+        : item;
+    }),
+  };
+}
+
+export function mockResponseToSave(current: MockResponse, saved: MockResponse, pending?: MockResponse, event: 'local-change' | 'save-ack' | 'remote-refresh' | 'pagehide' = 'local-change'): MockResponse | null {
+  if (event === 'remote-refresh') return null;
+  if (event === 'pagehide' && pending) return sameSavedMockResponse(current, pending) ? null : current;
+  return sameSavedMockResponse(current, saved) || (pending !== undefined && sameSavedMockResponse(current, pending)) ? null : current;
+}
+
+export function mockResponseAfterAcknowledgement(current: MockResponse, submitted: MockResponse, saved: MockResponse): MockResponse | null {
+  return sameSavedMockResponse(current, submitted) ? saved : null;
+}
+
+function nextMockPendingResponse(sessionId: string, response: MockResponse, baseRevision: number | undefined): { draft: MockPendingResponse; protected: boolean } {
+  const tabId = currentMockTabId();
+  const orderKey = `${sessionId}:${tabId}`;
+  const storedOrder = (readMockPendingResponses(sessionId) ?? []).filter((item) => item.tabId === tabId).reduce((max, item) => Math.max(max, item.order), 0);
+  const order = Math.max(mockDraftOrders.get(orderKey) ?? 0, storedOrder) + 1;
+  const draft = { sessionId, tabId, baseRevision: baseRevision ?? null, order, response: safeMockResponse(response), protected: false };
+  draft.protected = writeMockPendingResponse(draft);
+  mockDraftOrders.set(orderKey, order);
+  mockDraftProtection.set(orderKey, { order, protected: draft.protected });
+  return { draft, protected: draft.protected };
+}
+
+function refreshMockPendingBaseRevision(draft: MockPendingResponse, baseRevision: number): MockPendingResponse {
+  if (draft.baseRevision === baseRevision) return draft;
+  const current = (readMockPendingResponses(draft.sessionId) ?? []).find((item) => sameMockDraft(item, draft));
+  const updated = { ...(current ?? draft), baseRevision };
+  if (writeMockPendingResponse(updated)) {
+    if (current) removeMockPendingResponse(current);
+    updated.protected = true;
+  } else {
+    updated.protected = false;
+  }
+  mockDraftProtection.set(`${draft.sessionId}:${draft.tabId}`, { order: draft.order, protected: updated.protected });
+  return updated;
+}
+
+const mockDraftProtectionError = 'Bản nháp Mock mới nhất chưa được bảo vệ vì localStorage không khả dụng hoặc đã đầy.';
+
+function mockSaveError(error: unknown, fallback: string, sessionId: string): string {
+  const orderKey = `${sessionId}:${currentMockTabId()}`;
+  const protection = mockDraftProtection.get(orderKey);
+  const message = error instanceof ApiRequestError && error.code === 'MOCK_STALE_REVISION'
+    ? 'Phiên Mock đã thay đổi ở tab khác. Đáp án đang nhập trên tab này vẫn được giữ; hãy sao chép nội dung chưa lưu, rồi tải lại đáp án đã lưu để tiếp tục.'
+    : apiErrorMessage(error, fallback);
+  return protection && protection.order === mockDraftOrders.get(orderKey) && !protection.protected
+    ? `${message} ${mockDraftProtectionError}`
+    : message;
+}
+
+function acknowledgeMockDraft(draft: MockPendingResponse, response: MockResponse): boolean {
+  if (!sameMockResponse(draft.response, response)) return false;
+  if (!draft.protected) return true;
+  const current = readMockPendingResponses(draft.sessionId)?.find((item) => sameMockDraft(item, draft));
+  return Boolean(current && sameMockResponse(current.response, response) && removeMockPendingResponse(current));
+}
 
 function shouldPersistMockSession(session: MockSessionSnapshot): boolean {
   return session.status === 'CREATED' || session.status === 'ACTIVE' || session.status === 'SUBMITTED';
@@ -288,6 +530,7 @@ type AppState = {
   mockReadinessLoading: boolean;
   mockReadinessError: string | null;
   mockSession: MockSessionSnapshot | null;
+  mockPendingResponses: MockPendingResponse[];
   mockSessionLoading: boolean;
   mockSessionError: string | null;
   progress: ProgressSnapshot | null;
@@ -321,6 +564,7 @@ type AppState = {
   practiceExercises: PracticeExerciseSnapshot[];
   practiceLoading: boolean;
   practiceError: string | null;
+  writingPending: boolean;
   dueQueue: DueQueueItem[];
   contentHealth: Record<string, unknown> | null;
   tutorJobCenter: TutorJobCenter | null;
@@ -328,12 +572,13 @@ type AppState = {
   loading: boolean;
   error: string | null;
   loadDashboard: () => Promise<void>;
-  loadMockReadiness: () => Promise<void>;
+  loadMockReadiness: (formId?: string) => Promise<void>;
   prepareMockSession: (options?: MockSessionOptions) => Promise<MockSessionSnapshot>;
   startMockSession: (sessionId: string) => Promise<MockSessionSnapshot>;
-  loadMockSession: (sessionId: string) => Promise<MockSessionSnapshot>;
+  loadMockSession: (sessionId: string, refreshRevision?: boolean) => Promise<MockSessionSnapshot>;
   saveMockResponses: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
   submitMockSession: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
+  discardMockRecovery: (draft: MockPendingResponse) => boolean;
   loadProgress: () => Promise<void>;
   loadProgressReport: () => Promise<ProgressReportSnapshot | null>;
   loadAgentRunConsole: () => Promise<void>;
@@ -350,10 +595,11 @@ type AppState = {
   loadProvider: () => Promise<void>;
   loadWritingExercise: () => Promise<void>;
   loadWritingSession: () => Promise<void>;
+  saveWritingDraft: (sessionId: string, draftNumber: number, response: string) => Promise<WritingDraftSnapshot>;
   reviewWritingAssessment: (id: string, input: LocalAssessmentReviewInput) => Promise<void>;
   calibrateWritingAssessment: (id: string, input: LocalAssessmentReviewInput) => Promise<void>;
   loadPracticeExercise: (skill: Skill) => Promise<void>;
-  loadPracticeExercises: (skill: Skill) => Promise<void>;
+  loadPracticeExercises: (skill: Skill, exerciseIds?: string[]) => Promise<void>;
   loadPracticeLesson: (skill: Skill, exerciseId: string) => Promise<void>;
   submitPracticeAnswer: (skill: Skill, exerciseId: string, input: PracticeAnswerInput) => Promise<PracticeAttemptSnapshot>;
   startDiagnostic: () => Promise<DiagnosticStartSnapshot>;
@@ -361,7 +607,7 @@ type AppState = {
   startDiagnosticRetest: (skill: Skill) => Promise<DiagnosticStartSnapshot>;
   completeDiagnosticRetest: (diagnosticId: string, input: DiagnosticSubmitInput) => Promise<DiagnosticResultSnapshot>;
   loadLatestDiagnostic: () => Promise<void>;
-  createDiagnosticStudyPlan: (diagnosticId?: string) => Promise<StudyPlanSnapshot>;
+  createDiagnosticStudyPlan: (diagnosticId?: string) => Promise<StudyPlanSnapshot | null>;
   clearWritingSession: () => void;
   loadVocabulary: () => Promise<void>;
   loadVocabularyReview: () => Promise<void>;
@@ -377,11 +623,11 @@ type AppState = {
   saveProvider: (input: ProviderConfigInput) => Promise<void>;
   testProvider: (input: ProviderConfigInput) => Promise<{ ok: boolean; message: string }>;
   startWriting: () => Promise<{ id: string }>;
-  submitWriting: (sessionId: string, response: string, draftNumber: number) => Promise<PracticeResult>;
+  submitWriting: (sessionId: string, response: string, draftNumber: number, expectedRevision?: number) => Promise<PracticeResult>;
   sendTutorMessage: (skill: Skill, messages: TutorMessage[]) => Promise<TutorReply>;
 };
 
-async function api<T>(url: string, init?: RequestInit): Promise<T> {
+export async function api<T>(url: string, init?: RequestInit): Promise<T> {
   return parseApiResponse<T>(await fetch(url, { headers: { 'content-type': 'application/json' }, ...init }), 'API request failed');
 }
 
@@ -389,12 +635,13 @@ async function uploadAudio<T>(url: string, blob: Blob): Promise<T> {
   return parseApiResponse<T>(await fetch(url, { method: 'POST', headers: { 'content-type': blob.type || 'audio/webm' }, body: blob }), 'Audio upload failed');
 }
 
-export const useAppStore = create<AppState>((set) => ({
+export const useAppStore = create<AppState>((set, get) => ({
   dashboard: null,
   mockReadiness: null,
   mockReadinessLoading: false,
   mockReadinessError: null,
   mockSession: null,
+  mockPendingResponses: [],
   mockSessionLoading: false,
   mockSessionError: null,
   progress: null,
@@ -429,6 +676,7 @@ export const useAppStore = create<AppState>((set) => ({
   practiceLoading: false,
   practiceError: null,
   dueQueue: [],
+  writingPending: false,
   contentHealth: null,
   tutorJobCenter: null,
   speakingEvidence: null,
@@ -442,10 +690,11 @@ export const useAppStore = create<AppState>((set) => ({
       set({ loading: false, error: error instanceof Error ? error.message : 'Không tải được dữ liệu.' });
     }
   },
-  loadMockReadiness: async () => {
+  loadMockReadiness: async (formId) => {
     set({ mockReadinessLoading: true, mockReadinessError: null });
     try {
-      set({ mockReadiness: await api<MockReadinessSnapshot>('/api/v1/mock/readiness'), mockReadinessLoading: false, mockReadinessError: null, error: null });
+      const query = formId ? '?formId=' + encodeURIComponent(formId) : '';
+      set({ mockReadiness: await api<MockReadinessSnapshot>('/api/v1/mock/readiness' + query), mockReadinessLoading: false, mockReadinessError: null, error: null });
     } catch (error) {
       set({ mockReadinessLoading: false, mockReadinessError: apiErrorMessage(error, 'Không tải được readiness của Mock Test.') });
     }
@@ -453,8 +702,10 @@ export const useAppStore = create<AppState>((set) => ({
   prepareMockSession: async (options = {}) => {
     try {
       const session = await api<MockSessionSnapshot>('/api/v1/mock/sessions', { method: 'POST', body: JSON.stringify({ options, start: false }) });
+      mockSessionLoadRequest += 1;
+      mockSessionRevisions.set(session.id, session.revision);
       persistMockSessionId(session.id);
-      set({ mockSession: session, error: null });
+      set({ mockSession: session, mockSessionLoading: false, error: null });
       return session;
     } catch (error) {
       if (error instanceof ApiRequestError && error.status === 409 && error.code === 'MOCK_NOT_READY') {
@@ -468,43 +719,124 @@ export const useAppStore = create<AppState>((set) => ({
   },
   startMockSession: async (sessionId) => {
     const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/start`, { method: 'POST', body: '{}' });
+    mockSessionLoadRequest += 1;
+    mockSessionRevisions.set(session.id, session.revision);
     persistMockSessionId(session.id);
-    set({ mockSession: session, error: null });
+    set({ mockSession: session, mockSessionLoading: false, error: null });
     return session;
   },
-  loadMockSession: async (sessionId) => {
-    set({ mockSessionLoading: true, mockSessionError: null });
-    try {
-      const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}`);
-      persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
-      set({ mockSession: session, mockSessionLoading: false, mockSessionError: null });
-      return session;
-    } catch (error) {
-      if (error instanceof ApiRequestError && (error.status === 404 || error.status === 410)) {
-        persistMockSessionId(null);
-        set({ mockSession: null, mockSessionLoading: false, mockSessionError: null });
-      } else {
-        set({ mockSessionLoading: false, mockSessionError: apiErrorMessage(error, 'Không tải được trạng thái Mock Test.') });
+  loadMockSession: (sessionId, refreshRevision = false) => {
+    const explicitLoad = mockExplicitSessionLoads.get(sessionId);
+    if (!refreshRevision && explicitLoad) return explicitLoad;
+    const dispatchedSave = refreshRevision ? mockDispatchedSaves.get(sessionId) : undefined;
+    if (refreshRevision) mockSaveGenerations.set(sessionId, (mockSaveGenerations.get(sessionId) ?? 0) + 1);
+    const loadRequest = ++mockSessionLoadRequest;
+    const request = (async () => {
+      set({ mockSessionLoading: true, mockSessionError: null });
+      try {
+        if (dispatchedSave) await dispatchedSave.catch(() => undefined);
+        const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}`);
+        if (loadRequest !== mockSessionLoadRequest) return get().mockSession ?? session;
+        const currentSession = get().mockSession;
+        const knownRevision = Math.max(mockSessionRevisions.get(sessionId) ?? -1, currentSession?.id === sessionId ? currentSession.revision : -1);
+        if (session.revision < knownRevision) {
+          if (loadRequest === mockSessionLoadRequest) set({ mockSessionLoading: false });
+          return get().mockSession?.id === sessionId ? get().mockSession! : session;
+        }
+        if (refreshRevision || !mockSessionRevisions.has(sessionId)) mockSessionRevisions.set(sessionId, session.revision);
+        const stored = readMockPendingResponses(sessionId);
+        const inMemory = get().mockPendingResponses.filter((draft) => draft.sessionId === sessionId && !draft.protected);
+        let pending = stored === undefined ? get().mockPendingResponses.filter((draft) => draft.sessionId === sessionId) : [
+          ...stored,
+          ...inMemory.filter((draft) => !stored.some((item) => sameMockDraft(item, draft))),
+        ];
+        if (stored !== undefined) {
+          for (const draft of stored) {
+            if (draft.baseRevision !== null && draft.baseRevision < session.revision
+              && sameMockResponse(draft.response, session.response) && acknowledgeMockDraft(draft, session.response)) {
+              mockSessionRevisions.set(sessionId, session.revision);
+              pending = pending.filter((item) => !sameMockDraft(item, draft));
+            }
+          }
+        }
+        for (const draft of pending) {
+          const key = `${sessionId}:${draft.tabId}`;
+          mockDraftOrders.set(key, Math.max(mockDraftOrders.get(key) ?? 0, draft.order));
+          mockDraftProtection.set(key, { order: draft.order, protected: draft.protected });
+        }
+        persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
+        set({ mockSession: session, mockPendingResponses: [...get().mockPendingResponses.filter((draft) => draft.sessionId !== sessionId), ...pending], mockSessionLoading: loadRequest === mockSessionLoadRequest ? false : get().mockSessionLoading, mockSessionError: null });
+        return session;
+      } catch (error) {
+        if (loadRequest === mockSessionLoadRequest) {
+          if (error instanceof ApiRequestError && (error.status === 404 || error.status === 410)) {
+            persistMockSessionId(null);
+            set({ mockSession: null, mockSessionLoading: false, mockSessionError: null });
+          } else {
+            set({ mockSessionLoading: false, mockSessionError: apiErrorMessage(error, 'Không tải được trạng thái Mock Test.') });
+          }
+        }
+        throw error;
       }
-      throw error;
+    })();
+    if (refreshRevision) {
+      mockExplicitSessionLoads.set(sessionId, request);
+      const clear = () => { if (mockExplicitSessionLoads.get(sessionId) === request) mockExplicitSessionLoads.delete(sessionId); };
+      void request.then(clear, clear);
     }
+    return request;
   },
   saveMockResponses: (sessionId, response, keepalive = false) => {
+    const saved = nextMockPendingResponse(sessionId, response, mockSessionRevisions.get(sessionId) ?? get().mockSession?.revision);
+    const saveGeneration = mockSaveGenerations.get(sessionId) ?? 0;
+    const duringExplicitLoad = mockExplicitSessionLoads.has(sessionId);
+    set((state) => ({ mockPendingResponses: [...state.mockPendingResponses.filter((draft) => !sameMockDraft(draft, saved.draft)), saved.draft], ...(!saved.protected && state.mockSession?.id === sessionId ? { mockSessionError: mockDraftProtectionError } : {}) }));
     const previous = mockSaveQueues.get(sessionId) ?? Promise.resolve();
-    const request = previous.catch(() => undefined).then(() => api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/responses`, {
-      method: 'PUT',
-      body: JSON.stringify({ response }),
-      keepalive,
-    }));
+    const request = previous.catch(() => undefined).then(async () => {
+      await mockExplicitSessionLoads.get(sessionId)?.catch(() => undefined);
+      if (duringExplicitLoad || saveGeneration !== (mockSaveGenerations.get(sessionId) ?? 0)) {
+        throw new ApiRequestError(409, 'MOCK_SAVE_SUPERSEDED', 'Lần tự động lưu đã bị hủy sau khi tải lại đáp án đã lưu; bản nháp vẫn được giữ để khôi phục.');
+      }
+      const expectedRevision = mockSessionRevisions.get(sessionId) ?? get().mockSession?.revision;
+      if (expectedRevision === undefined) throw new ApiRequestError(409, 'MOCK_REVISION_MISSING', 'Reload the Mock session before saving answers.');
+      const pending = refreshMockPendingBaseRevision(saved.draft, expectedRevision);
+      set((state) => ({ mockPendingResponses: [...state.mockPendingResponses.filter((draft) => !sameMockDraft(draft, saved.draft)), pending] }));
+      const dispatched = api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/responses`, {
+        method: 'PUT',
+        body: JSON.stringify({ response, expectedRevision }),
+        keepalive,
+      });
+      mockDispatchedSaves.set(sessionId, request);
+      try {
+        const session = await dispatched;
+        if (saveGeneration !== (mockSaveGenerations.get(sessionId) ?? 0)) {
+          throw new ApiRequestError(409, 'MOCK_SAVE_SUPERSEDED', 'Lần tự động lưu đã bị hủy sau khi tải lại đáp án đã lưu; bản nháp vẫn được giữ để khôi phục.');
+        }
+        const currentSession = get().mockSession;
+        const currentSessionOwner = currentSession?.id === sessionId;
+        const knownRevision = Math.max(mockSessionRevisions.get(sessionId) ?? -1, currentSessionOwner ? currentSession.revision : -1);
+        if (session.revision < knownRevision) throw new ApiRequestError(409, 'MOCK_STALE_REVISION', 'A newer Mock session version is already loaded.');
+        mockSessionRevisions.set(sessionId, session.revision);
+        const acknowledged = acknowledgeMockDraft(pending, response);
+        if (currentSessionOwner) {
+          persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
+          set((state) => ({
+            mockSession: session,
+            ...(acknowledged ? { mockPendingResponses: state.mockPendingResponses.filter((draft) => !sameMockDraft(draft, pending)), mockSessionError: null } : {}),
+          }));
+        } else if (acknowledged) {
+          set((state) => ({ mockPendingResponses: state.mockPendingResponses.filter((draft) => !sameMockDraft(draft, pending)) }));
+        }
+        return session;
+      } finally {
+        if (mockDispatchedSaves.get(sessionId) === request) mockDispatchedSaves.delete(sessionId);
+      }
+    });
     mockSaveQueues.set(sessionId, request);
     return request
-      .then((session) => {
-        persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
-        set({ mockSession: session, mockSessionError: null });
-        return session;
-      })
       .catch((error) => {
-        set({ mockSessionError: apiErrorMessage(error, 'Không tự động lưu được câu trả lời.') });
+        const message = mockSaveError(error, 'Không tự động lưu được câu trả lời.', sessionId);
+        if (get().mockSession?.id === sessionId) set({ mockSessionError: message });
         throw error;
       })
       .finally(() => {
@@ -512,16 +844,53 @@ export const useAppStore = create<AppState>((set) => ({
       });
   },
   submitMockSession: async (sessionId, response, keepalive = false) => {
+    const submitGeneration = mockSaveGenerations.get(sessionId) ?? 0;
+    const submitDuringExplicitLoad = mockExplicitSessionLoads.has(sessionId);
+    const saved = nextMockPendingResponse(sessionId, response, mockSessionRevisions.get(sessionId) ?? get().mockSession?.revision);
+    set((state) => ({ mockPendingResponses: [...state.mockPendingResponses.filter((draft) => !sameMockDraft(draft, saved.draft)), saved.draft], ...(saved.protected ? {} : { mockSessionError: mockDraftProtectionError }) }));
     try {
-      if (!keepalive) await mockSaveQueues.get(sessionId)?.catch(() => undefined);
-      const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/submit`, { method: 'POST', body: JSON.stringify({ response }), keepalive });
-      persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
-      set({ mockSession: session, mockSessionError: null });
+      await mockSaveQueues.get(sessionId);
+      const explicitLoad = mockExplicitSessionLoads.get(sessionId);
+      if (explicitLoad) await explicitLoad;
+      if (submitDuringExplicitLoad || submitGeneration !== (mockSaveGenerations.get(sessionId) ?? 0)) {
+        throw new ApiRequestError(409, 'MOCK_SUBMIT_SUPERSEDED', 'Lần nộp đã bị hủy sau khi tải lại đáp án đã lưu; bản nháp vẫn được giữ để khôi phục.');
+      }
+      const expectedRevision = mockSessionRevisions.get(sessionId) ?? get().mockSession?.revision;
+      if (expectedRevision === undefined) throw new ApiRequestError(409, 'MOCK_REVISION_MISSING', 'Reload the Mock session before submitting answers.');
+      const pending = refreshMockPendingBaseRevision(saved.draft, expectedRevision);
+      set((state) => ({ mockPendingResponses: [...state.mockPendingResponses.filter((draft) => !sameMockDraft(draft, saved.draft)), pending] }));
+      const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/submit`, { method: 'POST', body: JSON.stringify({ response, expectedRevision }), keepalive });
+      const currentSession = get().mockSession;
+      const currentSessionOwner = currentSession?.id === sessionId;
+      const knownRevision = Math.max(mockSessionRevisions.get(sessionId) ?? -1, currentSessionOwner ? currentSession.revision : -1);
+      if (session.revision >= knownRevision) mockSessionRevisions.set(sessionId, session.revision);
+      const acknowledged = acknowledgeMockDraft(pending, response);
+      if (currentSessionOwner && session.revision >= knownRevision) {
+        persistMockSessionId(shouldPersistMockSession(session) ? session.id : null);
+        set((state) => ({
+          mockSession: session,
+          ...(acknowledged ? { mockPendingResponses: state.mockPendingResponses.filter((draft) => !sameMockDraft(draft, pending)), mockSessionError: null } : {}),
+        }));
+      } else if (acknowledged) {
+        set((state) => ({ mockPendingResponses: state.mockPendingResponses.filter((draft) => !sameMockDraft(draft, pending)) }));
+      }
       return session;
     } catch (error) {
-      set({ mockSessionError: apiErrorMessage(error, 'Không nộp được Mock Test.') });
+      const message = mockSaveError(error, 'Không nộp được Mock Test.', sessionId);
+      if (get().mockSession?.id === sessionId) set({ mockSessionError: message });
       throw error;
     }
+  },
+  discardMockRecovery: (draft) => {
+    const stored = readMockPendingResponses(draft.sessionId);
+    if (draft.protected && (stored === undefined || (stored.some((item) => sameMockDraft(item, draft)) && !removeMockPendingResponse(draft)))) {
+      set({ mockSessionError: 'Không thể xác nhận đã bỏ nháp Mock; hãy thử lại khi localStorage khả dụng.' });
+      return false;
+    }
+    const orderKey = `${draft.sessionId}:${draft.tabId}`;
+    if (mockDraftProtection.get(orderKey)?.order === draft.order) mockDraftProtection.delete(orderKey);
+    set((state) => ({ mockPendingResponses: state.mockPendingResponses.filter((item) => !sameMockDraft(item, draft)), mockSessionError: null }));
+    return true;
   },
   loadProgress: async () => {
     try {
@@ -578,10 +947,12 @@ export const useAppStore = create<AppState>((set) => ({
   updatePlanTask: async (planId, taskId, action) => {
     set({ planWorkspaceLoading: true, planWorkspaceError: null });
     try {
-      await api<unknown>(`/api/v1/plans/tasks/${encodeURIComponent(taskId)}/${action}`, { method: 'POST', body: '{}' });
+      const result = record(await api<unknown>(`/api/v1/plans/tasks/${encodeURIComponent(taskId)}/${action}`, { method: 'POST', body: '{}' }));
+      const sessionId = action === 'start' ? optionalString(result.sessionId) : null;
+      if (action === 'start' && !sessionId) throw new ApiRequestError(502, 'PLAN_SESSION_MISSING', 'Plan task start response did not include sessionId.');
       const workspace = normalizePlanWorkspace(planId, await api<unknown>('/api/v1/plans/daily'));
       set({ planWorkspace: workspace, planWorkspaceLoading: false, planWorkspaceError: null });
-      return workspace;
+      return sessionId ? { ...workspace, sessionId } : workspace;
     } catch (error) {
       const message = isMissingContract(error)
         ? 'Backend chưa cung cấp thao tác checklist cho kế hoạch.'
@@ -606,15 +977,30 @@ export const useAppStore = create<AppState>((set) => ({
     }
   },
   loadTutorJobCenter: async (diagnosticId) => {
+    const requestGeneration = ++tutorJobCenterRequestGeneration;
+    tutorJobCenterRequestOwner = diagnosticId;
     try {
-      set({ tutorJobCenter: await api<TutorJobCenter>(`/api/v1/plans/job-center/${encodeURIComponent(diagnosticId)}`) });
+      const tutorJobCenter = await api<TutorJobCenter>(`/api/v1/plans/job-center/${encodeURIComponent(diagnosticId)}`);
+      if (requestGeneration !== tutorJobCenterRequestGeneration || tutorJobCenterRequestOwner !== diagnosticId) return;
+      set({ tutorJobCenter });
     } catch (error) {
+      if (requestGeneration !== tutorJobCenterRequestGeneration || tutorJobCenterRequestOwner !== diagnosticId) return;
       set({ error: apiErrorMessage(error, 'Không tải được trạng thái Tutor job.') });
     }
   },
   rerunTutorJob: async (diagnosticId) => {
-    await api(`/api/v1/plans/job-center/${encodeURIComponent(diagnosticId)}/rerun`, { method: 'POST', body: '{}' });
-    await useAppStore.getState().loadTutorJobCenter(diagnosticId);
+    try {
+      const rerun = await api<Pick<TutorJobCenter, 'id' | 'diagnosticId' | 'status' | 'attempts' | 'fallbackReason'>>(`/api/v1/plans/job-center/${encodeURIComponent(diagnosticId)}/rerun`, { method: 'POST', body: '{}' });
+      if (tutorJobCenterRequestOwner === diagnosticId) tutorJobCenterRequestGeneration += 1;
+      const current = get().tutorJobCenter;
+      if (current?.diagnosticId === diagnosticId && rerun.diagnosticId === diagnosticId) {
+        set({ tutorJobCenter: { ...current, ...rerun, canRerun: false, provider: null, model: null, runStatus: null, latencyMs: null, runError: null } });
+      }
+    } finally {
+      if (tutorJobCenterRequestOwner === null || tutorJobCenterRequestOwner === diagnosticId) {
+        await useAppStore.getState().loadTutorJobCenter(diagnosticId);
+      }
+    }
   },
   loadSpeakingEvidence: async () => {
     try {
@@ -658,12 +1044,25 @@ export const useAppStore = create<AppState>((set) => ({
       set({ practiceLoading: false, practiceError: error instanceof Error ? error.message : 'Không tải được bài luyện.' });
     }
   },
-  loadPracticeExercises: async (skill) => {
+  loadPracticeExercises: async (skill, exerciseIds) => {
+    const requestId = ++practiceExerciseListRequest;
     set({ practiceLoading: true, practiceError: null, practiceExercise: null, practiceExercises: [] });
+    if (exerciseIds?.length === 0) {
+      set({ practiceLoading: false, practiceError: 'Nhiệm vụ kế hoạch không có bài tập được phân bổ.' });
+      return;
+    }
     try {
       const result = await api<{ exercises: PracticeExerciseSnapshot[] }>(`/api/v1/practice/skills/${skill}/exercises`);
-      set({ practiceExercises: result.exercises, practiceExercise: result.exercises[0] ?? null, practiceLoading: false });
+      if (requestId !== practiceExerciseListRequest) return;
+      const exercises = exerciseIds ? result.exercises.filter((exercise) => exerciseIds.includes(exercise.id)) : result.exercises;
+      set({
+        practiceExercises: exercises,
+        practiceExercise: exercises[0] ?? null,
+        practiceLoading: false,
+        practiceError: exerciseIds && !exercises.length ? 'Không tìm thấy bài tập được phân bổ trong kho luyện tập.' : null,
+      });
     } catch (error) {
+      if (requestId !== practiceExerciseListRequest) return;
       set({ practiceLoading: false, practiceError: error instanceof Error ? error.message : 'Không tải được danh sách bài luyện.' });
     }
   },
@@ -680,12 +1079,48 @@ export const useAppStore = create<AppState>((set) => ({
   },
   submitPracticeAnswer: (skill, exerciseId, input) =>
     api<PracticeAttemptSnapshot>(`/api/v1/practice/skills/${skill}/exercises/${exerciseId}/attempts`, { method: 'POST', body: JSON.stringify(input) }),
-  loadWritingSession: async () => {
-    try {
-      set({ writingSession: await api<WritingSession | null>('/api/v1/practice/writing/sessions/latest') });
-    } catch (error) {
-      set({ error: error instanceof Error ? error.message : 'Không tải được phiên Writing.' });
-    }
+  loadWritingSession: () => {
+    if (writingRecoveryPromise) return writingRecoveryPromise;
+    const recovery = Promise.resolve().then(async () => {
+      try {
+        const writingSession = await api<WritingSession | null>('/api/v1/practice/writing/sessions/latest');
+        if (writingSession) writingDraftRevisions.set(`${writingSession.id}:${writingSession.draftNumber}`, writingSession.revision);
+        set({ writingSession });
+      } catch (error) {
+        set({ error: error instanceof Error ? error.message : 'Không tải được phiên Writing.' });
+      } finally {
+        if (writingRecoveryPromise === recovery) writingRecoveryPromise = null;
+        writingPendingCount = Math.max(0, writingPendingCount - 1);
+        set({ writingPending: writingPendingCount > 0 });
+      }
+    });
+    writingRecoveryPromise = recovery;
+    writingPendingCount += 1;
+    set({ writingPending: true });
+    return recovery;
+  },
+  saveWritingDraft: (sessionId, draftNumber, response) => {
+    writingPendingCount += 1;
+    set({ writingPending: true });
+    const key = `${sessionId}:${draftNumber}`;
+    const previous = writingDraftSaveQueues.get(key) ?? Promise.resolve({ sessionId, draftNumber, revision: 0, wordCount: 0 });
+    const request = previous.catch(() => undefined).then(async () => {
+      const writingSession = get().writingSession;
+      const expectedRevision = writingDraftRevisions.get(key)
+        ?? (writingSession?.id === sessionId && writingSession.draftNumber === draftNumber ? writingSession.revision : 0);
+      const snapshot = await api<WritingDraftSnapshot>(`/api/v1/practice/writing/sessions/${encodeURIComponent(sessionId)}/drafts/${draftNumber}`, {
+        method: 'PUT',
+        body: JSON.stringify({ response, expectedRevision }),
+      });
+      writingDraftRevisions.set(key, snapshot.revision);
+      return snapshot;
+    });
+    writingDraftSaveQueues.set(key, request);
+    return request.finally(() => {
+      if (writingDraftSaveQueues.get(key) === request) writingDraftSaveQueues.delete(key);
+      writingPendingCount = Math.max(0, writingPendingCount - 1);
+      set({ writingPending: writingPendingCount > 0 });
+    });
   },
   reviewWritingAssessment: async (id, input) => {
     await api(`/api/v1/assessments/${encodeURIComponent(id)}/review`, { method: 'POST', body: JSON.stringify({ kind: 'LOCAL_REVIEW', ...input, provenance: { origin: 'LOCAL', ...input.provenance } }) });
@@ -695,7 +1130,10 @@ export const useAppStore = create<AppState>((set) => ({
     await api(`/api/v1/assessments/${encodeURIComponent(id)}/calibrate`, { method: 'POST', body: JSON.stringify({ kind: 'LOCAL_CALIBRATION', ...input, provenance: { origin: 'LOCAL', ...input.provenance } }) });
     await useAppStore.getState().loadWritingSession();
   },
-  clearWritingSession: () => set({ writingSession: null }),
+  clearWritingSession: () => {
+    if (writingRecoveryPromise) return;
+    set({ writingSession: null });
+  },
   loadVocabulary: async () => {
     try {
       const result = await api<{ items: VocabularyItemSnapshot[] }>('/api/v1/vocabulary');
@@ -773,11 +1211,43 @@ export const useAppStore = create<AppState>((set) => ({
     set({ provider: result.provider });
   },
   testProvider: (input) => api<{ ok: boolean; message: string }>('/api/v1/settings/provider/test', { method: 'POST', body: JSON.stringify(input) }),
-  startWriting: () => api<{ id: string }>('/api/v1/practice/writing/sessions', { method: 'POST', body: '{}' }),
-  submitWriting: async (sessionId, response, draftNumber) => {
-    const result = await api<PracticeResult>(`/api/v1/practice/writing/sessions/${sessionId}/submit`, { method: 'POST', body: JSON.stringify({ response, draftNumber }) });
-    await useAppStore.getState().loadWritingSession();
-    return result;
+  startWriting: async () => {
+    if (writingRecoveryPromise) {
+      await writingRecoveryPromise;
+      const recovered = get().writingSession;
+      if (recovered && !recovered.comparison) {
+        return { id: recovered.id };
+      }
+    }
+    writingPendingCount += 1;
+    set({ writingPending: true });
+    try {
+      const session = await api<{ id: string }>('/api/v1/practice/writing/sessions', { method: 'POST', body: '{}' });
+      writingDraftRevisions.set(`${session.id}:1`, 0);
+      set({ writingSession: null });
+      return session;
+    } finally {
+      writingPendingCount = Math.max(0, writingPendingCount - 1);
+      set({ writingPending: writingPendingCount > 0 });
+    }
+  },
+  submitWriting: async (sessionId, response, draftNumber, expectedRevision) => {
+    writingPendingCount += 1;
+    set({ writingPending: true });
+    try {
+      const key = `${sessionId}:${draftNumber}`;
+      const pendingSave = writingDraftSaveQueues.get(key);
+      if (pendingSave) await pendingSave;
+      const revision = expectedRevision ?? writingDraftRevisions.get(key)
+        ?? (get().writingSession?.id === sessionId && get().writingSession?.draftNumber === draftNumber ? get().writingSession?.revision : 0)
+        ?? 0;
+      const result = await api<PracticeResult>(`/api/v1/practice/writing/sessions/${sessionId}/submit`, { method: 'POST', body: JSON.stringify({ response, draftNumber, expectedRevision: revision }) });
+      await useAppStore.getState().loadWritingSession();
+      return result;
+    } finally {
+      writingPendingCount = Math.max(0, writingPendingCount - 1);
+      set({ writingPending: writingPendingCount > 0 });
+    }
   },
   sendTutorMessage: (skill, messages) =>
     api<TutorReply>('/api/v1/tutor/chat', { method: 'POST', body: JSON.stringify({ skill, messages }) }),
@@ -794,7 +1264,10 @@ export const useAppStore = create<AppState>((set) => ({
     for (let attempt = 0; attempt < 30; attempt += 1) {
       job = await api<DiagnosticPlanJob>(`/api/v1/plans/from-diagnostic/${encodeURIComponent(diagnosticId ?? '')}`);
       const status = tutorPlanRunStatuses.includes(job.status as TutorPlanRunStatus) ? job.status as TutorPlanRunStatus : null;
-      if (status === 'FAILED') throw new Error(optionalString(job.fallbackReason) ?? 'Tutor không tạo được kế hoạch.');
+      if (status === 'FAILED') {
+        if (diagnosticId) await useAppStore.getState().loadTutorJobCenter(diagnosticId);
+        throw new TutorPlanFailedError(optionalString(job.fallbackReason) ?? 'Tutor không tạo được kế hoạch.');
+      }
       if (status === 'TUTOR' || status === 'FALLBACK') {
         if (!isStudyPlanSnapshot(job.plan)) throw new Error('Tutor trả về kế hoạch không hợp lệ.');
         const plan = job.plan;
@@ -804,6 +1277,7 @@ export const useAppStore = create<AppState>((set) => ({
       }
       if (attempt < 29) await new Promise((resolve) => setTimeout(resolve, 500));
     }
+    if (job.status === 'QUEUED' || job.status === 'RUNNING') return null;
     throw new Error('Hết thời gian chờ Tutor tạo kế hoạch.');
   },
   loadLatestDiagnostic: async () => {

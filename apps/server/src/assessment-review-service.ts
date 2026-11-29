@@ -32,7 +32,18 @@ export type AssessmentTransitionResult = {
   feedbackMarkdown: string;
 };
 
+export class AssessmentCalibrationUnavailableError extends Error {
+  readonly status = 409;
+  readonly code = 'ASSESSMENT_CALIBRATION_UNAVAILABLE';
+
+  constructor() {
+    super('Assessment calibration requires a validated independent rubric.');
+    this.name = 'AssessmentCalibrationUnavailableError';
+  }
+}
+
 const assessmentIdSchema = text(120);
+const learnerIdSchema = text(120);
 
 type AssessmentRow = {
   id: string;
@@ -53,16 +64,18 @@ function parseEvidence(value: string): unknown[] {
 
 async function transitionAssessment(
   prisma: PrismaClient,
+  learnerId: string,
   id: string,
   input: unknown,
   schema: typeof localReviewInputSchema | typeof localCalibrationInputSchema,
   expected: AssessmentCalibrationStatus,
   target: AssessmentCalibrationStatus,
 ): Promise<AssessmentTransitionResult> {
+  const scopedLearnerId = learnerIdSchema.parse(learnerId);
   const assessmentId = assessmentIdSchema.parse(id);
   const parsed = schema.parse(input);
-  const assessment = await prisma.assessment.findUnique({
-    where: { id: assessmentId },
+  const assessment = await prisma.assessment.findFirst({
+    where: { id: assessmentId, session: { learnerId: scopedLearnerId } },
     select: { id: true, calibrationStatus: true, evidenceJson: true, feedbackMarkdown: true },
   }) as AssessmentRow | null;
   if (!assessment) throw new Error('Assessment not found');
@@ -82,7 +95,9 @@ async function transitionAssessment(
   ]);
   const feedbackMarkdown = parsed.feedbackMarkdown ?? assessment.feedbackMarkdown;
   const updated = await prisma.assessment.updateMany({
-    where: assessment.calibrationStatus === null ? { id: assessmentId } : { id: assessmentId, calibrationStatus: expected },
+    where: assessment.calibrationStatus === null
+      ? { id: assessmentId, session: { learnerId: scopedLearnerId } }
+      : { id: assessmentId, session: { learnerId: scopedLearnerId }, calibrationStatus: expected },
     data: { calibrationStatus: target, evidenceJson, feedbackMarkdown },
   });
   if (updated.count !== 1) throw new Error('Assessment changed before transition');
@@ -90,10 +105,14 @@ async function transitionAssessment(
   return { id: assessmentId, calibrationStatus: target, evidenceJson, feedbackMarkdown };
 }
 
-export function reviewAssessment(prisma: PrismaClient, id: string, input: unknown): Promise<AssessmentTransitionResult> {
-  return transitionAssessment(prisma, id, input, localReviewInputSchema, 'UNGRADED', 'REVIEWED');
+export function reviewAssessment(prisma: PrismaClient, learnerId: string, id: string, input: unknown): Promise<AssessmentTransitionResult> {
+  return transitionAssessment(prisma, learnerId, id, input, localReviewInputSchema, 'UNGRADED', 'REVIEWED');
 }
 
-export function calibrateAssessment(prisma: PrismaClient, id: string, input: unknown): Promise<AssessmentTransitionResult> {
-  return transitionAssessment(prisma, id, input, localCalibrationInputSchema, 'REVIEWED', 'CALIBRATED');
+export async function calibrateAssessment(prisma: PrismaClient, learnerId: string, id: string, input: unknown): Promise<AssessmentTransitionResult> {
+  void prisma;
+  learnerIdSchema.parse(learnerId);
+  assessmentIdSchema.parse(id);
+  localCalibrationInputSchema.parse(input);
+  throw new AssessmentCalibrationUnavailableError();
 }

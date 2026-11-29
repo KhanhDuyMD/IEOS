@@ -36,11 +36,11 @@ export type WritingAssessment = z.infer<typeof writingAssessmentSchema>;
 const speakingBandSchema = z.number().min(0).max(9).refine((value) => Number.isInteger(value * 2), 'Band must use 0.5 increments');
 
 export const speakingAssessmentSchema = z.object({
-  overallBand: speakingBandSchema,
-  fluencyCoherence: speakingBandSchema,
+  overallBand: speakingBandSchema.nullable(),
+  fluencyCoherence: speakingBandSchema.nullable(),
   lexicalResource: speakingBandSchema,
   grammaticalRangeAccuracy: speakingBandSchema,
-  pronunciation: speakingBandSchema,
+  pronunciation: speakingBandSchema.nullable(),
   confidence: z.number().min(0).max(1),
   strengths: z.array(z.string()).max(5),
   priorityProblems: z.array(z.string()).max(5),
@@ -112,6 +112,7 @@ export type SttTranscript = z.infer<typeof sttTranscriptSchema>;
 
 export const practiceAnswerSchema = z.object({
   answer: z.string().trim().min(1).max(20000),
+  sessionId: z.string().trim().min(1).max(120).optional(),
 });
 export type PracticeAnswerInput = z.infer<typeof practiceAnswerSchema>;
 
@@ -250,7 +251,12 @@ export const mockResponseSchema = z.object({
 });
 export type MockResponse = z.infer<typeof mockResponseSchema>;
 
-export const mockResponseRequestSchema = z.object({ response: mockResponseSchema });
+export const mockSessionRevisionSchema = z.number().int().nonnegative().max(Number.MAX_SAFE_INTEGER);
+
+export const mockResponseRequestSchema = z.object({
+  response: mockResponseSchema,
+  expectedRevision: mockSessionRevisionSchema,
+}).strict();
 export type MockResponseRequest = z.infer<typeof mockResponseRequestSchema>;
 
 export const mockSessionOptionsSchema = z.object({
@@ -267,7 +273,10 @@ export const mockSessionCreateRequestSchema = z.union([
 ]);
 export type MockSessionCreateRequest = z.infer<typeof mockSessionCreateRequestSchema>;
 
-export const mockLeaveRequestSchema = z.object({ response: mockResponseSchema.optional() }).strict();
+export const mockLeaveRequestSchema = z.object({
+  response: mockResponseSchema.optional(),
+  expectedRevision: mockSessionRevisionSchema,
+}).strict();
 export type MockLeaveRequest = z.infer<typeof mockLeaveRequestSchema>;
 
 const mockSectionCountsShape = {
@@ -357,8 +366,34 @@ export type MockReadinessSnapshot = {
   blockers: string[];
 };
 
+export type LessonRoadmapMetadata = {
+  courseId: 'ielts-5-to-7';
+  stage: 1 | 2 | 3;
+  order: number;
+  fromBand: number;
+  toBand: number;
+  minutes: number;
+  prerequisites: string[];
+  checkpoint: string;
+};
+export type LessonRoadmapSummary = {
+  id: string;
+  title: string;
+  skill: Skill;
+  objectives: string[];
+  roadmap: LessonRoadmapMetadata;
+  exerciseCount: number;
+  status: 'NOT_STARTED' | 'IN_PROGRESS' | 'COMPLETED';
+};
+export type LessonRoadmapDetail = LessonRoadmapSummary & {
+  bodyMarkdown: string;
+  references: Array<{ sourceId: string; title: string; sha256: string | null; locator: string }>;
+  exercises: Array<{ id: string; type: string; prompt: string; options: string[] }>;
+};
+
 export type MockSessionSnapshot = {
   id: string;
+  revision: number;
   status: 'CREATED' | 'ACTIVE' | 'EXPIRED' | 'SUBMITTED';
   options: MockSessionOptions;
   startedAt: string | null;
@@ -373,6 +408,7 @@ export type MockSessionSnapshot = {
 
 export const mockSessionSnapshotSchema = z.object({
   id: z.string().min(1),
+  revision: mockSessionRevisionSchema,
   status: z.enum(['CREATED', 'ACTIVE', 'EXPIRED', 'SUBMITTED']),
   options: mockSessionOptionsSchema.default({}),
   startedAt: z.string().datetime().nullable(),
