@@ -16,6 +16,12 @@ import type {
   MockStimulusRef,
   SpeakingAssessment,
 } from '@ielts/shared';
+import {
+  isPairInEitherOrderMode,
+  parsePairInEitherOrderKey,
+  scorePairInEitherOrderEntries,
+  type PairInEitherOrderExercise,
+} from '@ielts/core';
 import { mockResponseSchema, mockResultSchema, mockSessionOptionsSchema, mockSessionRevisionSchema, mockSkills } from '@ielts/shared';
 import { assessSpeakingTranscript } from './assessment-service';
 import { config } from './config';
@@ -234,6 +240,10 @@ function exercisePart(exercise: MockExercise): MockPart | null {
 
 function hasAnswerKey(exercise: MockExercise): boolean {
   const raw = parseJson<Record<string, unknown>>(exercise.answerKeyJson, {});
+  const payload = parseJson<Record<string, unknown>>(exercise.payloadJson, {});
+  if (isPairInEitherOrderMode(raw, payload)) {
+    return parsePairInEitherOrderKey(raw, payload) !== null;
+  }
   const value = raw.answer ?? raw.answers ?? raw.acceptedAnswers;
   const values = Array.isArray(value) ? value : [value];
   return values.length > 0 && values.every((item) => typeof item === 'string' ? Boolean(item.trim()) : typeof item === 'number' && Number.isFinite(item));
@@ -287,6 +297,40 @@ function objectiveAnswerCorrectness(exercise: MockExercise, item: MockResponse['
   if (!answer) return null;
   const keys = answerKeyValues(exercise);
   return keys.length ? keys.includes(normalizeAnswer(answer)) : null;
+}
+
+function scoreObjectiveSkill(
+  exercises: readonly MockExercise[],
+  items: readonly MockResponse['LISTENING'][number][],
+): Map<string, boolean | null> {
+  const scores = new Map<string, boolean | null>();
+  const pairExercises: PairInEitherOrderExercise[] = [];
+  const standardById = new Map<string, MockExercise>();
+
+  for (const exercise of exercises) {
+    const raw = parseJson<Record<string, unknown>>(exercise.answerKeyJson, {});
+    const payload = parseJson<Record<string, unknown>>(exercise.payloadJson, {});
+    if (isPairInEitherOrderMode(raw, payload)) {
+      const parsed = parsePairInEitherOrderKey(raw, payload);
+      if (parsed) pairExercises.push({ id: exercise.id, ...parsed });
+      else scores.set(exercise.id, null);
+    } else {
+      standardById.set(exercise.id, exercise);
+    }
+  }
+
+  if (pairExercises.length > 0) {
+    for (const [exerciseId, isCorrect] of scorePairInEitherOrderEntries(pairExercises, items)) {
+      scores.set(exerciseId, isCorrect);
+    }
+  }
+
+  for (const item of items) {
+    const exercise = standardById.get(item.exerciseId);
+    if (exercise) scores.set(item.exerciseId, objectiveAnswerCorrectness(exercise, item));
+  }
+
+  return scores;
 }
 
 function hasResponseContent(item: MockResponse['LISTENING'][number]): boolean {
@@ -857,6 +901,7 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
   const sections = {} as Record<MockSkill, MockSectionResult>;
   for (const skill of mockSkills) {
     const byId = new Map(exercises[skill].map((exercise) => [exercise.id, exercise]));
+    const objectiveScores = skill === 'LISTENING' || skill === 'READING' ? scoreObjectiveSkill(exercises[skill], response[skill]) : null;
     let answered = 0;
     let invalid = 0;
     let correct = 0;
@@ -870,7 +915,7 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
           if (hasResponseContent(item)) invalid += 1;
           continue;
         }
-        const score = objectiveAnswerCorrectness(exercise, item);
+        const score = objectiveScores?.get(item.exerciseId) ?? null;
         if (score === null) {
           invalid += 1;
           continue;
@@ -914,12 +959,11 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
 
 async function persistAttempts(tx: Prisma.TransactionClient, sessionId: string, response: MockResponse, questionIds: Record<MockSkill, string[]>, submittedAt: Date | null, exercises: Record<MockSkill, MockExercise[]>): Promise<void> {
   const order = mockSkills.flatMap((skill) => questionIds[skill]);
-  const byId = new Map(mockSkills.flatMap((skill) => exercises[skill].map((exercise) => [exercise.id, exercise] as const)));
   for (const skill of mockSkills) {
+    const objectiveScores = skill === 'LISTENING' || skill === 'READING' ? scoreObjectiveSkill(exercises[skill], response[skill]) : null;
     for (const item of response[skill]) {
       const draftNumber = order.indexOf(item.exerciseId) + 1;
-      const exercise = byId.get(item.exerciseId);
-      const isCorrect = (skill === 'LISTENING' || skill === 'READING') && exercise ? objectiveAnswerCorrectness(exercise, item) : null;
+      const isCorrect = objectiveScores ? (objectiveScores.get(item.exerciseId) ?? null) : null;
       await tx.attempt.upsert({
         where: { sessionId_draftNumber: { sessionId, draftNumber } },
         update: { answerText: item.answer ?? item.transcript ?? null, answerJson: JSON.stringify(item), isCorrect, submittedAt, metadataJson: JSON.stringify({ mock: true, skill }) },

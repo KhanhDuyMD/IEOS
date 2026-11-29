@@ -11,6 +11,7 @@
     "typecheck": "pnpm -r exec tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
+    "test:e2e": "playwright test",
     "db:generate": "tsx scripts/database.ts generate",
     "db:prepare": "tsx scripts/database.ts prepare",
     "db:push": "tsx scripts/database.ts push",

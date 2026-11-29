@@ -105,6 +105,28 @@ def question_id(question: dict[str, Any]) -> str:
     return ""
 
 
+def parse_pair_in_either_order(question: dict[str, Any]) -> tuple[tuple[str, str], tuple[str, str]] | None:
+    if question.get("answerMode") != "PAIR_IN_EITHER_ORDER":
+        return None
+    constraint = question.get("answerConstraint") if isinstance(question.get("answerConstraint"), dict) else {}
+    raw_answers = question.get("answerCandidates") or constraint.get("answers")
+    if not isinstance(raw_answers, list) or len(raw_answers) != 2:
+        return None
+    norm_answers = [" ".join(text(item).split()).lower() for item in raw_answers]
+    if any(not item for item in norm_answers) or norm_answers[0] == norm_answers[1]:
+        return None
+    raw_questions = constraint.get("questions") or question.get("pairQuestions")
+    if not isinstance(raw_questions, list) or len(raw_questions) != 2:
+        return None
+    q_ids = [text(item) for item in raw_questions]
+    if any(not item for item in q_ids) or q_ids[0] == q_ids[1]:
+        return None
+    identifier = question_id(question)
+    if identifier and identifier not in q_ids:
+        return None
+    return (tuple(sorted(q_ids)), tuple(sorted(norm_answers)))  # type: ignore[return-value]
+
+
 def answer_value(question: dict[str, Any], contexts: Iterable[dict[str, Any]]) -> Any:
     for key in ("answerKeyText", "answerKey", "answer_key", "answer", "key", "correctAnswer"):
         if key in question and question[key] not in (None, "", [], {}):
@@ -295,6 +317,7 @@ def validate_form(item: dict[str, Any], by_id: dict[str, dict[str, Any]], by_pat
     exact_answers = {skill: 0 for skill in SKILLS}
     stimulus = {"AUDIO": 0, "PASSAGE": 0}
     parts = {skill: [] for skill in ("WRITING", "SPEAKING")}
+    pair_groups: dict[tuple[str, tuple[str, str]], list[tuple[str, tuple[str, str]]]] = {}
     blockers: list[str] = []
     source_reports: list[dict[str, Any]] = []
     schema = text(data.get("schemaVersion"))
@@ -327,7 +350,11 @@ def validate_form(item: dict[str, Any], by_id: dict[str, dict[str, Any]], by_pat
                 if question.get("answerMode") != "PAIR_IN_EITHER_ORDER":
                     exact_answers[skill] += 1
                 else:
-                    blockers.append(f"{skill} pair answer is not per-question exact: {identifier}")
+                    pair_spec = parse_pair_in_either_order(question)
+                    if pair_spec is None:
+                        blockers.append(f"{skill} invalid pair answer key: {identifier}")
+                    else:
+                        pair_groups.setdefault((skill, pair_spec[0]), []).append((identifier, pair_spec[1]))
             else:
                 blockers.append(f"{skill} missing exact answer key: {identifier}")
         required_kind = "AUDIO" if skill == "LISTENING" else "PASSAGE" if skill == "READING" else ""
@@ -354,6 +381,12 @@ def validate_form(item: dict[str, Any], by_id: dict[str, dict[str, Any]], by_pat
                 blockers.append(f"{skill} missing part: {identifier}")
             else:
                 parts[skill].append(value)
+    for (skill, pair_key), members in pair_groups.items():
+        if len(members) == 2 and members[0][1] == members[1][1] and {members[0][0], members[1][0]} == set(pair_key):
+            exact_answers[skill] += 2
+        else:
+            for identifier, _ in members:
+                blockers.append(f"{skill} incomplete or mismatched pair answer key: {identifier}")
     for skill, required in REQUIRED.items():
         if counts[skill] != required:
             blockers.append(f"{skill} count {counts[skill]}/{required}")

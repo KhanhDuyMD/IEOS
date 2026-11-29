@@ -910,4 +910,75 @@ describe('mock response lifecycle helpers', () => {
     expect(writes.map((write) => write.create.isCorrect)).toEqual([true, false]);
     expect(writes.map((write) => write.update.isCorrect)).toEqual([true, false]);
   });
+
+  it('scores PAIR_IN_EITHER_ORDER questions deterministically without double-counting duplicates', () => {
+    const pairKey = JSON.stringify({
+      answer: null,
+      answerMode: 'PAIR_IN_EITHER_ORDER',
+      answerCandidates: ['B', 'D'],
+      answerConstraint: { questions: ['L14', 'L15'], answers: ['B', 'D'] },
+    });
+    const exercises = {
+      LISTENING: [
+        { ...makeExercise('l14', 'LISTENING', null), answerKeyJson: pairKey },
+        { ...makeExercise('l15', 'LISTENING', null), answerKeyJson: pairKey },
+      ],
+      READING: [],
+      WRITING: [],
+      SPEAKING: [],
+    };
+
+    const scoreFor = (a14: string, a15: string) =>
+      buildMockResult(
+        exercises,
+        mockResponseSchema.parse({ LISTENING: [{ exerciseId: 'l14', answer: a14 }, { exerciseId: 'l15', answer: a15 }] }),
+      ).sections.LISTENING;
+
+    expect(scoreFor('B', 'D')).toMatchObject({ total: 2, answered: 2, unanswered: 0, invalid: 0, correct: 2, incorrect: 0 });
+    expect(scoreFor('D', 'B')).toMatchObject({ total: 2, answered: 2, unanswered: 0, invalid: 0, correct: 2, incorrect: 0 });
+    expect(scoreFor('B', 'B')).toMatchObject({ total: 2, answered: 2, unanswered: 0, invalid: 0, correct: 1, incorrect: 1 });
+    expect(scoreFor('B', 'A')).toMatchObject({ total: 2, answered: 2, unanswered: 0, invalid: 0, correct: 1, incorrect: 1 });
+    expect(scoreFor('A', 'D')).toMatchObject({ total: 2, answered: 2, unanswered: 0, invalid: 0, correct: 1, incorrect: 1 });
+    expect(scoreFor('', 'D')).toMatchObject({ total: 2, answered: 1, unanswered: 1, invalid: 0, correct: 1, incorrect: 0 });
+
+    const incomplete = buildMockResult(
+      { ...exercises, LISTENING: [exercises.LISTENING[0]!] },
+      mockResponseSchema.parse({ LISTENING: [{ exerciseId: 'l14', answer: 'B' }] }),
+    ).sections.LISTENING;
+    expect(incomplete).toMatchObject({ total: 1, answered: 0, unanswered: 0, invalid: 1, correct: 0, incorrect: 0 });
+  });
+
+  it('persists attempt correctness for PAIR_IN_EITHER_ORDER submissions', async () => {
+    const pairKey = JSON.stringify({
+      kind: 'PAIR_IN_EITHER_ORDER',
+      answers: ['B', 'D'],
+      pairId: 'L14-15',
+    });
+    const session = {
+      ...mockSession('2099-01-01T00:00:00.000Z', mockResponseSchema.parse({})),
+      metadataJson: JSON.stringify({
+        kind: 'mock', version: 'mock-v1', options: {}, durationSeconds: 100,
+        startedAt: '2099-01-01T00:00:00.000Z', expiresAt: '2099-01-01T00:00:00.000Z',
+        questionIds: { LISTENING: ['l14', 'l15'], READING: ['r1'], WRITING: ['w1'], SPEAKING: ['s1'] },
+        response: mockResponseSchema.parse({}), lastSavedAt: null,
+      }),
+    };
+    const exercises = [
+      { ...makeExercise('l14', 'LISTENING', null), answerKeyJson: pairKey },
+      { ...makeExercise('l15', 'LISTENING', null), answerKeyJson: pairKey },
+      makeExercise('r1', 'READING', 'true'),
+      makeExercise('w1', 'WRITING', undefined, 'TASK_1'),
+      makeExercise('s1', 'SPEAKING', undefined, 'PART_1'),
+    ];
+    const response = mockResponseSchema.parse({
+      LISTENING: [{ exerciseId: 'l14', answer: 'B' }, { exerciseId: 'l15', answer: 'B' }],
+    });
+    const writes: Array<{ create: { isCorrect: boolean | null } }> = [];
+    const prisma = sessionPrisma(session, exercises, (input) => writes.push(input as typeof writes[number]));
+
+    const submitted = await submitMockSession(prisma, session.id, response, 0);
+
+    expect(submitted.result?.sections.LISTENING).toMatchObject({ total: 2, answered: 2, correct: 1, incorrect: 1 });
+    expect(writes.map((write) => write.create.isCorrect)).toEqual([true, false]);
+  });
 });
