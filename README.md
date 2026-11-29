@@ -42,8 +42,8 @@ pnpm run build
 
 ## Scope
 
-Implemented: local profile, SQLite persistence, provider boundary, dashboard, adaptive plan, six-skill Practice, imported lesson/exercise loops, Diagnostic baseline, Writing Task 2 assessment, Speaking browser STT, Tutor chat, structured agent logs, error notebook, progress history, settings.
+Implemented: local profile, SQLite persistence, provider boundary, dashboard, adaptive plan, six-skill Practice, Band 5.0–7.0 Lesson Roadmap (`/lessons`), imported lesson/exercise loops, Diagnostic baseline, Academic Mock exams (Mock 1–3), multi-draft Writing Task 2 assessment, Speaking browser & local Whisper STT, YouTube Shadowing, Tutor RAG chat, structured agent logs, error notebook, progress history, and Settings (with light/dark theme).
 
-Deferred: portable Whisper runtime/model bundling, semantic embeddings, complete mock test, and full Cambridge/test-bank ingestion.
+Deferred: semantic embeddings, `PAIR_IN_EITHER_ORDER` Mock scoring / full Cambridge test-bank ingestion, and optional Writing Examiner grading inside Mock exams.
 
 See `docs/ARCHITECTURE.md`, `docs/DEVELOPMENT.md`, and `TASKS.md`.
