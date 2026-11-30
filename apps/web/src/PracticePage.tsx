@@ -103,6 +103,7 @@ function PracticeExercisePanel({
   const [answer, setAnswer] = useState('');
   const [feedback, setFeedback] = useState('');
   const [lessonRead, setLessonRead] = useState(false);
+  const [lessonCollapsed, setLessonCollapsed] = useState(false);
   const [busy, setBusy] = useState(false);
   const hasOptions = Boolean(exercise?.options.length);
   const [localRecording, setLocalRecording] = useState(false);
@@ -118,6 +119,7 @@ function PracticeExercisePanel({
     setLocalTranscribing(false);
     setLocalSttStatus('');
     setLessonRead(!exercise?.lesson);
+    setLessonCollapsed(false);
     return () => {
       mediaRecorderRef.current?.stop();
       mediaStreamRef.current?.getTracks().forEach((track) => track.stop());
@@ -212,97 +214,121 @@ function PracticeExercisePanel({
         <span className="tag tag-green">Bài {position}/{total}</span>
       </div>
       {mode !== 'independent' && <p className="skill-demo-instruction">{practiceModeMeta[mode].label} · {practiceModeMeta[mode].instruction}</p>}
-      <section className={`skill-lesson-before ${lessonRead ? 'is-read' : ''}`} aria-labelledby="practice-lesson-title">
-        <div className="panel-heading">
-          <div>
-            <span className="section-label">Học trước khi làm</span>
-            <h3 id="practice-lesson-title">{lesson?.title ?? (lessonLoading ? 'Đang tìm kiến thức trong kho tài liệu…' : 'Chưa có lesson đã xác minh')}</h3>
+      <div className="practice-split-workspace">
+        <div className="practice-split-pane-sticky">
+          <section className={`skill-lesson-before ${lessonRead ? 'is-read' : ''}`} aria-labelledby="practice-lesson-title">
+            {lesson && lessonCollapsed ? (
+              <div className="panel-heading" style={{ marginBottom: 0 }}>
+                <h3 id="practice-lesson-title" style={{ margin: 0, fontSize: '0.98rem' }}>Học trước khi làm (Đã xem)</h3>
+                <button className="text-button" type="button" onClick={() => setLessonCollapsed(false)}>
+                  Mở rộng
+                </button>
+              </div>
+            ) : (
+              <>
+                <div className="panel-heading">
+                  <div>
+                    <span className="section-label">Học trước khi làm</span>
+                    <h3 id="practice-lesson-title">{lesson?.title ?? (lessonLoading ? 'Đang tìm kiến thức trong kho tài liệu…' : 'Chưa có lesson đã xác minh')}</h3>
+                  </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                    {lesson && <span className="tag tag-green">{lesson.referenceOnly ? 'Nguồn tham khảo' : 'Lesson'}</span>}
+                    {lesson && lessonRead && (
+                      <button className="text-button" type="button" onClick={() => setLessonCollapsed(true)}>
+                        Thu gọn
+                      </button>
+                    )}
+                  </div>
+                </div>
+                {lesson ? (
+                  <>
+                    <MarkdownFeedback value={lessonBodyWithoutDuplicateTitle(lesson.bodyMarkdown, lesson.title)} labelledBy="practice-lesson-title" />
+                    {lesson.referenceOnly && <p className="muted small">Nội dung lấy từ kho local theo nguồn và vị trí hiển thị; không tự tạo kiến thức.</p>}
+                    <button className="button button-primary" type="button" onClick={() => { setLessonRead(true); setLessonCollapsed(true); }} disabled={lessonRead}>
+                      {lessonRead ? 'Đã học · Làm bài' : 'Đã học, bắt đầu bài tập'}
+                    </button>
+                  </>
+                ) : (
+                  <p className="muted">{lessonLoading ? 'Đang đối chiếu bài với nguồn tài liệu local.' : 'Chưa tìm thấy tài liệu học đã xác minh cho bài này. Có thể làm bài nhưng không hiển thị kiến thức đoán.'}</p>
+                )}
+              </>
+            )}
+          </section>
+          <div className={`skill-demo-prompt ${!canAnswer ? 'skill-demo-prompt-locked' : ''}`} aria-disabled={!canAnswer}>
+            <span className="section-label">Task</span>
+            <p>{exercise.promptMarkdown}</p>
           </div>
-          {lesson && <span className="tag tag-green">{lesson.referenceOnly ? 'Nguồn tham khảo' : 'Lesson'}</span>}
-        </div>
-        {lesson ? (
-          <>
-            <MarkdownFeedback value={lessonBodyWithoutDuplicateTitle(lesson.bodyMarkdown, lesson.title)} labelledBy="practice-lesson-title" />
-            {lesson.referenceOnly && <p className="muted small">Nội dung lấy từ kho local theo nguồn và vị trí hiển thị; không tự tạo kiến thức.</p>}
-            <button className="button button-primary" type="button" onClick={() => setLessonRead(true)} disabled={lessonRead}>
-              {lessonRead ? 'Đã học · Làm bài' : 'Đã học, bắt đầu bài tập'}
-            </button>
-          </>
-        ) : (
-          <p className="muted">{lessonLoading ? 'Đang đối chiếu bài với nguồn tài liệu local.' : 'Chưa tìm thấy tài liệu học đã xác minh cho bài này. Có thể làm bài nhưng không hiển thị kiến thức đoán.'}</p>
-        )}
-      </section>
-      <div className={`skill-demo-prompt ${!canAnswer ? 'skill-demo-prompt-locked' : ''}`} aria-disabled={!canAnswer}>
-        <span className="section-label">Task</span>
-        <p>{exercise.promptMarkdown}</p>
-      </div>
-      {exercise.media && (
-        <div className="practice-media">
-          <div className="practice-media-heading">
-            <span className="section-label">Listening material</span>
-            {exercise.media.startMs !== undefined && exercise.media.endMs !== undefined && <span className="mono">{formatCaptionTime(exercise.media.startMs)}–{formatCaptionTime(exercise.media.endMs)}</span>}
-          </div>
-          {exercise.media.url ? <audio controls preload="metadata" src={exercise.media.url} aria-label={`Audio ${exercise.title}`} /> : <p className="muted small">Audio đang chờ tạo.</p>}
-          <details>
-            <summary>Hiện transcript</summary>
-            <p>{exercise.media.transcript}</p>
-          </details>
-        </div>
-      )}
-      {exercise.exerciseType === 'speaking-prompt' && (
-        <div className="speech-stt-panel">
-          <button className="button button-secondary speech-local-button" type="button" onClick={() => void toggleLocalRecording()} disabled={!canAnswer || busy || localTranscribing}>
-            {localRecording ? <Square size={16} /> : <Mic size={16} />}
-            {localRecording ? 'Dừng ghi local' : 'Whisper local'}
-          </button>
-          <div>
-            <span className="muted small">Chỉ dùng Whisper local; không gửi microphone ra ngoài.</span>
-            {localSttStatus && <p className="speech-status" aria-live="polite">{localSttStatus}</p>}
-          </div>
-        </div>
-      )}
-      {hasOptions ? (
-        <fieldset className="skill-demo-options" aria-label={`${skillLabel[exercise.skill]} exercise options`}>
-          <legend className="sr-only">Chọn đáp án</legend>
-          {exercise.options.map((option) => (
-            <label key={option}>
-              <input
-                type="radio"
-                name={`${exercise.id}-answer`}
-                value={option}
-                checked={answer === option}
-                disabled={!canAnswer}
-                onChange={(event) => { setAnswer(event.target.value); setFeedback(''); }}
-              />
-              <span>{option}</span>
-            </label>
-          ))}
-        </fieldset>
-      ) : (
-        <textarea
-          value={answer}
-          maxLength={20000}
-          disabled={!canAnswer}
-          onChange={(event) => { setAnswer(event.target.value); setFeedback(''); }}
-          placeholder={exercise.placeholder}
-          rows={5}
-          aria-label={`${skillLabel[exercise.skill]} exercise response`}
-        />
-      )}
-      <div className="editor-footer skill-demo-footer">
-        <span className="muted small">{exercise.explanation}</span>
-        <div className="skill-demo-actions">
-          <button className="button button-primary" type="button" disabled={!canAnswer || !answer.trim() || busy} onClick={() => void submit()}>
-            <MessageCircle size={16} /> {busy ? 'Đang lưu…' : 'Nộp bài'}
-          </button>
-          {feedback && position < total && (
-            <button className="button button-secondary" type="button" onClick={() => { setAnswer(''); setFeedback(''); onNext(); }}>
-              Bài tiếp theo <ChevronRight size={16} />
-            </button>
+          {exercise.media && (
+            <div className="practice-media">
+              <div className="practice-media-heading">
+                <span className="section-label">Listening material</span>
+                {exercise.media.startMs !== undefined && exercise.media.endMs !== undefined && <span className="mono">{formatCaptionTime(exercise.media.startMs)}–{formatCaptionTime(exercise.media.endMs)}</span>}
+              </div>
+              {exercise.media.url ? <audio controls preload="metadata" src={exercise.media.url} aria-label={`Audio ${exercise.title}`} /> : <p className="muted small">Audio đang chờ tạo.</p>}
+              <details>
+                <summary>Hiện transcript</summary>
+                <p>{exercise.media.transcript}</p>
+              </details>
+            </div>
           )}
         </div>
+        <div className="practice-split-answer-pane">
+          {exercise.exerciseType === 'speaking-prompt' && (
+            <div className="speech-stt-panel">
+              <button className="button button-secondary speech-local-button" type="button" onClick={() => void toggleLocalRecording()} disabled={!canAnswer || busy || localTranscribing}>
+                {localRecording ? <Square size={16} /> : <Mic size={16} />}
+                {localRecording ? 'Dừng ghi local' : 'Whisper local'}
+              </button>
+              <div>
+                <span className="muted small">Chỉ dùng Whisper local; không gửi microphone ra ngoài.</span>
+                {localSttStatus && <p className="speech-status" aria-live="polite">{localSttStatus}</p>}
+              </div>
+            </div>
+          )}
+          {hasOptions ? (
+            <fieldset className="skill-demo-options" aria-label={`${skillLabel[exercise.skill]} exercise options`}>
+              <legend className="sr-only">Chọn đáp án</legend>
+              {exercise.options.map((option) => (
+                <label key={option}>
+                  <input
+                    type="radio"
+                    name={`${exercise.id}-answer`}
+                    value={option}
+                    checked={answer === option}
+                    disabled={!canAnswer}
+                    onChange={(event) => { setAnswer(event.target.value); setFeedback(''); }}
+                  />
+                  <span>{option}</span>
+                </label>
+              ))}
+            </fieldset>
+          ) : (
+            <textarea
+              value={answer}
+              maxLength={20000}
+              disabled={!canAnswer}
+              onChange={(event) => { setAnswer(event.target.value); setFeedback(''); }}
+              placeholder={exercise.placeholder}
+              rows={5}
+              aria-label={`${skillLabel[exercise.skill]} exercise response`}
+            />
+          )}
+          <div className="editor-footer skill-demo-footer">
+            <span className="muted small">{exercise.explanation}</span>
+            <div className="skill-demo-actions">
+              <button className="button button-primary" type="button" disabled={!canAnswer || !answer.trim() || busy} onClick={() => void submit()}>
+                <MessageCircle size={16} /> {busy ? 'Đang lưu…' : 'Nộp bài'}
+              </button>
+              {feedback && position < total && (
+                <button className="button button-secondary" type="button" onClick={() => { setAnswer(''); setFeedback(''); onNext(); }}>
+                  Bài tiếp theo <ChevronRight size={16} />
+                </button>
+              )}
+            </div>
+          </div>
+          {feedback && <p className="skill-demo-result" role="status">{feedback}</p>}
+        </div>
       </div>
-      {feedback && <p className="skill-demo-result" role="status">{feedback}</p>}
     </section>
   );
 }
@@ -734,8 +760,8 @@ export default function PracticePage() {
       </section>
       {showWritingAssessment ? (
         <>
-          <div className="practice-layout">
-            <section className="panel prompt-panel">
+          <div className="practice-layout practice-split-workspace">
+            <section className="panel prompt-panel practice-split-pane-sticky">
               <div className="panel-heading">
                 <span className="section-label">Task 2 · Discuss both views</span>
                 <span className="mono">40 MIN</span>
@@ -754,6 +780,15 @@ export default function PracticePage() {
               <div className="editor-toolbar">
                 <label htmlFor="essay">Your response · draft {draftNumber}</label>
                 <span className="mono">{words} words</span>
+              </div>
+              <div className="word-count-meter">
+                <div className="word-count-meter-row">
+                  <span className="muted small">{words} / 250 từ mục tiêu</span>
+                  <span className="mono small">{Math.min(100, Math.round((words / 250) * 100))}%</span>
+                </div>
+                <div className="word-count-meter-track" role="progressbar" aria-valuenow={Math.min(250, words)} aria-valuemin={0} aria-valuemax={250} aria-label="Số từ mục tiêu">
+                  <span style={{ width: `${Math.min(100, Math.round((words / 250) * 100))}%` }} />
+                </div>
               </div>
               <textarea
                 id="essay"

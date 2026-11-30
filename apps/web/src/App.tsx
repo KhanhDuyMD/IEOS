@@ -452,12 +452,31 @@ function DashboardPage() {
 }
 
 function SkillCard({ skill }: { skill: DashboardSnapshot['skills'][number] }) {
+  const radius = 20;
+  const circumference = 2 * Math.PI * radius;
+  const ratio = Math.max(0, Math.min(1, skill.estimatedBand / 9));
+  const dashOffset = circumference * (1 - ratio);
   return (
     <div className="skill-card">
-      <div className="skill-card-top">
-        <span className={`skill-pip pip-${skill.skill.toLowerCase()}`} />
-        <span>{skillLabel[skill.skill]}</span>
-        <span className="mono band-value">{skill.estimatedBand.toFixed(1)}</span>
+      <div className="skill-card-head">
+        <div className="skill-card-top">
+          <span className={`skill-pip pip-${skill.skill.toLowerCase()}`} />
+          <span>{skillLabel[skill.skill]}</span>
+        </div>
+        <div className="skill-ring">
+          <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
+            <circle className="skill-ring-track" cx="24" cy="24" r={radius} />
+            <circle
+              className="skill-ring-fill"
+              cx="24"
+              cy="24"
+              r={radius}
+              strokeDasharray={circumference}
+              strokeDashoffset={dashOffset}
+            />
+          </svg>
+          <span className="skill-ring-value mono">{skill.estimatedBand.toFixed(1)}</span>
+        </div>
       </div>
       <div className="progress-track">
         <span style={{ width: `${Math.min(100, (skill.estimatedBand / 9) * 100)}%` }} />

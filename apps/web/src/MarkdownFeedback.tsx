@@ -11,13 +11,27 @@ function renderMarkdownInline(value: string): ReactNode[] {
 export function MarkdownFeedback({ value, labelledBy }: { value: string; labelledBy: string }) {
   const nodes: ReactNode[] = [];
   const listItems: string[] = [];
+  let exampleNodes: ReactNode[] | null = null;
+
+  const target = () => exampleNodes ?? nodes;
+
   const flushList = () => {
     if (!listItems.length) return;
-    nodes.push(
-      <ul key={`list-${nodes.length}`}>
+    target().push(
+      <ul key={`list-${nodes.length}-${exampleNodes?.length ?? 0}`}>
         {listItems.splice(0).map((item, index) => <li key={`${index}-${item}`}>{renderMarkdownInline(item)}</li>)}
       </ul>,
     );
+  };
+
+  const flushExample = () => {
+    if (!exampleNodes) return;
+    nodes.push(
+      <div className="markdown-example-callout" key={`example-${nodes.length}`}>
+        {exampleNodes}
+      </div>,
+    );
+    exampleNodes = null;
   };
 
   value.replaceAll('\r\n', '\n').split('\n').forEach((line, index) => {
@@ -29,8 +43,15 @@ export function MarkdownFeedback({ value, labelledBy }: { value: string; labelle
     const heading = trimmed.match(/^(#{1,6})\s+(.+)$/);
     if (heading) {
       flushList();
-      const Heading = `h${heading[1]!.length}` as 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
-      nodes.push(<Heading key={`heading-${index}`}>{renderMarkdownInline(heading[2]!)}</Heading>);
+      const level = heading[1]!.length;
+      const text = heading[2]!;
+      const Heading = `h${level}` as 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';
+      if (level <= 3) flushExample();
+      if (level === 3 && /^Ví dụ\b/i.test(text)) {
+        exampleNodes = [<Heading key={`heading-${index}`}>{renderMarkdownInline(text)}</Heading>];
+      } else {
+        target().push(<Heading key={`heading-${index}`}>{renderMarkdownInline(text)}</Heading>);
+      }
       return;
     }
     const listItem = trimmed.match(/^[-*]\s+(.+)$/);
@@ -39,10 +60,10 @@ export function MarkdownFeedback({ value, labelledBy }: { value: string; labelle
       return;
     }
     flushList();
-    nodes.push(<p key={`paragraph-${index}`}>{renderMarkdownInline(trimmed.replace(/\s{2,}$/, ''))}</p>);
+    target().push(<p key={`paragraph-${index}`}>{renderMarkdownInline(trimmed.replace(/\s{2,}$/, ''))}</p>);
   });
   flushList();
+  flushExample();
 
   return <div className="markdown-lite" aria-labelledby={labelledBy}>{nodes}</div>;
 }
-
