@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Completed **Batches 10–12 (Mock 21–29, all fulltext+audio Cambridge books & full Cam 18–19 series)**:
+  - Added **Mock 21 (`cambridge-13-test-1`)**, **Mock 22 (`cambridge-8-test-1`)**, **Mock 23 (`cambridge-1-test-1`)**, **Mock 24–26 (`cambridge-19-test-2..4`)**, and **Mock 27–29 (`cambridge-18-test-2..4`)** (85 items each) with extracted local-only audio (`data/content/audio/cambridge*/`), catalog entries in `content/source_catalog.json`, and verified backup (`data/backups/ielts-pre-batch10.db`).
+  - Grouped `mockTestSetOptions` in `apps/web/src/MockPage.tsx` by Cambridge book (`<optgroup label="Cambridge IELTS 19">` down to `Cambridge IELTS 1`) across all **29** Mock forms.
 - Completed **Full Remaining Source Ingestion & Organization (Batches 8–9)**:
   - Added **Mock 17 (`cambridge-14-test-1`, 85 items)**, **Mock 18 (`cambridge-5-test-1`, 85 items)**, **Mock 19 (`cambridge-7-test-1`, 85 items)**, and **Mock 20 (`cambridge-2-test-1`, 85 items)** with extracted local-only audio (`data/content/audio/cambridge14-test1/`, `cambridge5-test1/`, `cambridge7-test1/`, `cambridge2-test1/`) and catalog entries in `content/source_catalog.json`.
   - Added **12 Practice-only lessons (`content/derived/remaining-skills-complete/`, 48 original MCQs)** covering all 5 remaining unused skill books (*American Accent Training*, *Achieve_IELTS*, *Improve Your IELTS Listening & Speaking*, *Achieve IELTS Practice Tests*, *Road to IELTS Tests 5–6*), backed up (`data/backups/ielts-pre-batch8.db`), imported (`197` lessons / `1,008` derived exercises), and re-indexed (`5,283` FTS chunks).

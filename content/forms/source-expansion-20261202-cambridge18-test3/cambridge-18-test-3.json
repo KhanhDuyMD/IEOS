@@ -1,0 +1,2776 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-18-test-3",
+  "title": "IELTS Compass Academic Mock 28 (Cambridge 18 Test 3, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-c93cd57925f29f65",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 18/Cambridge 18.pdf",
+      "sha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+      "bytes": 53562267,
+      "catalogSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+      "pages": 147
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-d7a3a4b3da60cb09",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge18-test3/18 section3 part1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge18-test3\\18 section3 part1.mp3",
+        "sha256": "db7734781e43877228e9b5e682e2b8f7175ef08221ac5f955441860104d2661e",
+        "bytes": 7529430,
+        "member": "18 section3 part1.mp3"
+      },
+      "2": {
+        "sourceId": "src-dae4bbc39088ec26",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge18-test3/18 section3 part2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge18-test3\\18 section3 part2.mp3",
+        "sha256": "e363b7e68a0fb4adb8791a9c7c5aa9921d984c207816cf91f279f6fe273ba839",
+        "bytes": 7478857,
+        "member": "18 section3 part2.mp3"
+      },
+      "3": {
+        "sourceId": "src-a311728010fac31c",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge18-test3/18 section3 part3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge18-test3\\18 section3 part3.mp3",
+        "sha256": "fd994ca01e1f98bf34f7d6c9cf4ef90ebbe32d81db65076c6a98ab5ae86aa0ad",
+        "bytes": 5684140,
+        "member": "18 section3 part3.mp3"
+      },
+      "4": {
+        "sourceId": "src-43fbd266fba838e1",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge18-test3/18 section3 part4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge18-test3\\18 section3 part4.mp3",
+        "sha256": "c92a622f8c8988f5a7d45d466dbecb9ff7bf9960db4b0083b9a09bf0a287bb34",
+        "bytes": 7355559,
+        "member": "18 section3 part4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-c93cd57925f29f65",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+    "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+    "listeningLocator": "pdf-page=125;test=3;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=126;test=3;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-d7a3a4b3da60cb09": {
+      "sourceId": "src-d7a3a4b3da60cb09",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge18-test3\\18 section3 part1.mp3",
+      "sha256": "db7734781e43877228e9b5e682e2b8f7175ef08221ac5f955441860104d2661e",
+      "bytes": 7529430
+    },
+    "src-dae4bbc39088ec26": {
+      "sourceId": "src-dae4bbc39088ec26",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge18-test3\\18 section3 part2.mp3",
+      "sha256": "e363b7e68a0fb4adb8791a9c7c5aa9921d984c207816cf91f279f6fe273ba839",
+      "bytes": 7478857
+    },
+    "src-a311728010fac31c": {
+      "sourceId": "src-a311728010fac31c",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge18-test3\\18 section3 part3.mp3",
+      "sha256": "fd994ca01e1f98bf34f7d6c9cf4ef90ebbe32d81db65076c6a98ab5ae86aa0ad",
+      "bytes": 5684140
+    },
+    "src-43fbd266fba838e1": {
+      "sourceId": "src-43fbd266fba838e1",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge18-test3\\18 section3 part4.mp3",
+      "sha256": "c92a622f8c8988f5a7d45d466dbecb9ff7bf9960db4b0083b9a09bf0a287bb34",
+      "bytes": 7355559
+    }
+  },
+  "passages": {
+    "pdf-pages=63-64;test=3;reading-passage=1": {
+      "sourceId": "src-c93cd57925f29f65",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+      "sha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+      "pages": [
+        63,
+        64
+      ],
+      "locator": "pdf-pages=63-64;test=3;reading-passage=1"
+    },
+    "pdf-pages=68-69;test=3;reading-passage=2": {
+      "sourceId": "src-c93cd57925f29f65",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+      "sha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+      "pages": [
+        68,
+        69
+      ],
+      "locator": "pdf-pages=68-69;test=3;reading-passage=2"
+    },
+    "pdf-pages=72-73;test=3;reading-passage=3": {
+      "sourceId": "src-c93cd57925f29f65",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+      "sha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+      "pages": [
+        72,
+        73
+      ],
+      "locator": "pdf-pages=72-73;test=3;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=57;test=3;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-d7a3a4b3da60cb09",
+      "audioSourceId": "src-d7a3a4b3da60cb09",
+      "audioLocator": "relativePath=cambridge18-test3/18 section3 part1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 Marrowfield",
+          "answer": "Marrowfield",
+          "answerKeyText": "Marrowfield",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nQuestion 1. Wayside Camera Club membership form — Home address: 52 ______ Street, Peacetown"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 relative",
+          "answer": "relative",
+          "answerKeyText": "relative",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nQuestion 2. Wayside Camera Club membership form — Heard about us: from a ______"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=3",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "3 socialise / socialize",
+          "answer": [
+            "socialise",
+            "socialize"
+          ],
+          "answerKeyText": "socialise / socialize",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nQuestion 3. Wayside Camera Club membership form — Reasons for joining: to enter competitions; to ______"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 full",
+          "answer": "full",
+          "answerKeyText": "full",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nQuestion 4. Wayside Camera Club membership form — Type of membership: ______ membership (£30)"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 Domestic Life",
+          "answer": "Domestic Life",
+          "answerKeyText": "Domestic Life",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below (Photography competitions). Write NO MORE THAN TWO WORDS for each answer.\n\nQuestion 5. Title of competition: '______' | Instructions: A scene in the home | Feedback to Dan: The picture's composition was not good."
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 clouds",
+          "answer": "clouds",
+          "answerKeyText": "clouds",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below (Photography competitions). Write NO MORE THAN TWO WORDS for each answer.\n\nQuestion 6. Title of competition: 'Beautiful Sunsets' | Instructions: Scene must show some ______"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 timing",
+          "answer": "timing",
+          "answerKeyText": "timing",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below (Photography competitions). Write NO MORE THAN TWO WORDS for each answer.\n\nQuestion 7. Title of competition: 'Beautiful Sunsets' | Feedback to Dan: The ______ was wrong."
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 Animal Magic",
+          "answer": "Animal Magic",
+          "answerKeyText": "Animal Magic",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below (Photography competitions). Write NO MORE THAN TWO WORDS for each answer.\n\nQuestion 8. Title of competition: '______' | Instructions: Scene must show (Q9) ______ | Feedback to Dan: The photograph was too (Q10) ______."
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 movement / animal movement",
+          "answer": [
+            "movement",
+            "animal movement"
+          ],
+          "answerKeyText": "movement / animal movement",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below (Photography competitions). Write NO MORE THAN TWO WORDS for each answer.\n\nQuestion 9. Title of competition: (Q8) | Instructions: Scene must show ______"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 dark",
+          "answer": "dark",
+          "answerKeyText": "dark",
+          "audioRef": "src-d7a3a4b3da60cb09",
+          "audioSourceId": "src-d7a3a4b3da60cb09",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below (Photography competitions). Write NO MORE THAN TWO WORDS for each answer.\n\nQuestion 10. Title of competition: (Q8) | Feedback to Dan: The photograph was too ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=58;test=3;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-dae4bbc39088ec26",
+      "audioSourceId": "src-dae4bbc39088ec26",
+      "audioLocator": "relativePath=cambridge18-test3/18 section3 part2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=11-12",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "11&12 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L11",
+              "L12"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=125;test=3;skill=LISTENING;questions=11-12"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=11-12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nQuestions 11 and 12\n\nChoose TWO letters, A-E. Give one letter for each of questions 11 and 12; the two letters may be entered in either order.\n\nQuestion 11 (of 11 and 12). Which TWO warnings does Dan give about picking mushrooms?\n\nA. Don't pick more than one variety of mushroom at a time.\nB. Don't pick mushrooms near busy roads.\nC. Don't eat mushrooms given to you.\nD. Don't eat mushrooms while picking them.\nE. Don't pick old mushrooms."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=11-12",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "11&12 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L11",
+              "L12"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=125;test=3;skill=LISTENING;questions=11-12"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=11-12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nQuestions 11 and 12\n\nChoose TWO letters, A-E. Give one letter for each of questions 11 and 12; the two letters may be entered in either order.\n\nQuestion 12 (of 11 and 12). Which TWO warnings does Dan give about picking mushrooms?\n\nA. Don't pick more than one variety of mushroom at a time.\nB. Don't pick mushrooms near busy roads.\nC. Don't eat mushrooms given to you.\nD. Don't eat mushrooms while picking them.\nE. Don't pick old mushrooms."
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=13-14",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "13&14 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L13",
+              "L14"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=125;test=3;skill=LISTENING;questions=13-14"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=13-14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nQuestions 13 and 14\n\nChoose TWO letters, A-E. Give one letter for each of questions 13 and 14; the two letters may be entered in either order.\n\nQuestion 13 (of 13 and 14). Which TWO ideas about wild mushrooms does Dan say are correct?\n\nA. Mushrooms should always be peeled before eating.\nB. Mushrooms eaten by animals may be unsafe.\nC. Cooking destroys toxins in mushrooms.\nD. Brightly coloured mushrooms can be edible.\nE. All poisonous mushrooms have a bad smell."
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=13-14",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "13&14 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L13",
+              "L14"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=125;test=3;skill=LISTENING;questions=13-14"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=13-14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nQuestions 13 and 14\n\nChoose TWO letters, A-E. Give one letter for each of questions 13 and 14; the two letters may be entered in either order.\n\nQuestion 14 (of 13 and 14). Which TWO ideas about wild mushrooms does Dan say are correct?\n\nA. Mushrooms should always be peeled before eating.\nB. Mushrooms eaten by animals may be unsafe.\nC. Cooking destroys toxins in mushrooms.\nD. Brightly coloured mushrooms can be edible.\nE. All poisonous mushrooms have a bad smell."
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nQuestion 15. What advice does Dan give about picking mushrooms in parks?\n\nA. Choose wooded areas.\nB. Don't disturb wildlife.\nC. Get there early."
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nQuestion 16. Dan says it is a good idea for beginners to\n\nA. use a mushroom app.\nB. join a group.\nC. take a reference book."
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nQuestion 17. What does Dan say is important for conservation?\n\nA. selecting only fully grown mushrooms\nB. picking a limited amount of mushrooms\nC. avoiding areas where rare mushroom species grow"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nQuestion 18. According to Dan, some varieties of wild mushrooms are in decline because there is\n\nA. a huge demand for them from restaurants.\nB. a lack of rain in this part of the country.\nC. a rise in building developments locally."
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nQuestion 19. Dan says that when storing mushrooms, people should\n\nA. keep them in the fridge for no more than two days.\nB. keep them in a brown bag in a dark room.\nC. leave them for a period after washing them."
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-dae4bbc39088ec26",
+          "audioSourceId": "src-dae4bbc39088ec26",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nQuestion 20. What does Dan say about trying new varieties of mushrooms?\n\nA. Experiment with different recipes.\nB. Expect some to have a strong taste.\nC. Cook them for a long time."
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=60;test=3;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-a311728010fac31c",
+      "audioSourceId": "src-a311728010fac31c",
+      "audioLocator": "relativePath=cambridge18-test3/18 section3 part3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=21-22",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "21&22 IN EITHER ORDER: A, E",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L21",
+              "L22"
+            ],
+            "answers": [
+              "A",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=125;test=3;skill=LISTENING;questions=21-22"
+          },
+          "answerKeyText": "A, E",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=21-22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nQuestions 21 and 22\n\nChoose TWO letters, A-E. Give one letter for each of questions 21 and 22; the two letters may be entered in either order.\n\nQuestion 21 (of 21 and 22). Which TWO opinions about the Luddites do the students express?\n\nA. Their actions were ineffective.\nB. They are still influential today.\nC. They have received unfair criticism.\nD. They were proved right.\nE. Their attitude is understandable."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=21-22",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "21&22 IN EITHER ORDER: A, E",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L21",
+              "L22"
+            ],
+            "answers": [
+              "A",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=125;test=3;skill=LISTENING;questions=21-22"
+          },
+          "answerKeyText": "A, E",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=21-22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nQuestions 21 and 22\n\nChoose TWO letters, A-E. Give one letter for each of questions 21 and 22; the two letters may be entered in either order.\n\nQuestion 22 (of 21 and 22). Which TWO opinions about the Luddites do the students express?\n\nA. Their actions were ineffective.\nB. They are still influential today.\nC. They have received unfair criticism.\nD. They were proved right.\nE. Their attitude is understandable."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L23",
+              "L24"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=125;test=3;skill=LISTENING;questions=23-24"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=23-24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nQuestions 23 and 24\n\nChoose TWO letters, A-E. Give one letter for each of questions 23 and 24; the two letters may be entered in either order.\n\nQuestion 23 (of 23 and 24). Which TWO predictions about the future of work are the students doubtful about?\n\nA. Work will be more rewarding.\nB. Unemployment will fall.\nC. People will want to delay retiring.\nD. Working hours will be shorter.\nE. People will change jobs more frequently."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L23",
+              "L24"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=125;test=3;skill=LISTENING;questions=23-24"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=23-24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nQuestions 23 and 24\n\nChoose TWO letters, A-E. Give one letter for each of questions 23 and 24; the two letters may be entered in either order.\n\nQuestion 24 (of 23 and 24). Which TWO predictions about the future of work are the students doubtful about?\n\nA. Work will be more rewarding.\nB. Unemployment will fall.\nC. People will want to delay retiring.\nD. Working hours will be shorter.\nE. People will change jobs more frequently."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat comment do the students make about each of the following jobs? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 25-30.\n\nQuestion 25. Accountants\n\nComments:\nA. These jobs are likely to be at risk.\nB. Their role has become more interesting in recent years.\nC. The number of people working in this sector has fallen dramatically.\nD. This job will require more qualifications.\nE. Higher disposable income has led to a huge increase in jobs.\nF. There is likely to be a significant rise in demand for this service.\nG. Both employment and productivity have risen."
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat comment do the students make about each of the following jobs? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 25-30.\n\nQuestion 26. Hairdressers\n\nComments:\nA. These jobs are likely to be at risk.\nB. Their role has become more interesting in recent years.\nC. The number of people working in this sector has fallen dramatically.\nD. This job will require more qualifications.\nE. Higher disposable income has led to a huge increase in jobs.\nF. There is likely to be a significant rise in demand for this service.\nG. Both employment and productivity have risen."
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat comment do the students make about each of the following jobs? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 25-30.\n\nQuestion 27. Administrative staff\n\nComments:\nA. These jobs are likely to be at risk.\nB. Their role has become more interesting in recent years.\nC. The number of people working in this sector has fallen dramatically.\nD. This job will require more qualifications.\nE. Higher disposable income has led to a huge increase in jobs.\nF. There is likely to be a significant rise in demand for this service.\nG. Both employment and productivity have risen."
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat comment do the students make about each of the following jobs? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 25-30.\n\nQuestion 28. Agricultural workers\n\nComments:\nA. These jobs are likely to be at risk.\nB. Their role has become more interesting in recent years.\nC. The number of people working in this sector has fallen dramatically.\nD. This job will require more qualifications.\nE. Higher disposable income has led to a huge increase in jobs.\nF. There is likely to be a significant rise in demand for this service.\nG. Both employment and productivity have risen."
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat comment do the students make about each of the following jobs? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 25-30.\n\nQuestion 29. Care workers\n\nComments:\nA. These jobs are likely to be at risk.\nB. Their role has become more interesting in recent years.\nC. The number of people working in this sector has fallen dramatically.\nD. This job will require more qualifications.\nE. Higher disposable income has led to a huge increase in jobs.\nF. There is likely to be a significant rise in demand for this service.\nG. Both employment and productivity have risen."
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-a311728010fac31c",
+          "audioSourceId": "src-a311728010fac31c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat comment do the students make about each of the following jobs? Choose SIX answers from the box and write the correct letter, A-G, next to Questions 25-30.\n\nQuestion 30. Bank clerks\n\nComments:\nA. These jobs are likely to be at risk.\nB. Their role has become more interesting in recent years.\nC. The number of people working in this sector has fallen dramatically.\nD. This job will require more qualifications.\nE. Higher disposable income has led to a huge increase in jobs.\nF. There is likely to be a significant rise in demand for this service.\nG. Both employment and productivity have risen."
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=62;test=3;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-43fbd266fba838e1",
+      "audioSourceId": "src-43fbd266fba838e1",
+      "audioLocator": "relativePath=cambridge18-test3/18 section3 part4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 technical",
+          "answer": "technical",
+          "answerKeyText": "technical",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 31. A Space Traffic Management system: would aim to set up legal and ______ ways of improving safety."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 cheap",
+          "answer": "cheap",
+          "answerKeyText": "cheap",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 32. Problems in developing effective Space Traffic Management: Satellites are now quite ______ and therefore more widespread"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 thousands",
+          "answer": "thousands",
+          "answerKeyText": "thousands",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 33. Problems: (e.g. there are constellations made up of ______ of satellites)."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 identification",
+          "answer": "identification",
+          "answerKeyText": "identification",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 34. Problems: At present, satellites are not required to transmit information to help with their ______."
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 tracking",
+          "answer": "tracking",
+          "answerKeyText": "tracking",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 35. Problems: There are few systems for ______ satellites."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 military",
+          "answer": "military",
+          "answerKeyText": "military",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 36. Problems: Operators may be unwilling to share details of satellites used for ______ or commercial reasons."
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 location",
+          "answer": "location",
+          "answerKeyText": "location",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 37. Problems: It may be hard to collect details of the object's ______ at a given time."
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 prediction",
+          "answer": "prediction",
+          "answerKeyText": "prediction",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 38. Problems: Scientists can only make a ______ about where the satellite will go."
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 database",
+          "answer": "database",
+          "answerKeyText": "database",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 39. Solutions: The information should be combined in one ______."
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 trust",
+          "answer": "trust",
+          "answerKeyText": "trust",
+          "audioRef": "src-43fbd266fba838e1",
+          "audioSourceId": "src-43fbd266fba838e1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=125;test=3;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSpace Traffic Management\nQuestion 40. Solutions: A coordinated system must be designed to create ______ in its users."
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=63-64;test=3;skill=READING;passage=1",
+      "passageRef": "pdf-pages=63-64;test=3;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nReading Passage 1 has eight sections, A-H. Which section contains the following information? Write the correct letter, A-H.\n\nQuestion 1. an explanation of the industrial processes that create potential raw materials for concrete"
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nReading Passage 1 has eight sections, A-H. Which section contains the following information? Write the correct letter, A-H.\n\nQuestion 2. a reference to the various locations where high-rise wooden buildings can be found"
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nReading Passage 1 has eight sections, A-H. Which section contains the following information? Write the correct letter, A-H.\n\nQuestion 3. an indication of how widely available the raw materials of concrete are"
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nReading Passage 1 has eight sections, A-H. Which section contains the following information? Write the correct letter, A-H.\n\nQuestion 4. the belief that more high-rise wooden buildings are needed before wood can be regarded as a viable construction material"
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 architects",
+          "answer": "architects",
+          "answerKeyText": "architects",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nComplete the summary below (Making buildings with wood). Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 5. Wood is a traditional building material, but current environmental concerns are encouraging ______ to use wood in modern construction projects."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 moisture",
+          "answer": "moisture",
+          "answerKeyText": "moisture",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nComplete the summary below (Making buildings with wood). Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 6. Using wood, however, has its challenges. For example, as ______ in the atmosphere enters wood, it increases in size."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 layers",
+          "answer": "layers",
+          "answerKeyText": "layers",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nComplete the summary below (Making buildings with wood). Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 7. In one process, ______ of solid wood are glued together to create building blocks."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 speed",
+          "answer": "speed",
+          "answerKeyText": "speed",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nComplete the summary below (Making buildings with wood). Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 8. Experts say that wooden buildings are an improvement on those made of concrete and steel in terms of the ______ with which they can be constructed and how much noise is generated by the process."
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nLook at the following statements (Questions 9-13) and the list of people below. Match each statement with the correct person, A, B, C or D. NB You may use any letter more than once.\n\nQuestion 9. The environmental advantage of cement alternatives may not be as great as initially assumed.\n\nList of People:\nA. Chris Cheeseman\nB. Markus Mannström\nC. Anna Surgenor\nD. Felix Preston and Johanna Lehne"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nLook at the following statements (Questions 9-13) and the list of people below. Match each statement with the correct person, A, B, C or D. NB You may use any letter more than once.\n\nQuestion 10. It would be hard to create a construction alternative to concrete that offers so many comparable benefits.\n\nList of People:\nA. Chris Cheeseman\nB. Markus Mannström\nC. Anna Surgenor\nD. Felix Preston and Johanna Lehne"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nLook at the following statements (Questions 9-13) and the list of people below. Match each statement with the correct person, A, B, C or D. NB You may use any letter more than once.\n\nQuestion 11. Worries about the environment have led to increased interest in wood as a construction material.\n\nList of People:\nA. Chris Cheeseman\nB. Markus Mannström\nC. Anna Surgenor\nD. Felix Preston and Johanna Lehne"
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nLook at the following statements (Questions 9-13) and the list of people below. Match each statement with the correct person, A, B, C or D. NB You may use any letter more than once.\n\nQuestion 12. Expense has been a factor in the negative response to the development of new cements.\n\nList of People:\nA. Chris Cheeseman\nB. Markus Mannström\nC. Anna Surgenor\nD. Felix Preston and Johanna Lehne"
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=63-64;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Materials to take us beyond concrete\n\nLook at the following statements (Questions 9-13) and the list of people below. Match each statement with the correct person, A, B, C or D. NB You may use any letter more than once.\n\nQuestion 13. The environmental damage caused by concrete is due to it being produced in large quantities.\n\nList of People:\nA. Chris Cheeseman\nB. Markus Mannström\nC. Anna Surgenor\nD. Felix Preston and Johanna Lehne"
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=68-69;test=3;skill=READING;passage=2",
+      "passageRef": "pdf-pages=68-69;test=3;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 iii",
+          "answer": "iii",
+          "answerKeyText": "iii",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.\n\nQuestion 14. Paragraph A\n\nList of Headings:\ni. A period in cold conditions before the technology is assessed\nii. Marketing issues lead to failure\niii. Good and bad aspects of steam technology are passed on\niv. A possible solution to the issues of today\nv. Further improvements lead to commercial orders\nvi. Positive publicity at last for this quiet, clean, fast vehicle\nvii. A disappointing outcome for customers\nviii. A better option than the steam car arises"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 viii",
+          "answer": "viii",
+          "answerKeyText": "viii",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.\n\nQuestion 15. Paragraph B\n\nList of Headings:\ni. A period in cold conditions before the technology is assessed\nii. Marketing issues lead to failure\niii. Good and bad aspects of steam technology are passed on\niv. A possible solution to the issues of today\nv. Further improvements lead to commercial orders\nvi. Positive publicity at last for this quiet, clean, fast vehicle\nvii. A disappointing outcome for customers\nviii. A better option than the steam car arises"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 vi",
+          "answer": "vi",
+          "answerKeyText": "vi",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.\n\nQuestion 16. Paragraph C\n\nList of Headings:\ni. A period in cold conditions before the technology is assessed\nii. Marketing issues lead to failure\niii. Good and bad aspects of steam technology are passed on\niv. A possible solution to the issues of today\nv. Further improvements lead to commercial orders\nvi. Positive publicity at last for this quiet, clean, fast vehicle\nvii. A disappointing outcome for customers\nviii. A better option than the steam car arises"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 v",
+          "answer": "v",
+          "answerKeyText": "v",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.\n\nQuestion 17. Paragraph D\n\nList of Headings:\ni. A period in cold conditions before the technology is assessed\nii. Marketing issues lead to failure\niii. Good and bad aspects of steam technology are passed on\niv. A possible solution to the issues of today\nv. Further improvements lead to commercial orders\nvi. Positive publicity at last for this quiet, clean, fast vehicle\nvii. A disappointing outcome for customers\nviii. A better option than the steam car arises"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.\n\nQuestion 18. Paragraph E\n\nList of Headings:\ni. A period in cold conditions before the technology is assessed\nii. Marketing issues lead to failure\niii. Good and bad aspects of steam technology are passed on\niv. A possible solution to the issues of today\nv. Further improvements lead to commercial orders\nvi. Positive publicity at last for this quiet, clean, fast vehicle\nvii. A disappointing outcome for customers\nviii. A better option than the steam car arises"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 i",
+          "answer": "i",
+          "answerKeyText": "i",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.\n\nQuestion 19. Paragraph F\n\nList of Headings:\ni. A period in cold conditions before the technology is assessed\nii. Marketing issues lead to failure\niii. Good and bad aspects of steam technology are passed on\niv. A possible solution to the issues of today\nv. Further improvements lead to commercial orders\nvi. Positive publicity at last for this quiet, clean, fast vehicle\nvii. A disappointing outcome for customers\nviii. A better option than the steam car arises"
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.\n\nQuestion 20. Paragraph G\n\nList of Headings:\ni. A period in cold conditions before the technology is assessed\nii. Marketing issues lead to failure\niii. Good and bad aspects of steam technology are passed on\niv. A possible solution to the issues of today\nv. Further improvements lead to commercial orders\nvi. Positive publicity at last for this quiet, clean, fast vehicle\nvii. A disappointing outcome for customers\nviii. A better option than the steam car arises"
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 21. What point does the writer make about the steam car in Paragraph B?\n\nA. Its success was short-lived.\nB. Not enough cars were made.\nC. Car companies found them hard to sell.\nD. People found them hard to drive."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 22. When building their first steam car, the Doble brothers\n\nA. constructed all the parts themselves.\nB. made written notes at each stage of the construction.\nC. needed several attempts to achieve a competitive model.\nD. sought the advice of experienced people in the car industry."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 23. In order to produce the Model C, the Doble brothers\n\nA. moved production to a different city.\nB. raised financial capital.\nC. employed an additional worker.\nD. abandoned their earlier designs."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 speed",
+          "answer": "speed",
+          "answerKeyText": "speed",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nComplete the summary below (The Model E). Choose ONE WORD AND/OR A NUMBER from the passage for each answer.\n\nQuestion 24. A later version of the Model E raised its ______, while keeping its emissions extremely low."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=25",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "25 fifty / 50",
+          "answer": [
+            "fifty",
+            "50"
+          ],
+          "answerKeyText": "fifty / 50",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nComplete the summary below (The Model E). Choose ONE WORD AND/OR A NUMBER from the passage for each answer.\n\nQuestion 25. Under ______ cars were produced before the company went out of business."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 strict",
+          "answer": "strict",
+          "answerKeyText": "strict",
+          "passageLocator": "pdf-pages=68-69;test=3;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — The steam car\n\nComplete the summary below (The Model E). Choose ONE WORD AND/OR A NUMBER from the passage for each answer.\n\nQuestion 26. They are straightforward to maintain, and they satisfy California's ______ emissions laws."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=72-73;test=3;skill=READING;passage=3",
+      "passageRef": "pdf-pages=72-73;test=3;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 27. The writer describes the Romeo and Juliet lesson in order to demonstrate\n\nA. how few students are interested in literature.\nB. how a teacher handles a range of learning needs.\nC. how unsuitable Shakespeare is for most teenagers.\nD. how weaker students can disrupt their classmates' learning."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 28. What does the writer say about streaming in the third paragraph?\n\nA. It has a very broad appeal.\nB. It favours cleverer students.\nC. It is relatively simple to implement.\nD. It works better in some schools than others."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 29. What idea is suggested by the reference to Mount Qomolangma in the fifth paragraph?\n\nA. students following unsuitable paths\nB. students attempting interesting tasks\nC. students not achieving their full potential\nD. students not being aware of their limitations"
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 30. What does the word 'scaffolding' in the sixth paragraph refer to?\n\nA. the factors which prevent a student from learning effectively\nB. the environment where most of a student's learning takes place\nC. the assistance given to a student in their initial stages of learning\nD. the setting of appropriate learning targets for a student's aptitude"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=75;test=3;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=75;test=3;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nComplete the summary using the list of phrases, A-I, below (Is streaming effective?).\n\nQuestion 31. According to Professor John Hattie of the Melbourne Education Research Institute, there is very little indication that streaming leads to ______.\n\nList of Phrases:\nA. wrong classes\nB. lower expectations\nC. average learners\nD. bottom sets\nE. brightest pupils\nF. disadvantaged backgrounds\nG. weaker students\nH. higher achievements\nI. positive impressions"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=75;test=3;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=75;test=3;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nComplete the summary using the list of phrases, A-I, below (Is streaming effective?).\n\nQuestion 32. He points out that, in schools which use streaming, the most significant impact is on those students placed in the ______,\n\nList of Phrases:\nA. wrong classes\nB. lower expectations\nC. average learners\nD. bottom sets\nE. brightest pupils\nF. disadvantaged backgrounds\nG. weaker students\nH. higher achievements\nI. positive impressions"
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=75;test=3;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=75;test=3;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nComplete the summary using the list of phrases, A-I, below (Is streaming effective?).\n\nQuestion 33. especially where a large proportion of them have ______.\n\nList of Phrases:\nA. wrong classes\nB. lower expectations\nC. average learners\nD. bottom sets\nE. brightest pupils\nF. disadvantaged backgrounds\nG. weaker students\nH. higher achievements\nI. positive impressions"
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=75;test=3;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=75;test=3;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nComplete the summary using the list of phrases, A-I, below (Is streaming effective?).\n\nQuestion 34. Meanwhile, for the ______, there appears to be only minimal advantage.\n\nList of Phrases:\nA. wrong classes\nB. lower expectations\nC. average learners\nD. bottom sets\nE. brightest pupils\nF. disadvantaged backgrounds\nG. weaker students\nH. higher achievements\nI. positive impressions"
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=75;test=3;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=75;test=3;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nComplete the summary using the list of phrases, A-I, below (Is streaming effective?).\n\nQuestion 35. A further issue is that teachers tend to have ______ of students in streamed groups.\n\nList of Phrases:\nA. wrong classes\nB. lower expectations\nC. average learners\nD. bottom sets\nE. brightest pupils\nF. disadvantaged backgrounds\nG. weaker students\nH. higher achievements\nI. positive impressions"
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 36. The Vygotsky model of education supports the concept of a mixed-ability class."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 37. Some teachers are uncertain about allowing students to take on MKO roles in the classroom."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 38. It can be rewarding to teach knowledge which you have only recently acquired."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 39. The priority should be to ensure that the highest-achieving students attain their goals."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=72-73;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=126;test=3;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — The case for mixed-ability classes\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 40. Taking part in collaborative outdoor activities with teachers and classmates can improve student outcomes in the classroom."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=77;test=3;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=77;test=3;skill=WRITING;task_1",
+          "title": "Writing Task 1: Floor plan of Central Library (20 years ago vs today)",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=77;test=3;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1 (Academic)\n\nYou should spend about 20 minutes on this task.\n\nThe diagram shows the floor plan of a public library (Central Library) 20 years ago and how it looks now.\n- 20 years ago: Entrance at bottom centre; Reading room (newspapers & magazines) on bottom-left; Enquiry desk (tickets, book returns, etc.) on bottom-right; Adult fiction books on middle-left; Tables & chairs in the centre; Adult non-fiction books on middle-right; CDs, videos, computer games room on top-left; Children's books room on top-right.\n- Today: Entrance at bottom centre; Computer room on bottom-left; Café on bottom-right; All reference books on middle-left; Self-service machines on middle-right (open central area with seating); Adult fiction books above self-service machines on right; Children's fiction books & Storytelling events (with sofas) on top-left; Lecture room on top-right.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=78;test=3;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=78;test=3;skill=WRITING;task_2",
+          "title": "Writing Task 2: Rural-to-urban migration",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=78;test=3;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2 (Academic)\n\nYou should spend about 40 minutes on this task.\n\nIn many countries around the world, rural people are moving to cities, so the population in the countryside is decreasing.\n\nDo you think this is a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_1",
+          "title": "Speaking Part 1: Online shopping",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1 — Introduction & Interview (4-5 minutes)\n\nTopic: Online shopping\n- How often do you buy things online? [Why?]\n- What was the last thing you bought online?\n- Do you ever see things in shops and then buy them online? [Why/Why not?]\n- Do you think the popularity of online shopping is changing your town or city centre? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_2",
+          "title": "Speaking Part 2: Visiting a family member in their home",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2 — Individual Long Turn (3-4 minutes)\n\nDescribe a time when you enjoyed visiting a member of your family in their home.\n\nYou should say:\n- who you visited and where they lived\n- why you made this visit\n- what happened during this visit\nand explain what you enjoyed about this visit."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-c93cd57925f29f65",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+          "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+          "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_3",
+          "title": "Speaking Part 3: Family occasions & Everyday life in families",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-c93cd57925f29f65",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 18\\Cambridge 18.pdf",
+            "sourceSha256": "976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9",
+            "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Two-way Discussion (4-5 minutes)\n\nTopic 1: Family occasions\n- When do families celebrate together in your country?\n- How often do all the generations in a family come together in your country?\n- Why is it that some people might not enjoy attending family occasions?\n\nTopic 2: Everyday life in families\n- Do you think it is a good thing for parents to help their children with schoolwork?\n- How important do you think it is for families to eat together at least once a day?\n- Do you believe that everyone in a family should share household tasks?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioFileHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 125-126; prompts transcribed from fulltext and rendered PDF page 57.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

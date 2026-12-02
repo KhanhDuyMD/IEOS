@@ -39,27 +39,41 @@ const mockFormOptions = [
 ] as const;
 
 const mockTestSetOptions = [
-  { value: 'cambridge-19-test-1', label: 'Mock 16 · Cambridge 19 Test 1' },
-  { value: 'cambridge-18-test-1', label: 'Mock 15 · Cambridge 18 Test 1' },
-  { value: 'cambridge-17-test-1', label: 'Mock 4 · Cambridge 17 Test 1' },
-  { value: 'cambridge-17-test-2', label: 'Mock 5 · Cambridge 17 Test 2' },
-  { value: 'cambridge-17-test-3', label: 'Mock 7 · Cambridge 17 Test 3' },
-  { value: 'cambridge-17-test-4', label: 'Mock 9 · Cambridge 17 Test 4' },
-  { value: 'cambridge-14-test-1', label: 'Mock 17 · Cambridge 14 Test 1' },
-  { value: 'cambridge-12-test-8', label: 'Mock 3 · Cambridge 12 Test 8' },
-  { value: 'ieos-composite-academic-mock-1', label: 'Mock 1 · Cambridge 11 Test 1' },
-  { value: 'cambridge-11-test-2', label: 'Mock 12 · Cambridge 11 Test 2' },
-  { value: 'ieos-composite-mock-2', label: 'Mock 2 · Cambridge 11 Test 3' },
-  { value: 'cambridge-11-test-4', label: 'Mock 13 · Cambridge 11 Test 4' },
-  { value: 'cambridge-10-test-1', label: 'Mock 6 · Cambridge 10 Test 1' },
-  { value: 'cambridge-10-test-2', label: 'Mock 8 · Cambridge 10 Test 2' },
-  { value: 'cambridge-10-test-3', label: 'Mock 10 · Cambridge 10 Test 3' },
-  { value: 'cambridge-10-test-4', label: 'Mock 11 · Cambridge 10 Test 4' },
-  { value: 'cambridge-7-test-1', label: 'Mock 19 · Cambridge 7 Test 1' },
-  { value: 'cambridge-5-test-1', label: 'Mock 18 · Cambridge 5 Test 1' },
-  { value: 'cambridge-3-test-1', label: 'Mock 14 · Cambridge 3 Test 1' },
-  { value: 'cambridge-2-test-1', label: 'Mock 20 · Cambridge 2 Test 1' },
+  { value: 'cambridge-19-test-1', label: 'Mock 16 · Cambridge 19 Test 1', group: 'Cambridge IELTS 19' },
+  { value: 'cambridge-19-test-2', label: 'Mock 24 · Cambridge 19 Test 2', group: 'Cambridge IELTS 19' },
+  { value: 'cambridge-19-test-3', label: 'Mock 25 · Cambridge 19 Test 3', group: 'Cambridge IELTS 19' },
+  { value: 'cambridge-19-test-4', label: 'Mock 26 · Cambridge 19 Test 4', group: 'Cambridge IELTS 19' },
+  { value: 'cambridge-18-test-1', label: 'Mock 15 · Cambridge 18 Test 1', group: 'Cambridge IELTS 18' },
+  { value: 'cambridge-18-test-2', label: 'Mock 27 · Cambridge 18 Test 2', group: 'Cambridge IELTS 18' },
+  { value: 'cambridge-18-test-3', label: 'Mock 28 · Cambridge 18 Test 3', group: 'Cambridge IELTS 18' },
+  { value: 'cambridge-18-test-4', label: 'Mock 29 · Cambridge 18 Test 4', group: 'Cambridge IELTS 18' },
+  { value: 'cambridge-17-test-1', label: 'Mock 4 · Cambridge 17 Test 1', group: 'Cambridge IELTS 17' },
+  { value: 'cambridge-17-test-2', label: 'Mock 5 · Cambridge 17 Test 2', group: 'Cambridge IELTS 17' },
+  { value: 'cambridge-17-test-3', label: 'Mock 7 · Cambridge 17 Test 3', group: 'Cambridge IELTS 17' },
+  { value: 'cambridge-17-test-4', label: 'Mock 9 · Cambridge 17 Test 4', group: 'Cambridge IELTS 17' },
+  { value: 'cambridge-14-test-1', label: 'Mock 17 · Cambridge 14 Test 1', group: 'Cambridge IELTS 14' },
+  { value: 'cambridge-13-test-1', label: 'Mock 21 · Cambridge 13 Test 1', group: 'Cambridge IELTS 13' },
+  { value: 'cambridge-12-test-8', label: 'Mock 3 · Cambridge 12 Test 8', group: 'Cambridge IELTS 12' },
+  { value: 'ieos-composite-academic-mock-1', label: 'Mock 1 · Cambridge 11 Test 1', group: 'Cambridge IELTS 11' },
+  { value: 'cambridge-11-test-2', label: 'Mock 12 · Cambridge 11 Test 2', group: 'Cambridge IELTS 11' },
+  { value: 'ieos-composite-mock-2', label: 'Mock 2 · Cambridge 11 Test 3', group: 'Cambridge IELTS 11' },
+  { value: 'cambridge-11-test-4', label: 'Mock 13 · Cambridge 11 Test 4', group: 'Cambridge IELTS 11' },
+  { value: 'cambridge-10-test-1', label: 'Mock 6 · Cambridge 10 Test 1', group: 'Cambridge IELTS 10' },
+  { value: 'cambridge-10-test-2', label: 'Mock 8 · Cambridge 10 Test 2', group: 'Cambridge IELTS 10' },
+  { value: 'cambridge-10-test-3', label: 'Mock 10 · Cambridge 10 Test 3', group: 'Cambridge IELTS 10' },
+  { value: 'cambridge-10-test-4', label: 'Mock 11 · Cambridge 10 Test 4', group: 'Cambridge IELTS 10' },
+  { value: 'cambridge-8-test-1', label: 'Mock 22 · Cambridge 8 Test 1', group: 'Cambridge IELTS 8' },
+  { value: 'cambridge-7-test-1', label: 'Mock 19 · Cambridge 7 Test 1', group: 'Cambridge IELTS 7' },
+  { value: 'cambridge-5-test-1', label: 'Mock 18 · Cambridge 5 Test 1', group: 'Cambridge IELTS 5' },
+  { value: 'cambridge-3-test-1', label: 'Mock 14 · Cambridge 3 Test 1', group: 'Cambridge IELTS 3' },
+  { value: 'cambridge-2-test-1', label: 'Mock 20 · Cambridge 2 Test 1', group: 'Cambridge IELTS 2' },
+  { value: 'cambridge-1-test-1', label: 'Mock 23 · Cambridge 1 Test 1', group: 'Cambridge IELTS 1' },
 ] as const;
+
+const mockTestSetGroups = Array.from(new Set(mockTestSetOptions.map((option) => option.group))).map((group) => ({
+  group,
+  options: mockTestSetOptions.filter((option) => option.group === group),
+}));
 
 type MockDifficulty = (typeof mockDifficultyOptions)[number]['value'];
 type MockForm = (typeof mockFormOptions)[number]['value'];
@@ -907,7 +921,11 @@ export default function MockPage() {
                   disabled={busy || readinessLoading || mockSession?.status === 'ACTIVE' || mockSession?.status === 'CREATED'}
                   onChange={(event) => setMockSet(event.target.value as MockTestSet)}
                 >
-                  {mockTestSetOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
+                  {mockTestSetGroups.map(({ group, options }) => (
+                    <optgroup key={group} label={group}>
+                      {options.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
+                    </optgroup>
+                  ))}
                 </select>
               </label>
               <label htmlFor="mock-difficulty">

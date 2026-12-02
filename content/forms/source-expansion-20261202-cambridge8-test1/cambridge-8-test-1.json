@@ -1,0 +1,2683 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-8-test-1",
+  "title": "IELTS Compass Academic Mock 22 (Cambridge 8 Test 1, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-1b965fbb81eecf6b",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 8/Cambridge ielts 8 self_.pdf",
+      "sha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "bytes": 5454503,
+      "catalogSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "pages": 173
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-84157b5c26f4a8b3",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge8-test1/CD1-Track 1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test1\\CD1-Track 1.mp3",
+        "sha256": "57ec6ddf05a17984efe208b3dbd82e302a5edbff6ddabdc463520656d213c7a7",
+        "bytes": 6799686,
+        "member": "CD1-Track 1.mp3"
+      },
+      "2": {
+        "sourceId": "src-bcd2c5159ae32c9b",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge8-test1/CD1-Track 2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test1\\CD1-Track 2.mp3",
+        "sha256": "371dfc4725945a1d23f7fe4b08f40b011534ca5c54c8a8f6822611875ef41dfb",
+        "bytes": 5784887,
+        "member": "CD1-Track 2.mp3"
+      },
+      "3": {
+        "sourceId": "src-4ba3c0f22f5f6321",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge8-test1/CD1-Track 3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test1\\CD1-Track 3.mp3",
+        "sha256": "3563863cd43942c37239fd6a54d1ca2fe8b1ed48a65802b52271e0b27284add2",
+        "bytes": 7951989,
+        "member": "CD1-Track 3.mp3"
+      },
+      "4": {
+        "sourceId": "src-fed0bff43fdb3932",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge8-test1/CD1-Track 4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test1\\CD1-Track 4.mp3",
+        "sha256": "07ee6d00534f15af6a64bfe5420c2a40aa76c8cc50d6d350c72c43728bb48010",
+        "bytes": 7105203,
+        "member": "CD1-Track 4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-1b965fbb81eecf6b",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+    "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+    "listeningLocator": "pdf-page=151;test=1;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=152;test=1;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-84157b5c26f4a8b3": {
+      "sourceId": "src-84157b5c26f4a8b3",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test1\\CD1-Track 1.mp3",
+      "sha256": "57ec6ddf05a17984efe208b3dbd82e302a5edbff6ddabdc463520656d213c7a7",
+      "bytes": 6799686
+    },
+    "src-bcd2c5159ae32c9b": {
+      "sourceId": "src-bcd2c5159ae32c9b",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test1\\CD1-Track 2.mp3",
+      "sha256": "371dfc4725945a1d23f7fe4b08f40b011534ca5c54c8a8f6822611875ef41dfb",
+      "bytes": 5784887
+    },
+    "src-4ba3c0f22f5f6321": {
+      "sourceId": "src-4ba3c0f22f5f6321",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test1\\CD1-Track 3.mp3",
+      "sha256": "3563863cd43942c37239fd6a54d1ca2fe8b1ed48a65802b52271e0b27284add2",
+      "bytes": 7951989
+    },
+    "src-fed0bff43fdb3932": {
+      "sourceId": "src-fed0bff43fdb3932",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test1\\CD1-Track 4.mp3",
+      "sha256": "07ee6d00534f15af6a64bfe5420c2a40aa76c8cc50d6d350c72c43728bb48010",
+      "bytes": 7105203
+    }
+  },
+  "passages": {
+    "pdf-pages=17-18;test=1;reading-passage=1": {
+      "sourceId": "src-1b965fbb81eecf6b",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "sha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "pages": [
+        17,
+        18
+      ],
+      "locator": "pdf-pages=17-18;test=1;reading-passage=1"
+    },
+    "pdf-pages=22-23;test=1;reading-passage=2": {
+      "sourceId": "src-1b965fbb81eecf6b",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "sha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "pages": [
+        22,
+        23
+      ],
+      "locator": "pdf-pages=22-23;test=1;reading-passage=2"
+    },
+    "pdf-pages=25-26;test=1;reading-passage=3": {
+      "sourceId": "src-1b965fbb81eecf6b",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "sha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "pages": [
+        25,
+        26
+      ],
+      "locator": "pdf-pages=25-26;test=1;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=9;test=1;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-84157b5c26f4a8b3",
+      "audioSourceId": "src-84157b5c26f4a8b3",
+      "audioLocator": "relativePath=cambridge8-test1/CD1-Track 1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=9;test=1;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=9;test=1;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nChoose the correct letter, A, B or C.\n\nQuestion 1. In the lobby of the library George saw\n\nA. a group playing music.\nB. a display of instruments.\nC. a video about the festival."
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=9;test=1;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=9;test=1;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nChoose the correct letter, A, B or C.\n\nQuestion 2. George wants to sit at the back so they can\n\nA. see well.\nB. hear clearly.\nC. pay less."
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 48 North Avenue",
+          "answer": "48 North Avenue",
+          "answerKeyText": "48 North Avenue",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSUMMER MUSIC FESTIVAL — BOOKING FORM\nQuestion 3. NAME: George O'Neill | ADDRESS: ______, Westsea"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 WS6 2YH",
+          "answer": "WS6 2YH",
+          "answerKeyText": "WS6 2YH",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSUMMER MUSIC FESTIVAL — BOOKING FORM\nQuestion 4. POSTCODE: ______"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 01674 553242",
+          "answer": "01674 553242",
+          "answerKeyText": "01674 553242",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSUMMER MUSIC FESTIVAL — BOOKING FORM\nQuestion 5. TELEPHONE: ______"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=6",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "6 drinks / drink / refreshments / refreshment / free drinks / free drink / free refreshments / free refreshment",
+          "answer": [
+            "drinks",
+            "drink",
+            "refreshments",
+            "refreshment",
+            "free drinks",
+            "free drink",
+            "free refreshments",
+            "free refreshment"
+          ],
+          "answerKeyText": "drinks / drink / refreshments / refreshment / free drinks / free drink / free refreshments / free refreshment",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSUMMER MUSIC FESTIVAL — BOOKING FORM\nQuestion 6. 17 June: Singer (price £6, 2 tickets) — price includes ______ in the garden"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=7",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "7 pianist / the pianist / a pianist / piano player / the piano player / a piano player",
+          "answer": [
+            "pianist",
+            "the pianist",
+            "a pianist",
+            "piano player",
+            "the piano player",
+            "a piano player"
+          ],
+          "answerKeyText": "pianist / the pianist / a pianist / piano player / the piano player / a piano player",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSUMMER MUSIC FESTIVAL — BOOKING FORM\nQuestion 7. 22 June: ______ (Anna Ventura), £7.00, 1 ticket"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 10.50",
+          "answer": "10.50",
+          "answerKeyText": "10.50",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSUMMER MUSIC FESTIVAL — BOOKING FORM\nQuestion 8. 23 June: Spanish Dance & Guitar Concert — Price per ticket: £ ______"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 4",
+          "answer": "4",
+          "answerKeyText": "4",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSUMMER MUSIC FESTIVAL — BOOKING FORM\nQuestion 9. 23 June: Spanish Dance & Guitar Concert — No. of tickets: ______"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=10",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "10 50% / 50 percent / 50 per cent / 50",
+          "answer": [
+            "50%",
+            "50 percent",
+            "50 per cent",
+            "50"
+          ],
+          "answerKeyText": "50% / 50 percent / 50 per cent / 50",
+          "audioRef": "src-84157b5c26f4a8b3",
+          "audioSourceId": "src-84157b5c26f4a8b3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=10;test=1;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSUMMER MUSIC FESTIVAL — BOOKING FORM\nQuestion 10. NB Children / Students / Senior Citizens have ______ discount on all tickets."
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=11;test=1;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-bcd2c5159ae32c9b",
+      "audioSourceId": "src-bcd2c5159ae32c9b",
+      "audioLocator": "relativePath=cambridge8-test1/CD1-Track 2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=11",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "11 1.30 / 1:30",
+          "answer": [
+            "1.30",
+            "1:30"
+          ],
+          "answerKeyText": "1.30 / 1:30",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the sentences below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nThe Dinosaur Museum\nQuestion 11. The museum closes at ______ p.m. on Mondays."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=12",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "12 25 December / December 25 / 25th December / December 25th / Christmas Day",
+          "answer": [
+            "25 December",
+            "December 25",
+            "25th December",
+            "December 25th",
+            "Christmas Day"
+          ],
+          "answerKeyText": "25 December / December 25 / 25th December / December 25th / Christmas Day",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the sentences below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nThe Dinosaur Museum\nQuestion 12. The museum is not open on ______."
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=13",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "13 car-park / car park / parking lot",
+          "answer": [
+            "car-park",
+            "car park",
+            "parking lot"
+          ],
+          "answerKeyText": "car-park / car park / parking lot",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the sentences below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nThe Dinosaur Museum\nQuestion 13. School groups are met by tour guides in the ______."
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 45",
+          "answer": "45",
+          "answerKeyText": "45",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the sentences below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nThe Dinosaur Museum\nQuestion 14. The whole visit takes 90 minutes, including ______ minutes for the guided tour."
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=15",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "15 tables / some tables",
+          "answer": [
+            "tables",
+            "some tables"
+          ],
+          "answerKeyText": "tables / some tables",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the sentences below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nThe Dinosaur Museum\nQuestion 15. There are ______ behind the museum where students can have lunch."
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 16-18\n\nChoose THREE letters, A-G. Give one letter for each of questions 16, 17 and 18; enter the three letters in alphabetical order.\n\nQuestion 16 (of 16-18). Which THREE things can students have with them in the museum?\n\nA. food\nB. water\nC. cameras\nD. books\nE. bags\nF. pens\nG. worksheets"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 16-18\n\nChoose THREE letters, A-G. Give one letter for each of questions 16, 17 and 18; enter the three letters in alphabetical order.\n\nQuestion 17 (of 16-18). Which THREE things can students have with them in the museum?\n\nA. food\nB. water\nC. cameras\nD. books\nE. bags\nF. pens\nG. worksheets"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 16-18\n\nChoose THREE letters, A-G. Give one letter for each of questions 16, 17 and 18; enter the three letters in alphabetical order.\n\nQuestion 18 (of 16-18). Which THREE things can students have with them in the museum?\n\nA. food\nB. water\nC. cameras\nD. books\nE. bags\nF. pens\nG. worksheets"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=151;test=1;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "B, E",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 19 and 20\n\nChoose TWO letters, A-E. Give one letter for each of questions 19 and 20; the two letters may be entered in either order.\n\nQuestion 19 (of 19 and 20). Which TWO activities can students do after the tour at present?\n\nA. build model dinosaurs\nB. watch films\nC. draw dinosaurs\nD. find dinosaur eggs\nE. play computer games"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=151;test=1;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "B, E",
+          "audioRef": "src-bcd2c5159ae32c9b",
+          "audioSourceId": "src-bcd2c5159ae32c9b",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nQuestions 19 and 20\n\nChoose TWO letters, A-E. Give one letter for each of questions 19 and 20; the two letters may be entered in either order.\n\nQuestion 20 (of 19 and 20). Which TWO activities can students do after the tour at present?\n\nA. build model dinosaurs\nB. watch films\nC. draw dinosaurs\nD. find dinosaur eggs\nE. play computer games"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=13;test=1;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-4ba3c0f22f5f6321",
+      "audioSourceId": "src-4ba3c0f22f5f6321",
+      "audioLocator": "relativePath=cambridge8-test1/CD1-Track 3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nField Trip Proposal\nQuestion 21. The tutor thinks that Sandra's proposal\n\nA. should be re-ordered in some parts.\nB. needs a contents page.\nC. ought to include more information."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nField Trip Proposal\nQuestion 22. The proposal would be easier to follow if Sandra\n\nA. inserted subheadings.\nB. used more paragraphs.\nC. shortened her sentences."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nField Trip Proposal\nQuestion 23. What was the problem with the formatting on Sandra's proposal?\n\nA. Separate points were not clearly identified.\nB. The headings were not always clear.\nC. Page numbering was not used in an appropriate way."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nField Trip Proposal\nQuestion 24. Sandra became interested in visiting the Navajo National Park through\n\nA. articles she read.\nB. movies she saw as a child.\nC. photographs she found on the internet."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nQuestions 25-27\n\nChoose THREE letters, A-G. Give one letter for each of questions 25, 26 and 27; enter the three letters in alphabetical order.\n\nQuestion 25 (of 25-27). Which THREE topics does Sandra agree to include in the proposal?\n\nA. climate change\nB. field trip activities\nC. geographical features\nD. impact of tourism\nE. myths and legends\nF. plant and animal life\nG. social history"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nQuestions 25-27\n\nChoose THREE letters, A-G. Give one letter for each of questions 25, 26 and 27; enter the three letters in alphabetical order.\n\nQuestion 26 (of 25-27). Which THREE topics does Sandra agree to include in the proposal?\n\nA. climate change\nB. field trip activities\nC. geographical features\nD. impact of tourism\nE. myths and legends\nF. plant and animal life\nG. social history"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nQuestions 25-27\n\nChoose THREE letters, A-G. Give one letter for each of questions 25, 26 and 27; enter the three letters in alphabetical order.\n\nQuestion 27 (of 25-27). Which THREE topics does Sandra agree to include in the proposal?\n\nA. climate change\nB. field trip activities\nC. geographical features\nD. impact of tourism\nE. myths and legends\nF. plant and animal life\nG. social history"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=28",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "28 12,000 / 12000",
+          "answer": [
+            "12,000",
+            "12000"
+          ],
+          "answerKeyText": "12,000 / 12000",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the sentences below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nField Trip Proposal\nQuestion 28. The tribal park covers ______ hectares."
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 horses",
+          "answer": "horses",
+          "answerKeyText": "horses",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the sentences below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nField Trip Proposal\nQuestion 29. Sandra suggests that they share the ______ for transport."
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 caves",
+          "answer": "caves",
+          "answerKeyText": "caves",
+          "audioRef": "src-4ba3c0f22f5f6321",
+          "audioSourceId": "src-4ba3c0f22f5f6321",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the sentences below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nField Trip Proposal\nQuestion 30. She says they could also explore the local ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=15;test=1;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-fed0bff43fdb3932",
+      "audioSourceId": "src-fed0bff43fdb3932",
+      "audioLocator": "relativePath=cambridge8-test1/CD1-Track 4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 surface",
+          "answer": "surface",
+          "answerKeyText": "surface",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 31. Studying geography helps us to understand: the effects of different processes on the ______ of the Earth"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 environment",
+          "answer": "environment",
+          "answerKeyText": "environment",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 32. Studying geography helps us to understand: the dynamic between ______ and population"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=33",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "33 impact / impacts / effect / effects",
+          "answer": [
+            "impact",
+            "impacts",
+            "effect",
+            "effects"
+          ],
+          "answerKeyText": "impact / impacts / effect / effects",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 33. Two main branches of study: physical features; human lifestyles and their ______"
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 urban",
+          "answer": "urban",
+          "answerKeyText": "urban",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 34. Specific study areas: biophysical, topographic, political, social, economic, historical and ______ geography, and also cartography"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 problems",
+          "answer": "problems",
+          "answerKeyText": "problems",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 35. Key point: geography helps us to understand our surroundings and the associated ______"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 images",
+          "answer": "images",
+          "answerKeyText": "images",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 36. What do geographers do? find data — e.g. conduct censuses, collect information in the form of ______ using computer and satellite technology"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 patterns",
+          "answer": "patterns",
+          "answerKeyText": "patterns",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 37. What do geographers do? analyse data — identify ______ e.g. cause and effect"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=38",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "38 distortion / distortions",
+          "answer": [
+            "distortion",
+            "distortions"
+          ],
+          "answerKeyText": "distortion / distortions",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 38. publish findings in form of a) maps — BUT a two-dimensional map will always have some ______"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 traffic",
+          "answer": "traffic",
+          "answerKeyText": "traffic",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 39. publish findings in form of b) aerial photos — can show vegetation problems, ______ density, ocean floor etc."
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 weather",
+          "answer": "weather",
+          "answerKeyText": "weather",
+          "audioRef": "src-fed0bff43fdb3932",
+          "audioSourceId": "src-fed0bff43fdb3932",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=151;test=1;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nStudying Geography\nQuestion 40. publish findings in form of c) Landsat pictures sent to receiving stations — used for monitoring ______ conditions etc."
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=17-18;test=1;skill=READING;passage=1",
+      "passageRef": "pdf-pages=17-18;test=1;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nReading Passage 1 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H.\n\nQuestion 1. a description of an early timekeeping invention affected by cold temperatures"
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nReading Passage 1 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H.\n\nQuestion 2. an explanation of the importance of geography in the development of the calendar in farming communities"
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nReading Passage 1 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H.\n\nQuestion 3. a description of the origins of the pendulum clock"
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nReading Passage 1 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H.\n\nQuestion 4. details of the simultaneous efforts of different societies to calculate time using uniform hours"
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLook at the following events (Questions 5-8) and the list of nationalities below. Match each event with the correct nationality, A-F.\n\nQuestion 5. They devised a civil calendar in which the months were equal in length.\n\nList of Nationalities:\nA. Babylonians\nB. Egyptians\nC. Greeks\nD. English\nE. Germans\nF. French"
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLook at the following events (Questions 5-8) and the list of nationalities below. Match each event with the correct nationality, A-F.\n\nQuestion 6. They divided the day into two equal halves.\n\nList of Nationalities:\nA. Babylonians\nB. Egyptians\nC. Greeks\nD. English\nE. Germans\nF. French"
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLook at the following events (Questions 5-8) and the list of nationalities below. Match each event with the correct nationality, A-F.\n\nQuestion 7. They developed a new cabinet shape for a type of timekeeper.\n\nList of Nationalities:\nA. Babylonians\nB. Egyptians\nC. Greeks\nD. English\nE. Germans\nF. French"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLook at the following events (Questions 5-8) and the list of nationalities below. Match each event with the correct nationality, A-F.\n\nQuestion 8. They created a calendar to organise public events and work schedules.\n\nList of Nationalities:\nA. Babylonians\nB. Egyptians\nC. Greeks\nD. English\nE. Germans\nF. French"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 anchor / ship's anchor / an anchor / the anchor",
+          "answer": [
+            "anchor",
+            "ship's anchor",
+            "an anchor",
+            "the anchor"
+          ],
+          "answerKeyText": "anchor / ship's anchor / an anchor / the anchor",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLabel the diagram below (How the 1670 lever-based device worked). Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 9. escapement (resembling ______)"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=10",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "10 escape wheel / wheel",
+          "answer": [
+            "escape wheel",
+            "wheel"
+          ],
+          "answerKeyText": "escape wheel / wheel",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLabel the diagram below (How the 1670 lever-based device worked). Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 10. the ______ (toothed wheel)"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 tooth",
+          "answer": "tooth",
+          "answerKeyText": "tooth",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLabel the diagram below (How the 1670 lever-based device worked). Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 11. the ______ (part of the wheel caught and released by the escapement)"
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=12",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "12 long pendulum / pendulum",
+          "answer": [
+            "long pendulum",
+            "pendulum"
+          ],
+          "answerKeyText": "long pendulum / pendulum",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLabel the diagram below (How the 1670 lever-based device worked). Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 12. a ______ (vertical rod swinging in a small arc)"
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 second",
+          "answer": "second",
+          "answerKeyText": "second",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — A Chronicle of Timekeeping\n\nLabel the diagram below (How the 1670 lever-based device worked). Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 13. which beats each ______"
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=22-23;test=1;skill=READING;passage=2",
+      "passageRef": "pdf-pages=22-23;test=1;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=21;test=1;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 ii",
+          "answer": "ii",
+          "answerKeyText": "ii",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=21;test=1;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs A and C-G from the list below. (Example: Paragraph B = x).\n\nQuestion 14. Paragraph A\n\nList of Headings:\ni. Disobeying FAA regulations\nii. Aviation disaster prompts action\niii. Two coincidental developments\niv. Setting altitude zones\nv. An oversimplified view\nvi. Controlling pilots' licences\nvii. Defining airspace categories\nviii. Setting rules to weather conditions\nix. Taking off safely\nx. First steps towards ATC"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=21;test=1;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 iii",
+          "answer": "iii",
+          "answerKeyText": "iii",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=21;test=1;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs A and C-G from the list below. (Example: Paragraph B = x).\n\nQuestion 15. Paragraph C\n\nList of Headings:\ni. Disobeying FAA regulations\nii. Aviation disaster prompts action\niii. Two coincidental developments\niv. Setting altitude zones\nv. An oversimplified view\nvi. Controlling pilots' licences\nvii. Defining airspace categories\nviii. Setting rules to weather conditions\nix. Taking off safely\nx. First steps towards ATC"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=21;test=1;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 v",
+          "answer": "v",
+          "answerKeyText": "v",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=21;test=1;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs A and C-G from the list below. (Example: Paragraph B = x).\n\nQuestion 16. Paragraph D\n\nList of Headings:\ni. Disobeying FAA regulations\nii. Aviation disaster prompts action\niii. Two coincidental developments\niv. Setting altitude zones\nv. An oversimplified view\nvi. Controlling pilots' licences\nvii. Defining airspace categories\nviii. Setting rules to weather conditions\nix. Taking off safely\nx. First steps towards ATC"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=21;test=1;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=21;test=1;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs A and C-G from the list below. (Example: Paragraph B = x).\n\nQuestion 17. Paragraph E\n\nList of Headings:\ni. Disobeying FAA regulations\nii. Aviation disaster prompts action\niii. Two coincidental developments\niv. Setting altitude zones\nv. An oversimplified view\nvi. Controlling pilots' licences\nvii. Defining airspace categories\nviii. Setting rules to weather conditions\nix. Taking off safely\nx. First steps towards ATC"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=21;test=1;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 viii",
+          "answer": "viii",
+          "answerKeyText": "viii",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=21;test=1;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs A and C-G from the list below. (Example: Paragraph B = x).\n\nQuestion 18. Paragraph F\n\nList of Headings:\ni. Disobeying FAA regulations\nii. Aviation disaster prompts action\niii. Two coincidental developments\niv. Setting altitude zones\nv. An oversimplified view\nvi. Controlling pilots' licences\nvii. Defining airspace categories\nviii. Setting rules to weather conditions\nix. Taking off safely\nx. First steps towards ATC"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=21;test=1;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=21;test=1;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nReading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs A and C-G from the list below. (Example: Paragraph B = x).\n\nQuestion 19. Paragraph G\n\nList of Headings:\ni. Disobeying FAA regulations\nii. Aviation disaster prompts action\niii. Two coincidental developments\niv. Setting altitude zones\nv. An oversimplified view\nvi. Controlling pilots' licences\nvii. Defining airspace categories\nviii. Setting rules to weather conditions\nix. Taking off safely\nx. First steps towards ATC"
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 20. The FAA was created as a result of the introduction of the jet engine."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 21. Air Traffic Control started after the Grand Canyon crash in 1956."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 22. Beacons and flashing lights are still used by ATC today."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 23. Some improvements were made in radio communication during World War II."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 24. Class F airspace is airspace which is below 365m and not near airports."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 25. All aircraft in class E airspace must use IFR."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=22-23;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Air Traffic Control in the USA\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 26. A pilot entering class C airspace is flying over an average-sized city."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=25-26;test=1;skill=READING;passage=3",
+      "passageRef": "pdf-pages=25-26;test=1;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete each sentence with the correct ending, A-G, below.\n\nQuestion 27. Researchers with differing attitudes towards telepathy agree on\n\nA. the discovery of a mechanism for telepathy.\nB. the need to create a suitable environment for telepathy.\nC. their claims of a high success rate.\nD. a solution to the problem posed by random guessing.\nE. the significance of the ganzfeld experiments.\nF. a more careful selection of subjects.\nG. a need to keep altering conditions."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete each sentence with the correct ending, A-G, below.\n\nQuestion 28. Reports of experiences during meditation indicated\n\nA. the discovery of a mechanism for telepathy.\nB. the need to create a suitable environment for telepathy.\nC. their claims of a high success rate.\nD. a solution to the problem posed by random guessing.\nE. the significance of the ganzfeld experiments.\nF. a more careful selection of subjects.\nG. a need to keep altering conditions."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete each sentence with the correct ending, A-G, below.\n\nQuestion 29. Attitudes to parapsychology would alter drastically with\n\nA. the discovery of a mechanism for telepathy.\nB. the need to create a suitable environment for telepathy.\nC. their claims of a high success rate.\nD. a solution to the problem posed by random guessing.\nE. the significance of the ganzfeld experiments.\nF. a more careful selection of subjects.\nG. a need to keep altering conditions."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete each sentence with the correct ending, A-G, below.\n\nQuestion 30. Recent autoganzfeld trials suggest that success rates will improve with\n\nA. the discovery of a mechanism for telepathy.\nB. the need to create a suitable environment for telepathy.\nC. their claims of a high success rate.\nD. a solution to the problem posed by random guessing.\nE. the significance of the ganzfeld experiments.\nF. a more careful selection of subjects.\nG. a need to keep altering conditions."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 sender",
+          "answer": "sender",
+          "answerKeyText": "sender",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 31. Ganzfeld studies 1982 — Description: Involved a person acting as a ______"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=32",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "32 picture / image",
+          "answer": [
+            "picture",
+            "image"
+          ],
+          "answerKeyText": "picture / image",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 32. Ganzfeld studies 1982 — Description: who picked out one ______ from a random selection of four,"
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 receiver",
+          "answer": "receiver",
+          "answerKeyText": "receiver",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 33. Ganzfeld studies 1982 — Description: and a ______ who then tried to identify it."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=34-35",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "34&35 IN EITHER ORDER: sensory leakage, outright fraud",
+          "answer": null,
+          "answerCandidates": [
+            "sensory leakage",
+            "outright fraud"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R34",
+              "R35"
+            ],
+            "answers": [
+              "sensory leakage",
+              "outright fraud"
+            ],
+            "sourceLocator": "pdf-page=152;test=1;skill=READING;questions=34-35"
+          },
+          "answerKeyText": "sensory leakage, outright fraud",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=34-35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 34. Ganzfeld studies 1982 — Flaw (34 and 35 in either order): Positive results could be produced by factors such as ______ or (Q35) ______."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=34-35",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "34&35 IN EITHER ORDER: sensory leakage, outright fraud",
+          "answer": null,
+          "answerCandidates": [
+            "sensory leakage",
+            "outright fraud"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R34",
+              "R35"
+            ],
+            "answers": [
+              "sensory leakage",
+              "outright fraud"
+            ],
+            "sourceLocator": "pdf-page=152;test=1;skill=READING;questions=34-35"
+          },
+          "answerKeyText": "sensory leakage, outright fraud",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=34-35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 35. Ganzfeld studies 1982 — Flaw (34 and 35 in either order): Positive results could be produced by factors such as (Q34) ______ or ______."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 computers",
+          "answer": "computers",
+          "answerKeyText": "computers",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 36. Autoganzfeld studies 1987 — Description: ______ were used for key tasks to limit the amount of"
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 human involvement",
+          "answer": "human involvement",
+          "answerKeyText": "human involvement",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 37. Autoganzfeld studies 1987 — Description: ______ in carrying out the tests."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 meta-analysis",
+          "answer": "meta-analysis",
+          "answerKeyText": "meta-analysis",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 38. Autoganzfeld studies 1987 — Result: The results were then subjected to a ______."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 lack of consistency",
+          "answer": "lack of consistency",
+          "answerKeyText": "lack of consistency",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 39. Autoganzfeld studies 1987 — Flaw: The ______ between different test results was put down to the fact that sample groups were not"
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=40",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "40 big enough / large enough",
+          "answer": [
+            "big enough",
+            "large enough"
+          ],
+          "answerKeyText": "big enough / large enough",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=152;test=1;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — Telepathy\n\nComplete the table below (Telepathy Experiments). Choose NO MORE THAN THREE WORDS from the passage for each answer.\n\nQuestion 40. Autoganzfeld studies 1987 — Flaw: ______ (as with most ganzfeld studies)."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=29;test=1;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=29;test=1;skill=WRITING;task_1",
+          "title": "Writing Task 1: Causes of worldwide land degradation",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=29;test=1;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1 (Academic)\n\nYou should spend about 20 minutes on this task.\n\nThe pie chart shows the main reasons why agricultural land becomes less productive (over-grazing 35%, deforestation 30%, over-cultivation 28%, other 7%).\nThe table shows how these causes affected three regions of the world during the 1990s:\n- North America: deforestation 0.2%, over-cultivation 3.3%, over-grazing 1.5%, Total land degraded 5%\n- Europe: deforestation 9.8%, over-cultivation 7.7%, over-grazing 5.5%, Total land degraded 23%\n- Oceania (Australia, New Zealand and South Pacific islands): deforestation 1.7%, over-cultivation 0%, over-grazing 11.3%, Total land degraded 13%\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=30;test=1;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=30;test=1;skill=WRITING;task_2",
+          "title": "Writing Task 2: Teaching children to be good members of society",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=30;test=1;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2 (Academic)\n\nYou should spend about 40 minutes on this task.\n\nSome people think that parents should teach children how to be good members of society. Others, however, believe that school is the place to learn this.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_1",
+          "title": "Speaking Part 1: Neighbours",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1 — Introduction & Interview (4-5 minutes)\n\nTopic: Neighbours\n- How well do you know the people who live next door to you?\n- How often do you see them? [Why/Why not?]\n- What kinds of problem do people sometimes have with their neighbours?\n- How do you think neighbours can help each other?"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_2",
+          "title": "Speaking Part 2: Giving your opinion in a questionnaire or survey",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2 — Individual Long Turn (3-4 minutes)\n\nDescribe a time when you were asked to give your opinion in a questionnaire or survey.\n\nYou should say:\n- what the questionnaire/survey was about\n- why you were asked to give your opinions\n- what opinions you gave\nand explain how you felt about giving your opinions in this questionnaire/survey."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_3",
+          "title": "Speaking Part 3: Asking questions & Questionnaires in school",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=31;test=1;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Two-way Discussion (4-5 minutes)\n\nTopic 1: Asking questions\n- What kinds of organisations want to find out about people's opinions?\n- Do you think that questionnaires or surveys are good ways of finding out people's opinions?\n- What reasons might people have for not wanting to give their opinions?\n\nTopic 2: Questionnaires in school\n- Do you think it would be a good idea for schools to ask students their opinions about lessons?\n- What would the advantages for schools be if they asked students their opinions?\n- Would there be any disadvantages in asking students' opinions?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioFileHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 151-152; prompts transcribed from fulltext and rendered PDF pages 10, 20, 29.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}
