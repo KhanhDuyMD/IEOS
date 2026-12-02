@@ -110,4 +110,81 @@ test.describe('IEOS E2E smoke suite', () => {
       await expect(reloadedQuestion.locator('textarea.diagnostic-answer')).toHaveValue(savedValue);
     }
   });
+
+  test('lesson library filters by band tier and opens derived lesson', async ({ page }) => {
+    await page.goto('/lessons');
+    const libraryTab = page.getByRole('tab', { name: /Thư viện chuyên sâu/i });
+    await expect(libraryTab).toBeVisible();
+    await libraryTab.click();
+
+    await expect(page.getByRole('heading', { name: 'Thư viện bài học chuyên sâu' })).toBeVisible();
+    const tierSelect = page.getByLabel('Trình độ (Band Tier)');
+    await expect(tierSelect).toBeVisible();
+    await tierSelect.selectOption('FOUNDATION');
+
+    const firstCard = page.locator('.lesson-module').first();
+    await expect(firstCard).toBeVisible();
+    await expect(firstCard).toContainText('Nền tảng 3.0–5.0');
+
+    await firstCard.getByRole('button', { name: /Mở bài/ }).click();
+    await expect(page.locator('#lesson-title')).toBeVisible();
+    await expect(page.getByRole('button', { name: /Trở về danh sách bài/ })).toBeVisible();
+  });
+
+  test('dashboard renders daily brief and supports dark mode without overflow', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.locator('#daily-brief-title')).toHaveText('Nhiệm vụ hôm nay');
+
+    const themeButton = page.getByRole('button', { name: /Giao diện tối|Chuyển sang chế độ tối|Tối/i }).first();
+    if (await themeButton.isVisible()) {
+      await themeButton.click();
+    } else {
+      await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
+    }
+
+    const overflowDesktop = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    expect(overflowDesktop).toBe(false);
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    const overflowMobile = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    expect(overflowMobile).toBe(false);
+  });
+
+  test('mock exam navigator flagging, reading split-pane, and mistake coach review work', async ({ page }) => {
+    page.on('dialog', (dialog) => void dialog.accept());
+
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto('/mock');
+
+    const createButton = page.getByRole('button', { name: 'Tạo bộ đề' });
+    const startButton = page.getByRole('button', { name: 'Bắt đầu làm bài' });
+    const activeTitle = page.locator('#mock-session-title');
+    await expect(createButton.or(startButton).or(activeTitle).first()).toBeVisible();
+
+    if (await createButton.isVisible()) {
+      await createButton.click();
+      await expect(startButton).toBeVisible();
+    }
+    if (await startButton.isVisible()) {
+      await startButton.click();
+    }
+
+    await expect(activeTitle).toHaveText('Mock Test đang diễn ra');
+
+    const flagButton = page.locator('.mock-exam-question').first().getByRole('button', { name: /Đánh dấu xem lại|Đã đánh dấu/ });
+    await flagButton.click();
+    await expect(page.locator('.mock-question-grid button.is-flagged')).toHaveCount(1);
+
+    await page.getByRole('tab', { name: /Reading/i }).click();
+    await expect(page.locator('.mock-reading-split')).toBeVisible();
+
+    await page.getByRole('button', { name: 'Hoàn thành phần thi và nộp' }).click();
+    await expect(page.locator('#mock-result-title')).toBeVisible();
+
+    await page.getByRole('button', { name: 'Chỉ câu sai' }).click();
+    const coachButton = page.getByRole('button', { name: 'Hỏi gia sư giải thích câu sai' }).first();
+    await expect(coachButton).toBeVisible();
+    await coachButton.click();
+    await expect(page.locator('.mock-mistake-coach').first()).toBeVisible();
+  });
 });
