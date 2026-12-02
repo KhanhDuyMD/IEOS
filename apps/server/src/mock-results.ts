@@ -58,6 +58,7 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
     let invalid = 0;
     let correct = 0;
     let incorrect = 0;
+    const incorrectExerciseIds: string[] = [];
     for (const item of response[skill]) {
       const exercise = byId.get(item.exerciseId);
       if (!exercise) continue;
@@ -70,11 +71,15 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
         const score = objectiveScores?.get(item.exerciseId) ?? null;
         if (score === null) {
           invalid += 1;
+          incorrectExerciseIds.push(item.exerciseId);
           continue;
         }
         answered += 1;
         if (score) correct += 1;
-        else incorrect += 1;
+        else {
+          incorrect += 1;
+          incorrectExerciseIds.push(item.exerciseId);
+        }
       } else if (hasResponseContent(item)) {
         answered += 1;
       }
@@ -86,7 +91,7 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
         ? 'ASSESSED'
         : 'UNGRADED';
     sections[skill] = sectionStatus === 'SCORED'
-      ? { status: 'SCORED', total, answered, unanswered: total - answered - invalid, invalid, correct, incorrect }
+      ? { status: 'SCORED', total, answered, unanswered: total - answered - invalid, invalid, correct, incorrect, incorrectExerciseIds }
       : sectionStatus === 'ASSESSED'
         ? { status: 'ASSESSED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null, assessment: { ...speakingAssessment!, overallBand: null, fluencyCoherence: null, pronunciation: null } }
         : { status: 'UNGRADED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null };

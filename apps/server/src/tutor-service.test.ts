@@ -19,7 +19,7 @@ vi.mock('./repositories', async (importOriginal) => {
 
 vi.mock('./retrieval-service', () => ({ searchTutorContext: mocks.searchTutorContext }));
 
-import { answerTutorChat, createDiagnosticStudyPlan, enqueueDiagnosticStudyPlan, resumeDiagnosticStudyPlanJobs } from './tutor-service';
+import { answerTutorChat, createDiagnosticStudyPlan, enqueueDiagnosticStudyPlan, explainMistake, resumeDiagnosticStudyPlanJobs, upgradeSpeakingResponse } from './tutor-service';
 import { claimDiagnosticPlanJobRerun } from './planner-service';
 import { logger } from './logger';
 
@@ -707,5 +707,119 @@ describe('Diagnostic plan enqueue concurrency', () => {
       allocations: [{ skill: 'WRITING', minutes: 50, objective: 'Practice', reason: 'Practice', lessonId: null, exerciseIds: ['writing-a', 'writing-b'] }],
     });
     await vi.waitFor(() => expect(job.jobStatus).toBe('TUTOR'));
+  });
+});
+
+describe('In-context mistake coach and speaking band-upgrader', () => {
+  beforeEach(() => {
+    vi.resetAllMocks();
+    mocks.getProviderConfig.mockResolvedValue(null);
+    mocks.searchTutorContext.mockResolvedValue([]);
+  });
+
+  it('returns deterministic mistake explanation offline and resolves answerKeyJson from exerciseId', async () => {
+    const prisma = {
+      exercise: {
+        findUnique: vi.fn().mockResolvedValue({
+          promptMarkdown: 'Choose the right option.',
+          answerKeyJson: JSON.stringify({ answer: 'D' }),
+        }),
+      },
+    };
+
+    const reply = await explainMistake(prisma as never, {
+      exerciseId: 'ex-1',
+      skill: 'READING',
+      prompt: 'Choose the right option.',
+      userAnswer: 'B',
+      correctAnswer: '',
+    });
+
+    expect(reply.mode).toBe('DETERMINISTIC_FALLBACK');
+    expect(reply.whyWrong).toContain('B');
+    expect(reply.whyWrong).toContain('D');
+    expect(reply.trapType.length).toBeGreaterThan(0);
+    expect(reply.howToSpot.length).toBeGreaterThan(0);
+    expect(mocks.structured).not.toHaveBeenCalled();
+  });
+
+  it('uses provider output for explainMistake when valid and falls back on schema failure', async () => {
+    mocks.getProviderConfig.mockResolvedValue({
+      providerType: 'OPENAI_COMPATIBLE',
+      fastModel: 'gpt-4o-mini',
+      baseUrl: 'http://127.0.0.1:4000/v1',
+      apiKey: 'secret',
+    });
+    mocks.structured.mockResolvedValueOnce({
+      trapType: 'Paraphrase distractor',
+      whyWrong: 'Option B repeats a word from paragraph 1 out of context.',
+      howToSpot: 'Match the verb phrase meaning instead of isolated nouns.',
+      keyEvidence: 'Paragraph 2 states the project was delayed.',
+    });
+
+    const providerReply = await explainMistake({} as never, {
+      skill: 'READING',
+      prompt: 'Why was the project delayed?',
+      userAnswer: 'B',
+      correctAnswer: 'C',
+    });
+    expect(providerReply).toMatchObject({
+      trapType: 'Paraphrase distractor',
+      mode: 'PROVIDER',
+    });
+
+    mocks.structured.mockResolvedValueOnce({ trapType: '' });
+    const fallbackReply = await explainMistake({} as never, {
+      skill: 'READING',
+      prompt: 'Why was the project delayed?',
+      userAnswer: 'B',
+      correctAnswer: 'C',
+    });
+    expect(fallbackReply.mode).toBe('DETERMINISTIC_FALLBACK');
+  });
+
+  it('upgrades speaking response deterministically without fabricating band scores', async () => {
+    const reply = await upgradeSpeakingResponse({} as never, {
+      part: 'PART_2',
+      prompt: 'Describe a memorable trip.',
+      transcript: 'I think the trip was very good because we saw a lot of places.',
+    });
+
+    expect(reply.mode).toBe('DETERMINISTIC_FALLBACK');
+    expect(reply.upgradedResponse).toContain('From my perspective');
+    expect(reply.upgradedResponse).toContain('particularly rewarding');
+    expect(reply.keyUpgrades.length).toBeGreaterThan(0);
+    expect(reply.vocabularyCards.length).toBeGreaterThan(0);
+    expect(Object.keys(reply)).not.toEqual(expect.arrayContaining(['overallBand', 'fluencyCoherence', 'pronunciation']));
+  });
+
+  it('uses provider output for upgradeSpeakingResponse when valid and falls back on error', async () => {
+    mocks.getProviderConfig.mockResolvedValue({
+      providerType: 'OPENAI_COMPATIBLE',
+      fastModel: 'gpt-4o-mini',
+      baseUrl: 'http://127.0.0.1:4000/v1',
+      apiKey: 'secret',
+    });
+    mocks.structured.mockResolvedValueOnce({
+      upgradedResponse: 'From my perspective, that journey proved genuinely transformative.',
+      keyUpgrades: [{ original: 'very good', upgraded: 'genuinely transformative', reason: 'More precise evaluative adjective' }],
+      vocabularyCards: [{ lemma: 'transformative', meaning: 'có tính thay đổi tích cực', example: 'Studying abroad was a transformative experience.' }],
+    });
+
+    const providerReply = await upgradeSpeakingResponse({} as never, {
+      part: 'PART_2',
+      prompt: 'Describe a memorable trip.',
+      transcript: 'It was very good.',
+    });
+    expect(providerReply.mode).toBe('PROVIDER');
+    expect(providerReply.keyUpgrades[0]?.upgraded).toBe('genuinely transformative');
+
+    mocks.structured.mockRejectedValueOnce(new Error('Provider timeout'));
+    const fallbackReply = await upgradeSpeakingResponse({} as never, {
+      part: 'PART_1',
+      prompt: 'Do you like reading?',
+      transcript: 'Yes, I enjoy reading before bed.',
+    });
+    expect(fallbackReply.mode).toBe('DETERMINISTIC_FALLBACK');
   });
 });

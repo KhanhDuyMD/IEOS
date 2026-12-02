@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getRoadmapLesson, listRoadmapLessons, roadmapMetadata, saveLessonProgress } from './lesson-roadmap-service';
+import { classifyLessonMetadata, getAnyLesson, getRoadmapLesson, listLibraryLessons, listRoadmapLessons, roadmapMetadata, saveLessonProgress } from './lesson-roadmap-service';
 
 const roadmap = { courseId: 'ielts-5-to-7', stage: 1, order: 2, fromBand: 5, toBand: 5.5, minutes: 45, prerequisites: [], checkpoint: 'Giải thích bốn lựa chọn trong văn bản mới trước khi chuyển chặng.' };
 const lesson = { id: 'roadmap-s1-reading', title: 'Đọc ý chính', skill: 'READING', lessonType: 'ROADMAP', objectivesJson: '["Tìm ý chính"]', provenanceJson: JSON.stringify({ roadmap }), bodyMarkdown: '## Kiến thức\nBài giảng.' };
@@ -28,5 +28,78 @@ describe('Lesson roadmap', () => {
     expect(writes[0]!.update.status).toBe('COMPLETED');
     expect(writes[1]!.update).toEqual({});
     expect(lateStart.status).toBe('COMPLETED');
+  });
+
+  it('classifies bandTier and questionTypes deterministically across sources', () => {
+    expect(classifyLessonMetadata({
+      id: 'basic-reading-unit03-tfng-ynng',
+      title: 'Reading Strategy: True/False/Not Given and Yes/No/Not Given',
+      skill: 'READING',
+      sourceTitle: 'READING 5.0-6.5+ -Basic IELTS.pdf',
+      objectives: ['Separate TRUE/YES from FALSE/NO and NOT GIVEN'],
+      exercises: [{ exerciseType: 'mcq', promptMarkdown: 'Passage extract...' }],
+    })).toEqual({
+      bandTier: 'FOUNDATION',
+      questionTypes: ['TFNG_YNNG', 'MCQ'],
+    });
+
+    expect(classifyLessonMetadata({
+      id: 'mindset2-unit04-task1-maps-over-time',
+      title: 'Writing Task 1: Describing Map Changes to the Present Day',
+      skill: 'WRITING',
+      sourceTitle: 'unit 4 - Model text.pdf',
+      objectives: ['Summarize map changes'],
+      exercises: [{ exerciseType: 'mcq', promptMarkdown: 'Two maps show...' }],
+    })).toEqual({
+      bandTier: 'BRIDGE',
+      questionTypes: ['MAP_DIAGRAM', 'TASK_1', 'MCQ'],
+    });
+
+    expect(classifyLessonMetadata({
+      id: 'simon-unit08-writing-task2-topic-ideas',
+      title: 'Writing Task 2: Topic Language and Policy Arguments',
+      skill: 'WRITING',
+      sourceTitle: 'WRITING - SIMON Ideas for topics -.pdf',
+      objectives: ['Develop Task 2 arguments'],
+      exercises: [{ exerciseType: 'mcq', promptMarkdown: 'Essay prompt' }],
+    })).toEqual({
+      bandTier: 'TARGET',
+      questionTypes: ['TASK_2', 'MCQ'],
+    });
+  });
+
+  it('populates bandTier and questionTypes in listLibraryLessons and getAnyLesson', async () => {
+    const derivedRow = {
+      id: 'achieve-unit01-grammar-modals-ability',
+      title: 'Grammar: Modals of Obligation, Possibility, and Past Ability',
+      skill: 'GRAMMAR',
+      lessonType: 'DERIVED',
+      objectivesJson: '["Use modals accurately"]',
+      provenanceJson: '{}',
+      bodyMarkdown: 'Modals express obligation and deduction in academic contexts.',
+      contentSource: { title: 'Achieve IELTS - Grammar and Vocabulary.pdf' },
+      _count: { exercises: 4 },
+      exercises: [{ id: 'e1', exerciseType: 'mcq', promptMarkdown: 'Which modal?', payloadJson: '{"options":["A","B"]}' }],
+      citations: [],
+    };
+    const prisma = {
+      lesson: {
+        findMany: async () => [derivedRow],
+        findFirst: async () => derivedRow,
+      },
+      studySession: { findMany: async () => [] },
+    } as never;
+
+    const list = await listLibraryLessons(prisma);
+    expect(list).toHaveLength(1);
+    expect(list[0]).toMatchObject({
+      id: derivedRow.id,
+      bandTier: 'TARGET',
+      questionTypes: ['GRAMMAR_CORE', 'MCQ'],
+    });
+
+    const detail = await getAnyLesson(prisma, derivedRow.id);
+    expect(detail.bandTier).toBe('TARGET');
+    expect(detail.questionTypes).toEqual(['GRAMMAR_CORE', 'MCQ']);
   });
 });

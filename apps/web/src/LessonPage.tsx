@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, Clock, GraduationCap } from 'lucide-react';
-import type { LessonDetail, LessonLibrarySummary, LessonRoadmapSummary, PracticeAttemptSnapshot, Skill } from '@ielts/shared';
+import type { LessonBandTier, LessonDetail, LessonLibrarySummary, LessonQuestionType, LessonRoadmapSummary, PracticeAttemptSnapshot, Skill } from '@ielts/shared';
 import { api, useAppStore } from './store';
 import { MarkdownFeedback } from './MarkdownFeedback';
 import './LessonPage.css';
@@ -19,6 +19,25 @@ const skillNames: Record<Skill, string> = {
   SPEAKING: 'Speaking',
   GRAMMAR: 'Grammar',
   VOCABULARY: 'Vocabulary',
+};
+
+const bandTierLabels: Record<LessonBandTier, string> = {
+  FOUNDATION: 'Nền tảng 3.0–5.0',
+  BRIDGE: 'Xây kỹ năng 5.0–6.0',
+  TARGET: 'Tăng tốc 6.0–7.0+',
+};
+
+const questionTypeLabels: Record<LessonQuestionType, string> = {
+  TFNG_YNNG: 'T/F/NG · Y/N/NG',
+  MATCHING: 'Matching',
+  COMPLETION: 'Completion',
+  MCQ: 'Multiple Choice',
+  MAP_DIAGRAM: 'Map / Diagram',
+  TASK_1: 'Writing Task 1',
+  TASK_2: 'Writing Task 2',
+  PART_1_3: 'Speaking Part 1–3',
+  GRAMMAR_CORE: 'Grammar Core',
+  VOCAB_CORE: 'Vocabulary Core',
 };
 
 type LessonPhase = 'concepts' | 'practice' | 'quiz';
@@ -140,6 +159,8 @@ export default function LessonPage() {
   const [error, setError] = useState('');
   const [skill, setSkill] = useState('ALL');
   const [statusFilter, setStatusFilter] = useState('ALL');
+  const [bandTierFilter, setBandTierFilter] = useState<'ALL' | LessonBandTier>('ALL');
+  const [questionTypeFilter, setQuestionTypeFilter] = useState<'ALL' | LessonQuestionType>('ALL');
   const [search, setSearch] = useState('');
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [feedback, setFeedback] = useState<Record<string, PracticeAttemptSnapshot>>({});
@@ -204,7 +225,9 @@ export default function LessonPage() {
     && `${lesson.title} ${lesson.objectives.join(' ')}`.toLocaleLowerCase('vi').includes(search.toLocaleLowerCase('vi'))), [lessons, stage, skill, search]);
   const visibleLibrary = useMemo(() => libraryLessons.filter((lesson) => (skill === 'ALL' || lesson.skill === skill)
     && (statusFilter === 'ALL' || lesson.status === statusFilter)
-    && `${lesson.title} ${lesson.summary} ${lesson.sourceTitle} ${lesson.objectives.join(' ')}`.toLocaleLowerCase('vi').includes(search.toLocaleLowerCase('vi'))), [libraryLessons, skill, statusFilter, search]);
+    && (bandTierFilter === 'ALL' || lesson.bandTier === bandTierFilter)
+    && (questionTypeFilter === 'ALL' || lesson.questionTypes.includes(questionTypeFilter))
+    && `${lesson.title} ${lesson.summary} ${lesson.sourceTitle} ${lesson.objectives.join(' ')}`.toLocaleLowerCase('vi').includes(search.toLocaleLowerCase('vi'))), [libraryLessons, skill, statusFilter, bandTierFilter, questionTypeFilter, search]);
   const completed = lessons.filter((lesson) => lesson.status === 'COMPLETED').length;
   const libraryCompleted = libraryLessons.filter((lesson) => lesson.status === 'COMPLETED').length;
   const progressPercent = lessons.length ? Math.round((completed / lessons.length) * 100) : 0;
@@ -434,6 +457,20 @@ export default function LessonPage() {
                   </select>
                 </label>
                 <label>
+                  Trình độ (Band Tier)
+                  <select value={bandTierFilter} onChange={(event) => setBandTierFilter(event.target.value as 'ALL' | LessonBandTier)}>
+                    <option value="ALL">Tất cả trình độ</option>
+                    {Object.entries(bandTierLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                  </select>
+                </label>
+                <label>
+                  Dạng bài (Question Type)
+                  <select value={questionTypeFilter} onChange={(event) => setQuestionTypeFilter(event.target.value as 'ALL' | LessonQuestionType)}>
+                    <option value="ALL">Tất cả dạng bài</option>
+                    {Object.entries(questionTypeLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                  </select>
+                </label>
+                <label>
                   Trạng thái
                   <select value={statusFilter} onChange={(event) => setStatusFilter(event.target.value)}>
                     <option value="ALL">Tất cả trạng thái</option>
@@ -454,6 +491,8 @@ export default function LessonPage() {
                     <div className="lesson-module-copy">
                       <div className="lesson-module-badges">
                         <span className={`lesson-skill-pill lesson-skill-${lesson.skill.toLowerCase()}`}>{skillNames[lesson.skill]}</span>
+                        <span className="tag">{bandTierLabels[lesson.bandTier]}</span>
+                        {lesson.questionTypes.map((qt) => <span key={qt} className="tag">{questionTypeLabels[qt]}</span>)}
                         <span className={`lesson-status-pill ${statusClass(lesson.status)}`}>{statusLabel(lesson.status)}</span>
                       </div>
                       <h3>{lesson.title}</h3>
@@ -518,6 +557,8 @@ export default function LessonPage() {
                   <div className="lesson-module-badges">
                     <span className={`lesson-skill-pill lesson-skill-${detail.skill.toLowerCase()}`}>{skillNames[detail.skill]}</span>
                     <span className="tag">{detail.roadmap ? `${detail.roadmap.minutes} phút` : 'Chuyên sâu'}</span>
+                    {detail.bandTier && <span className="tag">{bandTierLabels[detail.bandTier]}</span>}
+                    {detail.questionTypes?.map((qt) => <span key={qt} className="tag">{questionTypeLabels[qt]}</span>)}
                   </div>
                   <h2 id="lesson-title">{detail.title}</h2>
                 </div>

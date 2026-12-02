@@ -1,0 +1,36 @@
+/* MockPage split-pane, question navigator, and mistake coach styles */
+.mock-question-number.is-current { outline: 2px solid var(--teal-strong); outline-offset: 1px; }
+.mock-question-number.is-flagged { border-color: var(--amber); background: var(--warn-tint); color: var(--warn-ink); }
+.mock-question-number.is-flagged.is-answered { border-color: var(--amber); }
+.mock-question-legend span.is-flagged { background: var(--warn-tint); border-color: var(--amber); }
+
+.mock-question-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.mock-flag-button { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 4px 10px; font-size: 0.8rem; font-weight: 600; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; cursor: pointer; transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease; }
+.mock-flag-button:hover { border-color: var(--amber); color: var(--warn-ink); }
+.mock-flag-button.is-flagged { color: var(--warn-ink); background: var(--warn-tint); border-color: var(--amber); }
+
+.mock-reading-split { display: grid; gap: 16px; }
+.mock-reading-passage { padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.mock-reading-passage-frame { width: 100%; height: 420px; margin-top: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-strong); }
+.mock-reading-questions { display: grid; gap: 12px; min-width: 0; }
+
+@media (min-width: 960px) {
+  .mock-reading-split { grid-template-columns: minmax(320px, 0.95fr) minmax(0, 1.05fr); align-items: start; }
+  .mock-reading-passage { position: sticky; top: 88px; max-height: calc(100dvh - 110px); overflow-y: auto; }
+  .mock-reading-passage-frame { height: calc(100dvh - 240px); min-height: 380px; }
+}
+
+.mock-review-section { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 12px; }
+.mock-review-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.mock-review-filters { display: inline-flex; gap: 6px; padding: 3px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; }
+.mock-review-filters button { min-height: 32px; padding: 4px 12px; font-size: 0.82rem; font-weight: 600; color: var(--ink-soft); background: transparent; border: 0; border-radius: 999px; cursor: pointer; }
+.mock-review-filters button.is-active { color: var(--ink); background: var(--aqua-tint); }
+
+.mock-review-list { display: grid; gap: 10px; }
+.mock-review-item { padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); display: grid; gap: 8px; }
+.mock-review-item-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.mock-review-item-prompt { margin: 0; color: var(--ink); font-size: 0.92rem; line-height: 1.5; }
+.mock-review-item-answer { margin: 0; color: var(--ink-soft); font-size: 0.86rem; }
+
+.mock-mistake-coach { padding: 12px 14px; background: var(--aqua-tint); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); display: grid; gap: 6px; font-size: 0.88rem; line-height: 1.5; color: var(--ink); }
+.mock-mistake-coach p { margin: 0; }

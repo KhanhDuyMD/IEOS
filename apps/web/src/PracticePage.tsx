@@ -2,13 +2,14 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { ChevronRight, MessageCircle, Mic, Square, Target } from 'lucide-react';
 import type {
+  ExplainMistakeReply,
   PracticeAttemptSnapshot,
   PracticeExerciseSnapshot,
   Skill,
   WritingAssessment,
   WritingComparison,
 } from '@ielts/shared';
-import { type LocalAssessmentReviewInput, type WritingAssessmentReview, useAppStore } from './store';
+import { api, type LocalAssessmentReviewInput, type WritingAssessmentReview, useAppStore } from './store';
 import { MarkdownFeedback } from './MarkdownFeedback';
 import {
   EmptyState,
@@ -102,6 +103,11 @@ function PracticeExercisePanel({
 }) {
   const [answer, setAnswer] = useState('');
   const [feedback, setFeedback] = useState('');
+  const [lastAttempt, setLastAttempt] = useState<PracticeAttemptSnapshot | null>(null);
+  const [lastSubmittedAnswer, setLastSubmittedAnswer] = useState('');
+  const [mistakeExplanation, setMistakeExplanation] = useState<ExplainMistakeReply | null>(null);
+  const [explainingMistake, setExplainingMistake] = useState(false);
+  const [mistakeError, setMistakeError] = useState<string | null>(null);
   const [lessonRead, setLessonRead] = useState(false);
   const [lessonCollapsed, setLessonCollapsed] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -115,6 +121,11 @@ function PracticeExercisePanel({
   useEffect(() => {
     setAnswer('');
     setFeedback('');
+    setLastAttempt(null);
+    setLastSubmittedAnswer('');
+    setMistakeExplanation(null);
+    setExplainingMistake(false);
+    setMistakeError(null);
     setLocalRecording(false);
     setLocalTranscribing(false);
     setLocalSttStatus('');
@@ -196,11 +207,38 @@ function PracticeExercisePanel({
     try {
       const result = await onSubmit(response);
       setFeedback(result.feedback);
+      setLastAttempt(result);
+      setLastSubmittedAnswer(response);
+      setMistakeExplanation(null);
+      setMistakeError(null);
       onAskTutor(`Exercise: ${currentExercise.promptMarkdown}\n\nLearner answer: ${response}\n\nSaved result: ${result.feedback}`);
     } catch (submitError) {
       setFeedback(submitError instanceof Error ? submitError.message : 'Không lưu được câu trả lời.');
     } finally {
       setBusy(false);
+    }
+  }
+
+  async function explainCurrentMistake() {
+    if (explainingMistake) return;
+    setExplainingMistake(true);
+    setMistakeError(null);
+    try {
+      const reply = await api<ExplainMistakeReply>('/api/v1/tutor/explain-mistake', {
+        method: 'POST',
+        body: JSON.stringify({
+          exerciseId: currentExercise.id,
+          skill: currentExercise.skill,
+          prompt: currentExercise.promptMarkdown,
+          userAnswer: lastSubmittedAnswer,
+          correctAnswer: '',
+        }),
+      });
+      setMistakeExplanation(reply);
+    } catch (explainError) {
+      setMistakeError(explainError instanceof Error ? explainError.message : 'Không tải được giải thích lỗi sai.');
+    } finally {
+      setExplainingMistake(false);
     }
   }
 
@@ -327,6 +365,27 @@ function PracticeExercisePanel({
             </div>
           </div>
           {feedback && <p className="skill-demo-result" role="status">{feedback}</p>}
+          {lastAttempt?.isCorrect === false && (
+            <div className="mistake-coach-block">
+              <button
+                className="button button-secondary"
+                type="button"
+                disabled={explainingMistake}
+                onClick={() => void explainCurrentMistake()}
+              >
+                {explainingMistake ? 'Đang phân tích lỗi sai…' : 'Hỏi gia sư giải thích lỗi sai'}
+              </button>
+              {mistakeError && <p className="muted small" role="alert">{mistakeError}</p>}
+              {mistakeExplanation && (
+                <div className="panel" aria-label="Giải thích lỗi sai">
+                  <p><strong>Loại bẫy:</strong> {mistakeExplanation.trapType}</p>
+                  <p><strong>Vì sao sai:</strong> {mistakeExplanation.whyWrong}</p>
+                  <p><strong>Cách nhận diện:</strong> {mistakeExplanation.howToSpot}</p>
+                  <p><strong>Bằng chứng:</strong> {mistakeExplanation.keyEvidence}</p>
+                </div>
+              )}
+            </div>
+          )}
         </div>
       </div>
     </section>

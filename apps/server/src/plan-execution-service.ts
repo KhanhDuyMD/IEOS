@@ -1,6 +1,6 @@
 import { bandStageFor } from '@ielts/core';
 import type { PrismaClient, Skill as PrismaSkill } from '@prisma/client';
-import type { PlanAllocation, PlanTaskAction, Skill } from '@ielts/shared';
+import type { DailyStudyBrief, PlanAllocation, PlanTaskAction, Skill } from '@ielts/shared';
 import { config } from './config';
 import { activateNextDiagnosticPlanJob } from './planner-service';
 import { runDiagnosticStudyPlanJob } from './tutor-service';
@@ -154,10 +154,64 @@ async function activePlan(prisma: PrismaClient) {
   return plan;
 }
 
+async function buildDailyBrief(prisma: PrismaClient, tasks: TaskAllocation[]): Promise<DailyStudyBrief> {
+  const [skillStates, dueVocabCount, activeErrorsCount] = await Promise.all([
+    typeof prisma.skillState?.findMany === 'function'
+      ? prisma.skillState.findMany({ where: { learnerId: config.learnerId } })
+      : Promise.resolve([]),
+    typeof prisma.vocabularyItem?.count === 'function'
+      ? prisma.vocabularyItem.count({ where: { learnerId: config.learnerId, nextReviewAt: { lte: new Date() } } })
+      : Promise.resolve(0),
+    typeof prisma.errorPattern?.count === 'function'
+      ? prisma.errorPattern.count({ where: { learnerId: config.learnerId, status: { not: 'MASTERED' } } })
+      : Promise.resolve(0),
+  ]);
+
+  const sortedSkills = [...skillStates].sort((left, right) => {
+    if (left.estimatedBand !== right.estimatedBand) return left.estimatedBand - right.estimatedBand;
+    return (right.targetBand - right.estimatedBand) - (left.targetBand - left.estimatedBand);
+  });
+  const topTask = tasks.find((task) => task.taskStatus === 'ACTIVE' || task.taskStatus === 'PENDING') ?? tasks[0] ?? null;
+  const weakestSkill = (sortedSkills[0]?.skill as Skill | undefined) ?? topTask?.skill ?? null;
+  const focusTask = (weakestSkill
+    ? tasks.find((task) => task.skill === weakestSkill && (task.taskStatus === 'ACTIVE' || task.taskStatus === 'PENDING'))
+    : undefined) ?? topTask;
+
+  const actionSteps: string[] = [];
+  if (focusTask) {
+    actionSteps.push(`Nhiệm vụ chính (${focusTask.skill}): ${focusTask.objective}`);
+  }
+  if (dueVocabCount > 0) {
+    actionSteps.push(`Ôn ${dueVocabCount} từ vựng đến hạn (SRS).`);
+  }
+  if (activeErrorsCount > 0) {
+    actionSteps.push(`Xem lại ${activeErrorsCount} lỗi đang hoạt động trong Error Notebook.`);
+  }
+  if (actionSteps.length === 0) {
+    actionSteps.push('Hoàn thành Diagnostic hoặc chọn một bài luyện tập để bắt đầu.');
+  }
+
+  const headline = focusTask
+    ? `Ưu tiên ${focusTask.skill}: ${focusTask.objective}`
+    : weakestSkill
+      ? `Tập trung cải thiện ${weakestSkill}${dueVocabCount > 0 ? ` · ${dueVocabCount} từ cần ôn` : ''}`
+      : dueVocabCount > 0
+        ? `Có ${dueVocabCount} từ vựng đến hạn ôn tập hôm nay`
+        : 'Chưa có kế hoạch học hôm nay';
+
+  return {
+    headline,
+    weakestSkill,
+    dueVocabCount,
+    activeErrorsCount,
+    actionSteps,
+  };
+}
+
 export async function getDailyPlan(prisma: PrismaClient) {
   const plan = await prisma.studyPlan.findFirst({ where: { learnerId: config.learnerId, status: 'ACTIVE' }, orderBy: { updatedAt: 'desc' } });
-  if (!plan) return { plan: null, tasks: [], metrics: { minutes: 0, accuracy: null, completed: 0, total: 0, streak: 0 } };
-  if (plan.jobStatus === 'QUEUED' || plan.jobStatus === 'RUNNING') return { plan: { id: plan.id, diagnosticId: plan.diagnosticId, jobStatus: plan.jobStatus, fallbackReason: plan.fallbackReason, jobAttempts: plan.jobAttempts }, tasks: [], metrics: { minutes: 0, accuracy: null, completed: 0, total: 0, streak: 0 } };
+  if (!plan) return { plan: null, tasks: [], metrics: { minutes: 0, accuracy: null, completed: 0, total: 0, streak: 0 }, dailyBrief: await buildDailyBrief(prisma, []) };
+  if (plan.jobStatus === 'QUEUED' || plan.jobStatus === 'RUNNING') return { plan: { id: plan.id, diagnosticId: plan.diagnosticId, jobStatus: plan.jobStatus, fallbackReason: plan.fallbackReason, jobAttempts: plan.jobAttempts }, tasks: [], metrics: { minutes: 0, accuracy: null, completed: 0, total: 0, streak: 0 }, dailyBrief: await buildDailyBrief(prisma, []) };
   const allocations = await taskAllocationsFor(prisma, plan);
   const sessions = await prisma.studySession.findMany({ where: { learnerId: config.learnerId, studyPlanId: plan.id }, include: { attempts: { select: { isCorrect: true } } }, orderBy: { createdAt: 'asc' } });
   const completed = sessions.filter((session) => session.status === 'COMPLETED');
@@ -169,6 +223,7 @@ export async function getDailyPlan(prisma: PrismaClient) {
     plan: { id: plan.id, diagnosticId: plan.diagnosticId, jobStatus: plan.jobStatus, fallbackReason: plan.fallbackReason, jobAttempts: plan.jobAttempts },
     tasks: allocations,
     metrics: { minutes, accuracy, completed: completed.length, total: allocations.length, streak: consecutiveStreak(days) },
+    dailyBrief: await buildDailyBrief(prisma, allocations),
   };
 }
 

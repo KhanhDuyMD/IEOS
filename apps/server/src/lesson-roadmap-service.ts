@@ -1,5 +1,5 @@
 import type { PrismaClient } from '@prisma/client';
-import type { LessonDetail, LessonLibrarySummary, LessonRoadmapDetail, LessonRoadmapMetadata, LessonRoadmapSummary, Skill } from '@ielts/shared';
+import type { LessonBandTier, LessonDetail, LessonLibrarySummary, LessonQuestionType, LessonRoadmapDetail, LessonRoadmapMetadata, LessonRoadmapSummary, Skill } from '@ielts/shared';
 import { z } from 'zod';
 import { config } from './config';
 
@@ -65,6 +65,74 @@ export async function getRoadmapLesson(prisma: PrismaClient, id: string): Promis
   };
 }
 
+export type LessonClassificationInput = {
+  id?: string;
+  title: string;
+  skill: string;
+  sourceTitle?: string | null;
+  objectives?: string[];
+  bodyMarkdown?: string;
+  exercises?: Array<{ exerciseType?: string; promptMarkdown?: string }>;
+};
+
+export function classifyLessonMetadata(lesson: LessonClassificationInput): {
+  bandTier: LessonBandTier;
+  questionTypes: LessonQuestionType[];
+} {
+  const identityText = `${lesson.id ?? ''} ${lesson.title} ${lesson.sourceTitle ?? ''}`.toLowerCase();
+
+  let bandTier: LessonBandTier = 'BRIDGE';
+  if (
+    /\b(simon|improve|31 high-scoring|formulas|achieve)\b/i.test(identityText) ||
+    /(6\.0\s*[-–]\s*7\.5|6\.5\s*[-–]\s*7\.5)/i.test(identityText) ||
+    /cambridge[-_\s]*(1[1-9])\b/i.test(identityText)
+  ) {
+    bandTier = 'TARGET';
+  } else if (
+    /(0\s*[-–]\s*3\.0|foundation|basic|micro[-_\s]?listening|nền tảng)/i.test(identityText)
+  ) {
+    bandTier = 'FOUNDATION';
+  } else if (
+    /(mindset|collins|road to ielts|road-ielts|cambridge[-_\s]*3\b|intermediate|5\.5\s*[-–]\s*6\.5|5\.0\s*[-–]\s*6\.5)/i.test(identityText)
+  ) {
+    bandTier = 'BRIDGE';
+  }
+
+  const contentText = [
+    lesson.title,
+    ...(lesson.objectives ?? []),
+    ...(lesson.exercises ?? []).map((item) => item.promptMarkdown ?? ''),
+  ].join(' ');
+
+  const types = new Set<LessonQuestionType>();
+  if (/\b(t\/f\/ng|y\/n\/ng|true\/false|yes\/no|not given)\b/i.test(contentText)) types.add('TFNG_YNNG');
+  if (/\b(matching|headings|classification|fragment)\b/i.test(contentText)) types.add('MATCHING');
+  if (/\b(completion|note\/form|table|summary|flow[- ]?chart|short[- ]?answer)\b/i.test(contentText)) types.add('COMPLETION');
+  if (/\b(map|plan|diagram|labelling)\b/i.test(contentText)) types.add('MAP_DIAGRAM');
+  if (/\b(task 1|line graph|bar chart|pie chart|process diagram|alternative sites)\b/i.test(contentText)) types.add('TASK_1');
+  if (/\b(task 2|essay|advantages|disadvantages|agree or disagree|discuss both views|refuting|hedging)\b/i.test(contentText)) types.add('TASK_2');
+  if (lesson.skill === 'SPEAKING' || /\b(part 1|part 2|part 3|speaking|formulas|fluency|paraphrasing)\b/i.test(contentText)) types.add('PART_1_3');
+  if (lesson.skill === 'GRAMMAR' || /\b(tense|passive|modal|relative clause|conditional|fronting|participle)\b/i.test(contentText)) types.add('GRAMMAR_CORE');
+  if (lesson.skill === 'VOCABULARY' || /\b(collocation|vocabulary|word famil|stative|synonym|lexical)\b/i.test(contentText)) types.add('VOCAB_CORE');
+  if ((lesson.exercises ?? []).some((item) => item.exerciseType === 'mcq') || /\b(multiple[- ]?choice|mcq|distractor)\b/i.test(contentText)) {
+    types.add('MCQ');
+  }
+
+  if (types.size === 0) {
+    const fallbackBySkill: Record<string, LessonQuestionType> = {
+      GRAMMAR: 'GRAMMAR_CORE',
+      VOCABULARY: 'VOCAB_CORE',
+      SPEAKING: 'PART_1_3',
+      WRITING: 'TASK_2',
+      READING: 'MCQ',
+      LISTENING: 'COMPLETION',
+    };
+    types.add(fallbackBySkill[lesson.skill] ?? 'MCQ');
+  }
+
+  return { bandTier, questionTypes: [...types] };
+}
+
 function lessonSummaryFromBody(bodyMarkdown: string): { summary: string; readingMinutes: number } {
   const lines = bodyMarkdown.replaceAll('\r\n', '\n').split('\n').map((line) => line.trim());
   const firstParagraph = lines.find((line) => line.length > 20 && !line.startsWith('#') && !line.startsWith('-') && !line.startsWith('|')) ?? '';
@@ -79,24 +147,41 @@ export async function listLibraryLessons(prisma: PrismaClient): Promise<LessonLi
   const [lessons, progress] = await Promise.all([
     prisma.lesson.findMany({
       where: { lessonType: 'DERIVED' },
-      include: { _count: { select: { exercises: true } }, contentSource: { select: { title: true } } },
+      include: {
+        _count: { select: { exercises: true } },
+        contentSource: { select: { title: true } },
+        exercises: { select: { exerciseType: true, promptMarkdown: true } },
+      },
       orderBy: [{ skill: 'asc' }, { title: 'asc' }],
     }),
     progressByLesson(prisma),
   ]);
   return lessons.flatMap((lesson) => {
     if (!lesson.skill) return [];
+    const objectives = json<string[]>(lesson.objectivesJson, []);
     const { summary, readingMinutes } = lessonSummaryFromBody(lesson.bodyMarkdown);
+    const sourceTitle = lesson.contentSource?.title ?? 'Tài liệu IELTS nội bộ';
+    const { bandTier, questionTypes } = classifyLessonMetadata({
+      id: lesson.id,
+      title: lesson.title,
+      skill: lesson.skill,
+      sourceTitle,
+      objectives,
+      bodyMarkdown: lesson.bodyMarkdown,
+      exercises: lesson.exercises ?? [],
+    });
     return [{
       id: lesson.id,
       title: lesson.title,
       skill: lesson.skill as Skill,
       lessonType: 'DERIVED' as const,
-      objectives: json<string[]>(lesson.objectivesJson, []),
+      objectives,
       summary,
-      sourceTitle: lesson.contentSource?.title ?? 'Tài liệu IELTS nội bộ',
+      sourceTitle,
       readingMinutes,
       exerciseCount: lesson._count.exercises,
+      bandTier,
+      questionTypes,
       status: progress.get(lesson.id) ?? 'NOT_STARTED',
     }];
   });
@@ -115,14 +200,27 @@ export async function getAnyLesson(prisma: PrismaClient, id: string): Promise<Le
   const roadmap = lesson.lessonType === 'ROADMAP' ? roadmapMetadata(lesson.provenanceJson) : null;
   if (lesson.lessonType === 'ROADMAP' && !roadmap) throw new LessonRoadmapError(404, 'Không tìm thấy bài Lesson trong lộ trình.');
   const progress = await progressByLesson(prisma);
+  const objectives = json<string[]>(lesson.objectivesJson, []);
+  const derivedMeta = lesson.lessonType === 'DERIVED'
+    ? classifyLessonMetadata({
+      id: lesson.id,
+      title: lesson.title,
+      skill: lesson.skill,
+      sourceTitle: lesson.contentSource?.title ?? null,
+      objectives,
+      bodyMarkdown: lesson.bodyMarkdown,
+      exercises: lesson.exercises,
+    })
+    : {};
   return {
     id: lesson.id,
     title: lesson.title,
     skill: lesson.skill as Skill,
     lessonType: lesson.lessonType === 'ROADMAP' ? 'ROADMAP' : 'DERIVED',
-    objectives: json<string[]>(lesson.objectivesJson, []),
+    objectives,
     roadmap,
     sourceTitle: lesson.contentSource?.title ?? undefined,
+    ...derivedMeta,
     exerciseCount: lesson.exercises.length,
     status: progress.get(id) ?? 'NOT_STARTED',
     bodyMarkdown: lesson.bodyMarkdown,

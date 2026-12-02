@@ -462,8 +462,8 @@ describe('mock response lifecycle helpers', () => {
 
     const result = buildMockResult(exercises, response, new Date('2026-09-14T00:00:00.000Z'));
 
-    expect(result.sections.LISTENING).toEqual({ status: 'SCORED', total: 3, answered: 2, unanswered: 1, invalid: 0, correct: 1, incorrect: 1 });
-    expect(result.sections.READING).toEqual({ status: 'SCORED', total: 3, answered: 2, unanswered: 0, invalid: 1, correct: 2, incorrect: 0 });
+    expect(result.sections.LISTENING).toEqual({ status: 'SCORED', total: 3, answered: 2, unanswered: 1, invalid: 0, correct: 1, incorrect: 1, incorrectExerciseIds: ['l2'] });
+    expect(result.sections.READING).toEqual({ status: 'SCORED', total: 3, answered: 2, unanswered: 0, invalid: 1, correct: 2, incorrect: 0, incorrectExerciseIds: [] });
     expect(result.sections.WRITING).toEqual({ status: 'UNGRADED', total: 2, answered: 1, unanswered: 1, invalid: 0, correct: null, incorrect: null });
     expect(result.sections.SPEAKING).toEqual({ status: 'UNGRADED', total: 3, answered: 2, unanswered: 1, invalid: 0, correct: null, incorrect: null });
     expect(result.totals).toEqual({ total: 11, answered: 7, unanswered: 3, invalid: 1, scoredTotal: 6, correct: 3, incorrect: 1 });

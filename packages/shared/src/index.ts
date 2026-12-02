@@ -291,6 +291,7 @@ const mockScoredSectionResultSchema = z.object({
   status: z.literal('SCORED'),
   correct: z.number().int().nonnegative(),
   incorrect: z.number().int().nonnegative(),
+  incorrectExerciseIds: z.array(z.string()).optional(),
 }).refine((value) => value.answered + value.unanswered + value.invalid === value.total, 'Mock section counts must add up to total.')
   .refine((value) => value.correct + value.incorrect === value.answered, 'Mock scored counts must add up to answered.');
 
@@ -390,6 +391,19 @@ export type LessonRoadmapDetail = LessonRoadmapSummary & {
   references: Array<{ sourceId: string; title: string; sha256: string | null; locator: string }>;
   exercises: Array<{ id: string; type: string; prompt: string; options: string[] }>;
 };
+export type LessonBandTier = 'FOUNDATION' | 'BRIDGE' | 'TARGET';
+export type LessonQuestionType =
+  | 'TFNG_YNNG'
+  | 'MATCHING'
+  | 'COMPLETION'
+  | 'MCQ'
+  | 'MAP_DIAGRAM'
+  | 'TASK_1'
+  | 'TASK_2'
+  | 'PART_1_3'
+  | 'GRAMMAR_CORE'
+  | 'VOCAB_CORE';
+
 export type LessonLibrarySummary = {
   id: string;
   title: string;
@@ -400,12 +414,54 @@ export type LessonLibrarySummary = {
   sourceTitle: string;
   readingMinutes: number;
   exerciseCount: number;
+  bandTier: LessonBandTier;
+  questionTypes: LessonQuestionType[];
   status: 'NOT_STARTED' | 'IN_PROGRESS' | 'COMPLETED';
 };
 export type LessonDetail = Omit<LessonRoadmapDetail, 'roadmap'> & {
   lessonType: 'ROADMAP' | 'DERIVED';
   roadmap: LessonRoadmapMetadata | null;
   sourceTitle?: string;
+  bandTier?: LessonBandTier;
+  questionTypes?: LessonQuestionType[];
+};
+
+export type ExplainMistakeRequest = {
+  exerciseId?: string;
+  skill: Skill;
+  prompt: string;
+  userAnswer: string;
+  correctAnswer: string;
+  passageOrTranscript?: string;
+};
+
+export type ExplainMistakeReply = {
+  trapType: string;
+  whyWrong: string;
+  howToSpot: string;
+  keyEvidence: string;
+  mode: 'PROVIDER' | 'DETERMINISTIC_FALLBACK';
+};
+
+export type UpgradeSpeakingRequest = {
+  part: 'PART_1' | 'PART_2' | 'PART_3';
+  prompt: string;
+  transcript: string;
+};
+
+export type UpgradeSpeakingReply = {
+  upgradedResponse: string;
+  keyUpgrades: Array<{ original: string; upgraded: string; reason: string }>;
+  vocabularyCards: Array<{ lemma: string; meaning: string; example: string }>;
+  mode: 'PROVIDER' | 'DETERMINISTIC_FALLBACK';
+};
+
+export type DailyStudyBrief = {
+  headline: string;
+  weakestSkill: Skill | null;
+  dueVocabCount: number;
+  activeErrorsCount: number;
+  actionSteps: string[];
 };
 
 export type MockSessionSnapshot = {

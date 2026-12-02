@@ -388,4 +388,41 @@ describe('plan task state machine', () => {
     expect(result.tasks[0]?.lesson?.id).toBe('bbb-rich-s2');
     expect(result.tasks[0]?.exercises?.map((e) => e.id)).toEqual(['ex-2', 'ex-3', 'ex-1']);
   });
+
+  it('computes deterministic dailyBrief with weakestSkill, dueVocabCount, and activeErrorsCount', async () => {
+    const prisma = {
+      studyPlan: {
+        findFirst: async () => ({
+          ...plan,
+          diagnosticId: null,
+          jobStatus: null,
+          allocationJson: JSON.stringify([
+            { taskId: 'task-1', skill: 'READING', minutes: 20, priority: 1, objective: 'Skimming', reason: 'gap', taskStatus: 'PENDING' },
+          ]),
+        }),
+      },
+      skillState: {
+        findMany: async () => [
+          { skill: 'READING', estimatedBand: 6.0, targetBand: 7.0 },
+          { skill: 'SPEAKING', estimatedBand: 5.0, targetBand: 7.0 },
+        ],
+      },
+      vocabularyItem: { count: async () => 4 },
+      errorPattern: { count: async () => 2 },
+      studySession: { findMany: async () => [] },
+    };
+
+    const result = await getDailyPlan(prisma as never);
+    expect(result.dailyBrief).toEqual({
+      headline: 'Ưu tiên READING: Skimming',
+      weakestSkill: 'SPEAKING',
+      dueVocabCount: 4,
+      activeErrorsCount: 2,
+      actionSteps: [
+        'Nhiệm vụ chính (READING): Skimming',
+        'Ôn 4 từ vựng đến hạn (SRS).',
+        'Xem lại 2 lỗi đang hoạt động trong Error Notebook.',
+      ],
+    });
+  });
 });

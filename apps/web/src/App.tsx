@@ -24,6 +24,7 @@ import {
   X,
 } from 'lucide-react';
 import type {
+  DailyStudyBrief,
   DashboardSnapshot,
   DiagnosticResultSnapshot,
   DiagnosticStartSnapshot,
@@ -32,10 +33,11 @@ import type {
   ProfileUpdate,
   ProviderConfigInput,
   Skill,
+  UpgradeSpeakingReply,
   VocabularyItemSnapshot,
   VocabularyReviewResult,
 } from '@ielts/shared';
-import { TutorPlanFailedError, type PlanTaskAction, type PlanWorkspaceTask, type TutorPlanRunStatus, useAppStore } from './store';
+import { api, TutorPlanFailedError, type PlanTaskAction, type PlanWorkspaceTask, type TutorPlanRunStatus, useAppStore } from './store';
 import { dailyGuidance } from './daily-guidance';
 import MockPage from './MockPage';
 import PracticePage from './PracticePage';
@@ -320,6 +322,49 @@ function App() {
 
 
 
+function DailyBriefCard() {
+  const navigate = useNavigate();
+  const [brief, setBrief] = useState<DailyStudyBrief | null>(null);
+  useEffect(() => {
+    let active = true;
+    void api<{ dailyBrief?: DailyStudyBrief }>('/api/v1/plans/daily')
+      .then((data) => {
+        if (active && data.dailyBrief) setBrief(data.dailyBrief);
+      })
+      .catch(() => undefined);
+    return () => { active = false; };
+  }, []);
+  if (!brief) return null;
+  return (
+    <section className="panel" aria-labelledby="daily-brief-title">
+      <div className="panel-heading">
+        <div>
+          <span className="section-label">Daily study brief</span>
+          <h2 id="daily-brief-title">Nhiệm vụ hôm nay</h2>
+        </div>
+        <div className="lesson-module-meta">
+          {brief.weakestSkill && <span className="tag tag-amber">Yếu nhất: {skillLabel[brief.weakestSkill]}</span>}
+          {brief.dueVocabCount > 0 && <span className="tag tag-green">{brief.dueVocabCount} từ đến hạn</span>}
+          {brief.activeErrorsCount > 0 && <span className="tag tag-coral">{brief.activeErrorsCount} lỗi đang mở</span>}
+        </div>
+      </div>
+      <p><strong>{brief.headline}</strong></p>
+      <ul>
+        {brief.actionSteps.map((step) => (
+          <li key={step}>{step}</li>
+        ))}
+      </ul>
+      {brief.dueVocabCount > 0 && (
+        <div className="mock-actions">
+          <button className="button button-primary" type="button" onClick={() => navigate('/vocabulary/review')}>
+            Ôn Vocabulary SRS ({brief.dueVocabCount}) <ChevronRight size={16} />
+          </button>
+        </div>
+      )}
+    </section>
+  );
+}
+
 function DashboardPage() {
   const { dashboard, loading, error, loadDashboard } = useAppStore();
   const navigate = useNavigate();
@@ -352,6 +397,7 @@ function DashboardPage() {
           </button>
         }
       />
+      <DailyBriefCard />
       <section className="dashboard-grid" aria-label="Tóm tắt năng lực">
         <div className="hero-card">
           <div>
@@ -753,6 +799,7 @@ function LearnPage() {
         title="Học có chủ đích"
         description="Chọn lộ trình học, bắt đầu đúng phần cần cải thiện và theo dõi từng bước."
       />
+      <DailyBriefCard />
       <section className="panel learn-options" aria-labelledby="learn-options-title">
         <div className="learn-options-head">
           <div>
@@ -1394,17 +1441,110 @@ function SpeakingEvidencePanel() {
   const load = useAppStore((state) => state.loadSpeakingEvidence);
   const revise = useAppStore((state) => state.reviseSpeakingEvidence);
   const [drafts, setDrafts] = useState<Record<string, string>>({});
+  const [upgrades, setUpgrades] = useState<Record<string, UpgradeSpeakingReply>>({});
+  const [upgradeBusyId, setUpgradeBusyId] = useState<string | null>(null);
+  const [upgradeErrors, setUpgradeErrors] = useState<Record<string, string>>({});
+  const [savedCards, setSavedCards] = useState<Record<string, boolean>>({});
+  const [vocabNotice, setVocabNotice] = useState('');
   useEffect(() => { void load(); }, [load]);
   const items = [...(evidence?.recordings ?? []), ...(evidence?.shadowing ?? [])].slice(0, 5);
+
+  async function upgradeResponse(itemId: string, partValue: string | null | undefined, promptText: string, transcript: string) {
+    const trimmed = transcript.trim();
+    if (!trimmed) return;
+    setUpgradeBusyId(itemId);
+    setUpgradeErrors((current) => ({ ...current, [itemId]: '' }));
+    const part: 'PART_1' | 'PART_2' | 'PART_3' = partValue === 'PART_2' || partValue === 'PART_3' ? partValue : 'PART_1';
+    try {
+      const reply = await api<UpgradeSpeakingReply>('/api/v1/tutor/upgrade-speaking', {
+        method: 'POST',
+        body: JSON.stringify({ part, prompt: promptText, transcript: trimmed }),
+      });
+      setUpgrades((current) => ({ ...current, [itemId]: reply }));
+    } catch (error) {
+      setUpgradeErrors((current) => ({ ...current, [itemId]: error instanceof Error ? error.message : 'Không nâng cấp được câu trả lời.' }));
+    } finally {
+      setUpgradeBusyId((current) => (current === itemId ? null : current));
+    }
+  }
+
+  async function saveCardToVocab(cardKey: string, card: { lemma: string; meaning: string; example: string }) {
+    const lemma = card.lemma.trim().slice(0, 80);
+    const definition = `${card.meaning} — ${card.example}`.trim().slice(0, 500);
+    if (lemma.length < 2 || !definition) return;
+    try {
+      await api('/api/v1/vocabulary', {
+        method: 'POST',
+        body: JSON.stringify({ lemma, definition }),
+      });
+      setSavedCards((current) => ({ ...current, [cardKey]: true }));
+      setVocabNotice(`Đã lưu "${lemma}" vào Vocabulary SRS.`);
+    } catch (error) {
+      setVocabNotice(error instanceof Error ? error.message : 'Không lưu được thẻ từ vựng vào Vocabulary.');
+    }
+  }
+
   return <section className="panel progress-report" aria-labelledby="speaking-evidence-title">
+    {vocabNotice && <p className="live-message" role="status">{vocabNotice}</p>}
     <div className="panel-heading"><div><span className="section-label">Speaking evidence</span><h2 id="speaking-evidence-title">Bản ghi và transcript</h2></div><span className="tag">PRONUNCIATION UNGRADED</span></div>
-    {items.length ? items.map((item) => <div className="recommendation-row" key={item.id}>
-      <strong>{item.part ?? item.targetText ?? 'Speaking attempt'}</strong>
-      <p>{item.wordCount} từ · {item.durationMs ? `${Math.round(item.durationMs / 1000)}s` : 'chưa có duration'} · {item.wordsPerMinute ?? '—'} WPM</p>
-      {item.audioRef && <audio controls preload="metadata" src={item.audioRef} aria-label={`Recording ${item.id}`} />}
-      <textarea aria-label={`Transcript ${item.id}`} value={drafts[item.id] ?? item.transcript ?? ''} onChange={(event) => setDrafts((current) => ({ ...current, [item.id]: event.target.value }))} />
-      <button className="button button-secondary button-compact" type="button" onClick={() => void revise(item.id, drafts[item.id] ?? item.transcript ?? '')}>Lưu transcript</button>
-    </div>) : <EmptyState text="Chưa có Speaking recording hoặc Shadowing attempt." />}
+    {items.length ? items.map((item) => {
+      const transcript = drafts[item.id] ?? item.transcript ?? '';
+      const upgrade = upgrades[item.id];
+      const upgradeError = upgradeErrors[item.id];
+      return <div className="recommendation-row" key={item.id}>
+        <strong>{item.part ?? item.targetText ?? 'Speaking attempt'}</strong>
+        <p>{item.wordCount} từ · {item.durationMs ? `${Math.round(item.durationMs / 1000)}s` : 'chưa có duration'} · {item.wordsPerMinute ?? '—'} WPM</p>
+        {item.audioRef && <audio controls preload="metadata" src={item.audioRef} aria-label={`Recording ${item.id}`} />}
+        <textarea aria-label={`Transcript ${item.id}`} value={transcript} onChange={(event) => setDrafts((current) => ({ ...current, [item.id]: event.target.value }))} />
+        <div className="mock-actions">
+          <button className="button button-secondary button-compact" type="button" onClick={() => void revise(item.id, transcript)}>Lưu transcript</button>
+          <button
+            className="button button-primary button-compact"
+            type="button"
+            disabled={!transcript.trim() || upgradeBusyId === item.id}
+            onClick={() => void upgradeResponse(item.id, item.part, item.targetText ?? 'Speaking response', transcript)}
+          >
+            {upgradeBusyId === item.id ? 'Đang nâng cấp…' : 'Nâng cấp câu trả lời (+1.0 Band)'}
+          </button>
+        </div>
+        {upgradeError && <p className="live-message" role="alert">{upgradeError}</p>}
+        {upgrade && (
+          <div className="panel">
+            <span className="section-label">Phiên bản nâng cấp ({upgrade.mode})</span>
+            <p>{upgrade.upgradedResponse}</p>
+            {upgrade.keyUpgrades.length > 0 && (
+              <ul>
+                {upgrade.keyUpgrades.map((entry, idx) => (
+                  <li key={`${item.id}-up-${idx}`}><strong>{entry.original}</strong> → <strong>{entry.upgraded}</strong>: {entry.reason}</li>
+                ))}
+              </ul>
+            )}
+            {upgrade.vocabularyCards.length > 0 && (
+              <div>
+                <span className="section-label">Từ vựng gợi ý</span>
+                {upgrade.vocabularyCards.map((card, idx) => {
+                  const cardKey = `${item.id}:${card.lemma}:${idx}`;
+                  const isSaved = Boolean(savedCards[cardKey]);
+                  return (
+                    <div className="recommendation-row" key={cardKey}>
+                      <strong>{card.lemma}</strong> — {card.meaning} <em>({card.example})</em>
+                      <button
+                        className="button button-secondary button-compact"
+                        type="button"
+                        disabled={isSaved}
+                        onClick={() => void saveCardToVocab(cardKey, card)}
+                      >
+                        {isSaved ? 'Đã lưu Vocabulary' : 'Lưu vào Vocabulary'}
+                      </button>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        )}
+      </div>;
+    }) : <EmptyState text="Chưa có Speaking recording hoặc Shadowing attempt." />}
   </section>;
 }
 

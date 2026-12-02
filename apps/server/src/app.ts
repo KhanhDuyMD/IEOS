@@ -34,7 +34,15 @@ import {
   WritingDraftError,
 } from './repositories';
 import { claimDiagnosticPlanJobRerun, getDiagnosticPlanJob, refreshStudyPlan } from './planner-service';
-import { answerTutorChat, createDiagnosticStudyPlan, enqueueDiagnosticStudyPlan } from './tutor-service';
+import {
+  answerTutorChat,
+  createDiagnosticStudyPlan,
+  enqueueDiagnosticStudyPlan,
+  explainMistake,
+  explainMistakeRequestSchema,
+  upgradeSpeakingRequestSchema,
+  upgradeSpeakingResponse,
+} from './tutor-service';
 import { completeDiagnostic, completeDiagnosticRetest, getLatestDiagnosticResult, startDiagnostic, startDiagnosticRetest } from './diagnostic-service';
 import { mockRecordingMaxBytes, mockRecordingMimeTypes, transcribeLocalAudio } from './stt-service';
 import { getMockReadiness, getMockRecording, getMockSession, leaveMockSession, MockServiceError, prepareMockSession, saveMockRecording, saveMockResponses, startMockSession, startPreparedMockSession, submitMockSession } from './mock-service';
@@ -539,6 +547,18 @@ export function createApp(prisma: PrismaClient): express.Express {
     const input = tutorChatRequestSchema.parse(req.body);
     await ensureLocalData(prisma);
     res.json(await answerTutorChat(prisma, input));
+  });
+
+  app.post('/api/v1/tutor/explain-mistake', async (req, res) => {
+    const input = explainMistakeRequestSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await explainMistake(prisma, input));
+  });
+
+  app.post('/api/v1/tutor/upgrade-speaking', async (req, res) => {
+    const input = upgradeSpeakingRequestSchema.parse(req.body);
+    await ensureLocalData(prisma);
+    res.json(await upgradeSpeakingResponse(prisma, input));
   });
 
   app.post('/api/v1/stt/transcribe', express.raw({ type: ['audio/webm', 'audio/wav', 'audio/ogg', 'audio/mp4', 'application/octet-stream'], limit: '25mb' }), async (req, res) => {
