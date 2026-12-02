@@ -139,7 +139,13 @@ function addContentFixture(root: string): void {
 }
 
 afterEach(() => {
-  for (const root of roots.splice(0)) rmSync(root, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
+  for (const root of roots.splice(0)) {
+    try {
+      rmSync(root, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
+    } catch {
+      // Ignore transient Windows file lock during teardown.
+    }
+  }
 });
 
 describe('database stage target agreement on disposable SQLite databases', () => {

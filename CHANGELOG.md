@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Completed **Full Remaining Source Ingestion & Organization (Batches 8–9)**:
+  - Added **Mock 17 (`cambridge-14-test-1`, 85 items)**, **Mock 18 (`cambridge-5-test-1`, 85 items)**, **Mock 19 (`cambridge-7-test-1`, 85 items)**, and **Mock 20 (`cambridge-2-test-1`, 85 items)** with extracted local-only audio (`data/content/audio/cambridge14-test1/`, `cambridge5-test1/`, `cambridge7-test1/`, `cambridge2-test1/`) and catalog entries in `content/source_catalog.json`.
+  - Added **12 Practice-only lessons (`content/derived/remaining-skills-complete/`, 48 original MCQs)** covering all 5 remaining unused skill books (*American Accent Training*, *Achieve_IELTS*, *Improve Your IELTS Listening & Speaking*, *Achieve IELTS Practice Tests*, *Road to IELTS Tests 5–6*), backed up (`data/backups/ielts-pre-batch8.db`), imported (`197` lessons / `1,008` derived exercises), and re-indexed (`5,283` FTS chunks).
+  - Organized `mockTestSetOptions` in `apps/web/src/MockPage.tsx` in descending Cambridge order (`Cambridge 19 → 18 → 17 → 14 → 12 → 11 → 10 → 7 → 5 → 3 → 2`).
 - Upgraded **Learner UX, Content Systematization & Active AI Coaching**:
   - **Band Tier & Question Type Systematization:** added deterministic `classifyLessonMetadata` (`FOUNDATION` 3.0–5.0, `BRIDGE` 5.0–6.0, `TARGET` 6.0–7.5+, plus IELTS question/task type tags) in `apps/server/src/lesson-roadmap-service.ts` and exposed `Trình độ` / `Dạng bài` filters and badges in `apps/web/src/LessonPage.tsx`.
   - **Mock Exam UX (`apps/web/src/MockPage.tsx`, `MockPage.css`):** added `1–40` Question Navigator with flagging (`Đánh dấu xem lại`), desktop Reading split-pane (`sticky` passage + questions), `Chỉ câu sai` review filter, and inline Mistake Coach explanation.

@@ -1,0 +1,2653 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-5-test-1",
+  "title": "IELTS Compass Academic Mock 18 (Cambridge 5 Test 1, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-9e7f060b38f77196",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 5/Cambridge Practice Tests for IELTS 5.pdf",
+      "sha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "bytes": 13800808,
+      "catalogSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "pages": 178
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-e7c2ac25f1d6b3e2",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge5-test1/Test1-section1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test1\\Test1-section1.mp3",
+        "sha256": "bf130545e876b77be343d01cd43c77cecdbe4cd40ed5708f305fb9f3fb1f64c4",
+        "bytes": 2078396,
+        "member": "Test1-section1.mp3"
+      },
+      "2": {
+        "sourceId": "src-1026f9eae963114e",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge5-test1/Test1-section2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test1\\Test1-section2.mp3",
+        "sha256": "073cf43a1d7e3c8887911970c5522684ece822baa51cf5c3929bb01c20594e5a",
+        "bytes": 1231315,
+        "member": "Test1-section2.mp3"
+      },
+      "3": {
+        "sourceId": "src-8197b9c52d8e6e1f",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge5-test1/Test1-section3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test1\\Test1-section3.mp3",
+        "sha256": "d33a359103e3e730063a10a77b53002c57b84d3374ff6ba5a7ea736ae2aa64a2",
+        "bytes": 1623564,
+        "member": "Test1-section3.mp3"
+      },
+      "4": {
+        "sourceId": "src-c3d75a3644f85d3d",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge5-test1/Test1-section4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test1\\Test1-section4.mp3",
+        "sha256": "0e7e51c1880ca48f15eb9ec93ad33ce1091d5774c10b75f4f0d12a59452b9a6c",
+        "bytes": 1671654,
+        "member": "Test1-section4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-9e7f060b38f77196",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+    "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+    "listeningLocator": "pdf-page=153;test=1;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=154;test=1;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-e7c2ac25f1d6b3e2": {
+      "sourceId": "src-e7c2ac25f1d6b3e2",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test1\\Test1-section1.mp3",
+      "sha256": "bf130545e876b77be343d01cd43c77cecdbe4cd40ed5708f305fb9f3fb1f64c4",
+      "bytes": 2078396
+    },
+    "src-1026f9eae963114e": {
+      "sourceId": "src-1026f9eae963114e",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test1\\Test1-section2.mp3",
+      "sha256": "073cf43a1d7e3c8887911970c5522684ece822baa51cf5c3929bb01c20594e5a",
+      "bytes": 1231315
+    },
+    "src-8197b9c52d8e6e1f": {
+      "sourceId": "src-8197b9c52d8e6e1f",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test1\\Test1-section3.mp3",
+      "sha256": "d33a359103e3e730063a10a77b53002c57b84d3374ff6ba5a7ea736ae2aa64a2",
+      "bytes": 1623564
+    },
+    "src-c3d75a3644f85d3d": {
+      "sourceId": "src-c3d75a3644f85d3d",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test1\\Test1-section4.mp3",
+      "sha256": "0e7e51c1880ca48f15eb9ec93ad33ce1091d5774c10b75f4f0d12a59452b9a6c",
+      "bytes": 1671654
+    }
+  },
+  "passages": {
+    "pdf-pages=17-18;test=1;reading-passage=1": {
+      "sourceId": "src-9e7f060b38f77196",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+      "sha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "pages": [
+        17,
+        18
+      ],
+      "locator": "pdf-pages=17-18;test=1;reading-passage=1"
+    },
+    "pdf-pages=21-22;test=1;reading-passage=2": {
+      "sourceId": "src-9e7f060b38f77196",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+      "sha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "pages": [
+        21,
+        22
+      ],
+      "locator": "pdf-pages=21-22;test=1;reading-passage=2"
+    },
+    "pdf-pages=25-26;test=1;reading-passage=3": {
+      "sourceId": "src-9e7f060b38f77196",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+      "sha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "pages": [
+        25,
+        26
+      ],
+      "locator": "pdf-pages=25-26;test=1;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=11;test=1;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-e7c2ac25f1d6b3e2",
+      "audioSourceId": "src-e7c2ac25f1d6b3e2",
+      "audioLocator": "file=Test1-section1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=1",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "1 by minibus / a minibus / minibus",
+          "answer": [
+            "by minibus",
+            "a minibus",
+            "minibus"
+          ],
+          "answerKeyText": "by minibus / a minibus / minibus",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nDreamtime travel agency — Tour information (Whale Watch Experience, 2 days)\nQuestion 1. Type of transportation: ______"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=2",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "2 15 / 15 people",
+          "answer": [
+            "15",
+            "15 people"
+          ],
+          "answerKeyText": "15 / 15 people",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nDreamtime travel agency — Tour information\nQuestion 2. Maximum group size: ______"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=3",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "3 April 18th / April the 18th / 18th April / 18 April",
+          "answer": [
+            "April 18th",
+            "April the 18th",
+            "18th April",
+            "18 April"
+          ],
+          "answerKeyText": "April 18th / April the 18th / 18th April / 18 April",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nDreamtime travel agency — Tour information\nQuestion 3. Next tour date: ______"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 Pallisades",
+          "answer": "Pallisades",
+          "answerKeyText": "Pallisades",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=11;test=1;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nDreamtime travel agency — Tour information\nQuestion 4. Hotel name: The ______"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=5-6",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "5&6 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L05",
+              "L06"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=153;test=1;skill=LISTENING;questions=5-6"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=5-6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nQuestions 5 and 6\n\nChoose TWO letters, A–E. Give one letter for each of questions 5 and 6; the two letters may be entered in either order.\n\nQuestion 5 (of 5 and 6). Which TWO things are included in the price of the tour?\n\nA. fishing trip\nB. guided bushwalk\nC. reptile park entry\nD. table tennis\nE. tennis"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=5-6",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "5&6 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L05",
+              "L06"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=153;test=1;skill=LISTENING;questions=5-6"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=5-6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nQuestions 5 and 6\n\nChoose TWO letters, A–E. Give one letter for each of questions 5 and 6; the two letters may be entered in either order.\n\nQuestion 6 (of 5 and 6). Which TWO things are included in the price of the tour?\n\nA. fishing trip\nB. guided bushwalk\nC. reptile park entry\nD. table tennis\nE. tennis"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 280",
+          "answer": "280",
+          "answerKeyText": "280",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 7. The tour costs $ ______."
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 14",
+          "answer": "14",
+          "answerKeyText": "14",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 8. Bookings must be made no later than ______ days in advance."
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 20% / 20 % / 20 percent / 20 per cent / twenty percent",
+          "answer": [
+            "20%",
+            "20 %",
+            "20 percent",
+            "20 per cent",
+            "twenty percent"
+          ],
+          "answerKeyText": "20% / 20 % / 20 percent / 20 per cent / twenty percent",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 9. A ______ deposit is required."
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 39745T",
+          "answer": "39745T",
+          "answerKeyText": "39745T",
+          "audioRef": "src-e7c2ac25f1d6b3e2",
+          "audioSourceId": "src-e7c2ac25f1d6b3e2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=12;test=1;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 10. The customer’s reference number is ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=13;test=1;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-1026f9eae963114e",
+      "audioSourceId": "src-1026f9eae963114e",
+      "audioLocator": "file=Test1-section2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=11",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "11 move around / move about",
+          "answer": [
+            "move around",
+            "move about"
+          ],
+          "answerKeyText": "move around / move about",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Baby Safe — Good Points\nQuestion 11. Easy to ______"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 brakes",
+          "answer": "brakes",
+          "answerKeyText": "brakes",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Baby Safe — Problems\nQuestion 12. Did not have any ______"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 fingers",
+          "answer": "fingers",
+          "answerKeyText": "fingers",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Baby Safe — Problems\nQuestion 13. Babies could trap their ______ in the side bar"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 satisfactory",
+          "answer": "satisfactory",
+          "answerKeyText": "satisfactory",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Baby Safe — Verdict\nQuestion 14. Verdict: ______"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=15",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "15 put together / put it together",
+          "answer": [
+            "put together",
+            "put it together"
+          ],
+          "answerKeyText": "put together / put it together",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Choice Cots — Good Points\nQuestion 15. Easy to ______"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 too wide",
+          "answer": "too wide",
+          "answerKeyText": "too wide",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Choice Cots — Problems\nQuestion 16. Spaces between the bars were ______"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 dangerous",
+          "answer": "dangerous",
+          "answerKeyText": "dangerous",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Choice Cots — Verdict\nQuestion 17. Verdict: ______"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 wheels",
+          "answer": "wheels",
+          "answerKeyText": "wheels",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Mother’s Choice — Problems\nQuestion 18. Did not have any ______"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=19",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "19 best / the best / best buy / the best buy / safe",
+          "answer": [
+            "best",
+            "the best",
+            "best buy",
+            "the best buy",
+            "safe"
+          ],
+          "answerKeyText": "best / the best / best buy / the best buy / safe",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nBrand of Cot: Mother’s Choice — Verdict\nQuestion 19. Verdict: ______"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 sharp",
+          "answer": "sharp",
+          "answerKeyText": "sharp",
+          "audioRef": "src-1026f9eae963114e",
+          "audioSourceId": "src-1026f9eae963114e",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the notes below. Write ONE WORD ONLY for the answer.\n\nQuestion 20. Metal should not be rusted or bent; Edges of cot should not be ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=14;test=1;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-8197b9c52d8e6e1f",
+      "audioSourceId": "src-8197b9c52d8e6e1f",
+      "audioLocator": "file=Test1-section3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nQuestion 21. Andrew has worked at the hospital for\n\nA. two years.\nB. three years.\nC. five years."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nQuestion 22. During the course Andrew’s employers will pay\n\nA. his fees.\nB. his living costs.\nC. his salary."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nQuestion 23. The part-time course lasts for\n\nA. one whole year.\nB. 18 months.\nC. two years."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=24-25",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "24&25 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L24",
+              "L25"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=153;test=1;skill=LISTENING;questions=24-25"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=24-25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nQuestions 24 and 25\n\nChoose TWO letters, A–E. Give one letter for each of questions 24 and 25; the two letters may be entered in either order.\n\nQuestion 24 (of 24 and 25). What TWO types of coursework are required each month on the part-time course?\n\nA. a case study\nB. an essay\nC. a survey\nD. a short report\nE. a study diary"
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=24-25",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "24&25 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L24",
+              "L25"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=153;test=1;skill=LISTENING;questions=24-25"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=24-25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nQuestions 24 and 25\n\nChoose TWO letters, A–E. Give one letter for each of questions 24 and 25; the two letters may be entered in either order.\n\nQuestion 25 (of 24 and 25). What TWO types of coursework are required each month on the part-time course?\n\nA. a case study\nB. an essay\nC. a survey\nD. a short report\nE. a study diary"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 full-time",
+          "answer": "full-time",
+          "answerKeyText": "full-time",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nModular Courses\nStudents study [26] ______ during each module. A module takes [27] ______ and the work is very [28] ______. To get a Diploma each student has to study [29] ______ and then work on [30] ______ in depth.\n\nQuestion 26. Write the answer for gap [26]."
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=27",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "27 a term / one term",
+          "answer": [
+            "a term",
+            "one term"
+          ],
+          "answerKeyText": "a term / one term",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nModular Courses\nStudents study [26] ______ during each module. A module takes [27] ______ and the work is very [28] ______. To get a Diploma each student has to study [29] ______ and then work on [30] ______ in depth.\n\nQuestion 27. Write the answer for gap [27]."
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 intensive",
+          "answer": "intensive",
+          "answerKeyText": "intensive",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nModular Courses\nStudents study [26] ______ during each module. A module takes [27] ______ and the work is very [28] ______. To get a Diploma each student has to study [29] ______ and then work on [30] ______ in depth.\n\nQuestion 28. Write the answer for gap [28]."
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=29",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "29 two modules / two terms / for two terms",
+          "answer": [
+            "two modules",
+            "two terms",
+            "for two terms"
+          ],
+          "answerKeyText": "two modules / two terms / for two terms",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nModular Courses\nStudents study [26] ______ during each module. A module takes [27] ______ and the work is very [28] ______. To get a Diploma each student has to study [29] ______ and then work on [30] ______ in depth.\n\nQuestion 29. Write the answer for gap [29]."
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=30",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "30 a topic / one topic",
+          "answer": [
+            "a topic",
+            "one topic"
+          ],
+          "answerKeyText": "a topic / one topic",
+          "audioRef": "src-8197b9c52d8e6e1f",
+          "audioSourceId": "src-8197b9c52d8e6e1f",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nModular Courses\nStudents study [26] ______ during each module. A module takes [27] ______ and the work is very [28] ______. To get a Diploma each student has to study [29] ______ and then work on [30] ______ in depth.\n\nQuestion 30. Write the answer for gap [30]."
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=16;test=1;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-c3d75a3644f85d3d",
+      "audioSourceId": "src-c3d75a3644f85d3d",
+      "audioLocator": "file=Test1-section4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 politics",
+          "answer": "politics",
+          "answerKeyText": "politics",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 31. According to George Bernard Shaw, men are supposed to understand ______, economics and finance."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 learn",
+          "answer": "learn",
+          "answerKeyText": "learn",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 32. However, women are more prepared to ______ about them."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=33",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "33 children's education / their children's education / children’s education / their children’s education",
+          "answer": [
+            "children's education",
+            "their children's education",
+            "children’s education",
+            "their children’s education"
+          ],
+          "answerKeyText": "children's education / their children's education / children’s education / their children’s education",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 33. Women tend to save for ______ and a house."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 a car",
+          "answer": "a car",
+          "answerKeyText": "a car",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 34. Men tend to save for ______ and for retirement."
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 nursing care",
+          "answer": "nursing care",
+          "answerKeyText": "nursing care",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the sentences below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 35. Women who are left alone may have to pay for ______ when they are old."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 crisis",
+          "answer": "crisis",
+          "answerKeyText": "crisis",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSaving for the future\nResearch indicates that many women only think about their financial future when a [36] ______ occurs. This is the worst time to make decisions. It is best for women to start thinking about pensions when they are in their [37] ______. A good way for women to develop their [38] ______ in dealing with financial affairs would be to attend classes in [39] ______. When investing in stocks and shares, it is suggested that women should put a high proportion of their savings in [40] ______. In such ways, women can have a comfortable, independent retirement.\n\nQuestion 36. Write the answer for gap [36]."
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 early twenties",
+          "answer": "early twenties",
+          "answerKeyText": "early twenties",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSaving for the future\nResearch indicates that many women only think about their financial future when a [36] ______ occurs. This is the worst time to make decisions. It is best for women to start thinking about pensions when they are in their [37] ______. A good way for women to develop their [38] ______ in dealing with financial affairs would be to attend classes in [39] ______. When investing in stocks and shares, it is suggested that women should put a high proportion of their savings in [40] ______. In such ways, women can have a comfortable, independent retirement.\n\nQuestion 37. Write the answer for gap [37]."
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 confidence",
+          "answer": "confidence",
+          "answerKeyText": "confidence",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSaving for the future\nResearch indicates that many women only think about their financial future when a [36] ______ occurs. This is the worst time to make decisions. It is best for women to start thinking about pensions when they are in their [37] ______. A good way for women to develop their [38] ______ in dealing with financial affairs would be to attend classes in [39] ______. When investing in stocks and shares, it is suggested that women should put a high proportion of their savings in [40] ______. In such ways, women can have a comfortable, independent retirement.\n\nQuestion 38. Write the answer for gap [38]."
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 money management",
+          "answer": "money management",
+          "answerKeyText": "money management",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSaving for the future\nResearch indicates that many women only think about their financial future when a [36] ______ occurs. This is the worst time to make decisions. It is best for women to start thinking about pensions when they are in their [37] ______. A good way for women to develop their [38] ______ in dealing with financial affairs would be to attend classes in [39] ______. When investing in stocks and shares, it is suggested that women should put a high proportion of their savings in [40] ______. In such ways, women can have a comfortable, independent retirement.\n\nQuestion 39. Write the answer for gap [39]."
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 low-risk investments",
+          "answer": "low-risk investments",
+          "answerKeyText": "low-risk investments",
+          "audioRef": "src-c3d75a3644f85d3d",
+          "audioSourceId": "src-c3d75a3644f85d3d",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=153;test=1;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nComplete the summary below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSaving for the future\nResearch indicates that many women only think about their financial future when a [36] ______ occurs. This is the worst time to make decisions. It is best for women to start thinking about pensions when they are in their [37] ______. A good way for women to develop their [38] ______ in dealing with financial affairs would be to attend classes in [39] ______. When investing in stocks and shares, it is suggested that women should put a high proportion of their savings in [40] ______. In such ways, women can have a comfortable, independent retirement.\n\nQuestion 40. Write the answer for gap [40]."
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=17-18;test=1;skill=READING;passage=1",
+      "passageRef": "pdf-pages=17-18;test=1;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nQuestions 1–3\n\nChoose THREE letters, A–H. Write your answers in boxes 1–3 on your answer sheet. Write the three letters in alphabetical order across Questions 1–3.\n\nWhich THREE of the following statements are true of Johnson’s Dictionary?\n\nA. It avoided all scholarly words.\nB. It was the only English dictionary in general use for 200 years.\nC. It was famous because of the large number of people involved.\nD. It focused mainly on language from contemporary texts.\nE. There was a time limit for its completion.\nF. It ignored work done by previous dictionary writers.\nG. It took into account subtleties of meaning.\nH. Its definitions were famous for their originality.\n\nQuestion 1 (of 1–3). Select letter 1 (alphabetical order)."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nQuestions 1–3\n\nChoose THREE letters, A–H. Write your answers in boxes 1–3 on your answer sheet. Write the three letters in alphabetical order across Questions 1–3.\n\nWhich THREE of the following statements are true of Johnson’s Dictionary?\n\nA. It avoided all scholarly words.\nB. It was the only English dictionary in general use for 200 years.\nC. It was famous because of the large number of people involved.\nD. It focused mainly on language from contemporary texts.\nE. There was a time limit for its completion.\nF. It ignored work done by previous dictionary writers.\nG. It took into account subtleties of meaning.\nH. Its definitions were famous for their originality.\n\nQuestion 2 (of 1–3). Select letter 2 (alphabetical order)."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nQuestions 1–3\n\nChoose THREE letters, A–H. Write your answers in boxes 1–3 on your answer sheet. Write the three letters in alphabetical order across Questions 1–3.\n\nWhich THREE of the following statements are true of Johnson’s Dictionary?\n\nA. It avoided all scholarly words.\nB. It was the only English dictionary in general use for 200 years.\nC. It was famous because of the large number of people involved.\nD. It focused mainly on language from contemporary texts.\nE. There was a time limit for its completion.\nF. It ignored work done by previous dictionary writers.\nG. It took into account subtleties of meaning.\nH. Its definitions were famous for their originality.\n\nQuestion 3 (of 1–3). Select letter 3 (alphabetical order)."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=4",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "4 clerks / copying clerks",
+          "answer": [
+            "clerks",
+            "copying clerks"
+          ],
+          "answerKeyText": "clerks / copying clerks",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 4–7 on your answer sheet.\n\nIn 1764 Dr Johnson accepted the contract to produce a dictionary. Having rented a garret, he took on a number of [4] ______, who stood at a long central desk. Johnson did not have a [5] ______ available to him, but eventually produced definitions of in excess of 40,000 words written down in 80 large notebooks. On publication, the Dictionary was immediately hailed in many European countries as a landmark. According to his biographer, James Boswell, Johnson’s principal achievement was to bring [6] ______ to the English language. As a reward for his hard work, he was granted a [7] ______ by the king.\n\nQuestion 4. Write the answer for gap [4]."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 library",
+          "answer": "library",
+          "answerKeyText": "library",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 4–7 on your answer sheet.\n\nIn 1764 Dr Johnson accepted the contract to produce a dictionary. Having rented a garret, he took on a number of [4] ______, who stood at a long central desk. Johnson did not have a [5] ______ available to him, but eventually produced definitions of in excess of 40,000 words written down in 80 large notebooks. On publication, the Dictionary was immediately hailed in many European countries as a landmark. According to his biographer, James Boswell, Johnson’s principal achievement was to bring [6] ______ to the English language. As a reward for his hard work, he was granted a [7] ______ by the king.\n\nQuestion 5. Write the answer for gap [5]."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 stability",
+          "answer": "stability",
+          "answerKeyText": "stability",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 4–7 on your answer sheet.\n\nIn 1764 Dr Johnson accepted the contract to produce a dictionary. Having rented a garret, he took on a number of [4] ______, who stood at a long central desk. Johnson did not have a [5] ______ available to him, but eventually produced definitions of in excess of 40,000 words written down in 80 large notebooks. On publication, the Dictionary was immediately hailed in many European countries as a landmark. According to his biographer, James Boswell, Johnson’s principal achievement was to bring [6] ______ to the English language. As a reward for his hard work, he was granted a [7] ______ by the king.\n\nQuestion 6. Write the answer for gap [6]."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 pension",
+          "answer": "pension",
+          "answerKeyText": "pension",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 4–7 on your answer sheet.\n\nIn 1764 Dr Johnson accepted the contract to produce a dictionary. Having rented a garret, he took on a number of [4] ______, who stood at a long central desk. Johnson did not have a [5] ______ available to him, but eventually produced definitions of in excess of 40,000 words written down in 80 large notebooks. On publication, the Dictionary was immediately hailed in many European countries as a landmark. According to his biographer, James Boswell, Johnson’s principal achievement was to bring [6] ______ to the English language. As a reward for his hard work, he was granted a [7] ______ by the king.\n\nQuestion 7. Write the answer for gap [7]."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 8–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 8. The growing importance of the middle classes led to an increased demand for dictionaries."
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 8–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 9. Johnson has become more well known since his death."
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 8–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 10. Johnson had been planning to write a dictionary for several years."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 8–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 11. Johnson set up an academy to help with the writing of his Dictionary."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 8–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 12. Johnson only received payment for his Dictionary on its completion."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Johnson’s Dictionary\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 8–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 13. Not all of the assistants survived to see the publication of the Dictionary."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=21-22;test=1;skill=READING;passage=2",
+      "passageRef": "pdf-pages=21-22;test=1;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nReading Passage 2 has nine paragraphs, A–I.\nWhich paragraph contains the following information?\nWrite the correct letter, A–I, in boxes 14–19 on your answer sheet.\n\nQuestion 14. a biological explanation of the teacher-subjects’ behaviour"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nReading Passage 2 has nine paragraphs, A–I.\nWhich paragraph contains the following information?\nWrite the correct letter, A–I, in boxes 14–19 on your answer sheet.\n\nQuestion 15. the explanation Milgram gave the teacher-subjects for the experiment"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nReading Passage 2 has nine paragraphs, A–I.\nWhich paragraph contains the following information?\nWrite the correct letter, A–I, in boxes 14–19 on your answer sheet.\n\nQuestion 16. the identity of the pupils"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nReading Passage 2 has nine paragraphs, A–I.\nWhich paragraph contains the following information?\nWrite the correct letter, A–I, in boxes 14–19 on your answer sheet.\n\nQuestion 17. the expected statistical outcome"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 I",
+          "answer": "I",
+          "answerKeyText": "I",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nReading Passage 2 has nine paragraphs, A–I.\nWhich paragraph contains the following information?\nWrite the correct letter, A–I, in boxes 14–19 on your answer sheet.\n\nQuestion 18. the general aim of sociobiological study"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nReading Passage 2 has nine paragraphs, A–I.\nWhich paragraph contains the following information?\nWrite the correct letter, A–I, in boxes 14–19 on your answer sheet.\n\nQuestion 19. the way Milgram persuaded the teacher-subjects to continue"
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nChoose the correct letter, A, B, C or D. Write your answers in boxes 20–22 on your answer sheet.\n\nNature or Nurture?\nQuestion 20. The teacher-subjects were told that they were testing whether\n\nA. a 450-volt shock was dangerous.\nB. punishment helps learning.\nC. the pupils were honest.\nD. they were suited to teaching."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nChoose the correct letter, A, B, C or D. Write your answers in boxes 20–22 on your answer sheet.\n\nNature or Nurture?\nQuestion 21. The teacher-subjects were instructed to\n\nA. stop when a pupil asked them to.\nB. denounce pupils who made mistakes.\nC. reduce the shock level after a correct answer.\nD. give punishment according to a rule."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nChoose the correct letter, A, B, C or D. Write your answers in boxes 20–22 on your answer sheet.\n\nNature or Nurture?\nQuestion 22. Before the experiment took place the psychiatrists\n\nA. believed that a shock of 150 volts was too dangerous.\nB. failed to agree on how the teacher-subjects would respond to instructions.\nC. underestimated the teacher-subjects’ willingness to comply with experimental procedure.\nD. thought that many of the teacher-subjects would administer a shock of 450 volts."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 23–26 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 23. Several of the subjects were psychology students at Yale University."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 23–26 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 24. Some people may believe that the teacher-subjects’ behaviour could be explained as a positive survival mechanism."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 23–26 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 25. In a sociological explanation, personal values are more powerful than authority."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=24;test=1;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=21-22;test=1;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=24;test=1;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Nature or Nurture?\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 23–26 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 26. Milgram’s experiment solves an important question in sociobiology."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=25-26;test=1;skill=READING;passage=3",
+      "passageRef": "pdf-pages=25-26;test=1;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 27–32 on your answer sheet, write:\nYES if the statement agrees with the writer’s claims\nNO if the statement contradicts the writer’s claims\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 27. Environmentalists take a pessimistic view of the world for a number of reasons."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 27–32 on your answer sheet, write:\nYES if the statement agrees with the writer’s claims\nNO if the statement contradicts the writer’s claims\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 28. Data on the Earth’s natural resources has only been collected since 1972."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 27–32 on your answer sheet, write:\nYES if the statement agrees with the writer’s claims\nNO if the statement contradicts the writer’s claims\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 29. The number of starving people in the world has increased in recent years."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 27–32 on your answer sheet, write:\nYES if the statement agrees with the writer’s claims\nNO if the statement contradicts the writer’s claims\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 30. Extinct species are being replaced by new species."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 27–32 on your answer sheet, write:\nYES if the statement agrees with the writer’s claims\nNO if the statement contradicts the writer’s claims\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 31. Some pollution problems have been correctly linked to industrialisation."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 27–32 on your answer sheet, write:\nYES if the statement agrees with the writer’s claims\nNO if the statement contradicts the writer’s claims\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 32. It would be best to attempt to slow down economic growth."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nChoose the correct letter, A, B, C or D. Write your answers in boxes 33–37 on your answer sheet.\n\nThe Truth about the Environment\nQuestion 33. What aspect of scientific research does the writer express concern about in paragraph 4?\n\nA. the need to produce results\nB. the lack of financial support\nC. the selection of areas to research\nD. the desire to solve every research problem"
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nChoose the correct letter, A, B, C or D. Write your answers in boxes 33–37 on your answer sheet.\n\nThe Truth about the Environment\nQuestion 34. The writer quotes from the Worldwide Fund for Nature to illustrate how\n\nA. influential the mass media can be.\nB. effective environmental groups can be.\nC. the mass media can help groups raise funds.\nD. environmental groups can exaggerate their claims."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nChoose the correct letter, A, B, C or D. Write your answers in boxes 33–37 on your answer sheet.\n\nThe Truth about the Environment\nQuestion 35. What is the writer’s main point about lobby groups in paragraph 6?\n\nA. Some are more active than others.\nB. Some are better organised than others.\nC. Some receive more criticism than others.\nD. Some support more important issues than others."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nChoose the correct letter, A, B, C or D. Write your answers in boxes 33–37 on your answer sheet.\n\nThe Truth about the Environment\nQuestion 36. The writer suggests that newspapers print items that are intended to\n\nA. educate readers.\nB. meet their readers’ expectations.\nC. encourage feedback from readers.\nD. mislead readers."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nChoose the correct letter, A, B, C or D. Write your answers in boxes 33–37 on your answer sheet.\n\nThe Truth about the Environment\nQuestion 37. What does the writer say about America’s waste problem?\n\nA. It will increase in line with population growth.\nB. It is not as important as we have been led to believe.\nC. It has been reduced through public awareness of the issues.\nD. It is only significant in certain areas of the country."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=29;test=1;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=29;test=1;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nComplete the summary with the list of words, A–I, below. Write the correct letter, A–I, in boxes 38–40 on your answer sheet.\n\nGLOBAL WARMING\nThe writer admits that global warming is a [38] ______ challenge, but says that it will not have a catastrophic impact on our future, if we deal with it in the [39] ______ way. If we try to reduce the levels of greenhouse gases, he believes that it would only have a minimal impact on rising temperatures. He feels it would be better to spend money on the more [40] ______ health problem of providing the world’s population with clean drinking water.\n\nList of words:\nA. unrealistic\nB. agreed\nC. expensive\nD. right\nE. long-term\nF. usual\nG. surprising\nH. personal\nI. urgent\n\nQuestion 38. Choose the letter for gap [38]."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=29;test=1;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=29;test=1;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nComplete the summary with the list of words, A–I, below. Write the correct letter, A–I, in boxes 38–40 on your answer sheet.\n\nGLOBAL WARMING\nThe writer admits that global warming is a [38] ______ challenge, but says that it will not have a catastrophic impact on our future, if we deal with it in the [39] ______ way. If we try to reduce the levels of greenhouse gases, he believes that it would only have a minimal impact on rising temperatures. He feels it would be better to spend money on the more [40] ______ health problem of providing the world’s population with clean drinking water.\n\nList of words:\nA. unrealistic\nB. agreed\nC. expensive\nD. right\nE. long-term\nF. usual\nG. surprising\nH. personal\nI. urgent\n\nQuestion 39. Choose the letter for gap [39]."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=29;test=1;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 I",
+          "answer": "I",
+          "answerKeyText": "I",
+          "passageLocator": "pdf-pages=25-26;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=29;test=1;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Truth about the Environment\n\nComplete the summary with the list of words, A–I, below. Write the correct letter, A–I, in boxes 38–40 on your answer sheet.\n\nGLOBAL WARMING\nThe writer admits that global warming is a [38] ______ challenge, but says that it will not have a catastrophic impact on our future, if we deal with it in the [39] ______ way. If we try to reduce the levels of greenhouse gases, he believes that it would only have a minimal impact on rising temperatures. He feels it would be better to spend money on the more [40] ______ health problem of providing the world’s population with clean drinking water.\n\nList of words:\nA. unrealistic\nB. agreed\nC. expensive\nD. right\nE. long-term\nF. usual\nG. surprising\nH. personal\nI. urgent\n\nQuestion 40. Choose the letter for gap [40]."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=30;test=1;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=30;test=1;skill=WRITING;task_1",
+          "title": "Line graph: proportion of population aged 65 and over (1940–2040) in Japan, Sweden, and the USA.",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=30;test=1;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe graph below shows the proportion of the population aged 65 and over between 1940 and 2040 in three different countries.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nCountries shown (1940–2040): Japan, Sweden, USA.\n\nSee the original graph in the local source PDF on page 30."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=31;test=1;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=31;test=1;skill=WRITING;task_2",
+          "title": "Essay: equal numbers of male and female students in every university subject.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=31;test=1;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nUniversities should accept equal numbers of male and female students in every subject.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_1",
+          "title": "Topic: Your country.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: Your country\n\n- Which part of your country do most people live in?\n- Tell me about the main industries there.\n- How easy is it to travel around your country?\n- Has your country changed much since you were a child?"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_2",
+          "title": "Cue card: a well-known person you like or admire.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe a well-known person you like or admire.\n\nYou should say:\n- who this person is\n- what this person has done\n- why this person is well known\n\nand explain why you admire this person.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you’re going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_3",
+          "title": "Discussion: famous people in your country; being in the public eye.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=32;test=1;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nFamous people in your country\n- What kind of people become famous people these days?\n- Is this different from the kind of achievement that made people famous in the past? In what way?\n- How do you think people will become famous in the future?\n\nBeing in the public eye\n- What are the good things about being famous? Are there any disadvantages?\n- How does the media in your country treat famous people?\n- Why do you think ordinary people are interested in the lives of famous people?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioArchiveAndMemberHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 153-154; prompts transcribed from fulltext markdown and rendered PDF pages 11, 13.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

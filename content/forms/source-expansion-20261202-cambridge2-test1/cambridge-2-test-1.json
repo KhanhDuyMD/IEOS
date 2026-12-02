@@ -1,0 +1,2784 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-2-test-1",
+  "title": "IELTS Compass Academic Mock 20 (Cambridge 2 Test 1, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-14f323d893b41a8f",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 2/Cambridge Practice Tests for IELTS 2.pdf",
+      "sha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+      "bytes": 586096,
+      "catalogSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+      "pages": 80
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-81e58bda85eec9c5",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge2-test1/Test 1 - Section 1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge2-test1\\Test 1 - Section 1.mp3",
+        "sha256": "e81ec3c72ffbf8118b15c316d8fbdb530075c701cd68e8df5c54ebcd479ffa2d",
+        "bytes": 2004681
+      },
+      "2": {
+        "sourceId": "src-cffc741b22901baf",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge2-test1/Test 1 - Section 2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge2-test1\\Test 1 - Section 2.mp3",
+        "sha256": "434fab5c6daae5f200bbf395a95ead75e13b98f66e2329cb586fb141b835e1ca",
+        "bytes": 1801579
+      },
+      "3": {
+        "sourceId": "src-d51a79f6af9fa503",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge2-test1/Test 1 - Section 3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge2-test1\\Test 1 - Section 3.mp3",
+        "sha256": "abc169942d582c0f38da150bf2489b3ece9bc48947f8fe4c15db2573c193f6e7",
+        "bytes": 1473742
+      },
+      "4": {
+        "sourceId": "src-c56c245272a957f2",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge2-test1/Test 1 - Section 4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge2-test1\\Test 1 - Section 4.mp3",
+        "sha256": "ef18efe3d3ee1432ac8c1789aa77ce09fdaa7c7789508a9df2877baf73b18b10",
+        "bytes": 2040338
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-14f323d893b41a8f",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+    "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+    "listeningLocator": "pdf-page=70;test=1;skill=LISTENING",
+    "readingLocator": "pdf-page=70;test=1;skill=READING"
+  },
+  "audio": {
+    "src-81e58bda85eec9c5": {
+      "sourceId": "src-81e58bda85eec9c5",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge2-test1\\Test 1 - Section 1.mp3",
+      "sha256": "e81ec3c72ffbf8118b15c316d8fbdb530075c701cd68e8df5c54ebcd479ffa2d",
+      "bytes": 2004681
+    },
+    "src-cffc741b22901baf": {
+      "sourceId": "src-cffc741b22901baf",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge2-test1\\Test 1 - Section 2.mp3",
+      "sha256": "434fab5c6daae5f200bbf395a95ead75e13b98f66e2329cb586fb141b835e1ca",
+      "bytes": 1801579
+    },
+    "src-d51a79f6af9fa503": {
+      "sourceId": "src-d51a79f6af9fa503",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge2-test1\\Test 1 - Section 3.mp3",
+      "sha256": "abc169942d582c0f38da150bf2489b3ece9bc48947f8fe4c15db2573c193f6e7",
+      "bytes": 1473742
+    },
+    "src-c56c245272a957f2": {
+      "sourceId": "src-c56c245272a957f2",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge2-test1\\Test 1 - Section 4.mp3",
+      "sha256": "ef18efe3d3ee1432ac8c1789aa77ce09fdaa7c7789508a9df2877baf73b18b10",
+      "bytes": 2040338
+    }
+  },
+  "passages": {
+    "pdf-pages=5-5;test=1;reading-passage=1": {
+      "sourceId": "src-14f323d893b41a8f",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+      "sha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+      "pages": [
+        5
+      ],
+      "locator": "pdf-pages=5-5;test=1;reading-passage=1"
+    },
+    "pdf-pages=8-8;test=1;reading-passage=2": {
+      "sourceId": "src-14f323d893b41a8f",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+      "sha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+      "pages": [
+        8
+      ],
+      "locator": "pdf-pages=8-8;test=1;reading-passage=2"
+    },
+    "pdf-pages=9-10;test=1;reading-passage=3": {
+      "sourceId": "src-14f323d893b41a8f",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+      "sha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+      "pages": [
+        9,
+        10
+      ],
+      "locator": "pdf-pages=9-10;test=1;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=1;test=1;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-81e58bda85eec9c5",
+      "audioSourceId": "src-81e58bda85eec9c5",
+      "audioLocator": "file=Test 1 - Section 1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 Black",
+          "answer": "Black",
+          "answerKeyText": "Black",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the form below. Write NO MORE THAN ONE WORD OR A NUMBER for each answer.\n\nVIDEO LIBRARY APPLICATION FORM\nQuestion 1. VIDEO LIBRARY APPLICATION FORM | Address: Apartment 1, 72 ______ Street, Highbridge"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 2085",
+          "answer": "2085",
+          "answerKeyText": "2085",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the form below. Write NO MORE THAN ONE WORD OR A NUMBER for each answer.\n\nVIDEO LIBRARY APPLICATION FORM\nQuestion 2. Post code: ______"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 9456 1309",
+          "answer": "9456 1309",
+          "answerKeyText": "9456 1309",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the form below. Write NO MORE THAN ONE WORD OR A NUMBER for each answer.\n\nVIDEO LIBRARY APPLICATION FORM\nQuestion 3. Telephone (home): ______"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 2020BD",
+          "answer": "2020BD",
+          "answerKeyText": "2020BD",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the form below. Write NO MORE THAN ONE WORD OR A NUMBER for each answer.\n\nVIDEO LIBRARY APPLICATION FORM\nQuestion 4. Driver's licence number: ______"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 July",
+          "answer": "July",
+          "answerKeyText": "July",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=1;test=1;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the form below. Write NO MORE THAN ONE WORD OR A NUMBER for each answer.\n\nVIDEO LIBRARY APPLICATION FORM\nQuestion 5. Date of birth: Day: 25th, Month: ______, Year: 1977"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nChoose THREE letters, A–F (enter in alphabetical order).\n\nWhat types of films does Louise like?\nA. Action\nB. Comedies\nC. Musicals\nD. Romance\nE. Westerns\nF. Wildlife\n\nQuestion 6 (First selection of Questions 6–8, alphabetical order)."
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nChoose THREE letters, A–F (enter in alphabetical order).\n\nWhat types of films does Louise like?\nA. Action\nB. Comedies\nC. Musicals\nD. Romance\nE. Westerns\nF. Wildlife\n\nQuestion 7 (Second selection of Questions 6–8, alphabetical order)."
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nChoose THREE letters, A–F (enter in alphabetical order).\n\nWhat types of films does Louise like?\nA. Action\nB. Comedies\nC. Musicals\nD. Romance\nE. Westerns\nF. Wildlife\n\nQuestion 8 (Third selection of Questions 6–8, alphabetical order)."
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 $25 / $25 refundable / twenty-five dollars / twenty-five dollars refundable",
+          "answer": [
+            "$25",
+            "$25 refundable",
+            "twenty-five dollars",
+            "twenty-five dollars refundable"
+          ],
+          "answerKeyText": "$25 / $25 refundable / twenty-five dollars / twenty-five dollars refundable",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 9. How much does it cost to join the library?"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=10",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "10 next week / in a week / in one week / the following week",
+          "answer": [
+            "next week",
+            "in a week",
+            "in one week",
+            "the following week"
+          ],
+          "answerKeyText": "next week / in a week / in one week / the following week",
+          "audioRef": "src-81e58bda85eec9c5",
+          "audioSourceId": "src-81e58bda85eec9c5",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 10. When will Louise's card be ready?"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=2;test=1;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-cffc741b22901baf",
+      "audioSourceId": "src-cffc741b22901baf",
+      "audioLocator": "file=Test 1 - Section 2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 route book",
+          "answer": "route book",
+          "answerKeyText": "route book",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS for each answer.\n\nExpedition Across Attora Mountains | Leader: Charles Owen | Prepared a ______ for the trip."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=12",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "12 900 miles / nine hundred miles",
+          "answer": [
+            "900 miles",
+            "nine hundred miles"
+          ],
+          "answerKeyText": "900 miles / nine hundred miles",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS for each answer.\n\nExpedition Across Attora Mountains | Total length of trip: ______."
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=13",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "13 North Africa / N Africa",
+          "answer": [
+            "North Africa",
+            "N Africa"
+          ],
+          "answerKeyText": "North Africa / N Africa",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS for each answer.\n\nExpedition Across Attora Mountains | Climbed highest peak in ______."
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose the correct letter, A, B or C.\n\nQuestion 14. What took the group by surprise?\nA. the amount of rain\nB. the number of possible routes\nC. the length of the journey"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose the correct letter, A, B or C.\n\nQuestion 15. How did Charles feel about having to change routes?\nA. He reluctantly accepted it.\nB. He was irritated by the diversion.\nC. It made no difference to his enjoyment."
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose THREE letters, A–F (enter in alphabetical order).\n\nWhat does Charles say about his friends?\nA. He met them at one stage on the trip.\nB. They kept all their meeting arrangements.\nC. One of them helped arrange the transport.\nD. One of them owned the hotel they stayed in.\nE. Some of them travelled with him.\nF. Only one group lasted the 96 days.\n\nQuestion 16 (First selection of Questions 16–18, alphabetical order)."
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose THREE letters, A–F (enter in alphabetical order).\n\nWhat does Charles say about his friends?\nA. He met them at one stage on the trip.\nB. They kept all their meeting arrangements.\nC. One of them helped arrange the transport.\nD. One of them owned the hotel they stayed in.\nE. Some of them travelled with him.\nF. Only one group lasted the 96 days.\n\nQuestion 17 (Second selection of Questions 16–18, alphabetical order)."
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose THREE letters, A–F (enter in alphabetical order).\n\nWhat does Charles say about his friends?\nA. He met them at one stage on the trip.\nB. They kept all their meeting arrangements.\nC. One of them helped arrange the transport.\nD. One of them owned the hotel they stayed in.\nE. Some of them travelled with him.\nF. Only one group lasted the 96 days.\n\nQuestion 18 (Third selection of Questions 16–18, alphabetical order)."
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=70;test=1;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose TWO letters, A–E.\n\nWhat does Charles say about the donkeys?\nA. He rode them when he was tired.\nB. He named them after places.\nC. One of them died.\nD. They behaved unpredictably.\nE. They were very small.\n\nQuestion 19 (First selection of Questions 19–20; either order accepted)."
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=70;test=1;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-cffc741b22901baf",
+          "audioSourceId": "src-cffc741b22901baf",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose TWO letters, A–E.\n\nWhat does Charles say about the donkeys?\nA. He rode them when he was tired.\nB. He named them after places.\nC. One of them died.\nD. They behaved unpredictably.\nE. They were very small.\n\nQuestion 20 (Second selection of Questions 19–20; either order accepted)."
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=3;test=1;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-d51a79f6af9fa503",
+      "audioSourceId": "src-d51a79f6af9fa503",
+      "audioLocator": "file=Test 1 - Section 3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=21",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "21 Friday / on Friday",
+          "answer": [
+            "Friday",
+            "on Friday"
+          ],
+          "answerKeyText": "Friday / on Friday",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 21. Complete the table (Tim & Jane) | JANE | Day of arrival: ______"
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 Biology",
+          "answer": "Biology",
+          "answerKeyText": "Biology",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 22. Complete the table (Tim & Jane) | JANE | Subject: ______"
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=23",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "23 57 / 57 books / fifty-seven / fifty-seven books",
+          "answer": [
+            "57",
+            "57 books",
+            "fifty-seven",
+            "fifty-seven books"
+          ],
+          "answerKeyText": "57 / 57 books / fifty-seven / fifty-seven books",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 23. Complete the table (Tim & Jane) | TIM | Number of books to read: ______"
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=24",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "24 43 / 43 books / forty-three / forty-three books",
+          "answer": [
+            "43",
+            "43 books",
+            "forty-three",
+            "forty-three books"
+          ],
+          "answerKeyText": "43 / 43 books / forty-three / forty-three books",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 24. Complete the table (Tim & Jane) | JANE | Number of books to read: ______"
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=25",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "25 Wed / Wednesday",
+          "answer": [
+            "Wed",
+            "Wednesday"
+          ],
+          "answerKeyText": "Wed / Wednesday",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 25. Complete the table (Tim & Jane) | JANE | Day of first lecture: ______"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=26",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "26 she records them / she records lectures / records them / records lectures / she uses a tape recorder / she uses a cassette recorder / she uses a recorder / tape recorder / cassette recorder / recorder / recording",
+          "answer": [
+            "she records them",
+            "she records lectures",
+            "records them",
+            "records lectures",
+            "she uses a tape recorder",
+            "she uses a cassette recorder",
+            "she uses a recorder",
+            "tape recorder",
+            "cassette recorder",
+            "recorder",
+            "recording"
+          ],
+          "answerKeyText": "she records them / she records lectures / records them / records lectures / she uses a tape recorder / she uses a cassette recorder / she uses a recorder / tape recorder / cassette recorder / recorder / recording",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 26. What is Jane's study strategy in lectures?"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=27",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "27 skimming / he skims books / he skims a book / skims books / skim the book first / skim book first / skim reading",
+          "answer": [
+            "skimming",
+            "he skims books",
+            "he skims a book",
+            "skims books",
+            "skim the book first",
+            "skim book first",
+            "skim reading"
+          ],
+          "answerKeyText": "skimming / he skims books / he skims a book / skims books / skim the book first / skim book first / skim reading",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 27. What is Tim's study strategy for reading?"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=28",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "28 The French Revolution / French Revolution",
+          "answer": [
+            "The French Revolution",
+            "French Revolution"
+          ],
+          "answerKeyText": "The French Revolution / French Revolution",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 28. What is the subject of Tim's first lecture?"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=29",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "29 Why study history? / Why study history",
+          "answer": [
+            "Why study history?",
+            "Why study history"
+          ],
+          "answerKeyText": "Why study history? / Why study history",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 29. What is the title of Tim's first essay?"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=30",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "30 animal language / the language of animals / language of animals",
+          "answer": [
+            "animal language",
+            "the language of animals",
+            "language of animals"
+          ],
+          "answerKeyText": "animal language / the language of animals / language of animals",
+          "audioRef": "src-d51a79f6af9fa503",
+          "audioSourceId": "src-d51a79f6af9fa503",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 30. What is the subject of Jane's first essay?"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=4;test=1;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-c56c245272a957f2",
+      "audioSourceId": "src-c56c245272a957f2",
+      "audioLocator": "file=Test 1 - Section 4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=31",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "31 4-month certificate / 4-month cert / 4-month certificate course / four-month certificate / four-month cert / four-month certificate course",
+          "answer": [
+            "4-month certificate",
+            "4-month cert",
+            "4-month certificate course",
+            "four-month certificate",
+            "four-month cert",
+            "four-month certificate course"
+          ],
+          "answerKeyText": "4-month certificate / 4-month cert / 4-month certificate course / four-month certificate / four-month cert / four-month certificate course",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 31. Course: Sports Administrator | Type of course (duration and level): ______ | Entry requirements: in sports administration"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=32",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "32 current employment / employment / job",
+          "answer": [
+            "current employment",
+            "employment",
+            "job"
+          ],
+          "answerKeyText": "current employment / employment / job",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 32. Course: Sports Administrator | Entry requirements: ______ in sports administration"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=33",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "33 1-year diploma / one-year diploma / 1-year dyploma / one-year dyploma",
+          "answer": [
+            "1-year diploma",
+            "one-year diploma",
+            "1-year dyploma",
+            "one-year dyploma"
+          ],
+          "answerKeyText": "1-year diploma / one-year diploma / 1-year dyploma / one-year dyploma",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 33. Course: Sports Psychologist | Type of course (duration and level): ______ | Entry requirements: Degree in psychology"
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=34",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "34 none / no prior qualifications / no qualifications / no prior quals / no quals",
+          "answer": [
+            "none",
+            "no prior qualifications",
+            "no qualifications",
+            "no prior quals",
+            "no quals"
+          ],
+          "answerKeyText": "none / no prior qualifications / no qualifications / no prior quals / no quals",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 34. Course: Physical Education Teacher | Type of course (duration and level): Four-year degree in education | Entry requirements: ______"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=35",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "35 6-month certificate / 6-month cert / 6-month certificate course / six-month certificate / six-month cert / six-month certificate course",
+          "answer": [
+            "6-month certificate",
+            "6-month cert",
+            "6-month certificate course",
+            "six-month certificate",
+            "six-month cert",
+            "six-month certificate course"
+          ],
+          "answerKeyText": "6-month certificate / 6-month cert / 6-month certificate course / six-month certificate / six-month cert / six-month certificate course",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS for each answer.\n\nQuestion 35. Course: Recreation Officer | Type of course (duration and level): ______ | Entry requirements: None"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write the appropriate letters, A–G, against Questions 36–40.\n\nMAIN ROLES\nA. the coaching of teams\nB. the support of elite athletes\nC. guidance of ordinary individuals\nD. community health\nE. the treatment of injuries\nF. arranging matches and venues\nG. the rounded development of children\n\nQuestion 36. Job: Physical Fitness Instructor — Main role: ______"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write the appropriate letters, A–G, against Questions 36–40.\n\nMAIN ROLES\nA. the coaching of teams\nB. the support of elite athletes\nC. guidance of ordinary individuals\nD. community health\nE. the treatment of injuries\nF. arranging matches and venues\nG. the rounded development of children\n\nQuestion 37. Job: Sports Administrator — Main role: ______"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write the appropriate letters, A–G, against Questions 36–40.\n\nMAIN ROLES\nA. the coaching of teams\nB. the support of elite athletes\nC. guidance of ordinary individuals\nD. community health\nE. the treatment of injuries\nF. arranging matches and venues\nG. the rounded development of children\n\nQuestion 38. Job: Sports Psychologist — Main role: ______"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write the appropriate letters, A–G, against Questions 36–40.\n\nMAIN ROLES\nA. the coaching of teams\nB. the support of elite athletes\nC. guidance of ordinary individuals\nD. community health\nE. the treatment of injuries\nF. arranging matches and venues\nG. the rounded development of children\n\nQuestion 39. Job: Physical Education Teacher — Main role: ______"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-c56c245272a957f2",
+          "audioSourceId": "src-c56c245272a957f2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the table below. Write the appropriate letters, A–G, against Questions 36–40.\n\nMAIN ROLES\nA. the coaching of teams\nB. the support of elite athletes\nC. guidance of ordinary individuals\nD. community health\nE. the treatment of injuries\nF. arranging matches and venues\nG. the rounded development of children\n\nQuestion 40. Job: Recreation Officer — Main role: ______"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=5-5;test=1;skill=READING;passage=1",
+      "passageRef": "pdf-pages=5-5;test=1;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=1",
+          "number": 1,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nClassify the following statements as applying to:\nA. Chek Lap Kok airport only\nB. Kansai airport only\nC. Both airports\n\nQuestion 1. having an area of over 1000 hectares"
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=2",
+          "number": 2,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nClassify the following statements as applying to:\nA. Chek Lap Kok airport only\nB. Kansai airport only\nC. Both airports\n\nQuestion 2. built in a river delta"
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=3",
+          "number": 3,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nClassify the following statements as applying to:\nA. Chek Lap Kok airport only\nB. Kansai airport only\nC. Both airports\n\nQuestion 3. built in the open sea"
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=4",
+          "number": 4,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nClassify the following statements as applying to:\nA. Chek Lap Kok airport only\nB. Kansai airport only\nC. Both airports\n\nQuestion 4. built by reclaiming land"
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=5",
+          "number": 5,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nClassify the following statements as applying to:\nA. Chek Lap Kok airport only\nB. Kansai airport only\nC. Both airports\n\nQuestion 5. built using conventional methods of reclamation"
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=6",
+          "number": 6,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 runways and taxiways",
+          "answer": "runways and taxiways",
+          "answerKeyText": "runways and taxiways",
+          "options": [
+            "granite",
+            "mud",
+            "terminal building site",
+            "sand",
+            "runways and taxiways",
+            "water",
+            "stiff clay"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nComplete the labels on Diagram B below. Choose your answers from the box below the diagram.\n\nQuestion 6. Diagram B (Cross-section of Chek Lap Kok): Label (6) — surface layer above the boulder landfill.\nBox: granite, mud, terminal building site, sand, runways and taxiways, water, stiff clay"
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=7",
+          "number": 7,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 terminal building site",
+          "answer": "terminal building site",
+          "answerKeyText": "terminal building site",
+          "options": [
+            "granite",
+            "mud",
+            "terminal building site",
+            "sand",
+            "runways and taxiways",
+            "water",
+            "stiff clay"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nComplete the labels on Diagram B below. Choose your answers from the box below the diagram.\n\nQuestion 7. Diagram B (Cross-section of Chek Lap Kok): Label (7) — surface area above the original island on the right.\nBox: granite, mud, terminal building site, sand, runways and taxiways, water, stiff clay"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=8",
+          "number": 8,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 sand",
+          "answer": "sand",
+          "answerKeyText": "sand",
+          "options": [
+            "granite",
+            "mud",
+            "terminal building site",
+            "sand",
+            "runways and taxiways",
+            "water",
+            "stiff clay"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nComplete the labels on Diagram B below. Choose your answers from the box below the diagram.\n\nQuestion 8. Diagram B (Cross-section of Chek Lap Kok): Label (8) — two-metre capping layer across the top.\nBox: granite, mud, terminal building site, sand, runways and taxiways, water, stiff clay"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=6;test=1;skill=READING;question=9",
+          "number": 9,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 stiff clay",
+          "answer": "stiff clay",
+          "answerKeyText": "stiff clay",
+          "options": [
+            "granite",
+            "mud",
+            "terminal building site",
+            "sand",
+            "runways and taxiways",
+            "water",
+            "stiff clay"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=6;test=1;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nComplete the labels on Diagram B below. Choose your answers from the box below the diagram.\n\nQuestion 9. Diagram B (Cross-section of Chek Lap Kok): Label (9) — bottom layer beneath the boulder landfill.\nBox: granite, mud, terminal building site, sand, runways and taxiways, water, stiff clay"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=10",
+          "number": 10,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=10-11",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "10&11 IN EITHER ORDER: Lantau Island, sea walls",
+          "answer": null,
+          "answerCandidates": [
+            "Lantau Island",
+            "sea walls"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R10",
+              "R11"
+            ],
+            "answers": [
+              "Lantau Island",
+              "sea walls"
+            ],
+            "sourceLocator": "pdf-page=70;test=1;skill=READING;questions=10-11"
+          },
+          "answerKeyText": "Lantau Island, sea walls",
+          "options": [
+            "construction workers",
+            "coastline",
+            "dump-trucks",
+            "geotextile",
+            "rainfall",
+            "sea walls",
+            "Lantau Island",
+            "rock and sand",
+            "typhoons",
+            "motorway",
+            "rock voids"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=10-11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nComplete the summary below. Choose your answers from the box below the summary.\n\nQuestion 10. The island will be partially protected from storms by ______ (first factor, Questions 10–11; either order accepted) and also by ______.\nBox: construction workers, coastline, dump-trucks, geotextile, rainfall, sea walls, Lantau Island, rock and sand, typhoons, motorway, rock voids"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=11",
+          "number": 11,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=10-11",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "10&11 IN EITHER ORDER: Lantau Island, sea walls",
+          "answer": null,
+          "answerCandidates": [
+            "Lantau Island",
+            "sea walls"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R10",
+              "R11"
+            ],
+            "answers": [
+              "Lantau Island",
+              "sea walls"
+            ],
+            "sourceLocator": "pdf-page=70;test=1;skill=READING;questions=10-11"
+          },
+          "answerKeyText": "Lantau Island, sea walls",
+          "options": [
+            "construction workers",
+            "coastline",
+            "dump-trucks",
+            "geotextile",
+            "rainfall",
+            "sea walls",
+            "Lantau Island",
+            "rock and sand",
+            "typhoons",
+            "motorway",
+            "rock voids"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=10-11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nComplete the summary below. Choose your answers from the box below the summary.\n\nQuestion 11. The island will be partially protected from storms by ______ and also by ______ (second factor, Questions 10–11; either order accepted).\nBox: construction workers, coastline, dump-trucks, geotextile, rainfall, sea walls, Lantau Island, rock and sand, typhoons, motorway, rock voids"
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=12",
+          "number": 12,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 rainfall",
+          "answer": "rainfall",
+          "answerKeyText": "rainfall",
+          "options": [
+            "construction workers",
+            "coastline",
+            "dump-trucks",
+            "geotextile",
+            "rainfall",
+            "sea walls",
+            "Lantau Island",
+            "rock and sand",
+            "typhoons",
+            "motorway",
+            "rock voids"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nComplete the summary below. Choose your answers from the box below the summary.\n\nQuestion 12. Further settlement caused by ______ will be prevented by the use of geotextile.\nBox: construction workers, coastline, dump-trucks, geotextile, rainfall, sea walls, Lantau Island, rock and sand, typhoons, motorway, rock voids"
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=13",
+          "number": 13,
+          "passageLocator": "pdf-pages=5-5;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 geotextile",
+          "answer": "geotextile",
+          "answerKeyText": "geotextile",
+          "options": [
+            "construction workers",
+            "coastline",
+            "dump-trucks",
+            "geotextile",
+            "rainfall",
+            "sea walls",
+            "Lantau Island",
+            "rock and sand",
+            "typhoons",
+            "motorway",
+            "rock voids"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Airports on Water\n\nComplete the summary below. Choose your answers from the box below the summary.\n\nQuestion 13. Further settlement caused by rainfall will be prevented by the use of ______.\nBox: construction workers, coastline, dump-trucks, geotextile, rainfall, sea walls, Lantau Island, rock and sand, typhoons, motorway, rock voids"
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=8-8;test=1;skill=READING;passage=2",
+      "passageRef": "pdf-pages=8-8;test=1;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=14",
+          "number": 14,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 viii",
+          "answer": "viii",
+          "answerKeyText": "viii",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nReading Passage 2 has six paragraphs A–F. Choose the most suitable headings for paragraphs B–F from the list of headings below (i–ix).\n\nList of Headings\ni. Ottawa International Conference on Health Promotion\nii. Holistic approach to health\niii. The primary importance of environmental factors\niv. Healthy lifestyles approach to health\nv. Changes in concepts of health in Western society\nvi. Prevention of diseases and illness\nvii. Ottawa Charter for Health Promotion\nviii. Definition of health in medical terms\nix. Socio-ecological view of health\n\nQuestion 14. Paragraph B"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=15",
+          "number": 15,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 ii",
+          "answer": "ii",
+          "answerKeyText": "ii",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nReading Passage 2 has six paragraphs A–F. Choose the most suitable headings for paragraphs B–F from the list of headings below (i–ix).\n\nList of Headings\ni. Ottawa International Conference on Health Promotion\nii. Holistic approach to health\niii. The primary importance of environmental factors\niv. Healthy lifestyles approach to health\nv. Changes in concepts of health in Western society\nvi. Prevention of diseases and illness\nvii. Ottawa Charter for Health Promotion\nviii. Definition of health in medical terms\nix. Socio-ecological view of health\n\nQuestion 15. Paragraph C"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=16",
+          "number": 16,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nReading Passage 2 has six paragraphs A–F. Choose the most suitable headings for paragraphs B–F from the list of headings below (i–ix).\n\nList of Headings\ni. Ottawa International Conference on Health Promotion\nii. Holistic approach to health\niii. The primary importance of environmental factors\niv. Healthy lifestyles approach to health\nv. Changes in concepts of health in Western society\nvi. Prevention of diseases and illness\nvii. Ottawa Charter for Health Promotion\nviii. Definition of health in medical terms\nix. Socio-ecological view of health\n\nQuestion 16. Paragraph D"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=17",
+          "number": 17,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 ix",
+          "answer": "ix",
+          "answerKeyText": "ix",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nReading Passage 2 has six paragraphs A–F. Choose the most suitable headings for paragraphs B–F from the list of headings below (i–ix).\n\nList of Headings\ni. Ottawa International Conference on Health Promotion\nii. Holistic approach to health\niii. The primary importance of environmental factors\niv. Healthy lifestyles approach to health\nv. Changes in concepts of health in Western society\nvi. Prevention of diseases and illness\nvii. Ottawa Charter for Health Promotion\nviii. Definition of health in medical terms\nix. Socio-ecological view of health\n\nQuestion 17. Paragraph E"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=7;test=1;skill=READING;question=18",
+          "number": 18,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=7;test=1;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nReading Passage 2 has six paragraphs A–F. Choose the most suitable headings for paragraphs B–F from the list of headings below (i–ix).\n\nList of Headings\ni. Ottawa International Conference on Health Promotion\nii. Holistic approach to health\niii. The primary importance of environmental factors\niv. Healthy lifestyles approach to health\nv. Changes in concepts of health in Western society\nvi. Prevention of diseases and illness\nvii. Ottawa Charter for Health Promotion\nviii. Definition of health in medical terms\nix. Socio-ecological view of health\n\nQuestion 18. Paragraph F"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=19",
+          "number": 19,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 1946",
+          "answer": "1946",
+          "answerKeyText": "1946",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nUsing NO MORE THAN THREE WORDS from the passage, answer the following questions.\n\nQuestion 19. In which year did the World Health Organisation define health in terms of mental, physical and social well-being?"
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=20",
+          "number": 20,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=20",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "20 the wealthy members of society / wealthy members of society / the wealthy / wealthy members / wealthy",
+          "answer": [
+            "the wealthy members of society",
+            "wealthy members of society",
+            "the wealthy",
+            "wealthy members",
+            "wealthy"
+          ],
+          "answerKeyText": "the wealthy members of society / wealthy members of society / the wealthy / wealthy members / wealthy",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nUsing NO MORE THAN THREE WORDS from the passage, answer the following questions.\n\nQuestion 20. Which members of society benefited most from the healthy lifestyles approach to health?"
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=21",
+          "number": 21,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=21",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "21 social, economic, environmental / social, economic and environmental",
+          "answer": [
+            "social, economic, environmental",
+            "social, economic and environmental"
+          ],
+          "answerKeyText": "social, economic, environmental / social, economic and environmental",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nUsing NO MORE THAN THREE WORDS from the passage, answer the following questions.\n\nQuestion 21. Name the three broad areas which relate to people's health, according to the socio-ecological view of health."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=22",
+          "number": 22,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=22",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "22 the 1970s / 1970s",
+          "answer": [
+            "the 1970s",
+            "1970s"
+          ],
+          "answerKeyText": "the 1970s / 1970s",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nUsing NO MORE THAN THREE WORDS from the passage, answer the following questions.\n\nQuestion 22. During which decade were lifestyle risks seen as the major contributors to poor health?"
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=23",
+          "number": 23,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nDo the following statements agree with the information in Reading Passage 2? Choose YES, NO, or NOT GIVEN.\n\nQuestion 23. Doctors have been instrumental in improving living standards in Western society."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=24",
+          "number": 24,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nDo the following statements agree with the information in Reading Passage 2? Choose YES, NO, or NOT GIVEN.\n\nQuestion 24. The approach to health during the 1970s included the introduction of health awareness programs."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=25",
+          "number": 25,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nDo the following statements agree with the information in Reading Passage 2? Choose YES, NO, or NOT GIVEN.\n\nQuestion 25. The socio-ecological view of health recognises that lifestyle habits and the provision of adequate health care are critical factors governing health."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=26",
+          "number": 26,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nDo the following statements agree with the information in Reading Passage 2? Choose YES, NO, or NOT GIVEN.\n\nQuestion 26. The principles of the Ottawa Charter are considered to be out of date in the 1990s."
+        },
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=9;test=1;skill=READING;question=27",
+          "number": 27,
+          "passageLocator": "pdf-pages=8-8;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=9;test=1;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 2 — Changing our Understanding of Health\n\nDo the following statements agree with the information in Reading Passage 2? Choose YES, NO, or NOT GIVEN.\n\nQuestion 27. In recent years a number of additional countries have subscribed to the Ottawa Charter."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=9-10;test=1;skill=READING;passage=3",
+      "passageRef": "pdf-pages=9-10;test=1;reading-passage=3",
+      "questions": [
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=10;test=1;skill=READING;question=28",
+          "number": 28,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 CH",
+          "answer": "CH",
+          "answerKeyText": "CH",
+          "options": [
+            "CH",
+            "HTK",
+            "MC",
+            "SH"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=10;test=1;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nClassify the following descriptions as referring to:\nCH. Clark Hull\nHTK. Howard and Tracy Kendler\nMC. Michael Cole and colleagues\nSH. Simon Hewson\nNB You may use any answer more than once.\n\nQuestion 28. is cited as famous in the field of psychology."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=10;test=1;skill=READING;question=29",
+          "number": 29,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 MC",
+          "answer": "MC",
+          "answerKeyText": "MC",
+          "options": [
+            "CH",
+            "HTK",
+            "MC",
+            "SH"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=10;test=1;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nClassify the following descriptions as referring to:\nCH. Clark Hull\nHTK. Howard and Tracy Kendler\nMC. Michael Cole and colleagues\nSH. Simon Hewson\nNB You may use any answer more than once.\n\nQuestion 29. demonstrated that the two-stage experiment involving button-pressing and inserting a marble into a hole poses problems for certain adults as well as children."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=10;test=1;skill=READING;question=30",
+          "number": 30,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 MC",
+          "answer": "MC",
+          "answerKeyText": "MC",
+          "options": [
+            "CH",
+            "HTK",
+            "MC",
+            "SH"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=10;test=1;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nClassify the following descriptions as referring to:\nCH. Clark Hull\nHTK. Howard and Tracy Kendler\nMC. Michael Cole and colleagues\nSH. Simon Hewson\nNB You may use any answer more than once.\n\nQuestion 30. devised an experiment that investigated deductive reasoning without the use of any marbles."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=10;test=1;skill=READING;question=31",
+          "number": 31,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 SH",
+          "answer": "SH",
+          "answerKeyText": "SH",
+          "options": [
+            "CH",
+            "HTK",
+            "MC",
+            "SH"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=10;test=1;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nClassify the following descriptions as referring to:\nCH. Clark Hull\nHTK. Howard and Tracy Kendler\nMC. Michael Cole and colleagues\nSH. Simon Hewson\nNB You may use any answer more than once.\n\nQuestion 31. appears to have proved that a change in the apparatus dramatically improves the performance of children of certain ages."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=10;test=1;skill=READING;question=32",
+          "number": 32,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 SH",
+          "answer": "SH",
+          "answerKeyText": "SH",
+          "options": [
+            "CH",
+            "HTK",
+            "MC",
+            "SH"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=10;test=1;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nClassify the following descriptions as referring to:\nCH. Clark Hull\nHTK. Howard and Tracy Kendler\nMC. Michael Cole and colleagues\nSH. Simon Hewson\nNB You may use any answer more than once.\n\nQuestion 32. used a machine to measure inductive reasoning that replaced button-pressing with drawer-opening."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=10;test=1;skill=READING;question=33",
+          "number": 33,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 MC",
+          "answer": "MC",
+          "answerKeyText": "MC",
+          "options": [
+            "CH",
+            "HTK",
+            "MC",
+            "SH"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=10;test=1;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nClassify the following descriptions as referring to:\nCH. Clark Hull\nHTK. Howard and Tracy Kendler\nMC. Michael Cole and colleagues\nSH. Simon Hewson\nNB You may use any answer more than once.\n\nQuestion 33. experimented with things that the subjects might have been expected to encounter in everyday life, rather than with a machine."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=10;test=1;skill=READING;question=34",
+          "number": 34,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 HTK",
+          "answer": "HTK",
+          "answerKeyText": "HTK",
+          "options": [
+            "CH",
+            "HTK",
+            "MC",
+            "SH"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=10;test=1;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nClassify the following descriptions as referring to:\nCH. Clark Hull\nHTK. Howard and Tracy Kendler\nMC. Michael Cole and colleagues\nSH. Simon Hewson\nNB You may use any answer more than once.\n\nQuestion 34. compared the performance of five-year-olds with college students, using the same apparatus with both sets of subjects."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=10;test=1;skill=READING;question=35",
+          "number": 35,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 SH",
+          "answer": "SH",
+          "answerKeyText": "SH",
+          "options": [
+            "CH",
+            "HTK",
+            "MC",
+            "SH"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=10;test=1;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nClassify the following descriptions as referring to:\nCH. Clark Hull\nHTK. Howard and Tracy Kendler\nMC. Michael Cole and colleagues\nSH. Simon Hewson\nNB You may use any answer more than once.\n\nQuestion 35. is cited as having demonstrated that earlier experiments into children's ability to reason deductively may have led to the wrong conclusions."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=36",
+          "number": 36,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nDo the following statements agree with the information given in Reading Passage 3? Choose YES, NO, or NOT GIVEN.\n\nQuestion 36. Howard and Tracey Kendler studied under Clark Hull."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=37",
+          "number": 37,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nDo the following statements agree with the information given in Reading Passage 3? Choose YES, NO, or NOT GIVEN.\n\nQuestion 37. The Kendlers trained their subjects separately in the two stages of their experiment, but not in how to integrate the two actions."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=38",
+          "number": 38,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nDo the following statements agree with the information given in Reading Passage 3? Choose YES, NO, or NOT GIVEN.\n\nQuestion 38. Michael Cole and his colleagues demonstrated that adult performance on inductive reasoning tasks depends on features of the apparatus and procedure."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=39",
+          "number": 39,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nDo the following statements agree with the information given in Reading Passage 3? Choose YES, NO, or NOT GIVEN.\n\nQuestion 39. All Hewson's experiments used marbles of the same size."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=40",
+          "number": 40,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=70;test=1;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — Children's Thinking\n\nDo the following statements agree with the information given in Reading Passage 3? Choose YES, NO, or NOT GIVEN.\n\nQuestion 40. Hewson's modifications resulted in a higher success rate for children of all ages."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=11;test=1;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=11;test=1;skill=WRITING;task_1",
+          "title": "Writing Task 1",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=11;test=1;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "You should spend about 20 minutes on this task.\n\nThe table below shows the consumer durables (telephone, refrigerator, etc.) owned in Britain from 1972 to 1983.\n\nWrite a report for a university lecturer describing the information shown below.\n\nYou should write at least 150 words.\n\n[Visual table on PDF page 11: Percentage of households in Britain with central heating, television, video, vacuum cleaner, refrigerator, washing machine, dishwasher, and telephone from 1972 to 1983.]"
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=12;test=1;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=12;test=1;skill=WRITING;task_2",
+          "title": "Writing Task 2",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=12;test=1;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "You should spend about 40 minutes on this task.\n\nPresent a written argument or case to an educated reader with no specialist knowledge of the following topic.\n\n\"Fatherhood ought to be emphasised as much as motherhood. The idea that women are solely responsible for deciding whether or not to have babies leads on to the idea that they are also responsible for bringing the children up.\"\n\nTo what extent do you agree or disagree?\n\nYou should write at least 250 words.\n\nYou should use your own ideas, knowledge and experience and support your arguments with examples and relevant evidence."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_1",
+          "title": "Speaking Part 1",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Introduction & Context (Cambridge 2 Test 1, PDF page 12):\n\nThe examiner interviews the candidate about their studies at a language school and everyday communication.\n- Describe your current studies and how you use computers or campus facilities."
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_2",
+          "title": "Speaking Part 2",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Candidate's cue card — ELECTRONIC MAIL (Cambridge 2 Test 1, PDF page 12):\n\nThe candidate is to find out as much information as possible about electronic mail.\nYou are studying at a language school and have heard that students may obtain an electronic mail (e-mail) address so that they can send and receive messages by computer. The Examiner is the Student Services advisor.\n\nAsk the Examiner about:\n- what e-mail is\n- cost\n- how to obtain an e-mail address\n- location of e-mail at school\n- equipment needed at home\n- courses on e-mail"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-14f323d893b41a8f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+          "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+          "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_3",
+          "title": "Speaking Part 3",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-14f323d893b41a8f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 2\\Cambridge Practice Tests for IELTS 2.pdf",
+            "sourceSha256": "52d669cda727d2311f2d227935965cc8293f5e58c2b7661f7d2dd60be2633d1f",
+            "questionLocator": "pdf-page=12;test=1;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Extended Discussion — Electronic Mail & Communication (Cambridge 2 Test 1, PDF page 12):\n\n- How has electronic mail changed the way students and teachers communicate?\n- What are the advantages and disadvantages of relying on computers and e-mail at home and at school?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioHashes": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Transcribed from and visually verified against PDF page 70; prompts verified against PDF pages 1-12.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

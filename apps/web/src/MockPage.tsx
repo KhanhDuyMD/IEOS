@@ -39,22 +39,26 @@ const mockFormOptions = [
 ] as const;
 
 const mockTestSetOptions = [
-  { value: 'ieos-composite-academic-mock-1', label: 'Mock 1 · Cambridge 11 Test 1' },
-  { value: 'ieos-composite-mock-2', label: 'Mock 2 · Cambridge 11 Test 3' },
-  { value: 'cambridge-12-test-8', label: 'Mock 3 · Cambridge 12 Test 8' },
+  { value: 'cambridge-19-test-1', label: 'Mock 16 · Cambridge 19 Test 1' },
+  { value: 'cambridge-18-test-1', label: 'Mock 15 · Cambridge 18 Test 1' },
   { value: 'cambridge-17-test-1', label: 'Mock 4 · Cambridge 17 Test 1' },
   { value: 'cambridge-17-test-2', label: 'Mock 5 · Cambridge 17 Test 2' },
-  { value: 'cambridge-10-test-1', label: 'Mock 6 · Cambridge 10 Test 1' },
   { value: 'cambridge-17-test-3', label: 'Mock 7 · Cambridge 17 Test 3' },
-  { value: 'cambridge-10-test-2', label: 'Mock 8 · Cambridge 10 Test 2' },
   { value: 'cambridge-17-test-4', label: 'Mock 9 · Cambridge 17 Test 4' },
+  { value: 'cambridge-14-test-1', label: 'Mock 17 · Cambridge 14 Test 1' },
+  { value: 'cambridge-12-test-8', label: 'Mock 3 · Cambridge 12 Test 8' },
+  { value: 'ieos-composite-academic-mock-1', label: 'Mock 1 · Cambridge 11 Test 1' },
+  { value: 'cambridge-11-test-2', label: 'Mock 12 · Cambridge 11 Test 2' },
+  { value: 'ieos-composite-mock-2', label: 'Mock 2 · Cambridge 11 Test 3' },
+  { value: 'cambridge-11-test-4', label: 'Mock 13 · Cambridge 11 Test 4' },
+  { value: 'cambridge-10-test-1', label: 'Mock 6 · Cambridge 10 Test 1' },
+  { value: 'cambridge-10-test-2', label: 'Mock 8 · Cambridge 10 Test 2' },
   { value: 'cambridge-10-test-3', label: 'Mock 10 · Cambridge 10 Test 3' },
   { value: 'cambridge-10-test-4', label: 'Mock 11 · Cambridge 10 Test 4' },
-  { value: 'cambridge-11-test-2', label: 'Mock 12 · Cambridge 11 Test 2' },
-  { value: 'cambridge-11-test-4', label: 'Mock 13 · Cambridge 11 Test 4' },
+  { value: 'cambridge-7-test-1', label: 'Mock 19 · Cambridge 7 Test 1' },
+  { value: 'cambridge-5-test-1', label: 'Mock 18 · Cambridge 5 Test 1' },
   { value: 'cambridge-3-test-1', label: 'Mock 14 · Cambridge 3 Test 1' },
-  { value: 'cambridge-18-test-1', label: 'Mock 15 · Cambridge 18 Test 1' },
-  { value: 'cambridge-19-test-1', label: 'Mock 16 · Cambridge 19 Test 1' },
+  { value: 'cambridge-2-test-1', label: 'Mock 20 · Cambridge 2 Test 1' },
 ] as const;
 
 type MockDifficulty = (typeof mockDifficultyOptions)[number]['value'];
