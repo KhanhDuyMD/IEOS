@@ -1,0 +1,2803 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-11-test-2",
+  "title": "IELTS Compass Academic Mock 12 (Cambridge 11 Test 2, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+      "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "bytes": 8358160,
+      "catalogSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pages": 146
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-29f64ccbb5697ec4",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge11-test2/IELTS11_Test2_Section1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test2\\IELTS11_Test2_Section1.mp3",
+        "sha256": "f4bf5d9715f52ba5a9c020d47b7bb48acbbb02e6944e401ea7e1fd4f3d9a53f8",
+        "bytes": 8062456
+      },
+      "2": {
+        "sourceId": "src-d619f20a4296679c",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge11-test2/IELTS11_Test2_Section2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test2\\IELTS11_Test2_Section2.mp3",
+        "sha256": "90ca5258288849a1e56411784087686f388278828314941b9a70efbfb159ff3f",
+        "bytes": 6902619
+      },
+      "3": {
+        "sourceId": "src-8e15b4eb75a14659",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge11-test2/IELTS11_Test2_Section3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test2\\IELTS11_Test2_Section3.mp3",
+        "sha256": "f51f8ea5197ae15b600158561c2968051fe01c651a4f4d5b29183612c5634146",
+        "bytes": 7317235
+      },
+      "4": {
+        "sourceId": "src-32876b3afcdc2be3",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge11-test2/IELTS11_Test2_Section4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test2\\IELTS11_Test2_Section4.mp3",
+        "sha256": "80ec5d341b94d2f77cd89a66eeb9ceda3e86ea584460bee668332a08b69e3818",
+        "bytes": 7155903
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-9c0de2efd4c7d4dc",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+    "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+    "listeningLocator": "pdf-page=127;test=2;skill=LISTENING",
+    "readingLocator": "pdf-page=128;test=2;skill=READING"
+  },
+  "audio": {
+    "src-29f64ccbb5697ec4": {
+      "sourceId": "src-29f64ccbb5697ec4",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test2\\IELTS11_Test2_Section1.mp3",
+      "sha256": "f4bf5d9715f52ba5a9c020d47b7bb48acbbb02e6944e401ea7e1fd4f3d9a53f8",
+      "bytes": 8062456
+    },
+    "src-d619f20a4296679c": {
+      "sourceId": "src-d619f20a4296679c",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test2\\IELTS11_Test2_Section2.mp3",
+      "sha256": "90ca5258288849a1e56411784087686f388278828314941b9a70efbfb159ff3f",
+      "bytes": 6902619
+    },
+    "src-8e15b4eb75a14659": {
+      "sourceId": "src-8e15b4eb75a14659",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test2\\IELTS11_Test2_Section3.mp3",
+      "sha256": "f51f8ea5197ae15b600158561c2968051fe01c651a4f4d5b29183612c5634146",
+      "bytes": 7317235
+    },
+    "src-32876b3afcdc2be3": {
+      "sourceId": "src-32876b3afcdc2be3",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test2\\IELTS11_Test2_Section4.mp3",
+      "sha256": "80ec5d341b94d2f77cd89a66eeb9ceda3e86ea584460bee668332a08b69e3818",
+      "bytes": 7155903
+    }
+  },
+  "passages": {
+    "pdf-pages=42-43;test=2;reading-passage=1": {
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+      "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pages": [
+        42,
+        43
+      ],
+      "locator": "pdf-pages=42-43;test=2;reading-passage=1"
+    },
+    "pdf-pages=47-48;test=2;reading-passage=2": {
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+      "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pages": [
+        47,
+        48
+      ],
+      "locator": "pdf-pages=47-48;test=2;reading-passage=2"
+    },
+    "pdf-pages=50-51;test=2;reading-passage=3": {
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+      "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pages": [
+        50,
+        51
+      ],
+      "locator": "pdf-pages=50-51;test=2;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=34;test=2;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-29f64ccbb5697ec4",
+      "audioSourceId": "src-29f64ccbb5697ec4",
+      "audioLocator": "file=IELTS11_Test2_Section1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 hostel",
+          "answer": "hostel",
+          "answerKeyText": "hostel",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 1. Currently staying in a ______ during the week"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 Buckleigh",
+          "answer": "Buckleigh",
+          "answerKeyText": "Buckleigh",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 2. Postal address: 17, ______ Street, Stamford, Lincs"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 PE9 7QT",
+          "answer": "PE9 7QT",
+          "answerKeyText": "PE9 7QT",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 3. Postcode: ______."
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 waiter",
+          "answer": "waiter",
+          "answerKeyText": "waiter",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 4. Occupation: student and part-time job as a ______."
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 politics",
+          "answer": "politics",
+          "answerKeyText": "politics",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 5. Studying ______ (major subject) and history (minor subject)"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 cycling",
+          "answer": "cycling",
+          "answerKeyText": "cycling",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 6. Hobbies: does a lot of ______, and is interested in the [7]"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 cinema",
+          "answer": "cinema",
+          "answerKeyText": "cinema",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 7. Hobbies: does a lot of [6], and is interested in the ______."
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 disabled",
+          "answer": "disabled",
+          "answerKeyText": "disabled",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 8. On Youth Council, wants to work with young people who are ______."
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 4.30 (pm) / half past four",
+          "answer": [
+            "4.30",
+            "4.30 pm",
+            "half past four"
+          ],
+          "answerKeyText": "4.30 (pm) / half past four",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 9. Will come to talk to the Elections Officer next Monday at ______ pm"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 07788 136711",
+          "answer": "07788 136711",
+          "answerKeyText": "07788 136711",
+          "audioRef": "src-29f64ccbb5697ec4",
+          "audioSourceId": "src-29f64ccbb5697ec4",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nEnquiry about joining Youth Council\nQuestion 10. Mobile number: ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=36;test=2;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-d619f20a4296679c",
+      "audioSourceId": "src-d619f20a4296679c",
+      "audioLocator": "file=IELTS11_Test2_Section2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=11-12",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "11&12 IN EITHER ORDER: A, B",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "B"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L11",
+              "L12"
+            ],
+            "answers": [
+              "A",
+              "B"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=11-12"
+          },
+          "answerKeyText": "A, B",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=11-12"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nQuestions 11 and 12\n\nChoose TWO letters, A–E. Give one letter for each of questions 11 and 12; the two letters may be entered in either order.\n\nNew staff at theatre\nQuestion 11 (of 11 and 12). Which TWO changes have been made so far during the refurbishment of the theatre?\n\nA. Some rooms now have a different use.\nB. A different type of seating has been installed.\nC. An elevator has been installed.\nD. The outside of the building has been repaired.\nE. Extra seats have been added."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=11-12",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "11&12 IN EITHER ORDER: A, B",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "B"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L11",
+              "L12"
+            ],
+            "answers": [
+              "A",
+              "B"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=11-12"
+          },
+          "answerKeyText": "A, B",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=11-12"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nQuestions 11 and 12\n\nChoose TWO letters, A–E. Give one letter for each of questions 11 and 12; the two letters may be entered in either order.\n\nNew staff at theatre\nQuestion 12 (of 11 and 12). Which TWO changes have been made so far during the refurbishment of the theatre?\n\nA. Some rooms now have a different use.\nB. A different type of seating has been installed.\nC. An elevator has been installed.\nD. The outside of the building has been repaired.\nE. Extra seats have been added."
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=13-14",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "13&14 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L13",
+              "L14"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=13-14"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=13-14"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nQuestions 13 and 14\n\nChoose TWO letters, A–E. Give one letter for each of questions 13 and 14; the two letters may be entered in either order.\n\nNew staff at theatre\nQuestion 13 (of 13 and 14). Which TWO facilities does the theatre currently offer to the public?\n\nA. rooms for hire\nB. backstage tours\nC. hire of costumes\nD. a bookshop\nE. a café"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=13-14",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "13&14 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L13",
+              "L14"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=13-14"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=13-14"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nQuestions 13 and 14\n\nChoose TWO letters, A–E. Give one letter for each of questions 13 and 14; the two letters may be entered in either order.\n\nNew staff at theatre\nQuestion 14 (of 13 and 14). Which TWO facilities does the theatre currently offer to the public?\n\nA. rooms for hire\nB. backstage tours\nC. hire of costumes\nD. a bookshop\nE. a café"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=15-16",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "15&16 IN EITHER ORDER: C, E",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L15",
+              "L16"
+            ],
+            "answers": [
+              "C",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=15-16"
+          },
+          "answerKeyText": "C, E",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=15-16"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nQuestions 15 and 16\n\nChoose TWO letters, A–E. Give one letter for each of questions 15 and 16; the two letters may be entered in either order.\n\nNew staff at theatre\nQuestion 15 (of 15 and 16). Which TWO workshops does the theatre currently offer?\n\nA. sound\nB. acting\nC. making puppets\nD. make-up\nE. lighting"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=15-16",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "15&16 IN EITHER ORDER: C, E",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L15",
+              "L16"
+            ],
+            "answers": [
+              "C",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=15-16"
+          },
+          "answerKeyText": "C, E",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=15-16"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nQuestions 15 and 16\n\nChoose TWO letters, A–E. Give one letter for each of questions 15 and 16; the two letters may be entered in either order.\n\nNew staff at theatre\nQuestion 16 (of 15 and 16). Which TWO workshops does the theatre currently offer?\n\nA. sound\nB. acting\nC. making puppets\nD. make-up\nE. lighting"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nLabel the plan below. Write the correct letter, A–G, next to Questions 17–20. (See Ground floor plan of theatre in local source PDF on page 37.)\n\nGround floor plan of theatre\nQuestion 17. box office"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nLabel the plan below. Write the correct letter, A–G, next to Questions 17–20. (See Ground floor plan of theatre in local source PDF on page 37.)\n\nGround floor plan of theatre\nQuestion 18. theatre manager’s office"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nLabel the plan below. Write the correct letter, A–G, next to Questions 17–20. (See Ground floor plan of theatre in local source PDF on page 37.)\n\nGround floor plan of theatre\nQuestion 19. lighting box"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-d619f20a4296679c",
+          "audioSourceId": "src-d619f20a4296679c",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nLabel the plan below. Write the correct letter, A–G, next to Questions 17–20. (See Ground floor plan of theatre in local source PDF on page 37.)\n\nGround floor plan of theatre\nQuestion 20. artistic director’s office"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=38;test=2;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-8e15b4eb75a14659",
+      "audioSourceId": "src-8e15b4eb75a14659",
+      "audioLocator": "file=IELTS11_Test2_Section3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nRocky Bay field trip\nQuestion 21. What do the students agree should be included in their aims?\n\nA. factors affecting where organisms live\nB. the need to preserve endangered species\nC. techniques for classifying different organisms"
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nRocky Bay field trip\nQuestion 22. What equipment did they forget to take on the Field Trip?\n\nA. string\nB. a compass\nC. a ruler"
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nRocky Bay field trip\nQuestion 23. In Helen’s procedure section, Colin suggests a change in\n\nA. the order in which information is given.\nB. the way the information is divided up.\nC. the amount of information provided."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nRocky Bay field trip\nQuestion 24. What do they say about the method they used to measure wave speed?\n\nA. It provided accurate results.\nB. It was simple to carry out.\nC. It required special equipment."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nRocky Bay field trip\nQuestion 25. What mistake did Helen make when first drawing the map?\n\nA. She chose the wrong scale.\nB. She stood in the wrong place.\nC. She did it at the wrong time."
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nRocky Bay field trip\nQuestion 26. What do they decide to do next with their map?\n\nA. scan it onto a computer\nB. check it using photographs\nC. add information from the internet"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=27-28",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "27&28 IN EITHER ORDER: A, D",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L27",
+              "L28"
+            ],
+            "answers": [
+              "A",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=27-28"
+          },
+          "answerKeyText": "A, D",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=27-28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nQuestions 27 and 28\n\nChoose TWO letters, A–E. Give one letter for each of questions 27 and 28; the two letters may be entered in either order.\n\nRocky Bay field trip\nQuestion 27 (of 27 and 28). Which TWO problems affecting organisms in the splash zone are mentioned?\n\nA. lack of water\nB. strong winds\nC. lack of food\nD. high temperatures\nE. large waves"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=27-28",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "27&28 IN EITHER ORDER: A, D",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L27",
+              "L28"
+            ],
+            "answers": [
+              "A",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=27-28"
+          },
+          "answerKeyText": "A, D",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=27-28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nQuestions 27 and 28\n\nChoose TWO letters, A–E. Give one letter for each of questions 27 and 28; the two letters may be entered in either order.\n\nRocky Bay field trip\nQuestion 28 (of 27 and 28). Which TWO problems affecting organisms in the splash zone are mentioned?\n\nA. lack of water\nB. strong winds\nC. lack of food\nD. high temperatures\nE. large waves"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=29-30",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "29&30 IN EITHER ORDER: C, E",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L29",
+              "L30"
+            ],
+            "answers": [
+              "C",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=29-30"
+          },
+          "answerKeyText": "C, E",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=29-30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nQuestions 29 and 30\n\nChoose TWO letters, A–E. Give one letter for each of questions 29 and 30; the two letters may be entered in either order.\n\nRocky Bay field trip\nQuestion 29 (of 29 and 30). Which TWO reasons for possible error will they include in their report?\n\nA. inaccurate records of the habitat of organisms\nB. influence on behaviour of organisms by observer\nC. incorrect identification of some organisms\nD. making generalisations from a small sample\nE. missing some organisms when counting"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=29-30",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "29&30 IN EITHER ORDER: C, E",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L29",
+              "L30"
+            ],
+            "answers": [
+              "C",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=127;test=2;skill=LISTENING;questions=29-30"
+          },
+          "answerKeyText": "C, E",
+          "audioRef": "src-8e15b4eb75a14659",
+          "audioSourceId": "src-8e15b4eb75a14659",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=29-30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nQuestions 29 and 30\n\nChoose TWO letters, A–E. Give one letter for each of questions 29 and 30; the two letters may be entered in either order.\n\nRocky Bay field trip\nQuestion 30 (of 29 and 30). Which TWO reasons for possible error will they include in their report?\n\nA. inaccurate records of the habitat of organisms\nB. influence on behaviour of organisms by observer\nC. incorrect identification of some organisms\nD. making generalisations from a small sample\nE. missing some organisms when counting"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=40;test=2;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-32876b3afcdc2be3",
+      "audioSourceId": "src-32876b3afcdc2be3",
+      "audioLocator": "file=IELTS11_Test2_Section4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 social",
+          "answer": "social",
+          "answerKeyText": "social",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Introduction\nQuestion 31. The designer of a public building may need to consider the building’s function, physical and ______ context, and symbolic meaning"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 factory",
+          "answer": "factory",
+          "answerKeyText": "factory",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Location and concept of the Concert Hall\nQuestion 32. On the site of a disused ______."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 canal",
+          "answer": "canal",
+          "answerKeyText": "canal",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Location and concept of the Concert Hall\nQuestion 33. Beside a ______."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 bridge",
+          "answer": "bridge",
+          "answerKeyText": "bridge",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Building design\nQuestion 34. It’s approached by a ______ for pedestrians"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 box",
+          "answer": "box",
+          "answerKeyText": "box",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Building design\nQuestion 35. The building is the shape of a ______."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 screen",
+          "answer": "screen",
+          "answerKeyText": "screen",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Building design\nQuestion 36. One exterior wall acts as a large ______."
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 rubber",
+          "answer": "rubber",
+          "answerKeyText": "rubber",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Building design — In the auditorium\nQuestion 37. the floor is built on huge pads made of ______."
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 curved",
+          "answer": "curved",
+          "answerKeyText": "curved",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Building design — In the auditorium\nQuestion 38. the walls are made of local wood and are ______ in shape"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 curtains",
+          "answer": "curtains",
+          "answerKeyText": "curtains",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Building design — In the auditorium\nQuestion 39. ceiling panels and ______ on walls allow adjustment of acoustics"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 international",
+          "answer": "international",
+          "answerKeyText": "international",
+          "audioRef": "src-32876b3afcdc2be3",
+          "audioSourceId": "src-32876b3afcdc2be3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=41;test=2;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=127;test=2;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nDESIGNING A PUBLIC BUILDING: THE TAYLOR CONCERT HALL — Evaluation\nQuestion 40. Some critics say the ______ style of the building is inappropriate"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=42-43;test=2;skill=READING;passage=1",
+      "passageRef": "pdf-pages=42-43;test=2;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 1. There is some doubt about what caused the Mary Rose to sink."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 2. The Mary Rose was the only ship to sink in the battle of 19 July 1545."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 3. Most of one side of the Mary Rose lay undamaged under the sea."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 4. Alexander McKee knew that the wreck would contain many valuable historical objects."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLook at the following statements (Questions 5–8) and the list of dates below. Match each statement with the correct date, A–G. Write the correct letter, A–G, in boxes 5–8 on your answer sheet.\n\nList of Dates\nA. 1836\nB. 1840\nC. 1965\nD. 1967\nE. 1971\nF. 1979\nG. 1982\n\nQuestion 5. A search for the Mary Rose was launched."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLook at the following statements (Questions 5–8) and the list of dates below. Match each statement with the correct date, A–G. Write the correct letter, A–G, in boxes 5–8 on your answer sheet.\n\nList of Dates\nA. 1836\nB. 1840\nC. 1965\nD. 1967\nE. 1971\nF. 1979\nG. 1982\n\nQuestion 6. One person’s exploration of the Mary Rose site stopped."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLook at the following statements (Questions 5–8) and the list of dates below. Match each statement with the correct date, A–G. Write the correct letter, A–G, in boxes 5–8 on your answer sheet.\n\nList of Dates\nA. 1836\nB. 1840\nC. 1965\nD. 1967\nE. 1971\nF. 1979\nG. 1982\n\nQuestion 7. It was agreed that the hull of the Mary Rose should be raised."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLook at the following statements (Questions 5–8) and the list of dates below. Match each statement with the correct date, A–G. Write the correct letter, A–G, in boxes 5–8 on your answer sheet.\n\nList of Dates\nA. 1836\nB. 1840\nC. 1965\nD. 1967\nE. 1971\nF. 1979\nG. 1982\n\nQuestion 8. The site of the Mary Rose was found by chance."
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=45;test=2;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 (lifting) frame",
+          "answer": [
+            "frame",
+            "lifting frame"
+          ],
+          "answerKeyText": "(lifting) frame",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=45;test=2;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLabel the diagram below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 9–13 on your answer sheet. (See diagram in local source PDF on page 45.)\n\nRaising the hull of the Mary Rose: Stages one and two\nQuestion 9. ______ attached to hull by wires"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=45;test=2;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 hydraulic jacks",
+          "answer": "hydraulic jacks",
+          "answerKeyText": "hydraulic jacks",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=45;test=2;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLabel the diagram below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 9–13 on your answer sheet. (See diagram in local source PDF on page 45.)\n\nRaising the hull of the Mary Rose: Stages one and two\nQuestion 10. ______ to prevent hull being sucked into mud"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=45;test=2;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 stabbing guides",
+          "answer": "stabbing guides",
+          "answerKeyText": "stabbing guides",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=45;test=2;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLabel the diagram below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 9–13 on your answer sheet. (See diagram in local source PDF on page 45.)\n\nRaising the hull of the Mary Rose: Stages one and two\nQuestion 11. legs are placed into ______."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=45;test=2;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=12",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "12 (lifting) cradle",
+          "answer": [
+            "cradle",
+            "lifting cradle"
+          ],
+          "answerKeyText": "(lifting) cradle",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=45;test=2;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLabel the diagram below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 9–13 on your answer sheet. (See diagram in local source PDF on page 45.)\n\nRaising the hull of the Mary Rose: Stages one and two\nQuestion 12. hull is lowered into ______."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=45;test=2;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 air bags",
+          "answer": "air bags",
+          "answerKeyText": "air bags",
+          "passageLocator": "pdf-pages=42-43;test=2;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=45;test=2;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Raising the Mary Rose\n\nLabel the diagram below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 9–13 on your answer sheet. (See diagram in local source PDF on page 45.)\n\nRaising the hull of the Mary Rose: Stages one and two\nQuestion 13. ______ used as extra protection for the hull"
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=47-48;test=2;skill=READING;passage=2",
+      "passageRef": "pdf-pages=47-48;test=2;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 ii",
+          "answer": "ii",
+          "answerKeyText": "ii",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nReading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix, in boxes 14–20 on your answer sheet.\n\nList of Headings\ni. Evidence of innovative environment management practices\nii. An undisputed answer to a question about the moai\niii. The future of the moai statues\niv. A theory which supports a local belief\nv. The future of Easter Island\nvi. Two opposing views about the Rapanui people\nvii. Destruction outside the inhabitants’ control\nviii. How the statues made a situation worse\nix. Diminishing food resources\n\nQuestion 14. Paragraph A"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 ix",
+          "answer": "ix",
+          "answerKeyText": "ix",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nReading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix, in boxes 14–20 on your answer sheet.\n\nList of Headings\ni. Evidence of innovative environment management practices\nii. An undisputed answer to a question about the moai\niii. The future of the moai statues\niv. A theory which supports a local belief\nv. The future of Easter Island\nvi. Two opposing views about the Rapanui people\nvii. Destruction outside the inhabitants’ control\nviii. How the statues made a situation worse\nix. Diminishing food resources\n\nQuestion 15. Paragraph B"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 viii",
+          "answer": "viii",
+          "answerKeyText": "viii",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nReading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix, in boxes 14–20 on your answer sheet.\n\nList of Headings\ni. Evidence of innovative environment management practices\nii. An undisputed answer to a question about the moai\niii. The future of the moai statues\niv. A theory which supports a local belief\nv. The future of Easter Island\nvi. Two opposing views about the Rapanui people\nvii. Destruction outside the inhabitants’ control\nviii. How the statues made a situation worse\nix. Diminishing food resources\n\nQuestion 16. Paragraph C"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 i",
+          "answer": "i",
+          "answerKeyText": "i",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nReading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix, in boxes 14–20 on your answer sheet.\n\nList of Headings\ni. Evidence of innovative environment management practices\nii. An undisputed answer to a question about the moai\niii. The future of the moai statues\niv. A theory which supports a local belief\nv. The future of Easter Island\nvi. Two opposing views about the Rapanui people\nvii. Destruction outside the inhabitants’ control\nviii. How the statues made a situation worse\nix. Diminishing food resources\n\nQuestion 17. Paragraph D"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nReading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix, in boxes 14–20 on your answer sheet.\n\nList of Headings\ni. Evidence of innovative environment management practices\nii. An undisputed answer to a question about the moai\niii. The future of the moai statues\niv. A theory which supports a local belief\nv. The future of Easter Island\nvi. Two opposing views about the Rapanui people\nvii. Destruction outside the inhabitants’ control\nviii. How the statues made a situation worse\nix. Diminishing food resources\n\nQuestion 18. Paragraph E"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nReading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix, in boxes 14–20 on your answer sheet.\n\nList of Headings\ni. Evidence of innovative environment management practices\nii. An undisputed answer to a question about the moai\niii. The future of the moai statues\niv. A theory which supports a local belief\nv. The future of Easter Island\nvi. Two opposing views about the Rapanui people\nvii. Destruction outside the inhabitants’ control\nviii. How the statues made a situation worse\nix. Diminishing food resources\n\nQuestion 19. Paragraph F"
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 vi",
+          "answer": "vi",
+          "answerKeyText": "vi",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nReading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–ix, in boxes 14–20 on your answer sheet.\n\nList of Headings\ni. Evidence of innovative environment management practices\nii. An undisputed answer to a question about the moai\niii. The future of the moai statues\niv. A theory which supports a local belief\nv. The future of Easter Island\nvi. Two opposing views about the Rapanui people\nvii. Destruction outside the inhabitants’ control\nviii. How the statues made a situation worse\nix. Diminishing food resources\n\nQuestion 20. Paragraph G"
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 farming",
+          "answer": "farming",
+          "answerKeyText": "farming",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 21–24 on your answer sheet.\n\nJared Diamond’s View\nDiamond believes that the Polynesian settlers on Rapa Nui destroyed its forests, cutting down its trees for fuel and clearing land for [21] ______. Twentieth-century discoveries of pollen prove that Rapa Nui had once been covered in palm forests, which had turned into grassland by the time the Europeans arrived on the island. When the islanders were no longer able to build the [22] ______ they needed to go fishing, they began using the island’s [23] ______ as a food source, according to Diamond. Diamond also claims that the moai were built to show the power of the island’s chieftains, and that the methods of transporting the statues needed not only a great number of people, but also a great deal of [24] ______.\n\nQuestion 21. Write the answer for gap [21]."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 canoes",
+          "answer": "canoes",
+          "answerKeyText": "canoes",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 21–24 on your answer sheet.\n\nJared Diamond’s View\nDiamond believes that the Polynesian settlers on Rapa Nui destroyed its forests, cutting down its trees for fuel and clearing land for [21] ______. Twentieth-century discoveries of pollen prove that Rapa Nui had once been covered in palm forests, which had turned into grassland by the time the Europeans arrived on the island. When the islanders were no longer able to build the [22] ______ they needed to go fishing, they began using the island’s [23] ______ as a food source, according to Diamond. Diamond also claims that the moai were built to show the power of the island’s chieftains, and that the methods of transporting the statues needed not only a great number of people, but also a great deal of [24] ______.\n\nQuestion 22. Write the answer for gap [22]."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 birds",
+          "answer": "birds",
+          "answerKeyText": "birds",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 21–24 on your answer sheet.\n\nJared Diamond’s View\nDiamond believes that the Polynesian settlers on Rapa Nui destroyed its forests, cutting down its trees for fuel and clearing land for [21] ______. Twentieth-century discoveries of pollen prove that Rapa Nui had once been covered in palm forests, which had turned into grassland by the time the Europeans arrived on the island. When the islanders were no longer able to build the [22] ______ they needed to go fishing, they began using the island’s [23] ______ as a food source, according to Diamond. Diamond also claims that the moai were built to show the power of the island’s chieftains, and that the methods of transporting the statues needed not only a great number of people, but also a great deal of [24] ______.\n\nQuestion 23. Write the answer for gap [23]."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 wood",
+          "answer": "wood",
+          "answerKeyText": "wood",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 21–24 on your answer sheet.\n\nJared Diamond’s View\nDiamond believes that the Polynesian settlers on Rapa Nui destroyed its forests, cutting down its trees for fuel and clearing land for [21] ______. Twentieth-century discoveries of pollen prove that Rapa Nui had once been covered in palm forests, which had turned into grassland by the time the Europeans arrived on the island. When the islanders were no longer able to build the [22] ______ they needed to go fishing, they began using the island’s [23] ______ as a food source, according to Diamond. Diamond also claims that the moai were built to show the power of the island’s chieftains, and that the methods of transporting the statues needed not only a great number of people, but also a great deal of [24] ______.\n\nQuestion 24. Write the answer for gap [24]."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=25-26",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "25&26 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R25",
+              "R26"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=128;test=2;skill=READING;questions=25-26"
+          },
+          "answerKeyText": "B, C",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=25-26"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nQuestions 25 and 26\n\nChoose TWO letters, A–E. Write the correct letters in boxes 25 and 26 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 25 (of 25 and 26). On what points do Hunt and Lipo disagree with Diamond?\n\nA. the period when the moai were created\nB. how the moai were transported\nC. the impact of the moai on Rapanui society\nD. how the moai were carved\nE. the origins of the people who made the moai"
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=25-26",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "25&26 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R25",
+              "R26"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=128;test=2;skill=READING;questions=25-26"
+          },
+          "answerKeyText": "B, C",
+          "passageLocator": "pdf-pages=47-48;test=2;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=25-26"
+          },
+          "promptMarkdown": "Reading Passage 2 — What destroyed the civilisation of Easter Island?\n\nQuestions 25 and 26\n\nChoose TWO letters, A–E. Write the correct letters in boxes 25 and 26 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 26 (of 25 and 26). On what points do Hunt and Lipo disagree with Diamond?\n\nA. the period when the moai were created\nB. how the moai were transported\nC. the impact of the moai on Rapanui society\nD. how the moai were carved\nE. the origins of the people who made the moai"
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=50-51;test=2;skill=READING;passage=3",
+      "passageRef": "pdf-pages=50-51;test=2;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–30 on your answer sheet.\n\nNeuroaesthetics\nQuestion 27. In the second paragraph, the writer refers to a shape-matching test in order to illustrate\n\nA. the subjective nature of art appreciation.\nB. the reliance of modern art on abstract forms.\nC. our tendency to be influenced by the opinions of others.\nD. a common problem encountered when processing visual data."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–30 on your answer sheet.\n\nNeuroaesthetics\nQuestion 28. Angelina Hawley-Dolan’s findings indicate that people\n\nA. mostly favour works of art which they know well.\nB. hold fixed ideas about what makes a good work of art.\nC. are often misled by their initial expectations of a work of art.\nD. have the ability to perceive the intention behind works of art."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–30 on your answer sheet.\n\nNeuroaesthetics\nQuestion 29. Results of studies involving Robert Pepperell’s pieces suggest that people\n\nA. can appreciate a painting without fully understanding it.\nB. find it satisfying to work out what a painting represents.\nC. vary widely in the time they spend looking at paintings.\nD. generally prefer representational art to abstract art."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–30 on your answer sheet.\n\nNeuroaesthetics\nQuestion 30. What do the experiments described in the fifth paragraph suggest about the paintings of Mondrian?\n\nA. They are more carefully put together than they appear.\nB. They can be interpreted in a number of different ways.\nC. They challenge our assumptions about shape and colour.\nD. They are easier to appreciate than many other abstract works."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=53;test=2;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=53;test=2;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nComplete the summary using the list of words, A–H, below. Write the correct letters, A–H, in boxes 31–33 on your answer sheet.\n\nArt and the Brain\nThe discipline of neuroaesthetics aims to bring scientific objectivity to the study of art. Neurological studies of the brain, for example, demonstrate the impact which Impressionist paintings have on our [31] ______. Alex Forsythe of the University of Liverpool believes many artists give their works the precise degree of [32] ______ which most appeals to the viewer’s brain. She also observes that pleasing works of art often contain certain repeated [33] ______ which occur frequently in the natural world.\n\nList of words:\nA. interpretation\nB. complexity\nC. emotions\nD. movements\nE. skill\nF. layout\nG. concern\nH. images\n\nQuestion 31. Choose the letter for gap [31]."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=53;test=2;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=53;test=2;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nComplete the summary using the list of words, A–H, below. Write the correct letters, A–H, in boxes 31–33 on your answer sheet.\n\nArt and the Brain\nThe discipline of neuroaesthetics aims to bring scientific objectivity to the study of art. Neurological studies of the brain, for example, demonstrate the impact which Impressionist paintings have on our [31] ______. Alex Forsythe of the University of Liverpool believes many artists give their works the precise degree of [32] ______ which most appeals to the viewer’s brain. She also observes that pleasing works of art often contain certain repeated [33] ______ which occur frequently in the natural world.\n\nList of words:\nA. interpretation\nB. complexity\nC. emotions\nD. movements\nE. skill\nF. layout\nG. concern\nH. images\n\nQuestion 32. Choose the letter for gap [32]."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=53;test=2;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=53;test=2;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nComplete the summary using the list of words, A–H, below. Write the correct letters, A–H, in boxes 31–33 on your answer sheet.\n\nArt and the Brain\nThe discipline of neuroaesthetics aims to bring scientific objectivity to the study of art. Neurological studies of the brain, for example, demonstrate the impact which Impressionist paintings have on our [31] ______. Alex Forsythe of the University of Liverpool believes many artists give their works the precise degree of [32] ______ which most appeals to the viewer’s brain. She also observes that pleasing works of art often contain certain repeated [33] ______ which occur frequently in the natural world.\n\nList of words:\nA. interpretation\nB. complexity\nC. emotions\nD. movements\nE. skill\nF. layout\nG. concern\nH. images\n\nQuestion 33. Choose the letter for gap [33]."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=54;test=2;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=54;test=2;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 34–39 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if there is no information on this\n\nQuestion 34. Forsythe’s findings contradicted previous beliefs on the function of ‘fractals’ in art."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=54;test=2;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=54;test=2;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 34–39 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if there is no information on this\n\nQuestion 35. Certain ideas regarding the link between ‘mirror neurons’ and art appreciation require further verification."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=54;test=2;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=54;test=2;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 34–39 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if there is no information on this\n\nQuestion 36. People’s taste in paintings depends entirely on the current artistic trends of the period."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=54;test=2;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=54;test=2;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 34–39 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if there is no information on this\n\nQuestion 37. Scientists should seek to define the precise rules which govern people’s reactions to works of art."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=54;test=2;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=54;test=2;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 34–39 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if there is no information on this\n\nQuestion 38. Art appreciation should always involve taking into consideration the cultural context in which an artist worked."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=54;test=2;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=54;test=2;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 34–39 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if there is no information on this\n\nQuestion 39. It is easier to find meaning in the field of science than in that of art."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=54;test=2;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=54;test=2;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=128;test=2;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — Neuroaesthetics\n\nChoose the correct letter, A, B, C or D. Write the correct letter in box 40 on your answer sheet.\n\nQuestion 40. What would be the most appropriate subtitle for the article?\n\nA. Some scientific insights into how the brain responds to abstract art\nB. Recent studies focusing on the neural activity of abstract artists\nC. A comparison of the neurological bases of abstract and representational art\nD. How brain research has altered public opinion about abstract art"
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=55;test=2;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=55;test=2;skill=WRITING;task_1",
+          "title": "Pie charts: languages spoken by British students in 2000 and 2010.",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=55;test=2;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe charts below show the proportions of British students at one university in England who were able to speak other languages in addition to English, in 2000 and 2010.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nSee the original charts in the local source PDF on page 55."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=56;test=2;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=56;test=2;skill=WRITING;task_2",
+          "title": "Essay: making household recycling a legal requirement.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=56;test=2;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people claim that not enough of the waste from homes is recycled. They say that the only way to increase recycling is for governments to make it a legal requirement.\n\nTo what extent do you think laws are needed to make people recycle more of their waste?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_1",
+          "title": "Topic: Friends.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: Friends\n\n- How often do you go out with friends? [Why/Why not?]\n- Tell me about your best friend at school.\n- How friendly are you with your neighbours? [Why/Why not?]\n- Which is more important to you, friends or family? [Why?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_2",
+          "title": "Cue card: a writer you would like to meet.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe a writer you would like to meet.\n\nYou should say:\n- who the writer is\n- what you know about this writer already\n- what you would like to find out about him/her\n\nand explain why you would like to meet this writer.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_3",
+          "title": "Discussion: reading and children, and reading for different purposes.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=57;test=2;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nReading and children\n- What kinds of book are most popular with children in your country? Why do you think that is?\n- Why do you think some children do not read books very often?\n- How do you think children can be encouraged to read more?\n\nReading for different purposes\n- Are there any occasions when reading at speed is a useful skill to have? What are they?\n- Are there any jobs where people need to read a lot? What are they?\n- Do you think that reading novels is more interesting than reading factual books? Why is that?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioHashes": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Transcribed from and visually verified against PDF pages 127-128; prompts verified against PDF pages 34-57.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

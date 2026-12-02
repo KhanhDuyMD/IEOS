@@ -5,20 +5,38 @@
   "level": "Intermediate",
   "practiceOnly": true,
   "topic": "money and consequences",
-  "skills": ["LISTENING"],
+  "skills": [
+    "LISTENING"
+  ],
   "objectives": [
     "Identify a stated payment obligation in a short read-aloud passage."
   ],
   "concepts": [
     {
-      "name": "Listen for the obligation",
-      "explanation": "Track who must pay, to whom, and what is being demanded. Do not add a reason that the clip does not state."
+      "name": "Tracking habitual vs single-event cues",
+      "explanation": "Listen closely for frequency adverbs and verb tense markers that distinguish a repeated demand from a one-off request. Example: Words like \"regular\", \"every\", or \"always\" signal routine rather than a single incident."
+    },
+    {
+      "name": "Confirming exact speaker intent",
+      "explanation": "Match the speaker attitude and modal verbs to avoid confusing a polite request with a firm requirement. Example: Distinguish obligation from optional suggestion by checking stress and intonation."
     }
   ],
   "steps": [
-    { "type": "recall", "instruction": "Listen once; note who must pay whom.", "minutes": 1 },
-    { "type": "guided", "instruction": "Answer the detail question using only information stated in the clip.", "minutes": 1 },
-    { "type": "review", "instruction": "Replay once, then compare your answer with the supplied transcript.", "minutes": 1 }
+    {
+      "type": "recall",
+      "instruction": "Identify the key verb and frequency cue in the question.",
+      "minutes": 2
+    },
+    {
+      "type": "guided",
+      "instruction": "Listen for stress on frequency and obligation markers.",
+      "minutes": 4
+    },
+    {
+      "type": "review",
+      "instruction": "Compare your answer with the transcript explanation.",
+      "minutes": 3
+    }
   ],
   "exercises": [
     {
@@ -99,7 +117,9 @@
     }
   ],
   "provenance": {
-    "sourceIds": ["openslr:slr12"],
+    "sourceIds": [
+      "openslr:slr12"
+    ],
     "locators": [
       "OpenSLR SLR12: https://www.openslr.org/12",
       "Archive member: LibriSpeech/dev-clean/2277/149896/2277-149896-0001.flac; paired transcript member: LibriSpeech/dev-clean/2277/149896/2277-149896.trans.txt; utterance 2277-149896-0001",

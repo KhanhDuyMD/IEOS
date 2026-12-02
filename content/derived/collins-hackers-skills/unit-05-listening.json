@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "hackers-unit05-listening-multiple-choice",
+  "title": "Listening Strategy: Multiple Choice and Distractor Filtering",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Predicting question focus, spotting self-corrections, and eliminating keyword traps in Listening Multiple Choice",
+  "objectives": [
+    "Identify the exact question focus (e.g., main reason, change, or current decision) before the audio begins.",
+    "Recognize self-corrections and negated options so you do not lock onto the first distractor you hear.",
+    "Distinguish what both speakers agree on from an idea only one speaker suggests and the other rejects."
+  ],
+  "concepts": [
+    {
+      "name": "Every option is often mentioned—only one answers the question",
+      "explanation": "In IELTS Listening Multiple Choice, speakers frequently mention words from all three options. Listen for qualifiers (such as 'originally', 'used to', 'instead', or 'too expensive') that rule out distractors."
+    },
+    {
+      "name": "Track self-corrections and contrast markers",
+      "explanation": "Words like 'actually', 'wait—no', 'on second thought', or 'however' often signal that the speaker is abandoning an earlier choice and giving the real answer."
+    },
+    {
+      "name": "Check who agrees in two-speaker dialogues",
+      "explanation": "When a question asks what both speakers decide or agree on, a suggestion made by Speaker A counts only if Speaker B accepts it rather than raising an objection."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Underline the key constraint in the question stem (e.g., 'main reason', 'this semester', 'both agree')."},
+    {"type": "teach", "minutes": 6, "instruction": "Review common distractor patterns: past vs present, rejected suggestions, and exact-word traps."},
+    {"type": "guided", "minutes": 6, "instruction": "Analyze short dialogue snippets to separate the distractor from the final confirmed choice."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the four original MCQs on distractor filtering and speaker agreement."},
+    {"type": "review", "minutes": 3, "instruction": "Verify why each incorrect option is a distractor rather than the confirmed answer."}
+  ],
+  "exercises": [
+    {
+      "id": "ch-u05-01",
+      "type": "mcq",
+      "prompt": "Question: 'Why did the university move the orientation workshop?' Audio snippet: 'We usually book the Main Hall, and some staff worried the roof repairs might be noisy, but the real reason we shifted to Room 204 is that student registrations doubled this term.' Which option is correct?",
+      "options": [
+        "Higher student enrolment than expected",
+        "Noise from roof repairs in the Main Hall",
+        "A routine policy to rotate rooms every year",
+        "A cancellation by the workshop presenter"
+      ],
+      "answer": "Higher student enrolment than expected",
+      "explanation": "The roof repairs were only a concern ('some staff worried'), while 'the real reason' introduces the confirmed cause: doubled registrations (higher enrolment).",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Multiple Choice · filtering real cause from distractor",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 28–43 (Chapter 01 Multiple Choice); distractor elimination and paraphrase recognition reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the synthetic dialogue snippet in this item."
+        },
+        "explanation": "Only the first option matches 'student registrations doubled' introduced by 'the real reason'."
+      }
+    },
+    {
+      "id": "ch-u05-02",
+      "type": "mcq",
+      "prompt": "Question: 'Which volunteer shift does Maya choose?' Audio snippet: 'I could take the Tuesday morning desk, or actually—no, I have a lab then. Friday afternoon is free; wait, the library closes early on Fridays, so Wednesday evening works best.' Which shift does Maya choose?",
+      "options": [
+        "Wednesday evening",
+        "Tuesday morning",
+        "Friday afternoon",
+        "Saturday morning"
+      ],
+      "answer": "Wednesday evening",
+      "explanation": "Maya rules out Tuesday morning ('I have a lab') and Friday afternoon ('library closes early'), confirming Wednesday evening ('works best').",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Multiple Choice · speaker self-correction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 28–43 (Chapter 01 Multiple Choice); tracking self-corrections ('actually—no', 'wait') reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the self-correction sequence in this item."
+        },
+        "explanation": "Only Wednesday evening survives Maya's two self-corrections."
+      }
+    },
+    {
+      "id": "ch-u05-03",
+      "type": "mcq",
+      "prompt": "Question: 'What do both researchers agree to change in their survey?' Audio snippet: 'A: Should we shorten the questionnaire from 30 items to 15? B: That might cut useful data—what if we just make the rating scale clearer? A: Good point, let's fix the scale and keep all 30 items.' What do they agree to change?",
+      "options": [
+        "The clarity of the rating scale",
+        "The total number of survey questions",
+        "The deadline for collecting responses",
+        "The software used to send the survey"
+      ],
+      "answer": "The clarity of the rating scale",
+      "explanation": "Speaker A's first idea (shortening to 15 items) is rejected by B, and both speakers agree ('Good point, let's...') to clarify the rating scale.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Multiple Choice · two-speaker agreement",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 28–43 (Chapter 01 Multiple Choice); identifying mutual agreement in dialogues reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the dialogue agreement in this item."
+        },
+        "explanation": "Both speakers explicitly accept fixing the rating scale and reject cutting questions."
+      }
+    },
+    {
+      "id": "ch-u05-04",
+      "type": "mcq",
+      "prompt": "Why do IELTS Listening candidates often lose marks when they match an exact word from an option to the recording?",
+      "options": [
+        "Because distractors frequently reuse exact words from the options while the true answer is expressed through paraphrase.",
+        "Because IELTS Listening recordings never contain any vocabulary from the question sheet.",
+        "Because Multiple Choice questions always list the correct answer as Option C.",
+        "Because speakers read the three options aloud in order at the start of the track."
+      ],
+      "answer": "Because distractors frequently reuse exact words from the options while the true answer is expressed through paraphrase.",
+      "explanation": "Exact-word matches are a classic distractor trap; listening for meaning and paraphrase is much more reliable.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Multiple Choice · keyword trap awareness",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 28–43 (Chapter 01 Multiple Choice); paraphrase vs exact-word distractor trap reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Listening Multiple Choice strategy."
+        },
+        "explanation": "Correct options typically paraphrase the audio, whereas distractors often echo surface keywords."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=PDF pp. 28–43 (Chapter 01 Multiple Choice). Question-focus prediction, self-correction tracking, two-speaker agreement, and paraphrase-vs-keyword distractor awareness used as pedagogical reference only. All lesson wording, snippets, options, and answer keys are original; no source scripts or test items were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -13,19 +13,19 @@
   ],
   "steps": [
     {
-      "type": "teach",
-      "instruction": "Review was/were + V-ing, negative forms, and past continuous questions.",
-      "minutes": 7
+      "type": "recall",
+      "instruction": "Distinguish singular (was) and plural (were) subjects in past contexts.",
+      "minutes": 2
     },
     {
       "type": "guided",
-      "instruction": "Choose past continuous forms for a past time, simultaneous actions, and an interruption.",
-      "minutes": 8
+      "instruction": "Contrast ongoing background actions with sudden interrupting events.",
+      "minutes": 4
     },
     {
-      "type": "review",
-      "instruction": "Check subject agreement and the action already in progress.",
-      "minutes": 5
+      "type": "independent",
+      "instruction": "Complete the family narrative items and review common spelling rules for -ing forms.",
+      "minutes": 4
     }
   ],
   "exercises": [
@@ -187,5 +187,15 @@
     "model": "cx/gpt-6-luna(max)",
     "extractorVersion": "source-expansion-20261020-round6-v1",
     "promptVersion": "round6-past-continuous-v1"
-  }
+  },
+  "concepts": [
+    {
+      "name": "Past continuous form and ongoing actions",
+      "explanation": "Form the past continuous with was/were + V-ing to describe an action in progress at a specific moment in the past. Example: At 7 p.m. yesterday, my parents were preparing dinner."
+    },
+    {
+      "name": "Interrupted actions: while vs when",
+      "explanation": "Use past continuous for the longer background action and past simple for the shorter interrupting event. Example: We were watching a film when the power went out."
+    }
+  ]
 }

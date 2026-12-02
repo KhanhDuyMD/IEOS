@@ -1,0 +1,2761 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-17-test-4",
+  "title": "IELTS Compass Academic Mock 9 (Cambridge 17 Test 4, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 17/Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "bytes": 2950946,
+      "catalogSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": 144
+    },
+    "audioArchive": {
+      "sourceId": "src-f5326dacfe673023",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 17/Audio cam 17.zip",
+      "sha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+      "bytes": 113006798,
+      "catalogSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+      "memberCountForTest4": 4,
+      "members": {
+        "1": {
+          "kind": "AUDIO",
+          "ref": "zip-member=IELTS17_t4_audio1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "IELTS17_t4_audio1.mp3",
+          "memberSha256": "28803e21b74a65071be9af1b9443d4a1a30c0999edcc0cb22a167ed1f3957f5b",
+          "memberBytes": 6119916,
+          "memberCrc32": "73b552b0",
+          "audioSourceId": "src-bcba965327f8f295",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\IELTS17_t4_audio1.mp3",
+          "locator": "zip-member=IELTS17_t4_audio1.mp3"
+        },
+        "2": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t4_audio2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t4_audio2.mp3",
+          "memberSha256": "f81964e2a6319cb3ffbd7af125f38c974fc4b4ba26ca7e67c9db94c0162f9a3f",
+          "memberBytes": 7548953,
+          "memberCrc32": "b1adc587",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio2.mp3",
+          "locator": "zip-member=ELT_IELTS17_t4_audio2.mp3"
+        },
+        "3": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t4_audio3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t4_audio3.mp3",
+          "memberSha256": "030d4f798df09563499b3c6469be1888a847e2da89a7aad992174f97d2766d79",
+          "memberBytes": 6574863,
+          "memberCrc32": "f547a8bf",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio3.mp3",
+          "locator": "zip-member=ELT_IELTS17_t4_audio3.mp3"
+        },
+        "4": {
+          "kind": "AUDIO",
+          "ref": "zip-member=ELT_IELTS17_t4_audio4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Audio cam 17.zip",
+          "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+          "member": "ELT_IELTS17_t4_audio4.mp3",
+          "memberSha256": "2035e8b37c39bcc9ad9504bb27fb750d049e4cd6e91a6f839031ece39c06a1bc",
+          "memberBytes": 8239527,
+          "memberCrc32": "ce327146",
+          "audioSourceId": "src-dd0f96209964e476",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio4.mp3",
+          "locator": "zip-member=ELT_IELTS17_t4_audio4.mp3"
+        }
+      }
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-bcba965327f8f295",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge17-test4/IELTS17_t4_audio1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\IELTS17_t4_audio1.mp3",
+        "sha256": "28803e21b74a65071be9af1b9443d4a1a30c0999edcc0cb22a167ed1f3957f5b",
+        "bytes": 6119916,
+        "archiveSourceId": "src-f5326dacfe673023",
+        "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+        "member": "IELTS17_t4_audio1.mp3"
+      },
+      "2": {
+        "sourceId": "src-1e8c3a4a7d506b0e",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge17-test4/ELT_IELTS17_t4_audio2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio2.mp3",
+        "sha256": "f81964e2a6319cb3ffbd7af125f38c974fc4b4ba26ca7e67c9db94c0162f9a3f",
+        "bytes": 7548953,
+        "archiveSourceId": "src-f5326dacfe673023",
+        "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+        "member": "ELT_IELTS17_t4_audio2.mp3"
+      },
+      "3": {
+        "sourceId": "src-5e5db1701b869d47",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge17-test4/ELT_IELTS17_t4_audio3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio3.mp3",
+        "sha256": "030d4f798df09563499b3c6469be1888a847e2da89a7aad992174f97d2766d79",
+        "bytes": 6574863,
+        "archiveSourceId": "src-f5326dacfe673023",
+        "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+        "member": "ELT_IELTS17_t4_audio3.mp3"
+      },
+      "4": {
+        "sourceId": "src-dd0f96209964e476",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge17-test4/ELT_IELTS17_t4_audio4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio4.mp3",
+        "sha256": "2035e8b37c39bcc9ad9504bb27fb750d049e4cd6e91a6f839031ece39c06a1bc",
+        "bytes": 8239527,
+        "archiveSourceId": "src-f5326dacfe673023",
+        "archiveSha256": "919ea25ae12f9cf46c114fa3791af34c5b8f08b6f815eeb85b39b7eb6491923d",
+        "member": "ELT_IELTS17_t4_audio4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-cf31513ddd0f9427",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+    "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+    "listeningLocator": "pdf-page=125;test=4;skill=LISTENING",
+    "readingLocator": "pdf-page=126;test=4;skill=READING"
+  },
+  "audio": {
+    "src-bcba965327f8f295": {
+      "sourceId": "src-bcba965327f8f295",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\IELTS17_t4_audio1.mp3",
+      "sha256": "28803e21b74a65071be9af1b9443d4a1a30c0999edcc0cb22a167ed1f3957f5b",
+      "bytes": 6119916
+    },
+    "src-1e8c3a4a7d506b0e": {
+      "sourceId": "src-1e8c3a4a7d506b0e",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio2.mp3",
+      "sha256": "f81964e2a6319cb3ffbd7af125f38c974fc4b4ba26ca7e67c9db94c0162f9a3f",
+      "bytes": 7548953
+    },
+    "src-5e5db1701b869d47": {
+      "sourceId": "src-5e5db1701b869d47",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio3.mp3",
+      "sha256": "030d4f798df09563499b3c6469be1888a847e2da89a7aad992174f97d2766d79",
+      "bytes": 6574863
+    },
+    "src-dd0f96209964e476": {
+      "sourceId": "src-dd0f96209964e476",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge17-test4\\ELT_IELTS17_t4_audio4.mp3",
+      "sha256": "2035e8b37c39bcc9ad9504bb27fb750d049e4cd6e91a6f839031ece39c06a1bc",
+      "bytes": 8239527
+    }
+  },
+  "passages": {
+    "pdf-pages=81-82;test=4;reading-passage=1": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": [
+        81,
+        82
+      ],
+      "locator": "pdf-pages=81-82;test=4;reading-passage=1"
+    },
+    "pdf-pages=85-86;test=4;reading-passage=2": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": [
+        85,
+        86
+      ],
+      "locator": "pdf-pages=85-86;test=4;reading-passage=2"
+    },
+    "pdf-pages=89-90;test=4;reading-passage=3": {
+      "sourceId": "src-cf31513ddd0f9427",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+      "sha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+      "pages": [
+        89,
+        90
+      ],
+      "locator": "pdf-pages=89-90;test=4;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=75;test=4;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-bcba965327f8f295",
+      "audioSourceId": "src-bcba965327f8f295",
+      "audioLocator": "zip-member=IELTS17_t4_audio1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=1",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "1 floor / floors",
+          "answer": [
+            "floor",
+            "floors"
+          ],
+          "answerKeyText": "floor / floors",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Basic cleaning package offered\nQuestion 1. Cleaning the ______ throughout the apartment"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 fridge",
+          "answer": "fridge",
+          "answerKeyText": "fridge",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Additional services agreed (Every week)\nQuestion 2. Cleaning the ______."
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 shirts",
+          "answer": "shirts",
+          "answerKeyText": "shirts",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Additional services agreed (Every week)\nQuestion 3. Ironing clothes – ______ only"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 windows",
+          "answer": "windows",
+          "answerKeyText": "windows",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Additional services agreed (Every month)\nQuestion 4. Cleaning all the ______ from the inside"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 balcony",
+          "answer": "balcony",
+          "answerKeyText": "balcony",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Additional services agreed (Every month)\nQuestion 5. Washing down the ______."
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 electrician",
+          "answer": "electrician",
+          "answerKeyText": "electrician",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Other possibilities\nQuestion 6. They can organise a plumber or an ______ if necessary."
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 dust",
+          "answer": "dust",
+          "answerKeyText": "dust",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Other possibilities\nQuestion 7. A special cleaning service is available for customers who are allergic to ______."
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 police",
+          "answer": "police",
+          "answerKeyText": "police",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Information on the cleaners\nQuestion 8. Before being hired, all cleaners have a background check carried out by the ______."
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 training",
+          "answer": "training",
+          "answerKeyText": "training",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Information on the cleaners\nQuestion 9. All cleaners are given ______ for two weeks."
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 review",
+          "answer": "review",
+          "answerKeyText": "review",
+          "audioRef": "src-bcba965327f8f295",
+          "audioSourceId": "src-bcba965327f8f295",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD for each answer.\n\nEasy Life Cleaning Services — Information on the cleaners\nQuestion 10. Customers send a ______ after each visit."
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=76;test=4;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-1e8c3a4a7d506b0e",
+      "audioSourceId": "src-1e8c3a4a7d506b0e",
+      "audioLocator": "zip-member=ELT_IELTS17_t4_audio2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nQuestion 11. Many hotel managers are unaware that their staff often leave because of\n\nA. a lack of training.\nB. long hours.\nC. low pay."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nQuestion 12. What is the impact of high staff turnover on managers?\n\nA. an increased workload\nB. low morale\nC. an inability to meet targets"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nQuestion 13. What mistake should managers always avoid?\n\nA. failing to treat staff equally\nB. reorganising shifts without warning\nC. neglecting to have enough staff during busy periods"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nQuestion 14. What unexpected benefit did Dunwich Hotel notice after improving staff retention rates?\n\nA. a fall in customer complaints\nB. an increase in loyalty club membership\nC. a rise in spending per customer"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nWhich way of reducing staff turnover was used in each of the following hotels? Write the correct letter, A, B or C, next to Questions 15–20.\n\nWays of reducing staff turnover\nA. improving relationships and teamwork\nB. offering incentives and financial benefits\nC. providing career opportunities\n\nHotels\nQuestion 15. The Sun Club"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nWhich way of reducing staff turnover was used in each of the following hotels? Write the correct letter, A, B or C, next to Questions 15–20.\n\nWays of reducing staff turnover\nA. improving relationships and teamwork\nB. offering incentives and financial benefits\nC. providing career opportunities\n\nHotels\nQuestion 16. The Portland"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nWhich way of reducing staff turnover was used in each of the following hotels? Write the correct letter, A, B or C, next to Questions 15–20.\n\nWays of reducing staff turnover\nA. improving relationships and teamwork\nB. offering incentives and financial benefits\nC. providing career opportunities\n\nHotels\nQuestion 17. Bluewater Hotels"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nWhich way of reducing staff turnover was used in each of the following hotels? Write the correct letter, A, B or C, next to Questions 15–20.\n\nWays of reducing staff turnover\nA. improving relationships and teamwork\nB. offering incentives and financial benefits\nC. providing career opportunities\n\nHotels\nQuestion 18. Pentlow Hotels"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nWhich way of reducing staff turnover was used in each of the following hotels? Write the correct letter, A, B or C, next to Questions 15–20.\n\nWays of reducing staff turnover\nA. improving relationships and teamwork\nB. offering incentives and financial benefits\nC. providing career opportunities\n\nHotels\nQuestion 19. Green Planet"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-1e8c3a4a7d506b0e",
+          "audioSourceId": "src-1e8c3a4a7d506b0e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nWhich way of reducing staff turnover was used in each of the following hotels? Write the correct letter, A, B or C, next to Questions 15–20.\n\nWays of reducing staff turnover\nA. improving relationships and teamwork\nB. offering incentives and financial benefits\nC. providing career opportunities\n\nHotels\nQuestion 20. The Amesbury"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=78;test=4;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-5e5db1701b869d47",
+      "audioSourceId": "src-5e5db1701b869d47",
+      "audioLocator": "zip-member=ELT_IELTS17_t4_audio3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=21-22",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "21&22 IN EITHER ORDER: C, E",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L21",
+              "L22"
+            ],
+            "answers": [
+              "C",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=125;test=4;skill=LISTENING;questions=21-22"
+          },
+          "answerKeyText": "C, E",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=21-22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nQuestions 21–22\n\nChoose TWO letters, A–E. Give one letter for each of questions 21 and 22; the two letters may be entered in either order.\n\nQuestion 21 (of 21 and 22). Which TWO points do Thomas and Jeanne make about Thomas’s sporting activities at school?\n\nA. He should have felt more positive about them.\nB. The training was too challenging for him.\nC. He could have worked harder at them.\nD. His parents were disappointed in him.\nE. His fellow students admired him."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=21-22",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "21&22 IN EITHER ORDER: C, E",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L21",
+              "L22"
+            ],
+            "answers": [
+              "C",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=125;test=4;skill=LISTENING;questions=21-22"
+          },
+          "answerKeyText": "C, E",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=21-22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nQuestions 21–22\n\nChoose TWO letters, A–E. Give one letter for each of questions 21 and 22; the two letters may be entered in either order.\n\nQuestion 22 (of 21 and 22). Which TWO points do Thomas and Jeanne make about Thomas’s sporting activities at school?\n\nA. He should have felt more positive about them.\nB. The training was too challenging for him.\nC. He could have worked harder at them.\nD. His parents were disappointed in him.\nE. His fellow students admired him."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: A, D",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L23",
+              "L24"
+            ],
+            "answers": [
+              "A",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=125;test=4;skill=LISTENING;questions=23-24"
+          },
+          "answerKeyText": "A, D",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=23-24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Give one letter for each of questions 23 and 24; the two letters may be entered in either order.\n\nQuestion 23 (of 23 and 24). Which TWO feelings did Thomas experience when he was in Kenya?\n\nA. disbelief\nB. relief\nC. stress\nD. gratitude\nE. homesickness"
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: A, D",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L23",
+              "L24"
+            ],
+            "answers": [
+              "A",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=125;test=4;skill=LISTENING;questions=23-24"
+          },
+          "answerKeyText": "A, D",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=23-24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Give one letter for each of questions 23 and 24; the two letters may be entered in either order.\n\nQuestion 24 (of 23 and 24). Which TWO feelings did Thomas experience when he was in Kenya?\n\nA. disbelief\nB. relief\nC. stress\nD. gratitude\nE. homesickness"
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat comment do the students make about the development of each of the following items of sporting equipment? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nComments about the development of the equipment\nA. It could cause excessive sweating.\nB. The material was being mass produced for another purpose.\nC. People often needed to make their own.\nD. It often had to be replaced.\nE. The material was expensive.\nF. It was unpopular among spectators.\nG. It caused injuries.\nH. No one using it liked it at first.\n\nItems of sporting equipment\nQuestion 25. the table tennis bat"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat comment do the students make about the development of each of the following items of sporting equipment? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nComments about the development of the equipment\nA. It could cause excessive sweating.\nB. The material was being mass produced for another purpose.\nC. People often needed to make their own.\nD. It often had to be replaced.\nE. The material was expensive.\nF. It was unpopular among spectators.\nG. It caused injuries.\nH. No one using it liked it at first.\n\nItems of sporting equipment\nQuestion 26. the cricket helmet"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat comment do the students make about the development of each of the following items of sporting equipment? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nComments about the development of the equipment\nA. It could cause excessive sweating.\nB. The material was being mass produced for another purpose.\nC. People often needed to make their own.\nD. It often had to be replaced.\nE. The material was expensive.\nF. It was unpopular among spectators.\nG. It caused injuries.\nH. No one using it liked it at first.\n\nItems of sporting equipment\nQuestion 27. the cycle helmet"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat comment do the students make about the development of each of the following items of sporting equipment? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nComments about the development of the equipment\nA. It could cause excessive sweating.\nB. The material was being mass produced for another purpose.\nC. People often needed to make their own.\nD. It often had to be replaced.\nE. The material was expensive.\nF. It was unpopular among spectators.\nG. It caused injuries.\nH. No one using it liked it at first.\n\nItems of sporting equipment\nQuestion 28. the golf club"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat comment do the students make about the development of each of the following items of sporting equipment? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nComments about the development of the equipment\nA. It could cause excessive sweating.\nB. The material was being mass produced for another purpose.\nC. People often needed to make their own.\nD. It often had to be replaced.\nE. The material was expensive.\nF. It was unpopular among spectators.\nG. It caused injuries.\nH. No one using it liked it at first.\n\nItems of sporting equipment\nQuestion 29. the hockey stick"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-5e5db1701b869d47",
+          "audioSourceId": "src-5e5db1701b869d47",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat comment do the students make about the development of each of the following items of sporting equipment? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nComments about the development of the equipment\nA. It could cause excessive sweating.\nB. The material was being mass produced for another purpose.\nC. People often needed to make their own.\nD. It often had to be replaced.\nE. The material was expensive.\nF. It was unpopular among spectators.\nG. It caused injuries.\nH. No one using it liked it at first.\n\nItems of sporting equipment\nQuestion 30. the football"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=80;test=4;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-dd0f96209964e476",
+      "audioSourceId": "src-dd0f96209964e476",
+      "audioLocator": "zip-member=ELT_IELTS17_t4_audio4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 golden",
+          "answer": "golden",
+          "answerKeyText": "golden",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — What is maple syrup?\nQuestion 31. colour described as ______."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 healthy",
+          "answer": "healthy",
+          "answerKeyText": "healthy",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — What is maple syrup?\nQuestion 32. very ______ compared to refined sugar"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 climate",
+          "answer": "climate",
+          "answerKeyText": "climate",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — The maple tree\nQuestion 33. best growing conditions and ______ are in Canada and North America"
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=34",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "34 rock / rocks",
+          "answer": [
+            "rock",
+            "rocks"
+          ],
+          "answerKeyText": "rock / rocks",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — Early maple sugar producers\nQuestion 34. used hot ______ to heat the sap"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 diameter",
+          "answer": "diameter",
+          "answerKeyText": "diameter",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — Today’s maple syrup — The trees\nQuestion 35. Tree trunks may not have the correct ______ until they have been growing for 40 years."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 tube",
+          "answer": "tube",
+          "answerKeyText": "tube",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — Today’s maple syrup — The production\nQuestion 36. A tap is drilled into the trunk and a ______ carries the sap into a bucket."
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 fire",
+          "answer": "fire",
+          "answerKeyText": "fire",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — Today’s maple syrup — The production\nQuestion 37. Large pans of sap called evaporators are heated by means of a ______."
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 steam",
+          "answer": "steam",
+          "answerKeyText": "steam",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — Today’s maple syrup — The production\nQuestion 38. A lot of ______ is produced during the evaporation process."
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 cloudy",
+          "answer": "cloudy",
+          "answerKeyText": "cloudy",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — Today’s maple syrup — The production\nQuestion 39. ‘Sugar sand’ is removed because it makes the syrup look ______ and affects the taste."
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=40",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "40 litre / liter",
+          "answer": [
+            "litre",
+            "liter"
+          ],
+          "answerKeyText": "litre / liter",
+          "audioRef": "src-dd0f96209964e476",
+          "audioSourceId": "src-dd0f96209964e476",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=125;test=4;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nMaple syrup — Today’s maple syrup — The production\nQuestion 40. A huge quantity of sap is needed to make a ______ of maple syrup."
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=81-82;test=4;skill=READING;passage=1",
+      "passageRef": "pdf-pages=81-82;test=4;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 1. Many Madagascan forests are being destroyed by attacks from insects."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 2. Loss of habitat has badly affected insectivorous bats in Madagascar."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 3. Ricardo Rocha has carried out studies of bats in different parts of the world."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 4. Habitat modification has resulted in indigenous bats in Madagascar becoming useful to farmers."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 5. The Malagasy mouse-eared bat is more common than other indigenous bat species in Madagascar."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 6. Bats may feed on paddy swarming caterpillars and grass webworms."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=84;test=4;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 droppings",
+          "answer": "droppings",
+          "answerKeyText": "droppings",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=84;test=4;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 7–13 on your answer sheet.\n\nThe study carried out by Rocha’s team\nQuestion 7. Method: DNA analysis of bat ______."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=84;test=4;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 coffee",
+          "answer": "coffee",
+          "answerKeyText": "coffee",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=84;test=4;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 7–13 on your answer sheet.\n\nThe study carried out by Rocha’s team\nQuestion 8. Findings: ate pests of rice, ______, sugarcane, nuts and fruit"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=84;test=4;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 mosquitoes",
+          "answer": "mosquitoes",
+          "answerKeyText": "mosquitoes",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=84;test=4;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 7–13 on your answer sheet.\n\nThe study carried out by Rocha’s team\nQuestion 9. Findings: prevent the spread of disease by eating ______ and blackflies"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=84;test=4;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 protein",
+          "answer": "protein",
+          "answerKeyText": "protein",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=84;test=4;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 7–13 on your answer sheet.\n\nThe study carried out by Rocha’s team\nQuestion 10. Findings (local attitudes): they provide food rich in ______."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=84;test=4;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 unclean",
+          "answer": "unclean",
+          "answerKeyText": "unclean",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=84;test=4;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 7–13 on your answer sheet.\n\nThe study carried out by Rocha’s team\nQuestion 11. Findings (local attitudes): the buildings where they roost become ______."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=84;test=4;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 culture",
+          "answer": "culture",
+          "answerKeyText": "culture",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=84;test=4;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 7–13 on your answer sheet.\n\nThe study carried out by Rocha’s team\nQuestion 12. Findings (local attitudes): they play an important role in local ______."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=84;test=4;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 houses",
+          "answer": "houses",
+          "answerKeyText": "houses",
+          "passageLocator": "pdf-pages=81-82;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=84;test=4;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bats to the rescue\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 7–13 on your answer sheet.\n\nThe study carried out by Rocha’s team\nQuestion 13. Recommendation: farmers should provide special ______ to support the bat population"
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=85-86;test=4;skill=READING;passage=2",
+      "passageRef": "pdf-pages=85-86;test=4;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nReading Passage 2 has six sections, A–F. Which section contains the following information? Write the correct letter, A–F, in boxes 14–18 on your answer sheet.\n\nQuestion 14. an explanation of the need for research to focus on individuals with a fairly consistent income"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nReading Passage 2 has six sections, A–F. Which section contains the following information? Write the correct letter, A–F, in boxes 14–18 on your answer sheet.\n\nQuestion 15. examples of the sources the database has been compiled from"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nReading Passage 2 has six sections, A–F. Which section contains the following information? Write the correct letter, A–F, in boxes 14–18 on your answer sheet.\n\nQuestion 16. an account of one individual’s refusal to obey an order"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nReading Passage 2 has six sections, A–F. Which section contains the following information? Write the correct letter, A–F, in boxes 14–18 on your answer sheet.\n\nQuestion 17. a reference to a region being particularly suited to research into the link between education and economic growth"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nReading Passage 2 has six sections, A–F. Which section contains the following information? Write the correct letter, A–F, in boxes 14–18 on your answer sheet.\n\nQuestion 18. examples of the items included in a list of personal possessions"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 descendants",
+          "answer": "descendants",
+          "answerKeyText": "descendants",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nComplete the summary below. Choose ONE WORD from the passage for each answer. Write your answers in boxes 19–22 on your answer sheet.\n\nDemographic reconstruction of two German communities\nThe database that Ogilvie and her team has compiled sheds light on the lives of a range of individuals, as well as those of their [19] ______, over a 300-year period. For example, Ana Regina and Magdalena Riethmüllerin were reprimanded for reading while they should have been paying attention to a [20] ______. There was also Juliana Schweickherdt, who came to the notice of the weavers’ guild in the year 1752 for breaking guild rules. As a punishment, she was later given a [21] ______. Cases like this illustrate how the guilds could prevent [22] ______ and stop skilled people from working.\n\nQuestion 19. Write the answer for gap [19]."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 sermon",
+          "answer": "sermon",
+          "answerKeyText": "sermon",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nComplete the summary below. Choose ONE WORD from the passage for each answer. Write your answers in boxes 19–22 on your answer sheet.\n\nDemographic reconstruction of two German communities\nThe database that Ogilvie and her team has compiled sheds light on the lives of a range of individuals, as well as those of their [19] ______, over a 300-year period. For example, Ana Regina and Magdalena Riethmüllerin were reprimanded for reading while they should have been paying attention to a [20] ______. There was also Juliana Schweickherdt, who came to the notice of the weavers’ guild in the year 1752 for breaking guild rules. As a punishment, she was later given a [21] ______. Cases like this illustrate how the guilds could prevent [22] ______ and stop skilled people from working.\n\nQuestion 20. Write the answer for gap [20]."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 fine",
+          "answer": "fine",
+          "answerKeyText": "fine",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nComplete the summary below. Choose ONE WORD from the passage for each answer. Write your answers in boxes 19–22 on your answer sheet.\n\nDemographic reconstruction of two German communities\nThe database that Ogilvie and her team has compiled sheds light on the lives of a range of individuals, as well as those of their [19] ______, over a 300-year period. For example, Ana Regina and Magdalena Riethmüllerin were reprimanded for reading while they should have been paying attention to a [20] ______. There was also Juliana Schweickherdt, who came to the notice of the weavers’ guild in the year 1752 for breaking guild rules. As a punishment, she was later given a [21] ______. Cases like this illustrate how the guilds could prevent [22] ______ and stop skilled people from working.\n\nQuestion 21. Write the answer for gap [21]."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 innovation",
+          "answer": "innovation",
+          "answerKeyText": "innovation",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nComplete the summary below. Choose ONE WORD from the passage for each answer. Write your answers in boxes 19–22 on your answer sheet.\n\nDemographic reconstruction of two German communities\nThe database that Ogilvie and her team has compiled sheds light on the lives of a range of individuals, as well as those of their [19] ______, over a 300-year period. For example, Ana Regina and Magdalena Riethmüllerin were reprimanded for reading while they should have been paying attention to a [20] ______. There was also Juliana Schweickherdt, who came to the notice of the weavers’ guild in the year 1752 for breaking guild rules. As a punishment, she was later given a [21] ______. Cases like this illustrate how the guilds could prevent [22] ______ and stop skilled people from working.\n\nQuestion 22. Write the answer for gap [22]."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=88;test=4;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R23",
+              "R24"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=126;test=4;skill=READING;questions=23-24"
+          },
+          "answerKeyText": "B, E",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=88;test=4;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=23-24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Write the correct letters in boxes 23 and 24 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 23 (of 23 and 24). Which TWO of the following statements does the writer make about literacy rates in Section B?\n\nA. Very little research has been done into the link between high literacy rates and improved earnings.\nB. Literacy rates in Germany between 1600 and 1900 were very good.\nC. There is strong evidence that high literacy rates in the modern world result in economic growth.\nD. England is a good example of how high literacy rates helped a country industrialise.\nE. Economic growth can help to improve literacy rates."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=88;test=4;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R23",
+              "R24"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=126;test=4;skill=READING;questions=23-24"
+          },
+          "answerKeyText": "B, E",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=88;test=4;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=23-24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Write the correct letters in boxes 23 and 24 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 24 (of 23 and 24). Which TWO of the following statements does the writer make about literacy rates in Section B?\n\nA. Very little research has been done into the link between high literacy rates and improved earnings.\nB. Literacy rates in Germany between 1600 and 1900 were very good.\nC. There is strong evidence that high literacy rates in the modern world result in economic growth.\nD. England is a good example of how high literacy rates helped a country industrialise.\nE. Economic growth can help to improve literacy rates."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=88;test=4;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=25-26",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "25&26 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R25",
+              "R26"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=126;test=4;skill=READING;questions=25-26"
+          },
+          "answerKeyText": "B, D",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=88;test=4;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=25-26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nQuestions 25 and 26\n\nChoose TWO letters, A–E. Write the correct letters in boxes 25 and 26 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 25 (of 25 and 26). Which TWO of the following statements does the writer make in Section F about guilds in German-speaking Central Europe between 1600 and 1900?\n\nA. They helped young people to learn a skill.\nB. They were opposed to people moving to an area for work.\nC. They kept better records than guilds in other parts of the world.\nD. They opposed practices that threatened their control over a trade.\nE. They predominantly consisted of wealthy merchants."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=88;test=4;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=25-26",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "25&26 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R25",
+              "R26"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=126;test=4;skill=READING;questions=25-26"
+          },
+          "answerKeyText": "B, D",
+          "passageLocator": "pdf-pages=85-86;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=88;test=4;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=25-26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Does education fuel economic growth?\n\nQuestions 25 and 26\n\nChoose TWO letters, A–E. Write the correct letters in boxes 25 and 26 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 26 (of 25 and 26). Which TWO of the following statements does the writer make in Section F about guilds in German-speaking Central Europe between 1600 and 1900?\n\nA. They helped young people to learn a skill.\nB. They were opposed to people moving to an area for work.\nC. They kept better records than guilds in other parts of the world.\nD. They opposed practices that threatened their control over a trade.\nE. They predominantly consisted of wealthy merchants."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=89-90;test=4;skill=READING;passage=3",
+      "passageRef": "pdf-pages=89-90;test=4;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–32 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 27. a reference to earlier examples of blindfold chess"
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–32 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 28. an outline of what blindfold chess involves"
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–32 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 29. a claim that Gareyev’s skill is limited to chess"
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–32 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 30. why Gareyev’s skill is of interest to scientists"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–32 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 31. an outline of Gareyev’s priorities"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–32 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 32. a reason why the last part of a game may be difficult"
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 33–36 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information about this\n\nQuestion 33. In the forthcoming games, all the participants will be blindfolded."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 33–36 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information about this\n\nQuestion 34. Gareyev has won competitions in BASE jumping."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 33–36 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information about this\n\nQuestion 35. UCLA is the first university to carry out research into blindfold chess players."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 33–36 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information about this\n\nQuestion 36. Good chess players are likely to be able to play blindfold chess."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 memory",
+          "answer": "memory",
+          "answerKeyText": "memory",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 37–40 on your answer sheet.\n\nHow the research was carried out\nThe researchers started by testing Gareyev’s [37] ______; for example, he was required to recall a string of [38] ______ in order and also in reverse order. Although his performance was normal, scans showed an unusual amount of [39] ______ within the areas of Gareyev’s brain that are concerned with directing attention. In addition, the scans raised the possibility of unusual strength in the parts of his brain that deal with [40] ______ input.\n\nQuestion 37. Write the answer for gap [37]."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 numbers",
+          "answer": "numbers",
+          "answerKeyText": "numbers",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 37–40 on your answer sheet.\n\nHow the research was carried out\nThe researchers started by testing Gareyev’s [37] ______; for example, he was required to recall a string of [38] ______ in order and also in reverse order. Although his performance was normal, scans showed an unusual amount of [39] ______ within the areas of Gareyev’s brain that are concerned with directing attention. In addition, the scans raised the possibility of unusual strength in the parts of his brain that deal with [40] ______ input.\n\nQuestion 38. Write the answer for gap [38]."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 communication",
+          "answer": "communication",
+          "answerKeyText": "communication",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 37–40 on your answer sheet.\n\nHow the research was carried out\nThe researchers started by testing Gareyev’s [37] ______; for example, he was required to recall a string of [38] ______ in order and also in reverse order. Although his performance was normal, scans showed an unusual amount of [39] ______ within the areas of Gareyev’s brain that are concerned with directing attention. In addition, the scans raised the possibility of unusual strength in the parts of his brain that deal with [40] ______ input.\n\nQuestion 39. Write the answer for gap [39]."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 visual",
+          "answer": "visual",
+          "answerKeyText": "visual",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=126;test=4;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — Timur Gareyev – blindfold chess champion\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 37–40 on your answer sheet.\n\nHow the research was carried out\nThe researchers started by testing Gareyev’s [37] ______; for example, he was required to recall a string of [38] ______ in order and also in reverse order. Although his performance was normal, scans showed an unusual amount of [39] ______ within the areas of Gareyev’s brain that are concerned with directing attention. In addition, the scans raised the possibility of unusual strength in the parts of his brain that deal with [40] ______ input.\n\nQuestion 40. Write the answer for gap [40]."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=93;test=4;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=93;test=4;skill=WRITING;task_1",
+          "title": "Line graph: shop closures and openings 2011–2018.",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=93;test=4;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe graph below shows the number of shops that closed and the number of new shops that opened in one country between 2011 and 2018.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nSee the original graph in the local source PDF on page 93."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=94;test=4;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=94;test=4;skill=WRITING;task_2",
+          "title": "Essay: alternative medicines and treatments.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=94;test=4;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nNowadays, a growing number of people with health problems are trying alternative medicines and treatments instead of visiting their usual doctor.\n\nDo you think this is a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_1",
+          "title": "Topic: Maps.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: Maps\n\n- Do you think it’s better to use a paper map or a map on your phone? [Why?]\n- When was the last time you needed to use a map? [Why/Why not?]\n- If you visit a new city, do you always use a map to find your way around? [Why/Why not?]\n- In general, do you find it easy to read maps? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_2",
+          "title": "Cue card: doing something in a hurry.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe an occasion when you had to do something in a hurry.\n\nYou should say:\n- what you had to do\n- why you had to do this in a hurry\n- how well you did this\n\nand explain how you felt about having to do this in a hurry.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-cf31513ddd0f9427",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+          "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+          "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_3",
+          "title": "Discussion: arriving late and managing study time.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-cf31513ddd0f9427",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 17\\Cambridge Ielts 17.pdf",
+            "sourceSha256": "bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c",
+            "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nArriving late\n- Do you think it’s OK to arrive late when meeting a friend?\n- What should happen to people who arrive late for work?\n- Can you suggest how people can make sure they don’t arrive late?\n\nManaging study time\n- Is it better to study for long periods or in shorter blocks of time?\n- What are the likely effects of students not managing their study time well?\n- How important is it for students to have enough leisure time?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioArchiveAndMemberHashes": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Transcribed from and visually verified against PDF pages 125-126; prompts verified against PDF pages 75-95.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

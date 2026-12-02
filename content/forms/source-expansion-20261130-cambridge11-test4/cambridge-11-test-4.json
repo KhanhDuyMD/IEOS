@@ -1,0 +1,2778 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-11-test-4",
+  "title": "IELTS Compass Academic Mock 13 (Cambridge 11 Test 4, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 11/Cambridge-IELTS-11-Academic.pdf",
+      "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "bytes": 8358160,
+      "catalogSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pages": 146
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-2e9e80b9c97b970f",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge11-test4/IELTS11_Test4_Section1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test4\\IELTS11_Test4_Section1.mp3",
+        "sha256": "109b7d1007916ac20791c39afb2f3554b4adb190b284b7d0d1ca222a4bf426b2",
+        "bytes": 7852641
+      },
+      "2": {
+        "sourceId": "src-da5436b544922545",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge11-test4/IELTS11_Test4_Section2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test4\\IELTS11_Test4_Section2.mp3",
+        "sha256": "0f8104a95b712e531644b30b5ed4fec7d84934bc597796fd1f683d691a511e06",
+        "bytes": 5805894
+      },
+      "3": {
+        "sourceId": "src-c80f8fc7f77b0b54",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge11-test4/IELTS11_Test4_Section3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test4\\IELTS11_Test4_Section3.mp3",
+        "sha256": "b15ee7333cd36d6b7a71143d6e6da89a985f2a0ada7eff9c01e2929100f15c70",
+        "bytes": 6992899
+      },
+      "4": {
+        "sourceId": "src-4a89d214c3f1613f",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge11-test4/IELTS11_Test4_Section4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test4\\IELTS11_Test4_Section4.mp3",
+        "sha256": "b5529cf1dc29f3e6729133951167983aeccf81a7238258fa6650afd3a8f486e9",
+        "bytes": 8030273
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-9c0de2efd4c7d4dc",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+    "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+    "listeningLocator": "pdf-page=131;test=4;skill=LISTENING",
+    "readingLocator": "pdf-page=132;test=4;skill=READING"
+  },
+  "audio": {
+    "src-2e9e80b9c97b970f": {
+      "sourceId": "src-2e9e80b9c97b970f",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test4\\IELTS11_Test4_Section1.mp3",
+      "sha256": "109b7d1007916ac20791c39afb2f3554b4adb190b284b7d0d1ca222a4bf426b2",
+      "bytes": 7852641
+    },
+    "src-da5436b544922545": {
+      "sourceId": "src-da5436b544922545",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test4\\IELTS11_Test4_Section2.mp3",
+      "sha256": "0f8104a95b712e531644b30b5ed4fec7d84934bc597796fd1f683d691a511e06",
+      "bytes": 5805894
+    },
+    "src-c80f8fc7f77b0b54": {
+      "sourceId": "src-c80f8fc7f77b0b54",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test4\\IELTS11_Test4_Section3.mp3",
+      "sha256": "b15ee7333cd36d6b7a71143d6e6da89a985f2a0ada7eff9c01e2929100f15c70",
+      "bytes": 6992899
+    },
+    "src-4a89d214c3f1613f": {
+      "sourceId": "src-4a89d214c3f1613f",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge11-test4\\IELTS11_Test4_Section4.mp3",
+      "sha256": "b5529cf1dc29f3e6729133951167983aeccf81a7238258fa6650afd3a8f486e9",
+      "bytes": 8030273
+    }
+  },
+  "passages": {
+    "pdf-pages=88-89;test=4;reading-passage=1": {
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+      "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pages": [
+        88,
+        89
+      ],
+      "locator": "pdf-pages=88-89;test=4;reading-passage=1"
+    },
+    "pdf-pages=92-93;test=4;reading-passage=2": {
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+      "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pages": [
+        92,
+        93
+      ],
+      "locator": "pdf-pages=92-93;test=4;reading-passage=2"
+    },
+    "pdf-pages=98-99;test=4;reading-passage=3": {
+      "sourceId": "src-9c0de2efd4c7d4dc",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+      "sha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+      "pages": [
+        98,
+        99
+      ],
+      "locator": "pdf-pages=98-99;test=4;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=81;test=4;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-2e9e80b9c97b970f",
+      "audioSourceId": "src-2e9e80b9c97b970f",
+      "audioLocator": "file=IELTS11_Test4_Section1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 secondary",
+          "answer": "secondary",
+          "answerKeyText": "secondary",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nFestival events\nQuestion 1. Event: Jazz band | Cost: Tickets available for £15 | Venue: The ______ school"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 flute",
+          "answer": "flute",
+          "answerKeyText": "flute",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nFestival events\nQuestion 2. Event: Jazz band | Notes: Also appearing: Carolyn Hart (plays the ______)"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 cinema",
+          "answer": "cinema",
+          "answerKeyText": "cinema",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nFestival events\nQuestion 3. Event: Duck races | Cost: £1 per duck | Venue: Start behind the ______."
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 concert",
+          "answer": "concert",
+          "answerKeyText": "concert",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nFestival events\nQuestion 4. Event: Duck races | Notes: Prize: tickets for ______ held at the end of the festival."
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 market",
+          "answer": "market",
+          "answerKeyText": "market",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nFestival events\nQuestion 5. Event: Duck races | Notes: Ducks can be bought in the ______."
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 Bythwaite",
+          "answer": "Bythwaite",
+          "answerKeyText": "Bythwaite",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nFestival events\nQuestion 6. Event: Flower show | Cost: Free | Venue: ______ Hall"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 actor",
+          "answer": "actor",
+          "answerKeyText": "actor",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nFestival events\nQuestion 7. Event: Flower show | Notes: Prizes presented at 5 pm by a well-known ______."
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nWho is each play suitable for? Write the correct letter, A, B or C, next to Questions 8–10.\n\nA. mainly for children\nB. mainly for adults\nC. suitable for people of all ages\n\nPlays\nQuestion 8. The Mystery of Muldoon"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nWho is each play suitable for? Write the correct letter, A, B or C, next to Questions 8–10.\n\nA. mainly for children\nB. mainly for adults\nC. suitable for people of all ages\n\nPlays\nQuestion 9. Fire and Flood"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-2e9e80b9c97b970f",
+          "audioSourceId": "src-2e9e80b9c97b970f",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nWho is each play suitable for? Write the correct letter, A, B or C, next to Questions 8–10.\n\nA. mainly for children\nB. mainly for adults\nC. suitable for people of all ages\n\nPlays\nQuestion 10. Silly Sailor"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=83;test=4;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-da5436b544922545",
+      "audioSourceId": "src-da5436b544922545",
+      "audioLocator": "file=IELTS11_Test4_Section2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat does the speaker say about each of the following collections? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nComments\nA. was given by one person\nB. was recently publicised in the media\nC. includes some items given by members of the public\nD. includes some items given by the artists\nE. includes the most popular exhibits in the museum\nF. is the largest of its kind in the country\nG. has had some of its contents relocated\n\nCollections\nQuestion 11. 20th- and 21st-century paintings"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat does the speaker say about each of the following collections? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nComments\nA. was given by one person\nB. was recently publicised in the media\nC. includes some items given by members of the public\nD. includes some items given by the artists\nE. includes the most popular exhibits in the museum\nF. is the largest of its kind in the country\nG. has had some of its contents relocated\n\nCollections\nQuestion 12. 19th-century paintings"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat does the speaker say about each of the following collections? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nComments\nA. was given by one person\nB. was recently publicised in the media\nC. includes some items given by members of the public\nD. includes some items given by the artists\nE. includes the most popular exhibits in the museum\nF. is the largest of its kind in the country\nG. has had some of its contents relocated\n\nCollections\nQuestion 13. Sculptures"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat does the speaker say about each of the following collections? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nComments\nA. was given by one person\nB. was recently publicised in the media\nC. includes some items given by members of the public\nD. includes some items given by the artists\nE. includes the most popular exhibits in the museum\nF. is the largest of its kind in the country\nG. has had some of its contents relocated\n\nCollections\nQuestion 14. ‘Around the world’ exhibition"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat does the speaker say about each of the following collections? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nComments\nA. was given by one person\nB. was recently publicised in the media\nC. includes some items given by members of the public\nD. includes some items given by the artists\nE. includes the most popular exhibits in the museum\nF. is the largest of its kind in the country\nG. has had some of its contents relocated\n\nCollections\nQuestion 15. Coins"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat does the speaker say about each of the following collections? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nComments\nA. was given by one person\nB. was recently publicised in the media\nC. includes some items given by members of the public\nD. includes some items given by the artists\nE. includes the most popular exhibits in the museum\nF. is the largest of its kind in the country\nG. has had some of its contents relocated\n\nCollections\nQuestion 16. Porcelain and glass"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nLabel the plan below. Write the correct letter, A–H, next to Questions 17–20. (See Basement of museum plan in local source PDF on page 84.)\n\nBasement of museum\nQuestion 17. restaurant"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nLabel the plan below. Write the correct letter, A–H, next to Questions 17–20. (See Basement of museum plan in local source PDF on page 84.)\n\nBasement of museum\nQuestion 18. café"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nLabel the plan below. Write the correct letter, A–H, next to Questions 17–20. (See Basement of museum plan in local source PDF on page 84.)\n\nBasement of museum\nQuestion 19. baby-changing facilities"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-da5436b544922545",
+          "audioSourceId": "src-da5436b544922545",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nLabel the plan below. Write the correct letter, A–H, next to Questions 17–20. (See Basement of museum plan in local source PDF on page 84.)\n\nBasement of museum\nQuestion 20. cloakroom"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=85;test=4;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-c80f8fc7f77b0b54",
+      "audioSourceId": "src-c80f8fc7f77b0b54",
+      "audioLocator": "file=IELTS11_Test4_Section3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=21-22",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "21&22 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L21",
+              "L22"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=131;test=4;skill=LISTENING;questions=21-22"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=21-22"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nQuestions 21 and 22\n\nChoose TWO letters, A–E. Give one letter for each of questions 21 and 22; the two letters may be entered in either order.\n\nQuestion 21 (of 21 and 22). Which TWO characteristics were shared by the subjects of Joanna’s psychology study?\n\nA. They had all won prizes for their music.\nB. They had all made music recordings.\nC. They were all under 27 years old.\nD. They had all toured internationally.\nE. They all played a string instrument."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=21-22",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "21&22 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L21",
+              "L22"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=131;test=4;skill=LISTENING;questions=21-22"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=21-22"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nQuestions 21 and 22\n\nChoose TWO letters, A–E. Give one letter for each of questions 21 and 22; the two letters may be entered in either order.\n\nQuestion 22 (of 21 and 22). Which TWO characteristics were shared by the subjects of Joanna’s psychology study?\n\nA. They had all won prizes for their music.\nB. They had all made music recordings.\nC. They were all under 27 years old.\nD. They had all toured internationally.\nE. They all played a string instrument."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: A, B",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "B"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L23",
+              "L24"
+            ],
+            "answers": [
+              "A",
+              "B"
+            ],
+            "sourceLocator": "pdf-page=131;test=4;skill=LISTENING;questions=23-24"
+          },
+          "answerKeyText": "A, B",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=23-24"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Give one letter for each of questions 23 and 24; the two letters may be entered in either order.\n\nQuestion 23 (of 23 and 24). Which TWO points does Joanna make about her use of telephone interviews?\n\nA. It meant rich data could be collected.\nB. It allowed the involvement of top performers.\nC. It led to a stressful atmosphere at times.\nD. It meant interview times had to be limited.\nE. It caused some technical problems."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: A, B",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "B"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L23",
+              "L24"
+            ],
+            "answers": [
+              "A",
+              "B"
+            ],
+            "sourceLocator": "pdf-page=131;test=4;skill=LISTENING;questions=23-24"
+          },
+          "answerKeyText": "A, B",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=23-24"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Give one letter for each of questions 23 and 24; the two letters may be entered in either order.\n\nQuestion 24 (of 23 and 24). Which TWO points does Joanna make about her use of telephone interviews?\n\nA. It meant rich data could be collected.\nB. It allowed the involvement of top performers.\nC. It led to a stressful atmosphere at times.\nD. It meant interview times had to be limited.\nE. It caused some technical problems."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=25-26",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "25&26 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L25",
+              "L26"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=131;test=4;skill=LISTENING;questions=25-26"
+          },
+          "answerKeyText": "B, E",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=25-26"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nQuestions 25 and 26\n\nChoose TWO letters, A–E. Give one letter for each of questions 25 and 26; the two letters may be entered in either order.\n\nQuestion 25 (of 25 and 26). Which TWO topics did Joanna originally intend to investigate in her research?\n\nA. regulations concerning concert dress\nB. audience reactions to the dress of performers\nC. changes in performer attitudes to concert dress\nD. how choice of dress relates to performer roles\nE. links between musical instrument and dress choice"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=25-26",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "25&26 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L25",
+              "L26"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=131;test=4;skill=LISTENING;questions=25-26"
+          },
+          "answerKeyText": "B, E",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=25-26"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nQuestions 25 and 26\n\nChoose TWO letters, A–E. Give one letter for each of questions 25 and 26; the two letters may be entered in either order.\n\nQuestion 26 (of 25 and 26). Which TWO topics did Joanna originally intend to investigate in her research?\n\nA. regulations concerning concert dress\nB. audience reactions to the dress of performers\nC. changes in performer attitudes to concert dress\nD. how choice of dress relates to performer roles\nE. links between musical instrument and dress choice"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nQuestion 27. Joanna concentrated on women performers because\n\nA. women are more influenced by fashion.\nB. women’s dress has led to more controversy.\nC. women’s code of dress is less strict than men’s."
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nQuestion 28. Mike Frost’s article suggests that in popular music, women’s dress is affected by\n\nA. their wish to be taken seriously.\nB. their tendency to copy each other.\nC. their reaction to the masculine nature of the music."
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nQuestion 29. What did Joanna’s subjects say about the audience at a performance?\n\nA. The musicians’ choice of clothing is linked to respect for the audience.\nB. The clothing should not distract the audience from the music.\nC. The audience should make the effort to dress appropriately."
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-c80f8fc7f77b0b54",
+          "audioSourceId": "src-c80f8fc7f77b0b54",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nQuestion 30. According to the speakers, musicians could learn from sports scientists about\n\nA. the importance of clothing for physical freedom.\nB. the part played by clothing in improving performance.\nC. the way clothing may protect against physical injury."
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=87;test=4;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-4a89d214c3f1613f",
+      "audioSourceId": "src-4a89d214c3f1613f",
+      "audioLocator": "file=IELTS11_Test4_Section4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 dry",
+          "answer": "dry",
+          "answerKeyText": "dry",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — Rattan Lal\nQuestion 31. Erosion is more likely in soil that is ______."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 hard",
+          "answer": "hard",
+          "answerKeyText": "hard",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — Rattan Lal\nQuestion 32. Lal found soil in Africa that was very ______."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=33",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "33 sugar / sugars",
+          "answer": [
+            "sugar",
+            "sugars"
+          ],
+          "answerKeyText": "sugar / sugars",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — Soil and carbon\nQuestion 33. plants turn CO2 from the air into carbon-based substances such as ______."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 roots",
+          "answer": "roots",
+          "answerKeyText": "roots",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — Soil and carbon\nQuestion 34. some CO2 moves from the ______ of plants to microbes in the soil"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=35",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "35 moist / damp / wet",
+          "answer": [
+            "moist",
+            "damp",
+            "wet"
+          ],
+          "answerKeyText": "moist / damp / wet",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — Regenerative agriculture\nQuestion 35. uses established practices to make sure soil remains fertile and ______."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 variety",
+          "answer": "variety",
+          "answerKeyText": "variety",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — Regenerative agriculture\nQuestion 36. e.g. through year-round planting and increasing the ______ of plants that are grown"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 cattle",
+          "answer": "cattle",
+          "answerKeyText": "cattle",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — California study\nQuestion 37. taking place on a big ______ farm"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=38",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "38 gardens / gardening",
+          "answer": [
+            "gardens",
+            "gardening"
+          ],
+          "answerKeyText": "gardens / gardening",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — California study\nQuestion 38. uses compost made from waste from agriculture and ______."
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 grasses",
+          "answer": "grasses",
+          "answerKeyText": "grasses",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — Australia study\nQuestion 39. aims to increase soil carbon by using ______ that are always green"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=40",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "40 payment / payments / money",
+          "answer": [
+            "payment",
+            "payments",
+            "money"
+          ],
+          "answerKeyText": "payment / payments / money",
+          "audioRef": "src-4a89d214c3f1613f",
+          "audioSourceId": "src-4a89d214c3f1613f",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=131;test=4;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe use of soil to reduce carbon dioxide (CO2) in the atmosphere — Future developments may include\nQuestion 40. giving farmers ______ for carbon storage, as well as their produce"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=88-89;test=4;skill=READING;passage=1",
+      "passageRef": "pdf-pages=88-89;test=4;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 1. There may be genetic causes for the differences in how young the skin of identical twins looks."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 2. Twins are at greater risk of developing certain illnesses than non-twins."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 3. Bouchard advertised in newspapers for twins who had been separated at birth."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 4. Epigenetic processes are different from both genetic and environmental processes."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nLook at the following statements (Questions 5–9) and the list of researchers below. Match each statement with the correct researcher, A, B or C. Write the correct letter, A, B or C, in boxes 5–9 on your answer sheet. NB You may use any letter more than once.\n\nList of Researchers\nA. Francis Galton\nB. Thomas Bouchard\nC. Danielle Reed\n\nQuestion 5. invented a term used to distinguish two factors affecting human characteristics"
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nLook at the following statements (Questions 5–9) and the list of researchers below. Match each statement with the correct researcher, A, B or C. Write the correct letter, A, B or C, in boxes 5–9 on your answer sheet. NB You may use any letter more than once.\n\nList of Researchers\nA. Francis Galton\nB. Thomas Bouchard\nC. Danielle Reed\n\nQuestion 6. expressed the view that the study of epigenetics will increase our knowledge"
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nLook at the following statements (Questions 5–9) and the list of researchers below. Match each statement with the correct researcher, A, B or C. Write the correct letter, A, B or C, in boxes 5–9 on your answer sheet. NB You may use any letter more than once.\n\nList of Researchers\nA. Francis Galton\nB. Thomas Bouchard\nC. Danielle Reed\n\nQuestion 7. developed a mathematical method of measuring genetic influences"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nLook at the following statements (Questions 5–9) and the list of researchers below. Match each statement with the correct researcher, A, B or C. Write the correct letter, A, B or C, in boxes 5–9 on your answer sheet. NB You may use any letter more than once.\n\nList of Researchers\nA. Francis Galton\nB. Thomas Bouchard\nC. Danielle Reed\n\nQuestion 8. pioneered research into genetics using twins"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nLook at the following statements (Questions 5–9) and the list of researchers below. Match each statement with the correct researcher, A, B or C. Write the correct letter, A, B or C, in boxes 5–9 on your answer sheet. NB You may use any letter more than once.\n\nList of Researchers\nA. Francis Galton\nB. Thomas Bouchard\nC. Danielle Reed\n\nQuestion 9. carried out research into twins who had lived apart"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nComplete the summary using the list of words, A–F, below. Write the correct letter, A–F, in boxes 10–13 on your answer sheet.\n\nEpigenetic processes\nIn epigenetic processes, [10] ______ influence the activity of our genes, for example in creating our internal [11] ______. The study of epigenetic processes is uncovering a way in which our genes can be affected by our [12] ______. One example is that if a pregnant rat suffers stress, the new-born rat may later show problems in its [13] ______.\n\nList of words:\nA. nurture\nB. organs\nC. code\nD. chemicals\nE. environment\nF. behaviour/behavior\n\nQuestion 10. Choose the letter for gap [10]."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nComplete the summary using the list of words, A–F, below. Write the correct letter, A–F, in boxes 10–13 on your answer sheet.\n\nEpigenetic processes\nIn epigenetic processes, [10] ______ influence the activity of our genes, for example in creating our internal [11] ______. The study of epigenetic processes is uncovering a way in which our genes can be affected by our [12] ______. One example is that if a pregnant rat suffers stress, the new-born rat may later show problems in its [13] ______.\n\nList of words:\nA. nurture\nB. organs\nC. code\nD. chemicals\nE. environment\nF. behaviour/behavior\n\nQuestion 11. Choose the letter for gap [11]."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nComplete the summary using the list of words, A–F, below. Write the correct letter, A–F, in boxes 10–13 on your answer sheet.\n\nEpigenetic processes\nIn epigenetic processes, [10] ______ influence the activity of our genes, for example in creating our internal [11] ______. The study of epigenetic processes is uncovering a way in which our genes can be affected by our [12] ______. One example is that if a pregnant rat suffers stress, the new-born rat may later show problems in its [13] ______.\n\nList of words:\nA. nurture\nB. organs\nC. code\nD. chemicals\nE. environment\nF. behaviour/behavior\n\nQuestion 12. Choose the letter for gap [12]."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=88-89;test=4;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Research using twins\n\nComplete the summary using the list of words, A–F, below. Write the correct letter, A–F, in boxes 10–13 on your answer sheet.\n\nEpigenetic processes\nIn epigenetic processes, [10] ______ influence the activity of our genes, for example in creating our internal [11] ______. The study of epigenetic processes is uncovering a way in which our genes can be affected by our [12] ______. One example is that if a pregnant rat suffers stress, the new-born rat may later show problems in its [13] ______.\n\nList of words:\nA. nurture\nB. organs\nC. code\nD. chemicals\nE. environment\nF. behaviour/behavior\n\nQuestion 13. Choose the letter for gap [13]."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=92-93;test=4;skill=READING;passage=2",
+      "passageRef": "pdf-pages=92-93;test=4;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=94;test=4;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=94;test=4;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 14–18 on your answer sheet.\n\nAn Introduction to Film Sound\nQuestion 14. In the first paragraph, the writer makes a point that\n\nA. the director should plan the sound track at an early stage in filming.\nB. it would be wrong to overlook the contribution of sound to the artistry of films.\nC. the music industry can have a beneficial influence on sound in film.\nD. it is important for those working on the sound in a film to have sole responsibility for it."
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=94;test=4;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=94;test=4;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 14–18 on your answer sheet.\n\nAn Introduction to Film Sound\nQuestion 15. One reason that the writer refers to Humphrey Bogart is to exemplify\n\nA. the importance of the actor and the character appearing to have similar personalities.\nB. the audience’s wish that actors are visually appropriate for their roles.\nC. the value of the actor having had similar feelings to the character.\nD. the audience’s preference for dialogue to be as authentic as possible."
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=94;test=4;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=94;test=4;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 14–18 on your answer sheet.\n\nAn Introduction to Film Sound\nQuestion 16. In the third paragraph, the writer suggests that\n\nA. audiences are likely to be critical of film dialogue that does not reflect their own experience.\nB. film dialogue that appears to be dull may have a specific purpose.\nC. filmmakers vary considerably in the skill with which they handle dialogue.\nD. the most successful films are those with dialogue of a high quality."
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=94;test=4;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=94;test=4;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 14–18 on your answer sheet.\n\nAn Introduction to Film Sound\nQuestion 17. What does the writer suggest about Bringing Up Baby?\n\nA. The plot suffers from the filmmaker’s wish to focus on humorous dialogue.\nB. The dialogue helps to make it one of the best comedy films ever produced.\nC. There is a mismatch between the speed of the dialogue and the speed of actions.\nD. The nature of the dialogue emphasises key elements of the film."
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=94;test=4;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=94;test=4;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 14–18 on your answer sheet.\n\nAn Introduction to Film Sound\nQuestion 18. The writer refers to the ‘click’ of a door to make the point that realistic sounds\n\nA. are often used to give the audience a false impression of events in the film.\nB. may be interpreted in different ways by different members of the audience.\nC. may be modified in order to manipulate the audience’s response to the film.\nD. tend to be more significant in films presenting realistic situations."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 19–23 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 19. Audiences are likely to be surprised if a film lacks background music."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 19–23 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 20. Background music may anticipate a development in a film."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 19–23 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 21. Background music has more effect on some people than on others."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 19–23 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 22. Background music may help the audience to make certain connections within the film."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nDo the following statements agree with the information given in Reading Passage 2? In boxes 19–23 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 23. Audiences tend to be aware of how the background music is affecting them."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=96;test=4;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=96;test=4;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nComplete each sentence with the correct ending, A–E, below. Write the correct letter, A–E, in boxes 24–26 on your answer sheet.\n\nEndings\nA. when the audience listens to the dialogue.\nB. if the film reflects the audience’s own concerns.\nC. if voice, sound and music are combined appropriately.\nD. when the director is aware of how the audience will respond.\nE. when the actor’s appearance, voice and moves are consistent with each other.\n\nQuestion 24. The audience’s response to different parts of a film can be controlled"
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=96;test=4;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=96;test=4;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nComplete each sentence with the correct ending, A–E, below. Write the correct letter, A–E, in boxes 24–26 on your answer sheet.\n\nEndings\nA. when the audience listens to the dialogue.\nB. if the film reflects the audience’s own concerns.\nC. if voice, sound and music are combined appropriately.\nD. when the director is aware of how the audience will respond.\nE. when the actor’s appearance, voice and moves are consistent with each other.\n\nQuestion 25. The feelings and motivations of characters become clear"
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=96;test=4;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=92-93;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=96;test=4;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — An Introduction to Film Sound\n\nComplete each sentence with the correct ending, A–E, below. Write the correct letter, A–E, in boxes 24–26 on your answer sheet.\n\nEndings\nA. when the audience listens to the dialogue.\nB. if the film reflects the audience’s own concerns.\nC. if voice, sound and music are combined appropriately.\nD. when the director is aware of how the audience will respond.\nE. when the actor’s appearance, voice and moves are consistent with each other.\n\nQuestion 26. A character seems to be a real person rather than an actor"
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=98-99;test=4;skill=READING;passage=3",
+      "passageRef": "pdf-pages=98-99;test=4;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 vi",
+          "answer": "vi",
+          "answerKeyText": "vi",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nReading Passage 3 has six paragraphs, A–F. Choose the correct heading for paragraphs A–F from the list of headings below. Write the correct number, i–vii, in boxes 27–32 on your answer sheet.\n\nList of Headings\ni. Differences between languages highlight their impressiveness\nii. The way in which a few sounds are organised to convey a huge range of meaning\niii. Why the sounds used in different languages are not identical\niv. Apparently incompatible characteristics of language\nv. Even silence can be meaningful\nvi. Why language is the most important invention of all\nvii. The universal ability to use language\n\nQuestion 27. Paragraph A"
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nReading Passage 3 has six paragraphs, A–F. Choose the correct heading for paragraphs A–F from the list of headings below. Write the correct number, i–vii, in boxes 27–32 on your answer sheet.\n\nList of Headings\ni. Differences between languages highlight their impressiveness\nii. The way in which a few sounds are organised to convey a huge range of meaning\niii. Why the sounds used in different languages are not identical\niv. Apparently incompatible characteristics of language\nv. Even silence can be meaningful\nvi. Why language is the most important invention of all\nvii. The universal ability to use language\n\nQuestion 28. Paragraph B"
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 ii",
+          "answer": "ii",
+          "answerKeyText": "ii",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nReading Passage 3 has six paragraphs, A–F. Choose the correct heading for paragraphs A–F from the list of headings below. Write the correct number, i–vii, in boxes 27–32 on your answer sheet.\n\nList of Headings\ni. Differences between languages highlight their impressiveness\nii. The way in which a few sounds are organised to convey a huge range of meaning\niii. Why the sounds used in different languages are not identical\niv. Apparently incompatible characteristics of language\nv. Even silence can be meaningful\nvi. Why language is the most important invention of all\nvii. The universal ability to use language\n\nQuestion 29. Paragraph C"
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nReading Passage 3 has six paragraphs, A–F. Choose the correct heading for paragraphs A–F from the list of headings below. Write the correct number, i–vii, in boxes 27–32 on your answer sheet.\n\nList of Headings\ni. Differences between languages highlight their impressiveness\nii. The way in which a few sounds are organised to convey a huge range of meaning\niii. Why the sounds used in different languages are not identical\niv. Apparently incompatible characteristics of language\nv. Even silence can be meaningful\nvi. Why language is the most important invention of all\nvii. The universal ability to use language\n\nQuestion 30. Paragraph D"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 i",
+          "answer": "i",
+          "answerKeyText": "i",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nReading Passage 3 has six paragraphs, A–F. Choose the correct heading for paragraphs A–F from the list of headings below. Write the correct number, i–vii, in boxes 27–32 on your answer sheet.\n\nList of Headings\ni. Differences between languages highlight their impressiveness\nii. The way in which a few sounds are organised to convey a huge range of meaning\niii. Why the sounds used in different languages are not identical\niv. Apparently incompatible characteristics of language\nv. Even silence can be meaningful\nvi. Why language is the most important invention of all\nvii. The universal ability to use language\n\nQuestion 31. Paragraph E"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 v",
+          "answer": "v",
+          "answerKeyText": "v",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nReading Passage 3 has six paragraphs, A–F. Choose the correct heading for paragraphs A–F from the list of headings below. Write the correct number, i–vii, in boxes 27–32 on your answer sheet.\n\nList of Headings\ni. Differences between languages highlight their impressiveness\nii. The way in which a few sounds are organised to convey a huge range of meaning\niii. Why the sounds used in different languages are not identical\niv. Apparently incompatible characteristics of language\nv. Even silence can be meaningful\nvi. Why language is the most important invention of all\nvii. The universal ability to use language\n\nQuestion 32. Paragraph F"
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nComplete the summary using the list of words, A–G, below. Write the correct letter, A–G, in boxes 33–36 on your answer sheet.\n\nThe importance of language\nThe wheel is one invention that has had a major impact on [33] ______ aspects of life, but no impact has been as [34] ______ as that of language. Language is very [35] ______, yet composed of just a small number of sounds. Language appears to be [36] ______ to use. However, its sophistication is often overlooked.\n\nList of words:\nA. difficult\nB. complex\nC. original\nD. admired\nE. material\nF. easy\nG. fundamental\n\nQuestion 33. Choose the letter for gap [33]."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nComplete the summary using the list of words, A–G, below. Write the correct letter, A–G, in boxes 33–36 on your answer sheet.\n\nThe importance of language\nThe wheel is one invention that has had a major impact on [33] ______ aspects of life, but no impact has been as [34] ______ as that of language. Language is very [35] ______, yet composed of just a small number of sounds. Language appears to be [36] ______ to use. However, its sophistication is often overlooked.\n\nList of words:\nA. difficult\nB. complex\nC. original\nD. admired\nE. material\nF. easy\nG. fundamental\n\nQuestion 34. Choose the letter for gap [34]."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nComplete the summary using the list of words, A–G, below. Write the correct letter, A–G, in boxes 33–36 on your answer sheet.\n\nThe importance of language\nThe wheel is one invention that has had a major impact on [33] ______ aspects of life, but no impact has been as [34] ______ as that of language. Language is very [35] ______, yet composed of just a small number of sounds. Language appears to be [36] ______ to use. However, its sophistication is often overlooked.\n\nList of words:\nA. difficult\nB. complex\nC. original\nD. admired\nE. material\nF. easy\nG. fundamental\n\nQuestion 35. Choose the letter for gap [35]."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nComplete the summary using the list of words, A–G, below. Write the correct letter, A–G, in boxes 33–36 on your answer sheet.\n\nThe importance of language\nThe wheel is one invention that has had a major impact on [33] ______ aspects of life, but no impact has been as [34] ______ as that of language. Language is very [35] ______, yet composed of just a small number of sounds. Language appears to be [36] ______ to use. However, its sophistication is often overlooked.\n\nList of words:\nA. difficult\nB. complex\nC. original\nD. admired\nE. material\nF. easy\nG. fundamental\n\nQuestion 36. Choose the letter for gap [36]."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 37–40 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 37. Human beings might have achieved their present position without language."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 37–40 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 38. The Port-Royal grammarians did justice to the nature of language."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 37–40 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 39. A complex idea can be explained more clearly in a sentence than in a single word."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=132;test=4;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — ‘This Marvellous Invention’\n\nDo the following statements agree with the views of the writer in Reading Passage 3? In boxes 37–40 on your answer sheet, write:\nYES if the statement agrees with the views of the writer\nNO if the statement contradicts the views of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 40. The Sumerians were responsible for starting the recording of events."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=101;test=4;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=101;test=4;skill=WRITING;task_1",
+          "title": "Table and pie charts: Ashdown Museum visitors and satisfaction.",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=101;test=4;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe table below shows the numbers of visitors to Ashdown Museum during the year before and the year after it was refurbished. The charts show the result of surveys asking visitors how satisfied they were with their visit, during the same two periods.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nSee the original table and charts in the local source PDF on page 101."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=102;test=4;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=102;test=4;skill=WRITING;task_2",
+          "title": "Essay: economic progress vs other types of progress.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=102;test=4;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nMany governments think that economic progress is their most important goal. Some people, however, think that other types of progress are equally important for a country.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_1",
+          "title": "Topic: Names.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: Names\n\n- How did your parents choose your name(s)?\n- Does your name have any special meaning?\n- Is your name common or unusual in your country?\n- If you could change your name, would you? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_2",
+          "title": "Cue card: a TV documentary you watched.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe a TV documentary you watched that was particularly interesting.\n\nYou should say:\n- what the documentary was about\n- why you decided to watch it\n- what you learnt during the documentary\n\nand explain why the TV documentary was particularly interesting.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+          "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+          "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_3",
+          "title": "Discussion: TV programmes and TV advertising.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-9c0de2efd4c7d4dc",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 11\\Cambridge-IELTS-11-Academic.pdf",
+            "sourceSha256": "2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f",
+            "questionLocator": "pdf-page=103;test=4;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nDifferent types of TV programmes\n- What are the most popular kinds of TV programmes in your country? Why is this?\n- Do you think there are too many game shows on TV nowadays? Why?\n- Do you think TV is the main way for people to get the news in your country? What other ways are there?\n\nTV advertising\n- What types of products are advertised most often on TV?\n- Do you think that people pay attention to adverts on TV? Why do you think that is?\n- How important are regulations on TV advertising?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioHashes": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Transcribed from and visually verified against PDF pages 131-132; prompts verified against PDF pages 81-103.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

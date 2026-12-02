@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, Clock, GraduationCap } from 'lucide-react';
-import type { LessonRoadmapDetail, LessonRoadmapSummary, PracticeAttemptSnapshot, Skill } from '@ielts/shared';
+import type { LessonDetail, LessonLibrarySummary, LessonRoadmapSummary, PracticeAttemptSnapshot, Skill } from '@ielts/shared';
 import { api, useAppStore } from './store';
 import { MarkdownFeedback } from './MarkdownFeedback';
 import './LessonPage.css';
@@ -132,12 +132,14 @@ export function lessonPracticeAnswerInput(lessonId: string, exerciseId: string, 
 export default function LessonPage() {
   const [params, setParams] = useSearchParams();
   const [lessons, setLessons] = useState<LessonRoadmapSummary[]>([]);
-  const [detail, setDetail] = useState<LessonRoadmapDetail | null>(null);
+  const [libraryLessons, setLibraryLessons] = useState<LessonLibrarySummary[]>([]);
+  const [detail, setDetail] = useState<LessonDetail | null>(null);
   const [loading, setLoading] = useState(true);
   const [detailLoading, setDetailLoading] = useState(false);
   const [detailRetry, setDetailRetry] = useState(0);
   const [error, setError] = useState('');
   const [skill, setSkill] = useState('ALL');
+  const [statusFilter, setStatusFilter] = useState('ALL');
   const [search, setSearch] = useState('');
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [feedback, setFeedback] = useState<Record<string, PracticeAttemptSnapshot>>({});
@@ -146,6 +148,7 @@ export default function LessonPage() {
   const [completedSteps, setCompletedSteps] = useState<Record<number, boolean>>({});
   const submitPracticeAnswer = useAppStore((state) => state.submitPracticeAnswer);
   const selectedId = params.get('lesson');
+  const view = params.get('view') === 'library' ? 'library' : 'roadmap';
   const currentLessonId = useRef(selectedId);
   const readerRef = useRef<HTMLElement | null>(null);
   useLayoutEffect(() => { currentLessonId.current = selectedId; }, [selectedId]);
@@ -155,7 +158,12 @@ export default function LessonPage() {
     setLoading(true);
     setError('');
     try {
-      setLessons((await api<{ lessons: LessonRoadmapSummary[] }>('/api/v1/lessons')).lessons);
+      const [roadmapRes, libraryRes] = await Promise.all([
+        api<{ lessons: LessonRoadmapSummary[] }>('/api/v1/lessons'),
+        api<{ lessons: LessonLibrarySummary[] }>('/api/v1/lessons/library').catch(() => ({ lessons: [] })),
+      ]);
+      setLessons(roadmapRes.lessons);
+      setLibraryLessons(libraryRes.lessons);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : 'Không tải được lộ trình Lesson.');
     } finally {
@@ -185,7 +193,7 @@ export default function LessonPage() {
     const controller = new AbortController();
     setDetailLoading(true);
     setError('');
-    void api<LessonRoadmapDetail>(`/api/v1/lessons/${encodeURIComponent(selectedId)}`, { signal: controller.signal })
+    void api<LessonDetail>(`/api/v1/lessons/${encodeURIComponent(selectedId)}`, { signal: controller.signal })
       .then((value) => { if (!controller.signal.aborted) setDetail(value); })
       .catch((reason: unknown) => { if (!controller.signal.aborted) setError(reason instanceof Error ? reason.message : 'Không tải được bài học.'); })
       .finally(() => { if (!controller.signal.aborted) setDetailLoading(false); });
@@ -194,10 +202,20 @@ export default function LessonPage() {
 
   const visible = useMemo(() => lessons.filter((lesson) => lesson.roadmap.stage === stage && (skill === 'ALL' || lesson.skill === skill)
     && `${lesson.title} ${lesson.objectives.join(' ')}`.toLocaleLowerCase('vi').includes(search.toLocaleLowerCase('vi'))), [lessons, stage, skill, search]);
+  const visibleLibrary = useMemo(() => libraryLessons.filter((lesson) => (skill === 'ALL' || lesson.skill === skill)
+    && (statusFilter === 'ALL' || lesson.status === statusFilter)
+    && `${lesson.title} ${lesson.summary} ${lesson.sourceTitle} ${lesson.objectives.join(' ')}`.toLocaleLowerCase('vi').includes(search.toLocaleLowerCase('vi'))), [libraryLessons, skill, statusFilter, search]);
   const completed = lessons.filter((lesson) => lesson.status === 'COMPLETED').length;
+  const libraryCompleted = libraryLessons.filter((lesson) => lesson.status === 'COMPLETED').length;
   const progressPercent = lessons.length ? Math.round((completed / lessons.length) * 100) : 0;
   const next = lessons.find((lesson) => lesson.status !== 'COMPLETED');
   const open = (lesson: LessonRoadmapSummary) => setParams(lessonParamsFor(params, lesson.id, lesson.roadmap.stage));
+  const openLibrary = (lesson: LessonLibrarySummary) => {
+    const nextParams = new URLSearchParams(params);
+    nextParams.set('view', 'library');
+    nextParams.set('lesson', lesson.id);
+    setParams(nextParams);
+  };
 
   const stageStats = useMemo(() => stages.map((item) => {
     const stageLessons = lessons.filter((lesson) => lesson.roadmap.stage === item.id);
@@ -247,6 +265,7 @@ export default function LessonPage() {
       const result = await api<{ status: 'IN_PROGRESS' | 'COMPLETED' }>(`/api/v1/lessons/${detail.id}/progress`, { method: 'POST', body: JSON.stringify({ status }) });
       setDetail((current) => current?.id === detail.id ? { ...current, status: result.status } : current);
       setLessons((current) => current.map((lesson) => lesson.id === detail.id ? { ...lesson, status: result.status } : lesson));
+      setLibraryLessons((current) => current.map((lesson) => lesson.id === detail.id ? { ...lesson, status: result.status } : lesson));
     } catch (reason) {
       if (currentLessonId.current === detail.id) setError(reason instanceof Error ? reason.message : 'Không lưu được tiến độ Lesson.');
     } finally {
@@ -319,63 +338,143 @@ export default function LessonPage() {
 
       {!selectedId && !loading && (
         <>
-          <div className="lesson-stage-tabs" aria-label="Chặng lộ trình">
-            {stageStats.map((item) => (
-              <button key={item.id} aria-pressed={stage === item.id} onClick={() => setParams({ stage: String(item.id) })}>
-                <div className="lesson-stage-card-top">
-                  <span>CHẶNG {item.id}</span>
-                  <span className="lesson-stage-count mono">{item.done}/{item.total}</span>
-                </div>
-                <strong>{item.band}</strong>
-                <small>{item.title}</small>
-                <div className="lesson-stage-bar" aria-hidden="true">
-                  <span style={{ width: `${item.pct}%` }} />
-                </div>
-              </button>
-            ))}
+          <div className="lesson-filters" role="tablist" aria-label="Chế độ xem bài học">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={view === 'roadmap'}
+              className={`button ${view === 'roadmap' ? 'button-primary' : 'button-secondary'}`}
+              onClick={() => setParams({ stage: String(stage) })}
+            >
+              Lộ trình 5.0 → 7.0 ({lessons.length})
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={view === 'library'}
+              className={`button ${view === 'library' ? 'button-primary' : 'button-secondary'}`}
+              onClick={() => setParams({ view: 'library' })}
+            >
+              Thư viện chuyên sâu ({libraryCompleted}/{libraryLessons.length})
+            </button>
           </div>
-          <section className="lesson-stage-intro">
-            <h2>{stages[stage - 1]!.title}</h2>
-            <p>{stages[stage - 1]!.description}</p>
-          </section>
-          <div className="lesson-filters">
-            <label>
-              Kỹ năng
-              <select value={skill} onChange={(event) => setSkill(event.target.value)}>
-                <option value="ALL">Tất cả kỹ năng</option>
-                {Object.entries(skillNames).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-              </select>
-            </label>
-            <label>
-              Tìm bài
-              <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Tên bài hoặc mục tiêu…" type="search" />
-            </label>
-          </div>
-          <div className="lesson-module-list">
-            {visible.map((lesson) => (
-              <article key={lesson.id} className={`lesson-module ${statusClass(lesson.status)}`}>
-                <div className="lesson-module-number">{String(lesson.roadmap.order).padStart(2, '0')}</div>
-                <div className="lesson-module-copy">
-                  <div className="lesson-module-badges">
-                    <span className={`lesson-skill-pill lesson-skill-${lesson.skill.toLowerCase()}`}>{skillNames[lesson.skill]}</span>
-                    <span className={`lesson-status-pill ${statusClass(lesson.status)}`}>{statusLabel(lesson.status)}</span>
-                  </div>
-                  <h3>{lesson.title}</h3>
-                  <p>{lesson.objectives[0]}</p>
-                  <div className="lesson-module-meta">
-                    <span><Clock size={14} /> {lesson.roadmap.minutes} phút</span>
-                    <span>{lesson.exerciseCount} bài tập</span>
-                  </div>
-                </div>
-                <button className="button button-secondary" onClick={() => open(lesson)} aria-label={`Mở bài ${lesson.title}`}>
-                  {lesson.status === 'COMPLETED' ? <CheckCircle2 size={17} /> : <BookOpen size={17} />}
-                  <span>Mở bài</span>
-                </button>
-              </article>
-            ))}
-          </div>
-          {visible.length === 0 && (
-            <p className="empty-state">{lessons.length ? 'Không có bài phù hợp với bộ lọc.' : 'Kho Lesson chưa có module đã được duyệt.'}</p>
+          {view === 'roadmap' ? (
+            <>
+              <div className="lesson-stage-tabs" aria-label="Chặng lộ trình">
+                {stageStats.map((item) => (
+                  <button key={item.id} aria-pressed={stage === item.id} onClick={() => setParams({ stage: String(item.id) })}>
+                    <div className="lesson-stage-card-top">
+                      <span>CHẶNG {item.id}</span>
+                      <span className="lesson-stage-count mono">{item.done}/{item.total}</span>
+                    </div>
+                    <strong>{item.band}</strong>
+                    <small>{item.title}</small>
+                    <div className="lesson-stage-bar" aria-hidden="true">
+                      <span style={{ width: `${item.pct}%` }} />
+                    </div>
+                  </button>
+                ))}
+              </div>
+              <section className="lesson-stage-intro">
+                <h2>{stages[stage - 1]!.title}</h2>
+                <p>{stages[stage - 1]!.description}</p>
+              </section>
+              <div className="lesson-filters">
+                <label>
+                  Kỹ năng
+                  <select value={skill} onChange={(event) => setSkill(event.target.value)}>
+                    <option value="ALL">Tất cả kỹ năng</option>
+                    {Object.entries(skillNames).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                  </select>
+                </label>
+                <label>
+                  Tìm bài
+                  <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Tên bài hoặc mục tiêu…" type="search" />
+                </label>
+              </div>
+              <div className="lesson-module-list">
+                {visible.map((lesson) => (
+                  <article key={lesson.id} className={`lesson-module ${statusClass(lesson.status)}`}>
+                    <div className="lesson-module-number">{String(lesson.roadmap.order).padStart(2, '0')}</div>
+                    <div className="lesson-module-copy">
+                      <div className="lesson-module-badges">
+                        <span className={`lesson-skill-pill lesson-skill-${lesson.skill.toLowerCase()}`}>{skillNames[lesson.skill]}</span>
+                        <span className={`lesson-status-pill ${statusClass(lesson.status)}`}>{statusLabel(lesson.status)}</span>
+                      </div>
+                      <h3>{lesson.title}</h3>
+                      <p>{lesson.objectives[0]}</p>
+                      <div className="lesson-module-meta">
+                        <span><Clock size={14} /> {lesson.roadmap.minutes} phút</span>
+                        <span>{lesson.exerciseCount} bài tập</span>
+                      </div>
+                    </div>
+                    <button className="button button-secondary" onClick={() => open(lesson)} aria-label={`Mở bài ${lesson.title}`}>
+                      {lesson.status === 'COMPLETED' ? <CheckCircle2 size={17} /> : <BookOpen size={17} />}
+                      <span>Mở bài</span>
+                    </button>
+                  </article>
+                ))}
+              </div>
+              {visible.length === 0 && (
+                <p className="empty-state">{lessons.length ? 'Không có bài phù hợp với bộ lọc.' : 'Kho Lesson chưa có module đã được duyệt.'}</p>
+              )}
+            </>
+          ) : (
+            <>
+              <section className="lesson-stage-intro">
+                <h2>Thư viện bài học chuyên sâu</h2>
+                <p>Tổng hợp {libraryLessons.length} bài học kỹ năng và bài tập tự luyện từ kho tài liệu IELTS Academic.</p>
+              </section>
+              <div className="lesson-filters">
+                <label>
+                  Kỹ năng
+                  <select value={skill} onChange={(event) => setSkill(event.target.value)}>
+                    <option value="ALL">Tất cả kỹ năng</option>
+                    {Object.entries(skillNames).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                  </select>
+                </label>
+                <label>
+                  Trạng thái
+                  <select value={statusFilter} onChange={(event) => setStatusFilter(event.target.value)}>
+                    <option value="ALL">Tất cả trạng thái</option>
+                    <option value="NOT_STARTED">Chưa bắt đầu</option>
+                    <option value="IN_PROGRESS">Đang học</option>
+                    <option value="COMPLETED">Đã học</option>
+                  </select>
+                </label>
+                <label>
+                  Tìm bài
+                  <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Chủ đề, nguồn sách hoặc mục tiêu…" type="search" />
+                </label>
+              </div>
+              <div className="lesson-module-list">
+                {visibleLibrary.map((lesson, index) => (
+                  <article key={lesson.id} className={`lesson-module ${statusClass(lesson.status)}`}>
+                    <div className="lesson-module-number">{String(index + 1).padStart(2, '0')}</div>
+                    <div className="lesson-module-copy">
+                      <div className="lesson-module-badges">
+                        <span className={`lesson-skill-pill lesson-skill-${lesson.skill.toLowerCase()}`}>{skillNames[lesson.skill]}</span>
+                        <span className={`lesson-status-pill ${statusClass(lesson.status)}`}>{statusLabel(lesson.status)}</span>
+                      </div>
+                      <h3>{lesson.title}</h3>
+                      <p>{lesson.summary || lesson.objectives[0] || lesson.sourceTitle}</p>
+                      <div className="lesson-module-meta">
+                        <span><Clock size={14} /> {lesson.readingMinutes} phút</span>
+                        <span>{lesson.exerciseCount} bài tập</span>
+                        <span>{lesson.sourceTitle}</span>
+                      </div>
+                    </div>
+                    <button className="button button-secondary" onClick={() => openLibrary(lesson)} aria-label={`Mở bài ${lesson.title}`}>
+                      {lesson.status === 'COMPLETED' ? <CheckCircle2 size={17} /> : <BookOpen size={17} />}
+                      <span>Mở bài</span>
+                    </button>
+                  </article>
+                ))}
+              </div>
+              {visibleLibrary.length === 0 && (
+                <p className="empty-state">Không có bài học nào khớp với bộ lọc hiện tại.</p>
+              )}
+            </>
           )}
         </>
       )}
@@ -387,16 +486,20 @@ export default function LessonPage() {
               className="text-button lesson-back"
               onClick={() => {
                 const nextParams = new URLSearchParams(params);
-                nextParams.set('stage', String(detail?.roadmap.stage ?? stage));
+                if (detail?.roadmap) nextParams.set('stage', String(detail.roadmap.stage));
+                else if (view === 'library') nextParams.set('view', 'library');
+                else nextParams.set('stage', String(stage));
                 nextParams.delete('lesson');
                 setParams(nextParams);
               }}
             >
-              <ArrowLeft size={16} /> Trở về lộ trình
+              <ArrowLeft size={16} /> {detail?.roadmap ? 'Trở về lộ trình' : 'Trở về danh sách bài'}
             </button>
             {detail && (
               <span className="lesson-topbar-crumb muted small">
-                Chặng {detail.roadmap.stage} · {skillNames[detail.skill]} · {detail.roadmap.fromBand.toFixed(1)} → {detail.roadmap.toBand.toFixed(1)}
+                {detail.roadmap
+                  ? `Chặng ${detail.roadmap.stage} · ${skillNames[detail.skill]} · ${detail.roadmap.fromBand.toFixed(1)} → ${detail.roadmap.toBand.toFixed(1)}`
+                  : `Thư viện · ${skillNames[detail.skill]}${detail.sourceTitle ? ` · ${detail.sourceTitle}` : ''}`}
               </span>
             )}
           </div>
@@ -414,7 +517,7 @@ export default function LessonPage() {
                 <div>
                   <div className="lesson-module-badges">
                     <span className={`lesson-skill-pill lesson-skill-${detail.skill.toLowerCase()}`}>{skillNames[detail.skill]}</span>
-                    <span className="tag">{detail.roadmap.minutes} phút</span>
+                    <span className="tag">{detail.roadmap ? `${detail.roadmap.minutes} phút` : 'Chuyên sâu'}</span>
                   </div>
                   <h2 id="lesson-title">{detail.title}</h2>
                 </div>
@@ -472,7 +575,7 @@ export default function LessonPage() {
                     <ul className="lesson-objectives">
                       {detail.objectives.map((objective) => <li key={objective}>{objective}</li>)}
                     </ul>
-                    {detail.roadmap.prerequisites.length > 0 && (
+                    {detail.roadmap && detail.roadmap.prerequisites.length > 0 && (
                       <p className="muted small lesson-prereqs">
                         Nên học trước:{' '}
                         {detail.roadmap.prerequisites.map((id) => (
@@ -549,8 +652,8 @@ export default function LessonPage() {
               {phase === 'quiz' && (
                 <section key="quiz" className="lesson-phase-panel lesson-tab-panel" role="tabpanel" aria-label="Checkpoint và Quiz">
                   <section className="lesson-checkpoint">
-                    <h3>Checkpoint trước khi chuyển chặng</h3>
-                    <p>{detail.roadmap.checkpoint}</p>
+                    <h3>{detail.roadmap ? 'Checkpoint trước khi chuyển chặng' : 'Gợi ý luyện tập tiếp theo'}</h3>
+                    <p>{detail.roadmap ? detail.roadmap.checkpoint : 'Hoàn thành phần câu hỏi kiểm tra bên dưới và đối chiếu giải thích trước khi chuyển sang bài tiếp theo.'}</p>
                     <Link className="text-button" to={lessonCheckpointPath(detail.skill, params)}>
                       Luyện {skillNames[detail.skill]} trong Practice <ArrowRight size={15} />
                     </Link>

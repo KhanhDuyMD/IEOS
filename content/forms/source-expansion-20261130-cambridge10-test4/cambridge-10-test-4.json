@@ -1,0 +1,2732 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-10-test-4",
+  "title": "IELTS Compass Academic Mock 11 (Cambridge 10 Test 4, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-e7ed2fcba3681bff",
+      "rootId": "edmicro",
+      "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+      "relativePath": "Edmicro IELTS - Tài liệu học viên/Sách đề IELTS Cambridge/Cambridge 10/Cambridge IELTS 10.pdf",
+      "sha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+      "bytes": 31153367,
+      "catalogSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+      "pages": 178
+    },
+    "audioArchive": {
+      "sourceId": "src-01a0f93c81b9b57a",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 10\\Audio Cam 10.zip",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 10/Audio Cam 10.zip",
+      "sha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+      "bytes": 106076290,
+      "catalogSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+      "memberCountForTest4": 4,
+      "members": {
+        "1": {
+          "kind": "AUDIO",
+          "ref": "zip-member=IELTS 10 Test 4 Section 1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 10\\Audio Cam 10.zip",
+          "archiveSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+          "member": "IELTS 10 Test 4 Section 1.mp3",
+          "memberSha256": "718d0e60f5993069b31984201ac7fe57a67e57ad9fd5eb4f760959c5e5549e05",
+          "memberBytes": 6877998,
+          "memberCrc32": "af723b88",
+          "locator": "zip-member=IELTS 10 Test 4 Section 1.mp3",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 1.mp3"
+        },
+        "2": {
+          "kind": "AUDIO",
+          "ref": "zip-member=IELTS 10 Test 4 Section 2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 10\\Audio Cam 10.zip",
+          "archiveSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+          "member": "IELTS 10 Test 4 Section 2.mp3",
+          "memberSha256": "769158231df1b766639998d4d650070dc74d826d6d9c269bae574168b1a3de12",
+          "memberBytes": 6246243,
+          "memberCrc32": "09d01661",
+          "locator": "zip-member=IELTS 10 Test 4 Section 2.mp3",
+          "audioSourceId": "src-908a46496759ac10",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 2.mp3"
+        },
+        "3": {
+          "kind": "AUDIO",
+          "ref": "zip-member=IELTS 10 Test 4 Section 3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 10\\Audio Cam 10.zip",
+          "archiveSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+          "member": "IELTS 10 Test 4 Section 3.mp3",
+          "memberSha256": "c22d7ea54ce6fd0acdf3a6452dd8581c6fbbfca70e3e21145cd9fde220a1a703",
+          "memberBytes": 6913026,
+          "memberCrc32": "ad5771ab",
+          "locator": "zip-member=IELTS 10 Test 4 Section 3.mp3",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 3.mp3"
+        },
+        "4": {
+          "kind": "AUDIO",
+          "ref": "zip-member=IELTS 10 Test 4 Section 4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 10\\Audio Cam 10.zip",
+          "archiveSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+          "member": "IELTS 10 Test 4 Section 4.mp3",
+          "memberSha256": "c67bdad325135ddbeb1960649212cea1b7eb015d9061f44bb3212ed531540f4e",
+          "memberBytes": 7128198,
+          "memberCrc32": "acc75e4e",
+          "locator": "zip-member=IELTS 10 Test 4 Section 4.mp3",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 4.mp3"
+        }
+      }
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-68e5da4bacfcc4a2",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge10-test4/IELTS 10 Test 4 Section 1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 1.mp3",
+        "sha256": "718d0e60f5993069b31984201ac7fe57a67e57ad9fd5eb4f760959c5e5549e05",
+        "bytes": 6877998,
+        "archiveSourceId": "src-01a0f93c81b9b57a",
+        "archiveSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+        "member": "IELTS 10 Test 4 Section 1.mp3"
+      },
+      "2": {
+        "sourceId": "src-908a46496759ac10",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge10-test4/IELTS 10 Test 4 Section 2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 2.mp3",
+        "sha256": "769158231df1b766639998d4d650070dc74d826d6d9c269bae574168b1a3de12",
+        "bytes": 6246243,
+        "archiveSourceId": "src-01a0f93c81b9b57a",
+        "archiveSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+        "member": "IELTS 10 Test 4 Section 2.mp3"
+      },
+      "3": {
+        "sourceId": "src-c3cd0d7048d39d02",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge10-test4/IELTS 10 Test 4 Section 3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 3.mp3",
+        "sha256": "c22d7ea54ce6fd0acdf3a6452dd8581c6fbbfca70e3e21145cd9fde220a1a703",
+        "bytes": 6913026,
+        "archiveSourceId": "src-01a0f93c81b9b57a",
+        "archiveSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+        "member": "IELTS 10 Test 4 Section 3.mp3"
+      },
+      "4": {
+        "sourceId": "src-8aa5697d294ed32c",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge10-test4/IELTS 10 Test 4 Section 4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 4.mp3",
+        "sha256": "c67bdad325135ddbeb1960649212cea1b7eb015d9061f44bb3212ed531540f4e",
+        "bytes": 7128198,
+        "archiveSourceId": "src-01a0f93c81b9b57a",
+        "archiveSha256": "c9920a5bac7f23fec9fbeb621bfd9498c71fd825cc9eda99768e7302e4a83b37",
+        "member": "IELTS 10 Test 4 Section 4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-e7ed2fcba3681bff",
+    "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+    "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+    "listeningLocator": "pdf-page=158;test=4;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=159;test=4;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-68e5da4bacfcc4a2": {
+      "sourceId": "src-68e5da4bacfcc4a2",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 1.mp3",
+      "sha256": "718d0e60f5993069b31984201ac7fe57a67e57ad9fd5eb4f760959c5e5549e05",
+      "bytes": 6877998
+    },
+    "src-908a46496759ac10": {
+      "sourceId": "src-908a46496759ac10",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 2.mp3",
+      "sha256": "769158231df1b766639998d4d650070dc74d826d6d9c269bae574168b1a3de12",
+      "bytes": 6246243
+    },
+    "src-c3cd0d7048d39d02": {
+      "sourceId": "src-c3cd0d7048d39d02",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 3.mp3",
+      "sha256": "c22d7ea54ce6fd0acdf3a6452dd8581c6fbbfca70e3e21145cd9fde220a1a703",
+      "bytes": 6913026
+    },
+    "src-8aa5697d294ed32c": {
+      "sourceId": "src-8aa5697d294ed32c",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge10-test4\\IELTS 10 Test 4 Section 4.mp3",
+      "sha256": "c67bdad325135ddbeb1960649212cea1b7eb015d9061f44bb3212ed531540f4e",
+      "bytes": 7128198
+    }
+  },
+  "passages": {
+    "pdf-pages=89-90;test=4;reading-passage=1": {
+      "sourceId": "src-e7ed2fcba3681bff",
+      "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+      "sha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+      "pages": [
+        89,
+        90
+      ],
+      "locator": "pdf-pages=89-90;test=4;reading-passage=1"
+    },
+    "pdf-pages=93-94;test=4;reading-passage=2": {
+      "sourceId": "src-e7ed2fcba3681bff",
+      "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+      "sha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+      "pages": [
+        93,
+        94
+      ],
+      "locator": "pdf-pages=93-94;test=4;reading-passage=2"
+    },
+    "pdf-pages=98-99;test=4;reading-passage=3": {
+      "sourceId": "src-e7ed2fcba3681bff",
+      "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+      "sha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+      "pages": [
+        98,
+        99
+      ],
+      "locator": "pdf-pages=98-99;test=4;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=81;test=4;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-68e5da4bacfcc4a2",
+      "audioSourceId": "src-68e5da4bacfcc4a2",
+      "audioLocator": "zip-member=IELTS 10 Test 4 Section 1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 Pargetter",
+          "answer": "Pargetter",
+          "answerKeyText": "Pargetter",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Customer details\nQuestion 1. Name: Edith ______"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 East",
+          "answer": "East",
+          "answerKeyText": "East",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Customer details\nQuestion 2. Address: Flat 4, ______ Park Flats"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 library",
+          "answer": "library",
+          "answerKeyText": "library",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Customer details\nQuestion 3. (Behind the ______)"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=4",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "4 morning / mornings",
+          "answer": [
+            "morning",
+            "mornings"
+          ],
+          "answerKeyText": "morning / mornings",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Customer details\nQuestion 4. Best time to contact customer: during the ______"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 postbox",
+          "answer": "postbox",
+          "answerKeyText": "postbox",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Customer details\nQuestion 5. Where to park: opposite entrance next to the ______"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 prices",
+          "answer": "prices",
+          "answerKeyText": "prices",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=81;test=4;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Customer details\nQuestion 6. Needs full quote showing all the jobs and the ______"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 glass",
+          "answer": "glass",
+          "answerKeyText": "glass",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the table below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Work table\nQuestion 7. Kitchen — Replace the ______ in the door (Fix tomorrow)"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 cooker",
+          "answer": "cooker",
+          "answerKeyText": "cooker",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the table below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Work table\nQuestion 8. Kitchen — Paint wall above the ______"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 week",
+          "answer": "week",
+          "answerKeyText": "week",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the table below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Work table\nQuestion 9. Kitchen — Strip paint and plaster approximately one ______ in advance"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 fence",
+          "answer": "fence",
+          "answerKeyText": "fence",
+          "audioRef": "src-68e5da4bacfcc4a2",
+          "audioSourceId": "src-68e5da4bacfcc4a2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=82;test=4;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 4\n\nComplete the table below. Write ONE WORD ONLY for each answer.\n\nTHORNDYKE’S BUILDERS — Work table\nQuestion 10. Garden — One ______ needs replacing (end of garden)"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=83;test=4;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-908a46496759ac10",
+      "audioSourceId": "src-908a46496759ac10",
+      "audioLocator": "zip-member=IELTS 10 Test 4 Section 2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nMANHAM PORT\nQuestion 11. Why did a port originally develop at Manham?\n\nA. It was safe from enemy attack.\nB. It was convenient for river transport.\nC. It had a good position on the sea coast."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nMANHAM PORT\nQuestion 12. What caused Manham’s sudden expansion during the Industrial Revolution?\n\nA. the improvement in mining techniques\nB. the increase in demand for metals\nC. the discovery of tin in the area"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nMANHAM PORT\nQuestion 13. Why did rocks have to be sent away from Manham to be processed?\n\nA. shortage of fuel\nB. poor transport systems\nC. lack of skills among local people"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nMANHAM PORT\nQuestion 14. What happened when the port declined in the twentieth century?\n\nA. The workers went away.\nB. Traditional skills were lost.\nC. Buildings were used for new purposes."
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=83;test=4;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nMANHAM PORT\nQuestion 15. What did the Manham Trust hope to do?\n\nA. discover the location of the original port\nB. provide jobs for the unemployed\nC. rebuild the port complex"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 trains",
+          "answer": "trains",
+          "answerKeyText": "trains",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nComplete the table below. Write NO MORE THAN TWO WORDS for each answer.\n\nTourist attractions in Manham\nQuestion 16. copper mine — specially adapted miners’ ______ take visitors into the mountain"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 dark",
+          "answer": "dark",
+          "answerKeyText": "dark",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nComplete the table below. Write NO MORE THAN TWO WORDS for each answer.\n\nTourist attractions in Manham\nQuestion 17. copper mine — Advice: the mine is ______ and enclosed — unsuitable for children and animals"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 games",
+          "answer": "games",
+          "answerKeyText": "games",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nComplete the table below. Write NO MORE THAN TWO WORDS for each answer.\n\nTourist attractions in Manham\nQuestion 18. village school — classrooms and a special exhibition of ______"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 guided tour",
+          "answer": "guided tour",
+          "answerKeyText": "guided tour",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nComplete the table below. Write NO MORE THAN TWO WORDS for each answer.\n\nTourist attractions in Manham\nQuestion 19. village school — Advice: a ______ is recommended"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=20",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "20 ladder / ladders",
+          "answer": [
+            "ladder",
+            "ladders"
+          ],
+          "answerKeyText": "ladder / ladders",
+          "audioRef": "src-908a46496759ac10",
+          "audioSourceId": "src-908a46496759ac10",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=84;test=4;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 4\n\nComplete the table below. Write NO MORE THAN TWO WORDS for each answer.\n\nTourist attractions in Manham\nQuestion 20. ‘The George’ (old sailing ship) — Advice: children shouldn’t use the ______"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=85;test=4;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-c3cd0d7048d39d02",
+      "audioSourceId": "src-c3cd0d7048d39d02",
+      "audioLocator": "zip-member=IELTS 10 Test 4 Section 3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=21-22",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "21&22 IN EITHER ORDER: A, E",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L21",
+              "L22"
+            ],
+            "answers": [
+              "A",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=158;test=4;skill=LISTENING;questions=21-22"
+          },
+          "answerKeyText": "A, E",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=21-22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nQuestions 21 and 22\n\nChoose TWO letters, A–E. Give one letter for each of questions 21 and 22; the two letters may be entered in either order.\n\nQuestion 21 (of 21 and 22). Which TWO skills did Laura improve as a result of her work placement?\n\nA. communication\nB. design\nC. IT\nD. marketing\nE. organisation"
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=21-22",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "21&22 IN EITHER ORDER: A, E",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L21",
+              "L22"
+            ],
+            "answers": [
+              "A",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=158;test=4;skill=LISTENING;questions=21-22"
+          },
+          "answerKeyText": "A, E",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=21-22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nQuestions 21 and 22\n\nChoose TWO letters, A–E. Give one letter for each of questions 21 and 22; the two letters may be entered in either order.\n\nQuestion 22 (of 21 and 22). Which TWO skills did Laura improve as a result of her work placement?\n\nA. communication\nB. design\nC. IT\nD. marketing\nE. organisation"
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L23",
+              "L24"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=158;test=4;skill=LISTENING;questions=23-24"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=23-24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Give one letter for each of questions 23 and 24; the two letters may be entered in either order.\n\nQuestion 23 (of 23 and 24). Which TWO immediate benefits did the company get from Laura’s work placement?\n\nA. updates for its software\nB. cost savings\nC. an improved image\nD. new clients\nE. a growth in sales"
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=23-24",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "23&24 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L23",
+              "L24"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=158;test=4;skill=LISTENING;questions=23-24"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=85;test=4;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=23-24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nQuestions 23 and 24\n\nChoose TWO letters, A–E. Give one letter for each of questions 23 and 24; the two letters may be entered in either order.\n\nQuestion 24 (of 23 and 24). Which TWO immediate benefits did the company get from Laura’s work placement?\n\nA. updates for its software\nB. cost savings\nC. an improved image\nD. new clients\nE. a growth in sales"
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat source of information should Tim use at each of the following stages of the work placement? Choose SIX answers from the box and write the correct letter, A–G, next to questions 25–30.\n\nSources of information\nA. company manager\nB. company’s personnel department\nC. personal tutor\nD. psychology department\nE. mentor\nF. university careers officer\nG. internet\n\nStages of the work placement procedure\nQuestion 25. obtaining booklet"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat source of information should Tim use at each of the following stages of the work placement? Choose SIX answers from the box and write the correct letter, A–G, next to questions 25–30.\n\nSources of information\nA. company manager\nB. company’s personnel department\nC. personal tutor\nD. psychology department\nE. mentor\nF. university careers officer\nG. internet\n\nStages of the work placement procedure\nQuestion 26. discussing options"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat source of information should Tim use at each of the following stages of the work placement? Choose SIX answers from the box and write the correct letter, A–G, next to questions 25–30.\n\nSources of information\nA. company manager\nB. company’s personnel department\nC. personal tutor\nD. psychology department\nE. mentor\nF. university careers officer\nG. internet\n\nStages of the work placement procedure\nQuestion 27. getting updates"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat source of information should Tim use at each of the following stages of the work placement? Choose SIX answers from the box and write the correct letter, A–G, next to questions 25–30.\n\nSources of information\nA. company manager\nB. company’s personnel department\nC. personal tutor\nD. psychology department\nE. mentor\nF. university careers officer\nG. internet\n\nStages of the work placement procedure\nQuestion 28. responding to invitation for interview"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat source of information should Tim use at each of the following stages of the work placement? Choose SIX answers from the box and write the correct letter, A–G, next to questions 25–30.\n\nSources of information\nA. company manager\nB. company’s personnel department\nC. personal tutor\nD. psychology department\nE. mentor\nF. university careers officer\nG. internet\n\nStages of the work placement procedure\nQuestion 29. informing about outcome of interview"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-c3cd0d7048d39d02",
+          "audioSourceId": "src-c3cd0d7048d39d02",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=86;test=4;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 4\n\nWhat source of information should Tim use at each of the following stages of the work placement? Choose SIX answers from the box and write the correct letter, A–G, next to questions 25–30.\n\nSources of information\nA. company manager\nB. company’s personnel department\nC. personal tutor\nD. psychology department\nE. mentor\nF. university careers officer\nG. internet\n\nStages of the work placement procedure\nQuestion 30. requesting a reference"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=87;test=4;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-8aa5697d294ed32c",
+      "audioSourceId": "src-8aa5697d294ed32c",
+      "audioLocator": "zip-member=IELTS 10 Test 4 Section 4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nChoose the correct letter, A, B or C.\n\nNanotechnology: technology on a small scale\nQuestion 31. The speaker says that one problem with nanotechnology is that\n\nA. it could threaten our way of life.\nB. it could be used to spy on people.\nC. it is misunderstood by the public."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nChoose the correct letter, A, B or C.\n\nNanotechnology: technology on a small scale\nQuestion 32. According to the speaker, some scientists believe that nano-particles\n\nA. should be restricted to secure environments.\nB. should be used with more caution.\nC. should only be developed for essential products."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=87;test=4;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nChoose the correct letter, A, B or C.\n\nNanotechnology: technology on a small scale\nQuestion 33. In the speaker’s opinion, research into nanotechnology\n\nA. has yet to win popular support.\nB. could be seen as unethical.\nC. ought to be continued."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=34",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "34 metal / metals",
+          "answer": [
+            "metal",
+            "metals"
+          ],
+          "answerKeyText": "metal / metals",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nUses of Nanotechnology — Transport\nQuestion 34. Nanotechnology could allow the development of stronger ______."
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 space",
+          "answer": "space",
+          "answerKeyText": "space",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nUses of Nanotechnology — Transport\nQuestion 35. ______ travel will be made available to the masses."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 memory",
+          "answer": "memory",
+          "answerKeyText": "memory",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nUses of Nanotechnology — Technology\nQuestion 36. Computers will be even smaller, faster, and will have a greater ______."
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 solar",
+          "answer": "solar",
+          "answerKeyText": "solar",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nUses of Nanotechnology — Technology\nQuestion 37. ______ energy will become more affordable."
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 oil",
+          "answer": "oil",
+          "answerKeyText": "oil",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nUses of Nanotechnology — The Environment\nQuestion 38. Pollutants such as ______ could be removed from water more easily."
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 waste",
+          "answer": "waste",
+          "answerKeyText": "waste",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nUses of Nanotechnology — The Environment\nQuestion 39. There will be no ______ from manufacturing."
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 tests",
+          "answer": "tests",
+          "answerKeyText": "tests",
+          "audioRef": "src-8aa5697d294ed32c",
+          "audioSourceId": "src-8aa5697d294ed32c",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=88;test=4;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=158;test=4;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nUses of Nanotechnology — Health and Medicine\nQuestion 40. Analysis of medical ______ will be speeded up."
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=89-90;test=4;skill=READING;passage=1",
+      "passageRef": "pdf-pages=89-90;test=4;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 spread",
+          "answer": "spread",
+          "answerKeyText": "spread",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nComplete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nWildfires\nQuestion 1. Characteristics of wildfires and wildfire conditions today compared to the past — movement: [1] ______ more unpredictably"
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=2",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "2 10 times / ten times / 10 / ten",
+          "answer": [
+            "10 times",
+            "ten times",
+            "10",
+            "ten"
+          ],
+          "answerKeyText": "10 times / ten times / 10 / ten",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nComplete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nWildfires\nQuestion 2. Characteristics of wildfires and wildfire conditions today compared to the past — size of fires: [2] ______ greater on average than two decades ago"
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 below",
+          "answer": "below",
+          "answerKeyText": "below",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nComplete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nWildfires\nQuestion 3. Reasons wildfires cause more damage today compared to the past — rainfall: [3] ______ average"
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 fuel",
+          "answer": "fuel",
+          "answerKeyText": "fuel",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nComplete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nWildfires\nQuestion 4. Reasons wildfires cause more damage today compared to the past — more brush to act as [4] ______"
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 seasons",
+          "answer": "seasons",
+          "answerKeyText": "seasons",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nComplete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nWildfires\nQuestion 5. Reasons wildfires cause more damage today compared to the past — extended fire [5] ______"
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=6",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "6 homes / housing",
+          "answer": [
+            "homes",
+            "housing"
+          ],
+          "answerKeyText": "homes / housing",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nComplete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer. Write your answers in boxes 1–6 on your answer sheet.\n\nWildfires\nQuestion 6. Reasons wildfires cause more damage today compared to the past — more building of [6] ______ in vulnerable places"
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 7. The amount of open space in California has diminished over the last ten years."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 8. Many experts believe California has made little progress in readying itself to fight fires."
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 9. Personnel in the past have been criticised for mishandling fire containment."
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 10. California has replaced a range of firefighting tools."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 11. More firefighters have been hired to improve fire-fighting capacity."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 12. Citizens and government groups disapprove of the efforts of different states and agencies working together."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=89-90;test=4;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — The megafires of California\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 7–13 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 13. Randy Jacobs believes that loss of life from fires will continue at the same levels, despite changes made."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=93-94;test=4;skill=READING;passage=2",
+      "passageRef": "pdf-pages=93-94;test=4;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=14",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "14 transformation / change",
+          "answer": [
+            "transformation",
+            "change"
+          ],
+          "answerKeyText": "transformation / change",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 14–18 on your answer sheet.\n\nPsychologists have traditionally believed that a personality [14] ______ was impossible and that by a [15] ______ a person’s character tends to be fixed. This is not true according to positive psychologists, who say that our personal qualities can be seen as habitual behaviour. One of the easiest qualities to acquire is [16] ______. However, regardless of the quality, it is necessary to learn a wide variety of different [17] ______ in order for a new quality to develop; for example, a person must understand and feel some [18] ______ in order to increase their happiness.\n\nQuestion 14. Write the answer for gap [14]."
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 young age",
+          "answer": "young age",
+          "answerKeyText": "young age",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 14–18 on your answer sheet.\n\nPsychologists have traditionally believed that a personality [14] ______ was impossible and that by a [15] ______ a person’s character tends to be fixed. This is not true according to positive psychologists, who say that our personal qualities can be seen as habitual behaviour. One of the easiest qualities to acquire is [16] ______. However, regardless of the quality, it is necessary to learn a wide variety of different [17] ______ in order for a new quality to develop; for example, a person must understand and feel some [18] ______ in order to increase their happiness.\n\nQuestion 15. Write the answer for gap [15]."
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 optimism",
+          "answer": "optimism",
+          "answerKeyText": "optimism",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 14–18 on your answer sheet.\n\nPsychologists have traditionally believed that a personality [14] ______ was impossible and that by a [15] ______ a person’s character tends to be fixed. This is not true according to positive psychologists, who say that our personal qualities can be seen as habitual behaviour. One of the easiest qualities to acquire is [16] ______. However, regardless of the quality, it is necessary to learn a wide variety of different [17] ______ in order for a new quality to develop; for example, a person must understand and feel some [18] ______ in order to increase their happiness.\n\nQuestion 16. Write the answer for gap [16]."
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=17",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "17 skills / techniques",
+          "answer": [
+            "skills",
+            "techniques"
+          ],
+          "answerKeyText": "skills / techniques",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 14–18 on your answer sheet.\n\nPsychologists have traditionally believed that a personality [14] ______ was impossible and that by a [15] ______ a person’s character tends to be fixed. This is not true according to positive psychologists, who say that our personal qualities can be seen as habitual behaviour. One of the easiest qualities to acquire is [16] ______. However, regardless of the quality, it is necessary to learn a wide variety of different [17] ______ in order for a new quality to develop; for example, a person must understand and feel some [18] ______ in order to increase their happiness.\n\nQuestion 17. Write the answer for gap [17]."
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=95;test=4;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=18",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "18 negative emotions / negative feelings / feelings",
+          "answer": [
+            "negative emotions",
+            "negative feelings",
+            "feelings"
+          ],
+          "answerKeyText": "negative emotions / negative feelings / feelings",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=95;test=4;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 14–18 on your answer sheet.\n\nPsychologists have traditionally believed that a personality [14] ______ was impossible and that by a [15] ______ a person’s character tends to be fixed. This is not true according to positive psychologists, who say that our personal qualities can be seen as habitual behaviour. One of the easiest qualities to acquire is [16] ______. However, regardless of the quality, it is necessary to learn a wide variety of different [17] ______ in order for a new quality to develop; for example, a person must understand and feel some [18] ______ in order to increase their happiness.\n\nQuestion 18. Write the answer for gap [18]."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=96;test=4;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=96;test=4;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nLook at the following statements (Questions 19–22) and the list of people below.\nMatch each statement with the correct person, A–G.\nWrite the correct letter, A–G, in boxes 19–22 on your answer sheet.\n\nList of People\nA. Christopher Peterson\nB. David Fajgenbaum\nC. Suzanne Segerstrom\nD. Tanya Streeter\nE. Todd Kashdan\nF. Kenneth Pedeleose\nG. Cynthia Pury\n\nQuestion 19. People must accept that they do not know much when first trying something new."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=96;test=4;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=96;test=4;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nLook at the following statements (Questions 19–22) and the list of people below.\nMatch each statement with the correct person, A–G.\nWrite the correct letter, A–G, in boxes 19–22 on your answer sheet.\n\nList of People\nA. Christopher Peterson\nB. David Fajgenbaum\nC. Suzanne Segerstrom\nD. Tanya Streeter\nE. Todd Kashdan\nF. Kenneth Pedeleose\nG. Cynthia Pury\n\nQuestion 20. It is important for people to actively notice when good things happen."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=96;test=4;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=96;test=4;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nLook at the following statements (Questions 19–22) and the list of people below.\nMatch each statement with the correct person, A–G.\nWrite the correct letter, A–G, in boxes 19–22 on your answer sheet.\n\nList of People\nA. Christopher Peterson\nB. David Fajgenbaum\nC. Suzanne Segerstrom\nD. Tanya Streeter\nE. Todd Kashdan\nF. Kenneth Pedeleose\nG. Cynthia Pury\n\nQuestion 21. Courage can be learned once its origins in a sense of responsibility are understood."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=96;test=4;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=96;test=4;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nLook at the following statements (Questions 19–22) and the list of people below.\nMatch each statement with the correct person, A–G.\nWrite the correct letter, A–G, in boxes 19–22 on your answer sheet.\n\nList of People\nA. Christopher Peterson\nB. David Fajgenbaum\nC. Suzanne Segerstrom\nD. Tanya Streeter\nE. Todd Kashdan\nF. Kenneth Pedeleose\nG. Cynthia Pury\n\nQuestion 22. It is possible to overcome shyness when faced with the need to speak in public."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nReading Passage 2 has eight sections, A–H.\nWhich section contains the following information?\nWrite the correct letter, A–H, in boxes 23–26 on your answer sheet.\n\nQuestion 23. a mention of how rational thinking enabled someone to achieve physical goals"
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nReading Passage 2 has eight sections, A–H.\nWhich section contains the following information?\nWrite the correct letter, A–H, in boxes 23–26 on your answer sheet.\n\nQuestion 24. an account of how someone overcame a sad experience"
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nReading Passage 2 has eight sections, A–H.\nWhich section contains the following information?\nWrite the correct letter, A–H, in boxes 23–26 on your answer sheet.\n\nQuestion 25. a description of how someone decided to rethink their academic career path"
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=97;test=4;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "passageLocator": "pdf-pages=93-94;test=4;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=97;test=4;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Second nature\n\nReading Passage 2 has eight sections, A–H.\nWhich section contains the following information?\nWrite the correct letter, A–H, in boxes 23–26 on your answer sheet.\n\nQuestion 26. an example of how someone risked his career out of a sense of duty"
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=98-99;test=4;skill=READING;passage=3",
+      "passageRef": "pdf-pages=98-99;test=4;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–31 on your answer sheet.\n\nWhen evolution runs backwards\nQuestion 27. When discussing the theory developed by Louis Dollo, the writer says that\n\nA. it was immediately referred to as Dollo’s law.\nB. it supported the possibility of evolutionary throwbacks.\nC. it was modified by biologists in the early twentieth century.\nD. it was based on many years of research."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–31 on your answer sheet.\n\nWhen evolution runs backwards\nQuestion 28. The humpback whale caught off Vancouver Island is mentioned because of\n\nA. the exceptional size of its body.\nB. the way it exemplifies Dollo’s law.\nC. the amount of local controversy it caused.\nD. the reason given for its unusual features."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–31 on your answer sheet.\n\nWhen evolution runs backwards\nQuestion 29. What is said about ‘silent genes’?\n\nA. Their numbers vary according to species.\nB. Raff disagreed with the use of the term.\nC. They could lead to the re-emergence of certain characteristics.\nD. They can have an unlimited life span."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–31 on your answer sheet.\n\nWhen evolution runs backwards\nQuestion 30. The writer mentions the mole salamander because\n\nA. it exemplifies what happens in the development of most amphibians.\nB. it suggests that Raff’s theory is correct.\nC. it has lost and regained more than one ability.\nD. its ancestors have become the subject of extensive research."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=100;test=4;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=100;test=4;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 27–31 on your answer sheet.\n\nWhen evolution runs backwards\nQuestion 31. Which of the following does Wagner claim?\n\nA. Members of the Bachia lizard family have lost and regained certain features several times.\nB. Evidence shows that the evolution of the Bachia lizard is due to the environment.\nC. His research into South American lizards supports Raff’s assertions.\nD. His findings will apply to other species of South American lizards."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nComplete each sentence with the correct ending, A–G, below.\nWrite the correct letter, A–G, in boxes 32–36 on your answer sheet.\n\nA. the question of how certain long-lost traits could reappear.\nB. the occurrence of a particular feature in different species.\nC. parallels drawn between behaviour and appearance.\nD. the continued existence of certain genetic information.\nE. the doubts felt about evolutionary throwbacks.\nF. the possibility of evolution being reversible.\nG. Dollo’s findings and the convictions held by Lombroso.\n\nQuestion 32. For a long time biologists rejected"
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nComplete each sentence with the correct ending, A–G, below.\nWrite the correct letter, A–G, in boxes 32–36 on your answer sheet.\n\nA. the question of how certain long-lost traits could reappear.\nB. the occurrence of a particular feature in different species.\nC. parallels drawn between behaviour and appearance.\nD. the continued existence of certain genetic information.\nE. the doubts felt about evolutionary throwbacks.\nF. the possibility of evolution being reversible.\nG. Dollo’s findings and the convictions held by Lombroso.\n\nQuestion 33. Opposing views on evolutionary throwbacks are represented by"
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nComplete each sentence with the correct ending, A–G, below.\nWrite the correct letter, A–G, in boxes 32–36 on your answer sheet.\n\nA. the question of how certain long-lost traits could reappear.\nB. the occurrence of a particular feature in different species.\nC. parallels drawn between behaviour and appearance.\nD. the continued existence of certain genetic information.\nE. the doubts felt about evolutionary throwbacks.\nF. the possibility of evolution being reversible.\nG. Dollo’s findings and the convictions held by Lombroso.\n\nQuestion 34. Examples of evolutionary throwbacks have led to"
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nComplete each sentence with the correct ending, A–G, below.\nWrite the correct letter, A–G, in boxes 32–36 on your answer sheet.\n\nA. the question of how certain long-lost traits could reappear.\nB. the occurrence of a particular feature in different species.\nC. parallels drawn between behaviour and appearance.\nD. the continued existence of certain genetic information.\nE. the doubts felt about evolutionary throwbacks.\nF. the possibility of evolution being reversible.\nG. Dollo’s findings and the convictions held by Lombroso.\n\nQuestion 35. The shark and killer whale are mentioned to exemplify"
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nComplete each sentence with the correct ending, A–G, below.\nWrite the correct letter, A–G, in boxes 32–36 on your answer sheet.\n\nA. the question of how certain long-lost traits could reappear.\nB. the occurrence of a particular feature in different species.\nC. parallels drawn between behaviour and appearance.\nD. the continued existence of certain genetic information.\nE. the doubts felt about evolutionary throwbacks.\nF. the possibility of evolution being reversible.\nG. Dollo’s findings and the convictions held by Lombroso.\n\nQuestion 36. One explanation for the findings of Wagner’s research is"
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 37–40 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 37. Wagner was the first person to do research on South American lizards."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 37–40 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 38. Wagner believes that Bachia lizards with toes had toeless ancestors."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 37–40 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 39. The temporary occurrence of long-lost traits in embryos is rare."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=101;test=4;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=98-99;test=4;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=101;test=4;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=159;test=4;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — When evolution runs backwards\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 37–40 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 40. Evolutionary throwbacks might be caused by developmental problems in the womb."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=102;test=4;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=102;test=4;skill=WRITING;task_1",
+          "title": "Diagrams: the life cycle of the salmon.",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=102;test=4;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe diagrams below show the life cycle of a species of large fish called the salmon.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nStages shown: upper river (slow moving) -> salmon eggs beneath small stones among reeds (approx 5–6 months) -> ‘fry’ (3–8 cm) -> lower river (fast flowing, approx 4 years) -> ‘smolt’ (12–15 cm) -> open sea (approx 5 years) -> ‘adult salmon’ (70–76 cm) returning to upper river to spawn.\n\nSee the original diagrams in the local source PDF on page 102."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=103;test=4;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=103;test=4;skill=WRITING;task_2",
+          "title": "Essay: museums charging for admission vs free entry.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=103;test=4;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nMany museums charge for admission while others are free.\n\nDo you think the advantages of charging people for admission to museums outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_1",
+          "title": "Topic: School.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: School\n\n- Did you go to secondary/high school near to where you lived? [Why/Why not?]\n- What did you like about your secondary/high school? [Why?]\n- Tell me about anything you didn’t like at your school.\n- How do you think your school could be improved? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_2",
+          "title": "Cue card: something you don’t have now but would really like to own in the future.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe something you don’t have now but would really like to own in the future.\n\nYou should say:\n- what this thing is\n- how long you have wanted to own it\n- where you first saw it\n\nand explain why you would like to own it.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-e7ed2fcba3681bff",
+          "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+          "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+          "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_3",
+          "title": "Discussion: owning things; possessions and society.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-e7ed2fcba3681bff",
+            "sourcePath": "D:\\Edmicro IELTS\\Edmicro IELTS - Tài liệu học viên\\Sách đề IELTS Cambridge\\Cambridge 10\\Cambridge IELTS 10.pdf",
+            "sourceSha256": "67ce9f7e00454d45b49355033669cb55e4d2851be9630fdffb1bc6e37e3a9733",
+            "questionLocator": "pdf-page=104;test=4;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nOwning things\n- What types of things do young people in your country most want to own today? Why is this?\n- Why do some people feel they need to own things?\n- Do you think that owning lots of things makes people happy? Why?\n\nPossessions and society\n- Do you think television and films can make people want to get new possessions? Why do they have this effect?\n- Are there any benefits to society of people wanting to get new possessions? Why do you think this is?\n- Do you think people will consider that having lots of possessions is a sign of success in the future? Why?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioArchiveAndMemberHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 158-159; prompts transcribed from PDF pages 81-104.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

@@ -43,7 +43,7 @@ pnpm run build
 
 ## Phạm vi
 
-Đã triển khai: hồ sơ học tập cục bộ, lưu trữ SQLite, lớp trừu tượng AI provider, bảng điều khiển, kế hoạch học thích ứng, luyện tập 6 kỹ năng, Lộ trình bài học Band 5.0–7.0 (`/lessons`), vòng lặp bài học/bài tập đã import, bài kiểm tra đầu vào Diagnostic, thi thử Academic Mock (Mock 1–4) kèm chấm điểm cặp không theo thứ tự `PAIR_IN_EITHER_ORDER`, chấm Writing Task 2 nhiều bản nháp, Speaking qua trình duyệt & Whisper STT cục bộ, YouTube Shadowing, chat Tutor RAG, log agent có cấu trúc, sổ tay lỗi sai, lịch sử tiến độ và Cài đặt (gồm giao diện Sáng/Tối).
+Đã triển khai: hồ sơ học tập cục bộ, lưu trữ SQLite, lớp trừu tượng AI provider, bảng điều khiển, kế hoạch học thích ứng, luyện tập 6 kỹ năng, Lộ trình bài học Band 5.0–7.0 (`/lessons`), vòng lặp bài học/bài tập đã import, bài kiểm tra đầu vào Diagnostic, thi thử Academic Mock (Mock 1–16) kèm chấm điểm cặp không theo thứ tự `PAIR_IN_EITHER_ORDER`, chấm Writing Task 2 nhiều bản nháp, Speaking qua trình duyệt & Whisper STT cục bộ, YouTube Shadowing, chat Tutor RAG, log agent có cấu trúc, sổ tay lỗi sai, lịch sử tiến độ và Cài đặt (gồm giao diện Sáng/Tối).
 
 Tạm hoãn: semantic embeddings, nạp toàn bộ kho đề Cambridge mở rộng và tùy chọn chấm Writing Examiner tự động bên trong bài thi Mock.
 

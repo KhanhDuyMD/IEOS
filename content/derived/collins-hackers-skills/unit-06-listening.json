@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "hackers-unit06-listening-note-form-table",
+  "title": "Listening Strategy: Note, Form, and Table Completion",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Enforcing word/number limits, predicting grammar and units, and navigating table headers",
+  "objectives": [
+    "Check the exact word and number limit (e.g., ONE WORD AND/OR A NUMBER) before listening and trim unnecessary articles.",
+    "Predict the part of speech, unit, or category needed in each blank from surrounding notes or table headers.",
+    "Avoid common spelling, singular/plural, and date/currency formatting errors."
+  ],
+  "concepts": [
+    {
+      "name": "Word limits are strict—no extra words",
+      "explanation": "If the instruction says 'NO MORE THAN TWO WORDS AND/OR A NUMBER', writing three words makes the answer automatically wrong, even if the core noun is right."
+    },
+    {
+      "name": "Predict part of speech and unit before the audio starts",
+      "explanation": "Look at prepositions, articles, and column headers around each gap. For example, 'Fee: £___' predicts a number, while 'Bring a ___' predicts a singular countable noun."
+    },
+    {
+      "name": "Follow table rows and columns in order",
+      "explanation": "In Table Completion, questions are numbered in the exact order you will hear them—usually across a row from left to right—and column headers tell you the exact category to listen for."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Read the bold word/number limit at the top of the completion task before looking at the gaps."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice predicting word type (noun, adjective, number, postcode) and units from note/table cues."},
+    {"type": "guided", "minutes": 6, "instruction": "Trim candidate answers to fit strict word limits without losing the required meaning."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the four original MCQs on word limits, gap prediction, spelling/plurality, and table navigation."},
+    {"type": "review", "minutes": 3, "instruction": "Check that every answer matches the grammar of the note and omits duplicated words already printed after the blank."}
+  ],
+  "exercises": [
+    {
+      "id": "ch-u06-01",
+      "type": "mcq",
+      "prompt": "Instruction: 'Write ONE WORD AND/OR A NUMBER for each answer.' Note line: 'Deposit required: ___ (refundable)'. You hear: 'You'll need to leave a forty-five-pound deposit, which we refund on return.' What should you write?",
+      "options": [
+        "45 pounds",
+        "forty-five pounds deposit",
+        "a 45 pound",
+        "45 pounds refundable"
+      ],
+      "answer": "45 pounds",
+      "explanation": "'45 pounds' is one number plus one word, whereas the other options either exceed the limit or repeat words ('deposit', 'refundable') already printed on the form.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Form Completion · strict word and number limit",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 44–59 (Chapter 02 Note/Form Completion); word/number limit compliance reference only. Prompt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against ONE WORD AND/OR A NUMBER rules."
+        },
+        "explanation": "Only '45 pounds' fits ONE WORD AND/OR A NUMBER without duplicating printed words."
+      }
+    },
+    {
+      "id": "ch-u06-02",
+      "type": "mcq",
+      "prompt": "You see this line in Note Completion: 'Workshop participants must wear ___ shoes.' Before the audio begins, what should you predict for the blank?",
+      "options": [
+        "An adjective or noun modifier describing a type of shoe (e.g., 'waterproof' or 'flat')",
+        "A person's full surname",
+        "A telephone extension number",
+        "A plural verb in the past tense"
+      ],
+      "answer": "An adjective or noun modifier describing a type of shoe (e.g., 'waterproof' or 'flat')",
+      "explanation": "Because 'shoes' already follows the blank after the verb 'wear', the missing word must modify 'shoes'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Note Completion · predicting word type",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 44–59 (Chapter 02 Note/Form Completion); predicting part of speech from context reference only. Example and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against syntactic context in the note line."
+        },
+        "explanation": "The position before the noun 'shoes' requires a modifier."
+      }
+    },
+    {
+      "id": "ch-u06-03",
+      "type": "mcq",
+      "prompt": "In a Table Completion task with columns [Facility | Location | Opening Hours | Note], Question 14 sits in the [Location] column for 'Climbing Wall'. The speaker says: 'The climbing wall opens at 7 a.m., right behind the swimming pool, though helmets are required.' What should you listen for and write for Q14?",
+      "options": [
+        "The location phrase ('behind the swimming pool' / 'swimming pool' depending on word limit)",
+        "The opening time ('7 a.m.')",
+        "The safety rule ('helmets')",
+        "The facility name ('Climbing Wall')"
+      ],
+      "answer": "The location phrase ('behind the swimming pool' / 'swimming pool' depending on word limit)",
+      "explanation": "Matching the column header ([Location]) prevents you from writing a time or safety note that belongs in another column.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Table Completion · using column headers",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 60–71 (Chapter 03 Table Completion); aligning gap with row/column headers reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the table column header in this item."
+        },
+        "explanation": "Column [Location] requires the place reference, not the time or equipment rule."
+      }
+    },
+    {
+      "id": "ch-u06-04",
+      "type": "mcq",
+      "prompt": "Instruction: 'Write ONE WORD ONLY.' Note line: 'Maximum group size: 12 ___; bring a notebook.' Audio: 'We cap each tour at twelve visitors, and everyone needs a notebook.' Which answer is marked correct?",
+      "options": [
+        "visitors",
+        "visitor",
+        "12 visitors",
+        "twelve visitors"
+      ],
+      "answer": "visitors",
+      "explanation": "'12' is already printed before the blank, and '12' requires a plural noun ('visitors'); writing '12 visitors' or 'twelve visitors' breaks the ONE WORD ONLY limit and duplicates '12'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Note Completion · plurality and avoiding duplicated numbers",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 44–59 (Chapter 02 Note/Form Completion); plural accuracy and avoiding repeated printed words reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against ONE WORD ONLY and plural agreement with '12'."
+        },
+        "explanation": "Only 'visitors' satisfies ONE WORD ONLY and agrees with '12'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=PDF pp. 44–71 (Chapters 02–03 Note/Form & Table Completion). Word/number limits, gap-type prediction, column-header alignment, and plural/duplication checks used as pedagogical reference only. All lesson wording, snippets, options, and answer keys are original; no source scripts or test items were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

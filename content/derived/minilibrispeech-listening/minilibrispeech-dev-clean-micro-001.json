@@ -4,14 +4,29 @@
   "title": "Micro-listening: A direct question",
   "level": "Single-utterance listening practice",
   "practiceOnly": true,
-  "skills": ["LISTENING"],
+  "skills": [
+    "LISTENING"
+  ],
   "topic": "Narrated fiction; dialogue",
   "objectives": [
     "Identify the addressee named in one source-verified audiobook utterance."
   ],
   "steps": [
-    { "type": "independent", "instruction": "Listen to the complete clip once and answer the detail question." },
-    { "type": "review", "instruction": "Replay the clip and verify the answer against the utterance anchor." }
+    {
+      "type": "recall",
+      "instruction": "Preview the question options to see what speech act is tested.",
+      "minutes": 2
+    },
+    {
+      "type": "guided",
+      "instruction": "Listen for clause boundaries and question intonation.",
+      "minutes": 4
+    },
+    {
+      "type": "review",
+      "instruction": "Verify the target phrase in the transcript.",
+      "minutes": 3
+    }
   ],
   "exercises": [
     {
@@ -54,7 +69,9 @@
     }
   ],
   "provenance": {
-    "sourceIds": ["openslr:slr31"],
+    "sourceIds": [
+      "openslr:slr31"
+    ],
     "locators": [
       "OpenSLR SLR31: https://www.openslr.org/31/; official info.txt declares license: CC BY 4.0 and lists dev-clean-2.tar.gz as the development archive.",
       "Official archive: https://www.openslr.org/resources/31/dev-clean-2.tar.gz; official published MD5: 6d7ab67ac6a1d2c993d050e16d61080d (not locally recomputed; archive not fully downloaded).",
@@ -65,5 +82,15 @@
     "storagePolicy": "FULL_TEXT_ALLOWED",
     "method": "manual",
     "extractorVersion": "minilibrispeech-pilot-v1"
-  }
+  },
+  "concepts": [
+    {
+      "name": "Recognizing direct vs indirect questions",
+      "explanation": "Rising or falling intonation plus auxiliary-subject inversion signals a direct question requiring a specific factual response. Example: Pay attention to wh-words and auxiliary verbs at the start of the clause."
+    },
+    {
+      "name": "Filtering background detail",
+      "explanation": "Focus on the main clause carrying the question rather than surrounding narrative clauses. Example: Isolate the quoted or direct utterance from the narrator framing."
+    }
+  ]
 }

@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "edmicro-unit06-reading-paraphrase-matching",
+  "title": "Reading Precision: Paraphrase Recognition and Matching Features",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Decoding lexical and structural paraphrases and solving Matching Features accurately",
+  "objectives": [
+    "Recognize paraphrases that change word class (verb -> noun) or voice (active -> passive) between question and passage.",
+    "Solve Matching Features (e.g., matching claims to named researchers A–D) by scanning for all occurrences of each name first.",
+    "Avoid attributing a quoted opinion to the wrong person when two researchers are compared in the same paragraph."
+  ],
+  "concepts": [
+    {
+      "name": "Paraphrases shift grammar as well as vocabulary",
+      "explanation": "A question asking 'Why did sales fall?' may correspond to 'a sharp drop in purchases was driven by...'. Train your eye to match meaning across noun/verb shifts and active/passive flips."
+    },
+    {
+      "name": "Scan for all mentions of each named person in Matching Features",
+      "explanation": "Because a researcher or institution may appear in Paragraphs B and E, circle or note every occurrence of their name before finalizing matches."
+    },
+    {
+      "name": "Check reporting verbs to avoid misattribution",
+      "explanation": "In sentences like 'While Patel doubts the timeline, Chen maintains it is feasible', keep each researcher's stance separate."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify three ways a sentence can be paraphrased (synonym, word-class shift, active/passive flip)."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice scanning for named researchers and reading their exact reporting verbs ('disputed', 'confirmed', 'proposed')."},
+    {"type": "guided", "minutes": 6, "instruction": "Match two statements to two researchers who appear in the same comparative sentence."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the four original MCQs on paraphrase recognition and Matching Features."},
+    {"type": "review", "minutes": 3, "instruction": "Verify that you checked whether letters in Matching Features can be used more than once."}
+  ],
+  "exercises": [
+    {
+      "id": "re-u06-01",
+      "type": "mcq",
+      "prompt": "Passage extract: 'While Dr. Sato attributes the coral recovery to cooler ocean currents, Prof. Alvarez contends that reduced coastal runoff played the decisive role.' Statement: 'Believes cleaner nearshore water was the main driver of recovery.' Which researcher matches?",
+      "options": [
+        "Prof. Alvarez",
+        "Dr. Sato",
+        "Both Dr. Sato and Prof. Alvarez",
+        "Neither researcher"
+      ],
+      "answer": "Prof. Alvarez",
+      "explanation": "'Reduced coastal runoff' paraphrases 'cleaner nearshore water', and 'decisive role' paraphrases 'main driver', which is attributed to Prof. Alvarez.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Matching Features · separating compared researchers",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-243c997a71e5ff8b",
+          "title": "Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf",
+          "locator": "PDF pp. 1–10 (Đột phá IELTS 5.5–6.5+ Reading roadmap); Matching Features & paraphrase attribution reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the attribution in this extract."
+        },
+        "explanation": "Prof. Alvarez credits reduced coastal runoff, whereas Dr. Sato credits cooler currents."
+      }
+    },
+    {
+      "id": "re-u06-02",
+      "type": "mcq",
+      "prompt": "Question phrase: 'measures that speed up the recovery of damaged soil'. Which passage phrase is the closest structural and lexical paraphrase?",
+      "options": [
+        "interventions designed to accelerate soil regeneration",
+        "soil samples stored in laboratory jars",
+        "regulations that slow down agricultural exports",
+        "equipment used to measure soil temperature"
+      ],
+      "answer": "interventions designed to accelerate soil regeneration",
+      "explanation": "'Interventions' = 'measures', 'accelerate' = 'speed up', and 'soil regeneration' = 'recovery of damaged soil'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Precision · structural and lexical paraphrase",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-243c997a71e5ff8b",
+          "title": "Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf",
+          "locator": "PDF pp. 1–10 (Đột phá IELTS 5.5–6.5+ Reading roadmap); paraphrase recognition reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against lexical equivalence."
+        },
+        "explanation": "Only the first option preserves every semantic element of the target phrase."
+      }
+    },
+    {
+      "id": "re-u06-03",
+      "type": "mcq",
+      "prompt": "In a Matching Features task (matching 5 statements to 4 historians A–D), why should you scan the passage for all appearances of Name A before moving on?",
+      "options": [
+        "Because a historian may be mentioned in two different paragraphs, and the matching claim could sit in the second mention.",
+        "Because each historian only ever appears once in the first paragraph.",
+        "Because Matching Features answers are always in alphabetical order.",
+        "Because you are not allowed to read past Paragraph B."
+      ],
+      "answer": "Because a historian may be mentioned in two different paragraphs, and the matching claim could sit in the second mention.",
+      "explanation": "Checking every mention of each named person prevents stopping at a background biography and missing their later argument.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Matching Features · scanning all mentions",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-243c997a71e5ff8b",
+          "title": "Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf",
+          "locator": "PDF pp. 1–10 (Đột phá IELTS 5.5–6.5+ Reading roadmap); Matching Features scan-all-mentions strategy reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Reading Matching Features workflow."
+        },
+        "explanation": "Named figures frequently reappear later in a passage with a second claim."
+      }
+    },
+    {
+      "id": "re-u06-04",
+      "type": "mcq",
+      "prompt": "Extract: 'Local volunteers planted 4,000 mangroves; however, tidal erosion washed away nearly half within six months.' Which passive paraphrase is accurate?",
+      "options": [
+        "Almost 50% of the newly planted mangroves were lost to tidal erosion in half a year.",
+        "Tidal erosion was prevented by 4,000 local volunteers.",
+        "All 4,000 mangroves survived for six months without damage.",
+        "Volunteers removed half of the mangroves after six months."
+      ],
+      "answer": "Almost 50% of the newly planted mangroves were lost to tidal erosion in half a year.",
+      "explanation": "'Nearly half' = 'almost 50%', 'washed away' = 'were lost to', and 'within six months' = 'in half a year'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Precision · active-to-passive paraphrase",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-243c997a71e5ff8b",
+          "title": "Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf",
+          "locator": "PDF pp. 1–10 (Đột phá IELTS 5.5–6.5+ Reading roadmap); voice-shift paraphrase recognition reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against active/passive and numeric equivalence."
+        },
+        "explanation": "Only the first option preserves the agent of erosion, the proportion (~50%), and the 6-month timeframe."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-243c997a71e5ff8b"],
+    "locators": [
+      "sourceId=src-243c997a71e5ff8b; sha256=fad7be150a7e053f7442da61b60048621a507e3fcc36ccfdd1cb1ceebca9bc56; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf; locator=PDF pp. 1–10 (Đột phá 5.5–6.5+ Reading strategy). Paraphrase decoding, Matching Features attribution, and active/passive equivalence used as pedagogical reference only. All lesson wording, extracts, options, and answer keys are original; no source texts or items were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,2891 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-3-test-1",
+  "title": "IELTS Compass Academic Mock 14 (Cambridge 3 Test 1, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-a984cdfef62ebe6c",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 3/Cambridge Practice Tests for IELTS 3.pdf",
+      "sha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+      "bytes": 3403408,
+      "catalogSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+      "pages": 179
+    },
+    "audioArchive": {
+      "sourceId": "src-c481e24147567ae6",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Audio cam 3.zip",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 3/Audio cam 3.zip",
+      "sha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+      "bytes": 49206421,
+      "catalogSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+      "memberCountForTest1": 4,
+      "members": {
+        "1": {
+          "kind": "AUDIO",
+          "ref": "zip-member=Test 1 - Section 1.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Audio cam 3.zip",
+          "archiveSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+          "member": "Test 1 - Section 1.mp3",
+          "memberSha256": "248dffea60b7d2b0424e81bbfe473c560ed944ea9e3d8508762a8e4dd328c90d",
+          "memberBytes": 3436985,
+          "memberCrc32": "94a5aed8",
+          "locator": "zip-member=Test 1 - Section 1.mp3",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 1.mp3"
+        },
+        "2": {
+          "kind": "AUDIO",
+          "ref": "zip-member=Test 1 - Section 2.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Audio cam 3.zip",
+          "archiveSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+          "member": "Test 1 - Section 2.mp3",
+          "memberSha256": "2d9c93a5ab0279e2367db053f393d65b1281e73d35d35bb6b6326bd9ea059958",
+          "memberBytes": 3669998,
+          "memberCrc32": "7aee3300",
+          "locator": "zip-member=Test 1 - Section 2.mp3",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 2.mp3"
+        },
+        "3": {
+          "kind": "AUDIO",
+          "ref": "zip-member=Test 1 - Section 3.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Audio cam 3.zip",
+          "archiveSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+          "member": "Test 1 - Section 3.mp3",
+          "memberSha256": "279a90028977df14b538132d96e6b14e80f502a5c95771827c3716132457f9f4",
+          "memberBytes": 2551121,
+          "memberCrc32": "6f9ceebf",
+          "locator": "zip-member=Test 1 - Section 3.mp3",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 3.mp3"
+        },
+        "4": {
+          "kind": "AUDIO",
+          "ref": "zip-member=Test 1 - Section 4.mp3",
+          "archivePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Audio cam 3.zip",
+          "archiveSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+          "member": "Test 1 - Section 4.mp3",
+          "memberSha256": "0bef5d59376959a455d4b4b48320ced97a639bbe008fb16959cbbbf94784ab48",
+          "memberBytes": 3688179,
+          "memberCrc32": "ffc946f0",
+          "locator": "zip-member=Test 1 - Section 4.mp3",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "localAudioPath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 4.mp3"
+        }
+      }
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-0589d4ed1e3d39f6",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge3-test1/Test 1 - Section 1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 1.mp3",
+        "sha256": "248dffea60b7d2b0424e81bbfe473c560ed944ea9e3d8508762a8e4dd328c90d",
+        "bytes": 3436985,
+        "archiveSourceId": "src-c481e24147567ae6",
+        "archiveSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+        "member": "Test 1 - Section 1.mp3"
+      },
+      "2": {
+        "sourceId": "src-f439d56aefc2ff0a",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge3-test1/Test 1 - Section 2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 2.mp3",
+        "sha256": "2d9c93a5ab0279e2367db053f393d65b1281e73d35d35bb6b6326bd9ea059958",
+        "bytes": 3669998,
+        "archiveSourceId": "src-c481e24147567ae6",
+        "archiveSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+        "member": "Test 1 - Section 2.mp3"
+      },
+      "3": {
+        "sourceId": "src-5d39da2955b01a6a",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge3-test1/Test 1 - Section 3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 3.mp3",
+        "sha256": "279a90028977df14b538132d96e6b14e80f502a5c95771827c3716132457f9f4",
+        "bytes": 2551121,
+        "archiveSourceId": "src-c481e24147567ae6",
+        "archiveSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+        "member": "Test 1 - Section 3.mp3"
+      },
+      "4": {
+        "sourceId": "src-6bbc5ee06ff4e554",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge3-test1/Test 1 - Section 4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 4.mp3",
+        "sha256": "0bef5d59376959a455d4b4b48320ced97a639bbe008fb16959cbbbf94784ab48",
+        "bytes": 3688179,
+        "archiveSourceId": "src-c481e24147567ae6",
+        "archiveSha256": "7b76d549cc81430f89676dcb1fe9f567d17feaa5cf4d8e425a5a5ba2e0217106",
+        "member": "Test 1 - Section 4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-a984cdfef62ebe6c",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+    "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+    "listeningLocator": "pdf-page=154;test=1;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=155;test=1;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-0589d4ed1e3d39f6": {
+      "sourceId": "src-0589d4ed1e3d39f6",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 1.mp3",
+      "sha256": "248dffea60b7d2b0424e81bbfe473c560ed944ea9e3d8508762a8e4dd328c90d",
+      "bytes": 3436985
+    },
+    "src-f439d56aefc2ff0a": {
+      "sourceId": "src-f439d56aefc2ff0a",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 2.mp3",
+      "sha256": "2d9c93a5ab0279e2367db053f393d65b1281e73d35d35bb6b6326bd9ea059958",
+      "bytes": 3669998
+    },
+    "src-5d39da2955b01a6a": {
+      "sourceId": "src-5d39da2955b01a6a",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 3.mp3",
+      "sha256": "279a90028977df14b538132d96e6b14e80f502a5c95771827c3716132457f9f4",
+      "bytes": 2551121
+    },
+    "src-6bbc5ee06ff4e554": {
+      "sourceId": "src-6bbc5ee06ff4e554",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge3-test1\\Test 1 - Section 4.mp3",
+      "sha256": "0bef5d59376959a455d4b4b48320ced97a639bbe008fb16959cbbbf94784ab48",
+      "bytes": 3688179
+    }
+  },
+  "passages": {
+    "pdf-pages=20-21;test=1;reading-passage=1": {
+      "sourceId": "src-a984cdfef62ebe6c",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+      "sha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+      "pages": [
+        20,
+        21
+      ],
+      "locator": "pdf-pages=20-21;test=1;reading-passage=1"
+    },
+    "pdf-pages=24-25;test=1;reading-passage=2": {
+      "sourceId": "src-a984cdfef62ebe6c",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+      "sha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+      "pages": [
+        24,
+        25
+      ],
+      "locator": "pdf-pages=24-25;test=1;reading-passage=2"
+    },
+    "pdf-pages=29-30;test=1;reading-passage=3": {
+      "sourceId": "src-a984cdfef62ebe6c",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+      "sha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+      "pages": [
+        29,
+        30
+      ],
+      "locator": "pdf-pages=29-30;test=1;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=13;test=1;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-0589d4ed1e3d39f6",
+      "audioSourceId": "src-0589d4ed1e3d39f6",
+      "audioLocator": "zip-member=Test 1 - Section 1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=1",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "1 city centre / the city centre / city centre itself / the city centre itself / city center / the city center / city center itself / the city center itself",
+          "answer": [
+            "city centre",
+            "the city centre",
+            "city centre itself",
+            "the city centre itself",
+            "city center",
+            "the city center",
+            "city center itself",
+            "the city center itself"
+          ],
+          "answerKeyText": "city centre / the city centre / city centre itself / the city centre itself / city center / the city center / city center itself / the city center itself",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Areas dealt with\nQuestion 1. Areas dealt with: ______ (and north suburbs)"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=2",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "2 250 to 500 / £250 to £500 / 250 to about 500 / £250 to about £500 / 250 pounds to 500 pounds / 250 - 500 / 250-500",
+          "answer": [
+            "250 to 500",
+            "£250 to £500",
+            "250 to about 500",
+            "£250 to about £500",
+            "250 pounds to 500 pounds",
+            "250 - 500",
+            "250-500"
+          ],
+          "answerKeyText": "250 to 500 / £250 to £500 / 250 to about 500 / £250 to about £500 / 250 pounds to 500 pounds / 250 - 500 / 250-500",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Rent\nQuestion 2. Rent: from £ ______ to £ ______ a month"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=3",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "3 garden / a garden",
+          "answer": [
+            "garden",
+            "a garden"
+          ],
+          "answerKeyText": "garden / a garden",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Depends on\nQuestion 3. Depends on: the area, availability of ______, garage"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=4",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "4 325 / £325 / 325 pounds",
+          "answer": [
+            "325",
+            "£325",
+            "325 pounds"
+          ],
+          "answerKeyText": "325 / £325 / 325 pounds",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Properties available (West Park Road)\nQuestion 4. West Park Road: rent £ ______ a month"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=5",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "5 water / the water / water bill / water bills / the water bill / the water bills",
+          "answer": [
+            "water",
+            "the water",
+            "water bill",
+            "water bills",
+            "the water bill",
+            "the water bills"
+          ],
+          "answerKeyText": "water / the water / water bill / water bills / the water bill / the water bills",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Properties available (West Park Road)\nQuestion 5. West Park Road: including ______"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=6",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "6 telephone / phone / the telephone / the phone / telephone rental / phone rental / the telephone rental / the phone rental",
+          "answer": [
+            "telephone",
+            "phone",
+            "the telephone",
+            "the phone",
+            "telephone rental",
+            "phone rental",
+            "the telephone rental",
+            "the phone rental"
+          ],
+          "answerKeyText": "telephone / phone / the telephone / the phone / telephone rental / phone rental / the telephone rental / the phone rental",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Properties available (Tithe Road)\nQuestion 6. Tithe Road: rent £380 a month, including ______ rental"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=7",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "7 Wednesday / Wed / Wednesday afternoon / Wed afternoon",
+          "answer": [
+            "Wednesday",
+            "Wed",
+            "Wednesday afternoon",
+            "Wed afternoon"
+          ],
+          "answerKeyText": "Wednesday / Wed / Wednesday afternoon / Wed afternoon",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Viewing arrangements\nQuestion 7. meet at office on ______ at 5.00 pm"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=8",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "8 employer / your employer",
+          "answer": [
+            "employer",
+            "your employer"
+          ],
+          "answerKeyText": "employer / your employer",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Need\nQuestion 8. letter from bank; reference from ______"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 two weeks' / 2 weeks' / two wks' / 2 wks' / two weeks / 2 weeks / fortnight's / a fortnight's / fortnight / a fortnight / fourteen days' / 14 days' / fourteen days / 14 days",
+          "answer": [
+            "two weeks'",
+            "2 weeks'",
+            "two wks'",
+            "2 wks'",
+            "two weeks",
+            "2 weeks",
+            "fortnight's",
+            "a fortnight's",
+            "fortnight",
+            "a fortnight",
+            "fourteen days'",
+            "14 days'",
+            "fourteen days",
+            "14 days"
+          ],
+          "answerKeyText": "two weeks' / 2 weeks' / two wks' / 2 wks' / two weeks / 2 weeks / fortnight's / a fortnight's / fortnight / a fortnight / fourteen days' / 14 days' / fourteen days / 14 days",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Must\nQuestion 9. give ______ notice of moving in"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=10",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "10 month's rent / 1 month's rent / one month's rent / month rent / 1 month rent / one month rent",
+          "answer": [
+            "month's rent",
+            "1 month's rent",
+            "one month's rent",
+            "month rent",
+            "1 month rent",
+            "one month rent"
+          ],
+          "answerKeyText": "month's rent / 1 month's rent / one month's rent / month rent / 1 month rent / one month rent",
+          "audioRef": "src-0589d4ed1e3d39f6",
+          "audioSourceId": "src-0589d4ed1e3d39f6",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=13;test=1;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 1\n\nComplete the notes below.\n\nFlagstone — Must\nQuestion 10. give deposit of ______; pay for contract"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=14;test=1;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-f439d56aefc2ff0a",
+      "audioSourceId": "src-f439d56aefc2ff0a",
+      "audioLocator": "zip-member=Test 1 - Section 2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=11",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "11 her daughter / daughter / her daughter Anna / daughter Anna / Anna / Ana / her child / child",
+          "answer": [
+            "her daughter",
+            "daughter",
+            "her daughter Anna",
+            "daughter Anna",
+            "Anna",
+            "Ana",
+            "her child",
+            "child"
+          ],
+          "answerKeyText": "her daughter / daughter / her daughter Anna / daughter Anna / Anna / Ana / her child / child",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 11. Who is Mrs Sutton worried about?"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=12",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "12 practice / a practice / practices",
+          "answer": [
+            "practice",
+            "a practice",
+            "practices"
+          ],
+          "answerKeyText": "practice / a practice / practices",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nWrite NO MORE THAN THREE WORDS for each answer.\n\nQuestion 12. What is the name for a group of family doctors working in the same building together?"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=13",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "13 6 / six / about 6 / about six / 6 doctors / six doctors / about 6 doctors / about six doctors",
+          "answer": [
+            "6",
+            "six",
+            "about 6",
+            "about six",
+            "6 doctors",
+            "six doctors",
+            "about 6 doctors",
+            "about six doctors"
+          ],
+          "answerKeyText": "6 / six / about 6 / about six / 6 doctors / six doctors / about 6 doctors / about six doctors",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS OR A NUMBER for each answer.\n\nHealth Centres\nQuestion 13. Dean End — Number of doctors: ______"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=14",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "14 4 / four / about 4 / about four / 4 doctors / four doctors / about 4 doctors / about four doctors",
+          "answer": [
+            "4",
+            "four",
+            "about 4",
+            "about four",
+            "4 doctors",
+            "four doctors",
+            "about 4 doctors",
+            "about four doctors"
+          ],
+          "answerKeyText": "4 / four / about 4 / about four / 4 doctors / four doctors / about 4 doctors / about four doctors",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS OR A NUMBER for each answer.\n\nHealth Centres\nQuestion 14. South Hay — Number of doctors: ______"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=15",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "15 better / more efficient / faster",
+          "answer": [
+            "better",
+            "more efficient",
+            "faster"
+          ],
+          "answerKeyText": "better / more efficient / faster",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS OR A NUMBER for each answer.\n\nHealth Centres\nQuestion 15. Dean End — Other information: Appointment system ______ than South Hay"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=16",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "16 elderly / old / older",
+          "answer": [
+            "elderly",
+            "old",
+            "older"
+          ],
+          "answerKeyText": "elderly / old / older",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS OR A NUMBER for each answer.\n\nHealth Centres\nQuestion 16. Dean End — Information about doctors: Dr Jones is good with ______ patients."
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=17",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "17 back problems / back trouble / bad backs",
+          "answer": [
+            "back problems",
+            "back trouble",
+            "bad backs"
+          ],
+          "answerKeyText": "back problems / back trouble / bad backs",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=14;test=1;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nComplete the table below. Write NO MORE THAN THREE WORDS OR A NUMBER for each answer.\n\nHealth Centres\nQuestion 17. South Hay — Information about doctors: Dr Williams helps people with ______."
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=18",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "18 9 / nine / 9 am / nine am / 9.00 / nine o'clock / 9 o'clock",
+          "answer": [
+            "9",
+            "nine",
+            "9 am",
+            "nine am",
+            "9.00",
+            "nine o'clock",
+            "9 o'clock"
+          ],
+          "answerKeyText": "9 / nine / 9 am / nine am / 9.00 / nine o'clock / 9 o'clock",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nWrite NO MORE THAN TWO WORDS OR A NUMBER.\n\nQuestion 18. Doctors start seeing patients at the Health Centre from ______ o’clock."
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=19",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "19 B, E / E, B / BE / EB / B and E / E and B / B E / E B",
+          "answer": [
+            "B, E",
+            "E, B",
+            "BE",
+            "EB",
+            "B and E",
+            "E and B",
+            "B E",
+            "E B"
+          ],
+          "answerKeyText": "B, E / E, B / BE / EB / B and E / E and B / B E / E B",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nChoose TWO letters, A–E (e.g. B, E).\n\nQuestion 19. Which TWO groups of patients receive free medication?\n\nA. people over 17 years old\nB. unemployed people\nC. non-UK residents\nD. people over 60 years old\nE. pregnant women"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=20",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "20 5 / five / £5 / 5 pounds / five pounds",
+          "answer": [
+            "5",
+            "five",
+            "£5",
+            "5 pounds",
+            "five pounds"
+          ],
+          "answerKeyText": "5 / five / £5 / 5 pounds / five pounds",
+          "audioRef": "src-f439d56aefc2ff0a",
+          "audioSourceId": "src-f439d56aefc2ff0a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=15;test=1;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 1\n\nWrite NO MORE THAN TWO WORDS OR A NUMBER.\n\nQuestion 20. The charge for one item of medication is about £ ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=16;test=1;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-5d39da2955b01a6a",
+      "audioSourceId": "src-5d39da2955b01a6a",
+      "audioLocator": "zip-member=Test 1 - Section 3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 Politics",
+          "answer": "Politics",
+          "answerKeyText": "Politics",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Jonathan Briggs\nQuestion 21. Degree: Economics and ______"
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=22",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "22 Africa / West Africa",
+          "answer": [
+            "Africa",
+            "West Africa"
+          ],
+          "answerKeyText": "Africa / West Africa",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Teaching experience\nQuestion 22. Location: ______"
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=23",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "23 1990 to 1992 / 1990-1992 / 1990–1992",
+          "answer": [
+            "1990 to 1992",
+            "1990-1992",
+            "1990–1992"
+          ],
+          "answerKeyText": "1990 to 1992 / 1990-1992 / 1990–1992",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Teaching experience\nQuestion 23. Dates: ______"
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 Teach South",
+          "answer": "Teach South",
+          "answerKeyText": "Teach South",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Teaching experience\nQuestion 24. Volunteer Organisation: ______"
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=25",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "25 rural co-operative / rural cooperative",
+          "answer": [
+            "rural co-operative",
+            "rural cooperative"
+          ],
+          "answerKeyText": "rural co-operative / rural cooperative",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Teaching experience\nQuestion 25. Type of school: ______"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 Geography",
+          "answer": "Geography",
+          "answerKeyText": "Geography",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Subjects taught\nQuestion 26. ______ (Forms 1, 2 and 3)"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=27",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "27 5 / five / V / Form 5 / Form five / Form V",
+          "answer": [
+            "5",
+            "five",
+            "V",
+            "Form 5",
+            "Form five",
+            "Form V"
+          ],
+          "answerKeyText": "5 / five / V / Form 5 / Form five / Form V",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Subjects taught\nQuestion 27. English — Form ______"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=28",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "28 homesick / very homesick / missed family / missed my family / missed his family / homesickness",
+          "answer": [
+            "homesick",
+            "very homesick",
+            "missed family",
+            "missed my family",
+            "missed his family",
+            "homesickness"
+          ],
+          "answerKeyText": "homesick / very homesick / missed family / missed my family / missed his family / homesickness",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Reasons for wanting to leave in first year\nQuestion 28. ______ (and few teaching resources)"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=29",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "29 favourite subject / favorite subject",
+          "answer": [
+            "favourite subject",
+            "favorite subject"
+          ],
+          "answerKeyText": "favourite subject / favorite subject",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Reasons for wanting to train to teach Geography\nQuestion 29. It is his ______."
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=30",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "30 applications / useful applications / many applications / many useful applications",
+          "answer": [
+            "applications",
+            "useful applications",
+            "many applications",
+            "many useful applications"
+          ],
+          "answerKeyText": "applications / useful applications / many applications / many useful applications",
+          "audioRef": "src-5d39da2955b01a6a",
+          "audioSourceId": "src-5d39da2955b01a6a",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=16;test=1;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 1\n\nComplete the notes below. Write NUMBERS AND/OR NO MORE THAN THREE WORDS for each answer.\n\nNOTES ON APPLICATION — Reasons for wanting to train to teach Geography\nQuestion 30. It has many ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=17;test=1;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-6bbc5ee06ff4e554",
+      "audioSourceId": "src-6bbc5ee06ff4e554",
+      "audioLocator": "zip-member=Test 1 - Section 4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nQuestion 31. Which column of the bar chart represents the figures quoted?\n\nSee the bar chart (columns A, B, C) in the local source PDF on page 17.\n\nA. Column A\nB. Column B\nC. Column C"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nQuestion 32. According to the speaker, the main cause of back pain in women is\n\nA. pregnancy.\nB. osteoporosis.\nC. lack of exercise."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nQuestion 33. As treatment for back pain the Clinic mainly recommends\n\nA. pain killers.\nB. relaxation therapy.\nC. exercise routines."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nQuestion 34. The back is different from other parts of the body because\n\nA. it is usually better at self-repair.\nB. a back injury is usually more painful.\nC. its response to injury often results in more damage."
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nQuestion 35. Bed rest is advised\n\nA. for a maximum of two days.\nB. for extreme pain only.\nC. for pain lasting more than two days."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=17;test=1;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nQuestion 36. Being overweight\n\nA. is a major source of back pain.\nB. worsens existing back pain.\nC. reduces the effectiveness of exercise."
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=18;test=1;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=18;test=1;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nA. Strongly recommended\nB. Recommended in certain circumstances\nC. Not recommended\n\nQuestion 37. Buy special orthopaedic chairs"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=18;test=1;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=18;test=1;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nA. Strongly recommended\nB. Recommended in certain circumstances\nC. Not recommended\n\nQuestion 38. Buy shock-absorbing inserts"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=18;test=1;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=18;test=1;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nA. Strongly recommended\nB. Recommended in certain circumstances\nC. Not recommended\n\nQuestion 39. Wear flat shoes"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=18;test=1;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-6bbc5ee06ff4e554",
+          "audioSourceId": "src-6bbc5ee06ff4e554",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=18;test=1;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=154;test=1;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 1\n\nChoose the correct letters, A–C.\n\nA. Strongly recommended\nB. Recommended in certain circumstances\nC. Not recommended\n\nQuestion 40. Buy TENS machine"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=20-21;test=1;skill=READING;passage=1",
+      "passageRef": "pdf-pages=20-21;test=1;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nReading Passage 1 has six paragraphs, A–F.\nChoose the most suitable headings for paragraphs B–E from the list of headings below.\nWrite the appropriate numbers, i–ix, in boxes 1–4 on your answer sheet.\n\nList of Headings\ni. How the reaction principle works\nii. The impact of the reaction principle\niii. Writers’ theories of the reaction principle\niv. Undeveloped for centuries\nv. The first rockets\nvi. The first use of steam\nvii. Rockets for military use\nviii. Developments of fire\nix. What’s next?\n\nExample: Paragraph A -> ii; Paragraph F -> ix\n\nQuestion 1. Paragraph B"
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 i",
+          "answer": "i",
+          "answerKeyText": "i",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nReading Passage 1 has six paragraphs, A–F.\nChoose the most suitable headings for paragraphs B–E from the list of headings below.\nWrite the appropriate numbers, i–ix, in boxes 1–4 on your answer sheet.\n\nList of Headings\ni. How the reaction principle works\nii. The impact of the reaction principle\niii. Writers’ theories of the reaction principle\niv. Undeveloped for centuries\nv. The first rockets\nvi. The first use of steam\nvii. Rockets for military use\nviii. Developments of fire\nix. What’s next?\n\nExample: Paragraph A -> ii; Paragraph F -> ix\n\nQuestion 2. Paragraph C"
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 v",
+          "answer": "v",
+          "answerKeyText": "v",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nReading Passage 1 has six paragraphs, A–F.\nChoose the most suitable headings for paragraphs B–E from the list of headings below.\nWrite the appropriate numbers, i–ix, in boxes 1–4 on your answer sheet.\n\nList of Headings\ni. How the reaction principle works\nii. The impact of the reaction principle\niii. Writers’ theories of the reaction principle\niv. Undeveloped for centuries\nv. The first rockets\nvi. The first use of steam\nvii. Rockets for military use\nviii. Developments of fire\nix. What’s next?\n\nExample: Paragraph A -> ii; Paragraph F -> ix\n\nQuestion 3. Paragraph D"
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nReading Passage 1 has six paragraphs, A–F.\nChoose the most suitable headings for paragraphs B–E from the list of headings below.\nWrite the appropriate numbers, i–ix, in boxes 1–4 on your answer sheet.\n\nList of Headings\ni. How the reaction principle works\nii. The impact of the reaction principle\niii. Writers’ theories of the reaction principle\niv. Undeveloped for centuries\nv. The first rockets\nvi. The first use of steam\nvii. Rockets for military use\nviii. Developments of fire\nix. What’s next?\n\nExample: Paragraph A -> ii; Paragraph F -> ix\n\nQuestion 4. Paragraph E"
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nChoose the appropriate letters, A–D, and write them in boxes 5 and 6 on your answer sheet.\n\nQuestion 5. The greatest outcome of the discovery of the reaction principle was that\n\nA. rockets could be propelled into the air.\nB. space travel became a reality.\nC. a major problem had been solved.\nD. bigger rockets were able to be built."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nChoose the appropriate letters, A–D, and write them in boxes 5 and 6 on your answer sheet.\n\nQuestion 6. According to the text, the greatest progress in rocket technology was made\n\nA. from the tenth to the thirteenth centuries.\nB. from the seventeenth to the nineteenth centuries.\nC. from the early nineteenth to the late nineteenth century.\nD. from the late nineteenth century to the present day."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nFrom the information in the text, indicate who FIRST invented or used the items in the list below.\nWrite the appropriate letters, A–E, in boxes 7–10 on your answer sheet. NB You may use any letter more than once.\n\nFIRST invented or used by:\nA. the Chinese\nB. the Indians\nC. the British\nD. the Arabs\nE. the Americans\n\nQuestion 7. black powder"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nFrom the information in the text, indicate who FIRST invented or used the items in the list below.\nWrite the appropriate letters, A–E, in boxes 7–10 on your answer sheet. NB You may use any letter more than once.\n\nFIRST invented or used by:\nA. the Chinese\nB. the Indians\nC. the British\nD. the Arabs\nE. the Americans\n\nQuestion 8. rocket-propelled arrows for fighting"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nFrom the information in the text, indicate who FIRST invented or used the items in the list below.\nWrite the appropriate letters, A–E, in boxes 7–10 on your answer sheet. NB You may use any letter more than once.\n\nFIRST invented or used by:\nA. the Chinese\nB. the Indians\nC. the British\nD. the Arabs\nE. the Americans\n\nQuestion 9. rockets as war weapons"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=22;test=1;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=22;test=1;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nFrom the information in the text, indicate who FIRST invented or used the items in the list below.\nWrite the appropriate letters, A–E, in boxes 7–10 on your answer sheet. NB You may use any letter more than once.\n\nFIRST invented or used by:\nA. the Chinese\nB. the Indians\nC. the British\nD. the Arabs\nE. the Americans\n\nQuestion 10. the rocket launcher"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nLook at the drawings of different projectiles below, A–H, and the names of types of projectiles given in the passage, Questions 11–14. Match each name with one drawing. Write the appropriate letters, A–H, in boxes 11–14 on your answer sheet.\n\nSee the drawings A–H in the local source PDF on page 23.\n\nQuestion 11. The Chinese ‘basket of fire’"
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nLook at the drawings of different projectiles below, A–H, and the names of types of projectiles given in the passage, Questions 11–14. Match each name with one drawing. Write the appropriate letters, A–H, in boxes 11–14 on your answer sheet.\n\nSee the drawings A–H in the local source PDF on page 23.\n\nQuestion 12. The Arab ‘egg which moves and burns’"
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nLook at the drawings of different projectiles below, A–H, and the names of types of projectiles given in the passage, Questions 11–14. Match each name with one drawing. Write the appropriate letters, A–H, in boxes 11–14 on your answer sheet.\n\nSee the drawings A–H in the local source PDF on page 23.\n\nQuestion 13. The Indian rocket"
+        },
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=23;test=1;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=20-21;test=1;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=23;test=1;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 1 — THE ROCKET — FROM EAST TO WEST\n\nLook at the drawings of different projectiles below, A–H, and the names of types of projectiles given in the passage, Questions 11–14. Match each name with one drawing. Write the appropriate letters, A–H, in boxes 11–14 on your answer sheet.\n\nSee the drawings A–H in the local source PDF on page 23.\n\nQuestion 14. The British barrage rocket"
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=24-25;test=1;skill=READING;passage=2",
+      "passageRef": "pdf-pages=24-25;test=1;reading-passage=2",
+      "questions": [
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nChoose the appropriate letters, A–D, and write them in boxes 15–17 on your answer sheet.\n\nQuestion 15. According to information in the text, leukaemia and pneumonia\n\nA. are responsible for 84,000 deaths each year.\nB. are strongly linked to cigarette smoking.\nC. are strongly linked to lung cancer.\nD. result in 30 per cent of deaths per year."
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nChoose the appropriate letters, A–D, and write them in boxes 15–17 on your answer sheet.\n\nQuestion 16. According to information in the text, intake of carbon monoxide\n\nA. inhibits the flow of oxygen to the heart.\nB. increases absorption of other smoke particles.\nC. inhibits red blood cell formation.\nD. promotes nicotine absorption."
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nChoose the appropriate letters, A–D, and write them in boxes 15–17 on your answer sheet.\n\nQuestion 17. According to information in the text, intake of nicotine encourages\n\nA. blood circulation through the body.\nB. activity of other toxins in the blood.\nC. formation of blood clots.\nD. an increase of platelets in the blood."
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nDo the following statements reflect the claims of the writer in Reading Passage 2? In boxes 18–21 on your answer sheet, write:\nYES if the statement reflects the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 18. Thirty per cent of deaths in the United States are caused by smoking-related diseases."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nDo the following statements reflect the claims of the writer in Reading Passage 2? In boxes 18–21 on your answer sheet, write:\nYES if the statement reflects the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 19. If one partner in a marriage smokes, the other is likely to take up smoking."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nDo the following statements reflect the claims of the writer in Reading Passage 2? In boxes 18–21 on your answer sheet, write:\nYES if the statement reflects the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 20. Teenagers whose parents smoke are at risk of getting lung cancer at some time during their lives."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=26;test=1;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=26;test=1;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nDo the following statements reflect the claims of the writer in Reading Passage 2? In boxes 18–21 on your answer sheet, write:\nYES if the statement reflects the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 21. Opponents of smoking financed the UCSF study."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nChoose ONE phrase from the list of phrases, A–J, below to complete each of the following sentences (Questions 22–24).\nWrite the appropriate letters in boxes 22–24 on your answer sheet.\n\nA. includes reviews of studies in its reports.\nB. argues for stronger action against smoking in public places.\nC. is one of the two most preventable causes of death.\nD. is more likely to be at risk from passive smoking diseases.\nE. is more harmful to non-smokers than to smokers.\nF. is less likely to be at risk of contracting lung cancer.\nG. is more likely to be at risk of contracting various cancers.\nH. opposes smoking and publishes research on the subject.\nI. is just as harmful to smokers as it is to non-smokers.\nJ. reduces the quantity of blood flowing around the body.\n\nQuestion 22. Passive smoking ..."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nChoose ONE phrase from the list of phrases, A–J, below to complete each of the following sentences (Questions 22–24).\nWrite the appropriate letters in boxes 22–24 on your answer sheet.\n\nA. includes reviews of studies in its reports.\nB. argues for stronger action against smoking in public places.\nC. is one of the two most preventable causes of death.\nD. is more likely to be at risk from passive smoking diseases.\nE. is more harmful to non-smokers than to smokers.\nF. is less likely to be at risk of contracting lung cancer.\nG. is more likely to be at risk of contracting various cancers.\nH. opposes smoking and publishes research on the subject.\nI. is just as harmful to smokers as it is to non-smokers.\nJ. reduces the quantity of blood flowing around the body.\n\nQuestion 23. Compared with a non-smoker, a smoker ..."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nChoose ONE phrase from the list of phrases, A–J, below to complete each of the following sentences (Questions 22–24).\nWrite the appropriate letters in boxes 22–24 on your answer sheet.\n\nA. includes reviews of studies in its reports.\nB. argues for stronger action against smoking in public places.\nC. is one of the two most preventable causes of death.\nD. is more likely to be at risk from passive smoking diseases.\nE. is more harmful to non-smokers than to smokers.\nF. is less likely to be at risk of contracting lung cancer.\nG. is more likely to be at risk of contracting various cancers.\nH. opposes smoking and publishes research on the subject.\nI. is just as harmful to smokers as it is to non-smokers.\nJ. reduces the quantity of blood flowing around the body.\n\nQuestion 24. The American Medical Association ..."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nClassify the following statements as being:\nA. a finding of the UCSF study\nB. an opinion of the UCSF study\nC. a finding of the EPA report\nD. an assumption of consultants to the tobacco industry\n\nWrite the appropriate letters, A–D, in boxes 25–28 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 25. Smokers’ cardiovascular systems adapt to the intake of environmental smoke."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nClassify the following statements as being:\nA. a finding of the UCSF study\nB. an opinion of the UCSF study\nC. a finding of the EPA report\nD. an assumption of consultants to the tobacco industry\n\nWrite the appropriate letters, A–D, in boxes 25–28 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 26. There is a philosophical question as to whether people should have to inhale others’ smoke."
+        },
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nClassify the following statements as being:\nA. a finding of the UCSF study\nB. an opinion of the UCSF study\nC. a finding of the EPA report\nD. an assumption of consultants to the tobacco industry\n\nWrite the appropriate letters, A–D, in boxes 25–28 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 27. Smoke-free public places offer the best solution."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=27;test=1;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=24-25;test=1;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=27;test=1;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Risks of Cigarette Smoke\n\nClassify the following statements as being:\nA. a finding of the UCSF study\nB. an opinion of the UCSF study\nC. a finding of the EPA report\nD. an assumption of consultants to the tobacco industry\n\nWrite the appropriate letters, A–D, in boxes 25–28 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 28. The intake of side-stream smoke is more harmful than smoke exhaled by a smoker."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=29-30;test=1;skill=READING;passage=3",
+      "passageRef": "pdf-pages=29-30;test=1;reading-passage=3",
+      "questions": [
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nReading Passage 3 has seven paragraphs, A–G.\nChoose the most suitable headings for paragraphs C–G from the list of headings below.\nWrite the appropriate numbers, i–x, in boxes 29–33 on your answer sheet.\n\nList of Headings\ni. The Crick and Watson approach to research\nii. Antidotes to bacterial infection\niii. The testing of hypotheses\niv. Explaining the inductive method\nv. Anticipating results before data is collected\nvi. How research is done and how it is reported\nvii. The role of hypotheses in scientific research\nviii. Deducing the consequences of hypotheses\nix. Karl Popper’s claim that the scientific method is hypothetico-deductive\nx. The unbiased researcher\n\nExample: Paragraph A -> ix\n\nQuestion 29. Paragraph C"
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nReading Passage 3 has seven paragraphs, A–G.\nChoose the most suitable headings for paragraphs C–G from the list of headings below.\nWrite the appropriate numbers, i–x, in boxes 29–33 on your answer sheet.\n\nList of Headings\ni. The Crick and Watson approach to research\nii. Antidotes to bacterial infection\niii. The testing of hypotheses\niv. Explaining the inductive method\nv. Anticipating results before data is collected\nvi. How research is done and how it is reported\nvii. The role of hypotheses in scientific research\nviii. Deducing the consequences of hypotheses\nix. Karl Popper’s claim that the scientific method is hypothetico-deductive\nx. The unbiased researcher\n\nExample: Paragraph A -> ix\n\nQuestion 30. Paragraph D"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 iii",
+          "answer": "iii",
+          "answerKeyText": "iii",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nReading Passage 3 has seven paragraphs, A–G.\nChoose the most suitable headings for paragraphs C–G from the list of headings below.\nWrite the appropriate numbers, i–x, in boxes 29–33 on your answer sheet.\n\nList of Headings\ni. The Crick and Watson approach to research\nii. Antidotes to bacterial infection\niii. The testing of hypotheses\niv. Explaining the inductive method\nv. Anticipating results before data is collected\nvi. How research is done and how it is reported\nvii. The role of hypotheses in scientific research\nviii. Deducing the consequences of hypotheses\nix. Karl Popper’s claim that the scientific method is hypothetico-deductive\nx. The unbiased researcher\n\nExample: Paragraph A -> ix\n\nQuestion 31. Paragraph E"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 v",
+          "answer": "v",
+          "answerKeyText": "v",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nReading Passage 3 has seven paragraphs, A–G.\nChoose the most suitable headings for paragraphs C–G from the list of headings below.\nWrite the appropriate numbers, i–x, in boxes 29–33 on your answer sheet.\n\nList of Headings\ni. The Crick and Watson approach to research\nii. Antidotes to bacterial infection\niii. The testing of hypotheses\niv. Explaining the inductive method\nv. Anticipating results before data is collected\nvi. How research is done and how it is reported\nvii. The role of hypotheses in scientific research\nviii. Deducing the consequences of hypotheses\nix. Karl Popper’s claim that the scientific method is hypothetico-deductive\nx. The unbiased researcher\n\nExample: Paragraph A -> ix\n\nQuestion 32. Paragraph F"
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=28;test=1;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 vi",
+          "answer": "vi",
+          "answerKeyText": "vi",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=28;test=1;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nReading Passage 3 has seven paragraphs, A–G.\nChoose the most suitable headings for paragraphs C–G from the list of headings below.\nWrite the appropriate numbers, i–x, in boxes 29–33 on your answer sheet.\n\nList of Headings\ni. The Crick and Watson approach to research\nii. Antidotes to bacterial infection\niii. The testing of hypotheses\niv. Explaining the inductive method\nv. Anticipating results before data is collected\nvi. How research is done and how it is reported\nvii. The role of hypotheses in scientific research\nviii. Deducing the consequences of hypotheses\nix. Karl Popper’s claim that the scientific method is hypothetico-deductive\nx. The unbiased researcher\n\nExample: Paragraph A -> ix\n\nQuestion 33. Paragraph G"
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=31;test=1;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=34-35",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "34&35 IN EITHER ORDER: B, F",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "F"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R34",
+              "R35"
+            ],
+            "answers": [
+              "B",
+              "F"
+            ],
+            "sourceLocator": "pdf-page=155;test=1;skill=READING;questions=34-35"
+          },
+          "answerKeyText": "B, F",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=31;test=1;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=34-35"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nQuestions 34 and 35\n\nChoose TWO letters, A–G. Write the TWO appropriate letters in boxes 34 and 35 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 34 (of 34 and 35). In which TWO paragraphs in Reading Passage 3 does the writer give advice directly to the reader?\n\nA. Paragraph A\nB. Paragraph B\nC. Paragraph C\nD. Paragraph D\nE. Paragraph E\nF. Paragraph F\nG. Paragraph G"
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=31;test=1;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=34-35",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "34&35 IN EITHER ORDER: B, F",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "F"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R34",
+              "R35"
+            ],
+            "answers": [
+              "B",
+              "F"
+            ],
+            "sourceLocator": "pdf-page=155;test=1;skill=READING;questions=34-35"
+          },
+          "answerKeyText": "B, F",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=31;test=1;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=34-35"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nQuestions 34 and 35\n\nChoose TWO letters, A–G. Write the TWO appropriate letters in boxes 34 and 35 on your answer sheet; the two letters may be entered in either order.\n\nQuestion 35 (of 34 and 35). In which TWO paragraphs in Reading Passage 3 does the writer give advice directly to the reader?\n\nA. Paragraph A\nB. Paragraph B\nC. Paragraph C\nD. Paragraph D\nE. Paragraph E\nF. Paragraph F\nG. Paragraph G"
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=31;test=1;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=31;test=1;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nDo the following statements reflect the opinions of the writer in Reading Passage 3? In boxes 36–39 on your answer sheet, write:\nYES if the statement reflects the opinion of the writer\nNO if the statement contradicts the opinion of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 36. Popper says that the scientific method is hypothetico-deductive."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=31;test=1;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=31;test=1;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nDo the following statements reflect the opinions of the writer in Reading Passage 3? In boxes 36–39 on your answer sheet, write:\nYES if the statement reflects the opinion of the writer\nNO if the statement contradicts the opinion of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 37. If a prediction based on a hypothesis is fulfilled, then the hypothesis is confirmed as true."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=31;test=1;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=31;test=1;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nDo the following statements reflect the opinions of the writer in Reading Passage 3? In boxes 36–39 on your answer sheet, write:\nYES if the statement reflects the opinion of the writer\nNO if the statement contradicts the opinion of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 38. Many people carry out research in a mistaken way."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=31;test=1;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=31;test=1;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nDo the following statements reflect the opinions of the writer in Reading Passage 3? In boxes 36–39 on your answer sheet, write:\nYES if the statement reflects the opinion of the writer\nNO if the statement contradicts the opinion of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this.\n\nQuestion 39. The ‘scientific method’ is more a way of describing research than a way of doing it."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=31;test=1;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=29-30;test=1;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=31;test=1;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=155;test=1;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — THE SCIENTIFIC METHOD\n\nChoose the appropriate letter, A–D, and write it in box 40 on your answer sheet.\n\nQuestion 40. Which of the following statements best describes the writer’s main purpose in Reading Passage 3?\n\nA. to advise Ph.D students not to cheat while carrying out research\nB. to encourage Ph.D students to work by guesswork and inspiration\nC. to explain to Ph.D students the logic which the scientific research paper follows\nD. to help Ph.D students by explaining different conceptions of the research process"
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=32;test=1;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=32;test=1;skill=WRITING;task_1",
+          "title": "Charts: Japanese tourists travelling abroad (1985–1995) and Australia’s share of the Japanese tourist market.",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=32;test=1;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe charts below show the number of Japanese tourists travelling abroad between 1985 and 1995 and Australia’s share of the Japanese tourist market.\n\nWrite a report for a university lecturer describing the information shown below.\n\nYou should write at least 150 words.\n\nSee the original charts in the local source PDF on page 32."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=33;test=1;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=33;test=1;skill=WRITING;task_2",
+          "title": "Essay: international sporting occasions easing international tensions.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=33;test=1;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nPresent a written argument or case to an educated reader with no specialist knowledge of the following topic.\n\nPopular events like the football World Cup and other international sporting occasions are essential in easing international tensions and releasing patriotic emotions in a safe way.\n\nTo what extent do you agree or disagree with this opinion?\n\nYou should use your own ideas, knowledge and experience and support your arguments with examples and relevant evidence.\n\nYou should write at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_1",
+          "title": "Topic: Family.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: Family\n\n- Do you have a large family or a small family?\n- Can you tell me something about them?\n- How much time do you manage to spend with members of your family?\n- What sorts of things do you like to do together?\n- Did/Do you get on well with your family? [Why?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_2",
+          "title": "Cue card: a teacher who has influenced you in your education.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe a teacher who has influenced you in your education.\n\nYou should say:\n- where you met them\n- what subject they taught\n- what was special about them\n\nand explain why this person influenced you so much.\n\nYou will have to talk about the topic for 1 to 2 minutes. You have one minute to think about what you’re going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-a984cdfef62ebe6c",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+          "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+          "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_3",
+          "title": "Discussion: developments in education; national education system; teaching and learning styles.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-a984cdfef62ebe6c",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 3\\Cambridge Practice Tests for IELTS 3.pdf",
+            "sourceSha256": "2f04511aa09531c4d8811dcd575029a630131ea0e1dbafabb121fb91596c157c",
+            "questionLocator": "pdf-page=34;test=1;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nDevelopments in education\n- How has education changed in your country in the last 10 years?\n- What changes do you foresee in the next 50 years?\n\nA national education system\n- How do the expectations of today’s school leavers compare with those of the previous generation?\n- What role do you think extracurricular activities play in education?\n\nDifferent styles/methods of teaching and learning\n- What method of learning works best for you?\n- How beneficial do you think it is to group students according to their level of ability?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioArchiveAndMemberHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 154-155; prompts transcribed from PDF pages 13-34.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

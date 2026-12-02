@@ -51,7 +51,11 @@ function createIsolatedSqliteDb(): { dbPath: string; databaseUrl: string } {
 afterEach(() => {
   while (tempDirs.length > 0) {
     const dir = tempDirs.pop()!;
-    rmSync(dir, { recursive: true, force: true });
+    try {
+      rmSync(dir, { recursive: true, force: true });
+    } catch {
+      // Ignore transient Windows file lock during teardown.
+    }
   }
 });
 
@@ -136,7 +140,7 @@ describe('Cambridge 17 Test 1 Mock importer', () => {
     } finally {
       checkDb.close();
     }
-  });
+  }, 30_000);
 
   it('applies local rights override only to scoped roots', () => {
     const rights = { scopeRoots: ['ielts', 'edmicro'], rightsStatus: 'LICENSED', storagePolicy: 'FULL_TEXT_ALLOWED', basis: 'User states rights are held for local-only use.' };

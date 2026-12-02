@@ -390,6 +390,23 @@ export type LessonRoadmapDetail = LessonRoadmapSummary & {
   references: Array<{ sourceId: string; title: string; sha256: string | null; locator: string }>;
   exercises: Array<{ id: string; type: string; prompt: string; options: string[] }>;
 };
+export type LessonLibrarySummary = {
+  id: string;
+  title: string;
+  skill: Skill;
+  lessonType: 'DERIVED';
+  objectives: string[];
+  summary: string;
+  sourceTitle: string;
+  readingMinutes: number;
+  exerciseCount: number;
+  status: 'NOT_STARTED' | 'IN_PROGRESS' | 'COMPLETED';
+};
+export type LessonDetail = Omit<LessonRoadmapDetail, 'roadmap'> & {
+  lessonType: 'ROADMAP' | 'DERIVED';
+  roadmap: LessonRoadmapMetadata | null;
+  sourceTitle?: string;
+};
 
 export type MockSessionSnapshot = {
   id: string;

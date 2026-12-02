@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "basic-reading-unit03-tfng-ynng",
+  "title": "Reading Strategy: True/False/Not Given and Yes/No/Not Given",
+  "level": "IELTS Academic 5.0–6.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Distinguishing direct contradiction (FALSE/NO) from missing evidence (NOT GIVEN) and spotting extreme qualifiers",
+  "objectives": [
+    "Separate TRUE/YES (agrees with passage/writer's claim) from FALSE/NO (directly contradicts passage) and NOT GIVEN (cannot be confirmed or denied).",
+    "Spot extreme qualifiers such as 'all', 'only', 'never', and 'more than' that frequently turn a plausible statement into FALSE.",
+    "Follow the passage order, because T/F/NG and Y/N/NG questions appear sequentially in the text."
+  ],
+  "concepts": [
+    {
+      "name": "FALSE means contradicted, not merely unmentioned",
+      "explanation": "Choose FALSE (or NO) only when the passage explicitly states the opposite of the statement. If the passage discusses the topic in general but says nothing about the specific claim or comparison, choose NOT GIVEN."
+    },
+    {
+      "name": "Watch qualifiers and comparisons",
+      "explanation": "Words like 'always', 'exclusively', 'the first', or 'cheaper than' often narrow a claim. If the text says 'sometimes' or 'one of several', an 'always' or 'only' statement is FALSE."
+    },
+    {
+      "name": "Use sequential order to bound NOT GIVEN",
+      "explanation": "Because T/F/NG answers appear in passage order, if Q4 is in Paragraph B and Q6 is in Paragraph D, Q5 (if present) must sit between them—otherwise it is likely NOT GIVEN."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Review the difference between TRUE/FALSE/NOT GIVEN (facts) and YES/NO/NOT GIVEN (writer's views/claims)."},
+    {"type": "teach", "minutes": 6, "instruction": "Contrast a contradicted claim (FALSE) with an unverified detail or comparison (NOT GIVEN)."},
+    {"type": "guided", "minutes": 6, "instruction": "Test short original claims against a 3-sentence extract, focusing on qualifiers and missing comparisons."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the four original MCQs on T/F/NG and Y/N/NG decision rules."},
+    {"type": "review", "minutes": 3, "instruction": "Check that you never rely on outside background knowledge to mark a statement TRUE."}
+  ],
+  "exercises": [
+    {
+      "id": "br-u03-01",
+      "type": "mcq",
+      "prompt": "Passage extract: 'The harbour's wooden lighthouse was built in 1884 to guide fishing boats through winter fog. In 1952, an automated electric lamp replaced the original oil burner.' Statement: 'The 1884 lighthouse was the tallest structure on the coast.' What is the correct answer?",
+      "options": [
+        "NOT GIVEN",
+        "TRUE",
+        "FALSE",
+        "Cannot tell without a map"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The extract gives the lighthouse's material, build year, purpose, and 1952 upgrade, but says nothing about its height relative to other coastal structures.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading T/F/NG · unmentioned superlative comparison",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-c6823dcead373d36",
+          "title": "READING 5.0-6.5+ -Basic IELTS.pdf",
+          "locator": "PDF pp. 10–21 (Unit 1 IELTS Reading Question Types); True/False/Not Given criteria reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the synthetic extract in this item."
+        },
+        "explanation": "Height is never mentioned or contradicted, so the claim is NOT GIVEN."
+      }
+    },
+    {
+      "id": "br-u03-02",
+      "type": "mcq",
+      "prompt": "Passage extract: 'While desert foxes obtain most of their moisture from prey, they will occasionally drink from rock pools after heavy rain.' Statement: 'Desert foxes never drink water directly.' What is the correct answer?",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN",
+        "YES"
+      ],
+      "answer": "FALSE",
+      "explanation": "The extract explicitly states they 'will occasionally drink from rock pools after heavy rain', which directly contradicts 'never drink water directly'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading T/F/NG · extreme qualifier contradiction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-c6823dcead373d36",
+          "title": "READING 5.0-6.5+ -Basic IELTS.pdf",
+          "locator": "PDF pp. 10–21 (Unit 1 IELTS Reading Question Types); qualifier contradiction ('never' vs 'occasionally') reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the contradiction between 'never' and 'occasionally drink'."
+        },
+        "explanation": "'Occasionally drink' directly contradicts 'never drink', making the statement FALSE."
+      }
+    },
+    {
+      "id": "br-u03-03",
+      "type": "mcq",
+      "prompt": "Writer's view extract: 'Restoring historic tramways is costly upfront, yet cities that kept their tracks have enjoyed cleaner air and steadier downtown foot traffic.' Statement (YES/NO/NOT GIVEN): 'The writer believes preserving tram networks brings long-term urban benefits despite initial expenses.' What is the correct answer?",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN",
+        "FALSE"
+      ],
+      "answer": "YES",
+      "explanation": "The writer explicitly balances upfront cost ('costly upfront') against urban benefits ('cleaner air and steadier downtown foot traffic'), matching the statement.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Y/N/NG · matching writer's claim",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-c6823dcead373d36",
+          "title": "READING 5.0-6.5+ -Basic IELTS.pdf",
+          "locator": "PDF pp. 10–21 (Unit 1 IELTS Reading Question Types); Yes/No/Not Given writer-claim matching reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the writer's claim in this item."
+        },
+        "explanation": "The statement agrees with the writer's claim, and the task label is YES/NO/NOT GIVEN, so YES is correct."
+      }
+    },
+    {
+      "id": "br-u03-04",
+      "type": "mcq",
+      "prompt": "On the official IELTS answer sheet, why should you check whether the question heading says TRUE/FALSE/NOT GIVEN or YES/NO/NOT GIVEN?",
+      "options": [
+        "Writing TRUE instead of YES (or vice versa) can cost the mark when the task specifically asks for YES/NO/NOT GIVEN.",
+        "Because TRUE/FALSE questions are only in Passage 3.",
+        "Because YES/NO/NOT GIVEN questions do not follow passage order.",
+        "Because NOT GIVEN is never used in YES/NO/NOT GIVEN tasks."
+      ],
+      "answer": "Writing TRUE instead of YES (or vice versa) can cost the mark when the task specifically asks for YES/NO/NOT GIVEN.",
+      "explanation": "Always match the exact label set printed in the instructions (TRUE/FALSE/NOT GIVEN vs YES/NO/NOT GIVEN).",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading T/F/NG & Y/N/NG · exact label compliance",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-c6823dcead373d36",
+          "title": "READING 5.0-6.5+ -Basic IELTS.pdf",
+          "locator": "PDF pp. 10–21 (Unit 1 IELTS Reading Question Types); distinguishing T/F/NG and Y/N/NG answer labels reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Reading answer-sheet formatting rules."
+        },
+        "explanation": "Using the exact instructed label set (TRUE/FALSE vs YES/NO) avoids avoidable transfer errors."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-c6823dcead373d36"],
+    "locators": [
+      "sourceId=src-c6823dcead373d36; sha256=5a34f82f4d7a40f5362e1b7234d75611d7adaf1cede7460c04ae52ccd18d9a93; file=COACHING FLY19/READING 5.0-6.5+ -Basic IELTS.pdf; locator=PDF pp. 10–21 (Unit 1 IELTS Reading Question Types). T/F/NG vs Y/N/NG distinction, qualifier contradictions, unmentioned comparisons, and label compliance used as pedagogical reference only. All lesson wording, extracts, options, and answer keys are original; no source texts or items were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

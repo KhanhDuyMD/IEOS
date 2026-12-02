@@ -52,7 +52,7 @@ import { alignShadowingTranscript, isShadowingAlignmentTooLarge, SHADOWING_ALIGN
 import { createMemoryItem, deleteMemoryItem, getMemoryItem, listMemoryItems, searchMemoryItems, updateMemoryItem } from './learner-memory-service';
 import { AssessmentCalibrationUnavailableError, calibrateAssessment, localCalibrationInputSchema, localReviewInputSchema, reviewAssessment } from './assessment-review-service';
 import { config } from './config';
-import { getRoadmapLesson, lessonProgressInputSchema, lessonRoadmapIdSchema, LessonRoadmapError, listRoadmapLessons, saveLessonProgress } from './lesson-roadmap-service';
+import { getAnyLesson, lessonAnyIdSchema, lessonProgressInputSchema, LessonRoadmapError, listLibraryLessons, listRoadmapLessons, saveLessonProgress } from './lesson-roadmap-service';
 import type { PrismaClient } from '@prisma/client';
 
 const writingSubmissionRequestSchema = z.object({
@@ -433,13 +433,17 @@ export function createApp(prisma: PrismaClient): express.Express {
     await ensureLocalData(prisma);
     res.json({ lessons: await listRoadmapLessons(prisma) });
   });
+  app.get('/api/v1/lessons/library', async (_req, res) => {
+    await ensureLocalData(prisma);
+    res.json({ lessons: await listLibraryLessons(prisma) });
+  });
   app.get('/api/v1/lessons/:id', async (req, res) => {
     await ensureLocalData(prisma);
-    try { res.json(await getRoadmapLesson(prisma, lessonRoadmapIdSchema.parse(req.params.id))); }
+    try { res.json(await getAnyLesson(prisma, lessonAnyIdSchema.parse(req.params.id))); }
     catch (error) { if (error instanceof LessonRoadmapError) { res.status(error.status).json({ error: error.message }); return; } throw error; }
   });
   app.post('/api/v1/lessons/:id/progress', async (req, res) => {
-    const id = lessonRoadmapIdSchema.parse(req.params.id);
+    const id = lessonAnyIdSchema.parse(req.params.id);
     const input = lessonProgressInputSchema.parse(req.body);
     await ensureLocalData(prisma);
     try { res.json(await saveLessonProgress(prisma, id, input.status)); }

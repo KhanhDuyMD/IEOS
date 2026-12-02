@@ -28,6 +28,8 @@ describe('IELTS core', () => {
     ]);
     expect(allocation[0]?.skill).toBe('WRITING');
     expect(allocation.reduce((sum, item) => sum + item.minutes, 0)).toBe(50);
+    expect(allocation[0]?.objective).toContain('Band 5.0→5.5');
+    expect(allocation[1]?.objective).toContain('Band 6.5→7.0+');
   });
 
   it('moves error mastery through review states', () => {

@@ -1,3 +1,4 @@
+import { bandStageFor } from '@ielts/core';
 import type { PrismaClient, Skill as PrismaSkill } from '@prisma/client';
 import type { PlanAllocation, PlanTaskAction, Skill } from '@ielts/shared';
 import { config } from './config';
@@ -37,11 +38,37 @@ async function taskAllocationsFor(prisma: PrismaClient, plan: { id: string; diag
   if (!missing.length) return allocations;
   if (!prisma.exercise?.findMany) return allocations;
   const skills = [...new Set(missing.map((allocation) => allocation.skill as PrismaSkill))];
-  const exercises = await prisma.exercise.findMany({
-    where: { source: 'USER_IMPORTED', skill: { in: skills } },
-    orderBy: [{ difficulty: 'asc' }, { id: 'asc' }],
-    include: { lesson: true, contentSource: true },
-  });
+  const [exercises, skillStates, completedSessions, attempts] = await Promise.all([
+    prisma.exercise.findMany({
+      where: { source: 'USER_IMPORTED', skill: { in: skills } },
+      orderBy: [{ difficulty: 'asc' }, { id: 'asc' }],
+      include: { lesson: true, contentSource: true },
+    }),
+    prisma.skillState?.findMany
+      ? prisma.skillState.findMany({ where: { learnerId: config.learnerId, skill: { in: skills } }, select: { skill: true, estimatedBand: true } })
+      : Promise.resolve([]),
+    prisma.studySession?.findMany
+      ? prisma.studySession.findMany({
+          where: { learnerId: config.learnerId, mode: 'LEARN', status: 'COMPLETED', metadataJson: { contains: '"kind":"lesson-roadmap"' } },
+          select: { metadataJson: true },
+        })
+      : Promise.resolve([]),
+    prisma.attempt?.findMany
+      ? prisma.attempt.findMany({
+          where: { session: { learnerId: config.learnerId }, exercise: { skill: { in: skills } } },
+          select: { exerciseId: true, isCorrect: true },
+        })
+      : Promise.resolve([]),
+  ]);
+  const bandBySkill = new Map(skillStates.map((state) => [state.skill, state.estimatedBand]));
+  const completedLessonIds = new Set(
+    completedSessions.flatMap((session) => {
+      const meta = parseJson<{ lessonId?: unknown }>(session.metadataJson, {});
+      return typeof meta.lessonId === 'string' ? [meta.lessonId] : [];
+    }),
+  );
+  const wrongExerciseIds = new Set(attempts.filter((a) => a.isCorrect === false).map((a) => a.exerciseId));
+  const correctExerciseIds = new Set(attempts.filter((a) => a.isCorrect === true).map((a) => a.exerciseId));
   const sourceIdFor = (exercise: typeof exercises[number]) => {
     const parsed = parseJson<{ sourceIds?: unknown; sourceId?: unknown } | null>(exercise.provenanceJson, null);
     return [parsed?.sourceId, ...(Array.isArray(parsed?.sourceIds) ? parsed.sourceIds : []), exercise.contentSource?.catalogSourceId]
@@ -58,9 +85,22 @@ async function taskAllocationsFor(prisma: PrismaClient, plan: { id: string; diag
     if (!isPracticeEligible(exercise) || payload?.practiceOnly !== true || typeof answerKey?.answer !== 'string' || !answerKey.answer.trim() || !validTranscript || !sourceIdFor(exercise)) continue;
     bySkill.set(exercise.skill, [...(bySkill.get(exercise.skill) ?? []), exercise]);
   }
+  const stageTargetDifficulty = (stage: 1 | 2 | 3) => (stage === 1 ? 5.2 : stage === 2 ? 6.0 : 6.8);
+  const candidateScore = (exercise: typeof exercises[number], stage: 1 | 2 | 3) => {
+    const lessonId = exercise.lesson?.id ?? '';
+    const uncompletedLesson = lessonId && !completedLessonIds.has(lessonId) ? 120 : 0;
+    const wrongOrUnseen = wrongExerciseIds.has(exercise.id) ? 90 : !correctExerciseIds.has(exercise.id) ? 60 : 0;
+    const richLesson = (exercise.lesson?.bodyMarkdown?.length ?? 0) >= 600 ? 50 : 0;
+    const roadmapMeta = exercise.lesson?.provenanceJson ? parseJson<{ roadmap?: { stage?: number } }>(exercise.lesson.provenanceJson, {}).roadmap : undefined;
+    const stageMatch = roadmapMeta?.stage === stage ? 40 : Math.max(0, 20 - Math.abs(exercise.difficulty - stageTargetDifficulty(stage)) * 5);
+    return uncompletedLesson + wrongOrUnseen + richLesson + stageMatch;
+  };
   return allocations.map((allocation) => {
     if (allocation.lesson || allocation.exercises?.length) return allocation;
-    const candidates = bySkill.get(allocation.skill as PrismaSkill) ?? [];
+    const stage = bandStageFor(bandBySkill.get(allocation.skill as PrismaSkill) ?? 5);
+    const candidates = [...(bySkill.get(allocation.skill as PrismaSkill) ?? [])].sort(
+      (left, right) => candidateScore(right, stage) - candidateScore(left, stage) || left.id.localeCompare(right.id),
+    );
     const provenance = (exercise: typeof candidates[number]) => {
       const parsed = parseJson<{ sourceIds?: string[]; sourceId?: string; locators?: string[] }>(exercise.provenanceJson, {});
       return {
@@ -72,10 +112,14 @@ async function taskAllocationsFor(prisma: PrismaClient, plan: { id: string; diag
     };
     const first = candidates[0];
     if (!first) return allocation;
+    const firstLessonId = first.lesson?.id ?? null;
+    const sameLesson = firstLessonId ? candidates.filter((item) => item.lesson?.id === firstLessonId) : [];
+    const otherLessons = firstLessonId ? candidates.filter((item) => item.lesson?.id !== firstLessonId) : candidates;
+    const chosen = [...sameLesson, ...otherLessons].slice(0, 3);
     return {
       ...allocation,
       lesson: first.lesson ? { id: first.lesson.id, title: first.lesson.title, provenance: provenance(first) } : null,
-      exercises: candidates.slice(0, 3).map((exercise) => ({ id: exercise.id, title: exercise.title, type: exercise.exerciseType, provenance: provenance(exercise) })),
+      exercises: chosen.map((exercise) => ({ id: exercise.id, title: exercise.title, type: exercise.exerciseType, provenance: provenance(exercise) })),
     };
   });
 }

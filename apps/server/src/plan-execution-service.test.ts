@@ -339,4 +339,53 @@ describe('plan task state machine', () => {
     expect(result.tasks[0]?.exercises).toBeUndefined();
     expect(result.tasks[0]?.lesson).toBeUndefined();
   });
+
+  it('prefers rich uncompleted band-matched lessons over thin completed stubs', async () => {
+    const richBody = 'A'.repeat(700);
+    const makeExercise = (id: string, lessonId: string, bodyMarkdown: string, difficulty: number, stage?: number) => ({
+      id,
+      skill: 'READING',
+      difficulty,
+      title: `Exercise ${id}`,
+      exerciseType: 'mcq',
+      tagsJson: '[]',
+      payloadJson: '{"practiceOnly":true}',
+      answerKeyJson: '{"answer":"A"}',
+      provenanceJson: JSON.stringify({ sourceId: `src-${lessonId}` }),
+      lesson: {
+        id: lessonId,
+        title: `Lesson ${lessonId}`,
+        bodyMarkdown,
+        provenanceJson: stage ? JSON.stringify({ roadmap: { stage } }) : '{}',
+      },
+      contentSource: { catalogSourceId: `src-${lessonId}`, title: `Source ${lessonId}`, rightsStatus: 'LICENSED' },
+    });
+    const prisma = {
+      studyPlan: {
+        findFirst: async () => ({
+          ...plan,
+          diagnosticId: null,
+          jobStatus: null,
+          allocationJson: JSON.stringify([{ skill: 'READING', minutes: 20, priority: 1, objective: 'Read', reason: 'gap' }]),
+        }),
+      },
+      skillState: { findMany: async () => [{ skill: 'READING', estimatedBand: 6.0 }] },
+      studySession: {
+        findMany: async ({ where }: { where?: { mode?: string } }) =>
+          where?.mode === 'LEARN' ? [{ metadataJson: JSON.stringify({ kind: 'lesson-roadmap', lessonId: 'aaa-thin-done' }) }] : [],
+      },
+      attempt: { findMany: async () => [] },
+      exercise: {
+        findMany: async () => [
+          makeExercise('ex-1', 'aaa-thin-done', 'Short body', 5, 1),
+          makeExercise('ex-2', 'bbb-rich-s2', richBody, 6, 2),
+          makeExercise('ex-3', 'bbb-rich-s2', richBody, 6, 2),
+        ],
+      },
+    };
+
+    const result = await getDailyPlan(prisma as never);
+    expect(result.tasks[0]?.lesson?.id).toBe('bbb-rich-s2');
+    expect(result.tasks[0]?.exercises?.map((e) => e.id)).toEqual(['ex-2', 'ex-3', 'ex-1']);
+  });
 });

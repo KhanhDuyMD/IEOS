@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "edmicro-unit05-reading-precision-traps",
+  "title": "Reading Precision: Skimming, Scanning, and Band 5.5–6.5 Trap Avoidance",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Combining skimming and scanning efficiently while avoiding near-miss distractors in Band 5.5–6.5 Reading",
+  "objectives": [
+    "Pair fast paragraph skimming (structure map) with targeted scanning (anchor words) instead of re-reading the whole text for every question.",
+    "Spot near-miss distractors that match a keyword but reverse time, scope, or subject.",
+    "Verify answers by reading the complete sentence before and after a scanned match."
+  ],
+  "concepts": [
+    {
+      "name": "Skim once, scan with purpose",
+      "explanation": "Skimming builds a mental map of what each paragraph covers; scanning jumps straight to the right paragraph when a question names a date, person, or specific concept."
+    },
+    {
+      "name": "Check subject, time, and scope around a keyword",
+      "explanation": "A distractor often places your keyword in the wrong decade, attributes it to the wrong researcher, or pairs it with a negative verb ('failed to', 'rarely')."
+    },
+    {
+      "name": "Read one sentence before and after",
+      "explanation": "Pronouns ('this', 'they', 'such methods') in a matched sentence often point back to the previous sentence—reading the two-sentence window prevents misreading."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Review when to use skimming (global structure) vs scanning (locating specific details)."},
+    {"type": "teach", "minutes": 6, "instruction": "Inspect three common Band 5.5–6.5 Reading traps: wrong time period, reversed agent, and overlooked negation."},
+    {"type": "guided", "minutes": 6, "instruction": "Test a candidate answer against a two-sentence window containing a pronoun reference."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the four original MCQs on skimming/scanning precision and trap avoidance."},
+    {"type": "review", "minutes": 3, "instruction": "Confirm that every chosen answer is backed by exact sentence evidence rather than keyword proximity."}
+  ],
+  "exercises": [
+    {
+      "id": "re-u05-01",
+      "type": "mcq",
+      "prompt": "Passage extract: 'In 1978, engineers proposed a tidal barrier across the estuary, but rising steel costs shelved the blueprint. A smaller turbine array was finally installed in 2016.' Question: 'What was built in the estuary in 1978?' Which answer is accurate?",
+      "options": [
+        "Nothing was built in 1978; the tidal barrier was only proposed and later shelved.",
+        "A tidal barrier was completed in 1978.",
+        "A smaller turbine array was installed in 1978.",
+        "Steel prices fell sharply in 1978."
+      ],
+      "answer": "Nothing was built in 1978; the tidal barrier was only proposed and later shelved.",
+      "explanation": "Matching '1978' and 'tidal barrier' without reading 'proposed' and 'shelved' creates a classic distractor error.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Precision · avoiding 'proposed/shelved' traps",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-243c997a71e5ff8b",
+          "title": "Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf",
+          "locator": "PDF pp. 1–10 (Đột phá IELTS 5.5–6.5+ Reading roadmap: Skimming, Scanning, and common Reading traps); strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'proposed' and 'shelved' in this extract."
+        },
+        "explanation": "The 1978 barrier was never built; construction happened only in 2016 with turbines."
+      }
+    },
+    {
+      "id": "re-u05-02",
+      "type": "mcq",
+      "prompt": "Passage extract: 'Biologists recorded nocturnal owls hunting along hedgerows. This behaviour declined sharply wherever bright streetlights were added.' Question: 'What caused nocturnal owl hunting along hedgerows to decline?'",
+      "options": [
+        "The installation of bright streetlights",
+        "A lack of hedgerows in winter",
+        "Biologists disturbing the owls at night",
+        "Owls switching to daytime hunting"
+      ],
+      "answer": "The installation of bright streetlights",
+      "explanation": "'This behaviour' in Sentence 2 refers back to 'nocturnal owls hunting along hedgerows' in Sentence 1, linking the decline directly to bright streetlights.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Precision · resolving pronoun references across sentences",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-243c997a71e5ff8b",
+          "title": "Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf",
+          "locator": "PDF pp. 1–10 (Đột phá IELTS 5.5–6.5+ Reading roadmap); pronoun-window verification reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the pronoun link ('This behaviour') in this extract."
+        },
+        "explanation": "Reading both sentences resolves 'This behaviour' and identifies bright streetlights as the cause."
+      }
+    },
+    {
+      "id": "re-u05-03",
+      "type": "mcq",
+      "prompt": "Why does scanning without a prior 60-second skim often slow down candidates on a 3-passage Reading test?",
+      "options": [
+        "Without a mental map of paragraph topics, you waste time scanning every paragraph from top to bottom for each new question.",
+        "Because skimming is banned once you start answering Passage 1.",
+        "Because scanning can only find numbers, never words.",
+        "Because every question in IELTS Reading appears in reverse alphabetical order."
+      ],
+      "answer": "Without a mental map of paragraph topics, you waste time scanning every paragraph from top to bottom for each new question.",
+      "explanation": "A brief skim tells you which paragraph to scan first for each question, saving minutes across 40 items.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Precision · combining skim + scan",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-243c997a71e5ff8b",
+          "title": "Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf",
+          "locator": "PDF pp. 1–10 (Đột phá IELTS 5.5–6.5+ Reading roadmap: combining Skimming and Scanning); strategy reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Reading skim-then-scan workflow."
+        },
+        "explanation": "Skimming builds the paragraph map that makes subsequent scanning targeted."
+      }
+    },
+    {
+      "id": "re-u05-04",
+      "type": "mcq",
+      "prompt": "Extract: 'Unlike coastal windmills, which faced salt corrosion, inland grain mills operated reliably for centuries.' Statement: 'Coastal windmills operated as reliably as inland grain mills.' What is the correct verdict?",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN",
+        "YES"
+      ],
+      "answer": "FALSE",
+      "explanation": "'Unlike coastal windmills, which faced salt corrosion, inland grain mills operated reliably' contrasts the two, contradicting 'as reliably as'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Precision · contrast-clause T/F/NG check",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-243c997a71e5ff8b",
+          "title": "Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf",
+          "locator": "PDF pp. 1–10 (Đột phá IELTS 5.5–6.5+ Reading roadmap); contrast-trap checking reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the 'Unlike...' contrast in this extract."
+        },
+        "explanation": "The extract explicitly contrasts coastal corrosion with inland reliability, making equality FALSE."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-243c997a71e5ff8b"],
+    "locators": [
+      "sourceId=src-243c997a71e5ff8b; sha256=fad7be150a7e053f7442da61b60048621a507e3fcc36ccfdd1cb1ceebca9bc56; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Lộ trình IELTS 5.5-6.5 (phiên bản mới).pdf; locator=PDF pp. 1–10 (Đột phá 5.5–6.5+ Reading strategy). Skim-then-scan workflow, pronoun-window verification, and near-miss distractor avoidance used as pedagogical reference only. All lesson wording, extracts, options, and answer keys are original; no source texts or items were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

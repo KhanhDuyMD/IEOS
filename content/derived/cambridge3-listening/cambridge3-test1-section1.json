@@ -4,12 +4,29 @@
   "title": "Cambridge 3 Test 1 Listening Section 1 — Practice",
   "level": "IELTS",
   "practiceOnly": true,
-  "skills": ["LISTENING"],
+  "skills": [
+    "LISTENING"
+  ],
   "topic": "Rental accommodation",
-  "objectives": ["Identify key details about rental areas, prices, property location, and bills."],
+  "objectives": [
+    "Identify key details about rental areas, prices, property location, and bills."
+  ],
   "steps": [
-    { "type": "independent", "instruction": "Play the full section and answer questions 1–5." },
-    { "type": "review", "instruction": "Replay as needed; review each short transcript excerpt." }
+    {
+      "type": "recall",
+      "instruction": "Underline keywords and predict the part of speech or number format for each blank.",
+      "minutes": 3
+    },
+    {
+      "type": "guided",
+      "instruction": "Listen once while tracking self-corrections and exact spelling.",
+      "minutes": 6
+    },
+    {
+      "type": "independent",
+      "instruction": "Check word limits, plural -s endings, and units before locking in your answers.",
+      "minutes": 4
+    }
   ],
   "exercises": [
     {
@@ -189,7 +206,11 @@
     }
   ],
   "provenance": {
-    "sourceIds": ["src-a984cdfef62ebe6c", "src-c481e24147567ae6", "src-3dcbe70c850c2e13"],
+    "sourceIds": [
+      "src-a984cdfef62ebe6c",
+      "src-c481e24147567ae6",
+      "src-3dcbe70c850c2e13"
+    ],
     "locators": [
       "Test 1 Listening Section 1, printed pp. 8–9; tapescript p. 127; official answer key, Test 1 Listening Q1–5, pp. 149–158.",
       "Archive member: Test 1 - Section 1.mp3.",
@@ -203,5 +224,15 @@
     "extractorVersion": "cambridge3-t1s1-original-practice-v1",
     "model": "cx/gpt-6-luna",
     "promptVersion": "cambridge3-t1s1-v1"
-  }
+  },
+  "concepts": [
+    {
+      "name": "Predicting slot type in Part 1",
+      "explanation": "Before the recording starts, read the words around each gap to predict whether you need a name, street, time, price, or postcode. Example: Address: 14 ___ Road -> expect a street name spelled out letter by letter if unusual."
+    },
+    {
+      "name": "Self-correction and distractor traps",
+      "explanation": "Speakers often state an initial date, price, or number and immediately correct themselves with phrases like \"sorry, I mean\" or \"actually\". Example: It used to be £18, but this term it is £22 -> record 22."
+    }
+  ]
 }
