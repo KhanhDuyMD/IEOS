@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-prc-42-04",
+  "title": "Reading Precision: Sentence-Ending Matching Using Cohesive Pronoun & Tense Clues",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using grammatical cohesion—pronoun number/referents, verb tense alignment, and clause-linking logic—alongside passage meaning to solve Matching Sentence Endings",
+  "objectives": [
+    "Narrow candidate sentence endings rapidly by checking singular/plural pronoun agreement and clear antecedent reference.",
+    "Match verb tenses and time frames (completed past vs. ongoing present or conditional) to eliminate grammatically or logically incompatible endings.",
+    "Verify semantic accuracy against the passage so grammatical fit never overrides factual fidelity."
+  ],
+  "concepts": [
+    {
+      "name": "Pronoun and determiner agreement as a first filter",
+      "explanation": "Sentence stems and endings must join into a single coherent sentence. If the ending begins with 'despite their high cost' or 'which prevented it from expanding', check whether the stem contains a plural noun for 'their' or a singular noun/institution for 'it'. Misaligned number or missing antecedents immediately rule out distractors.",
+      "examples": [
+        "Stem: 'The nineteenth-century canal syndicate failed to attract private bondholders...'",
+        "Eliminate: '...because their engines were too heavy for wooden bridges.' ('syndicate' is singular and has no engines)."
+      ]
+    },
+    {
+      "name": "Tense and aspect alignment",
+      "explanation": "A stem anchored in a specific past event ('In 1972, the committee ruled that...') pairs naturally with a past-tense or past-perfect consequence, not a timeless general truth unless the passage explicitly states a lasting rule. Similarly, conditional stems ('Had the engineers...') require 'would have + past participle' endings.",
+      "examples": [
+        "Stem: 'Had the coastal barrier been raised in 1995...'",
+        "Ending must carry counterfactual 'would have...' rather than simple past 'prevented'."
+      ]
+    },
+    {
+      "name": "Meaning check after grammar filtering",
+      "explanation": "Two endings can both be 100% grammatical with the stem! Grammar only narrows the field; you must still confirm that the causal, contrastive ('whereas', 'even though'), or purposive link matches the passage.",
+      "examples": [
+        "Check both connector logic ('because' vs. 'although') and factual detail against the exact sentence in the passage."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify three grammatical signals (number, tense, connector) you can check before reading all endings in full."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice eliminating grammatically broken stem-ending pairs, then testing remaining candidates against passage logic."},
+    {"type": "guided", "minutes": 6, "instruction": "Match a past-conditional stem to its valid counterfactual ending while rejecting an indicative distractor."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on cohesive pronoun, tense, and meaning checks in sentence-ending matching."},
+    {"type": "review", "minutes": 3, "instruction": "For every item, name both the grammatical clue and the passage fact that confirm the answer."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-prc-42-04-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Unlike earlier porcelain kilns in Jingdezhen, which burned pine wood for days, the new coal-fired furnaces reached vitrification temperatures in half the time, though their uneven heat initially warped delicate rims.'\nStem: 'The coal-fired furnaces shortened firing times...'\n\nWhich ending completes the sentence accurately in both grammar and passage meaning?",
+      "options": [
+        "even though their uneven heat at first distorted fragile vessel edges.",
+        "because its pine-wood fuel burned at a much steadier temperature.",
+        "which allowed earlier kilns in Jingdezhen to double their output.",
+        "since they had been abandoned before vitrification was achieved."
+      ],
+      "answer": "even though their uneven heat at first distorted fragile vessel edges.",
+      "explanation": "The plural pronoun 'their' refers cleanly to 'the coal-fired furnaces', past tense 'distorted' matches 'shortened', and 'even though' accurately paraphrases 'though... initially warped delicate rims'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Sentence Endings · plural pronoun & concession match",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching sentence endings with grammatical cohesion; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against pronoun agreement and concession logic."
+        },
+        "explanation": "Combines plural 'their' agreement with accurate paraphrase of 'warped delicate rims'."
+      }
+    },
+    {
+      "id": "rdg-prc-42-04-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Had the municipal water board repaired the Victorian cast-iron mains in 2004, the district would not have lost nearly a third of its treated supply during the 2018 freeze.'\nStem: 'If the municipal water board had replaced or mended the old pipes in 2004...'\n\nWhich ending completes the sentence grammatically and faithfully?",
+      "options": [
+        "the neighbourhood would have retained far more of its treated water in 2018.",
+        "the neighbourhood loses almost a third of its water during every winter freeze.",
+        "their Victorian cast-iron mains will not burst in future cold snaps.",
+        "it was able to prevent any leakage during the 2018 freeze."
+      ],
+      "answer": "the neighbourhood would have retained far more of its treated water in 2018.",
+      "explanation": "A third-conditional stem ('had replaced or mended... in 2004') requires a past counterfactual result ('would have retained... in 2018') and matches 'would not have lost nearly a third'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Sentence Endings · counterfactual tense alignment",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Clause-completion grammar and paraphrase checks; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against third-conditional grammar and passage facts."
+        },
+        "explanation": "Uses third-conditional tense agreement to eliminate indicative and future distractors."
+      }
+    },
+    {
+      "id": "rdg-prc-42-04-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Although the observatory's twin mirrors were polished to nanometer tolerances, thermal expansion inside the dome repeatedly blurred long-exposure plates until engineers installed liquid-cooled baffles.'\nStem: 'The observatory's twin mirrors failed to produce sharp long-exposure images...'\n\nWhich ending fits best?",
+      "options": [
+        "until engineers fitted liquid-cooled baffles to counter heat distortion inside the dome.",
+        "because its single lens had not been ground to nanometer tolerances.",
+        "even after liquid-cooled baffles were removed from the dome.",
+        "while they continue to blur plates whenever the dome is cooled."
+      ],
+      "answer": "until engineers fitted liquid-cooled baffles to counter heat distortion inside the dome.",
+      "explanation": "Past tense 'fitted' aligns with 'failed', and 'until... to counter heat distortion' accurately paraphrases 'thermal expansion... repeatedly blurred... until engineers installed liquid-cooled baffles'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Sentence Endings · time-clause & tense cohesion",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching sentence endings with temporal connectors; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against past-tense 'until' sequence."
+        },
+        "explanation": "Rejects singular 'its single lens', reversed 'removed', and present-tense mismatch."
+      }
+    },
+    {
+      "id": "rdg-prc-42-04-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Coral-reef acoustics researchers deploy underwater hydrophones not merely to count snapping shrimp, whose clicks mask nearby fish calls, but to gauge whether larvae still hear the reef's biological chorus from open water.'\nStem: 'Researchers place hydrophones near coral reefs primarily to test whether...'\n\nWhich ending is both cohesive and faithful to the passage?",
+      "options": [
+        "young reef organisms in open water can still detect the habitat's acoustic signals.",
+        "snapping shrimp use their clicks to guide fish larvae back to the reef.",
+        "those instruments can silence snapping shrimp during fish spawning.",
+        "it was louder before hydrophones were deployed in open water."
+      ],
+      "answer": "young reef organisms in open water can still detect the habitat's acoustic signals.",
+      "explanation": "'whether' introduces an embedded clause requiring a subject + verb; 'young reef organisms in open water can still detect...' matches 'larvae still hear the reef's biological chorus from open water' in present tense.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Sentence Endings · embedded clause & referent check",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Paraphrasing clauses in Matching Sentence Endings; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'whether larvae still hear...'."
+        },
+        "explanation": "Matches the 'whether' complement clause and eliminates pronounless 'it' and inverted shrimp claims."
+      }
+    },
+    {
+      "id": "rdg-prc-42-04-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'By indexing parish baptismal registers against wool-tax rolls, the demographic team uncovered a hidden wave of rural-to-urban migration—one that official census summaries had missed because they counted only household heads.'\nStem: 'Official census summaries overlooked the migration wave because...'\n\nWhich ending accurately completes the sentence?",
+      "options": [
+        "those summaries recorded only the heads of households rather than all residents.",
+        "it had already been indexed in the parish baptismal registers.",
+        "wool-tax rolls were destroyed before the demographic team arrived.",
+        "they will exclude rural parishes from future population counts."
+      ],
+      "answer": "those summaries recorded only the heads of households rather than all residents.",
+      "explanation": "'those summaries' matches plural 'Official census summaries', past tense 'recorded' matches 'overlooked', and the content accurately reflects 'because they counted only household heads'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Sentence Endings · plural antecedent & causal accuracy",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Cohesive reference and tense checks in sentence completion; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'counted only household heads'."
+        },
+        "explanation": "Tests plural reference ('those summaries') and past-tense causal alignment."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Matching Sentence Endings strategy reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Cohesive clues and sentence completion reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

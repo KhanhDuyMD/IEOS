@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-syn-29-06",
+  "title": "Reading Passage 2 & 3: Summary Completion with Grammatical Transformation Checks",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using syntax, collocation, and word-form constraints alongside semantic paraphrasing to solve IELTS Summary Completion items",
+  "objectives": [
+    "Predict the exact part of speech, number (singular/plural), and semantic role required by each summary gap before scanning.",
+    "Distinguish 'words from the passage' tasks (exact token match, strict word limit) from 'word-bank' tasks (paraphrased word-form shift).",
+    "Eliminate grammatically incompatible or collocationally awkward options even when they share a root with a passage word."
+  ],
+  "concepts": [
+    {
+      "name": "Pre-gap syntax and collocation forecasting",
+      "explanation": "Before looking at the passage or word bank, inspect the words immediately before and after the blank: articles ('a/an' vs. 'the'), prepositions ('of', 'by', 'from'), and verb agreement ('is/are') lock down whether the missing word is a singular countable noun, plural noun, uncountable noun, adjective, or past participle.",
+      "examples": [
+        "'...led to a sharp ___ in coastal salinity' -> 'a sharp [singular noun]' (e.g., 'rise' or 'decline', never plural 'declines' or verb 'decreased')."
+      ]
+    },
+    {
+      "name": "Exact-word extraction vs. word-bank paraphrasing",
+      "explanation": "When instructions say 'Choose ONE WORD ONLY from the passage', you must find a word that fits the summary's grammar without changing its ending. When a word bank is provided, the bank word is usually a synonym or a different part of speech from the passage's phrasing.",
+      "examples": [
+        "Passage: 'The alloy resists corrosion.' -> Word-bank summary: 'The alloy exhibits high ___' -> select 'durability' or 'resistance' (noun), not 'resists' (verb)."
+      ]
+    },
+    {
+      "name": "Active-to-passive and nominalization shifts",
+      "explanation": "IELTS summaries frequently condense a full active clause in the passage into a passive verb or a noun phrase. Checking whether the summary slot sits before or after 'by' prevents choosing the wrong voice or agent.",
+      "examples": [
+        "Passage: 'Microbes break down spilled hydrocarbons.' -> Summary: 'Spilled hydrocarbons are ___ by microbes.' -> past participle 'degraded' / 'broken down'."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three syntactic clues around a blank that narrow down part of speech and noun countability."},
+    {"type": "teach", "minutes": 6, "instruction": "Contrast exact-word extraction rules with word-bank paraphrasing and nominalization shifts."},
+    {"type": "guided", "minutes": 6, "instruction": "Test candidate words against article, preposition, and subject-verb agreement constraints."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs practicing grammatical transformation checks for summary gaps."},
+    {"type": "review", "minutes": 3, "instruction": "Read each completed summary sentence aloud mentally to verify smooth syntax and meaning."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-syn-29-06-01",
+      "type": "mcq",
+      "prompt": "Passage: 'Solar-powered desalination plants can corrode rapidly unless engineers flush residual salt daily.' Summary (ONE WORD ONLY from the passage): 'Daily flushing of ___ prevents rapid equipment wear.' Which word fits both meaning and grammar?",
+      "options": [
+        "salt",
+        "corrode",
+        "rapidly",
+        "engineers"
+      ],
+      "answer": "salt",
+      "explanation": "After the preposition 'of', the slot requires a noun naming what is flushed out. 'Salt' is an uncountable noun from the passage that fits both the meaning and syntax, whereas 'corrode' (verb), 'rapidly' (adverb), and 'engineers' (wrong semantic agent) fail.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · exact-word noun slot",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Summary completion grammar check reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against passage noun phrase."
+        },
+        "explanation": "'salt' fits the singular/uncountable noun slot after 'of'."
+      }
+    },
+    {
+      "id": "rdg-syn-29-06-02",
+      "type": "mcq",
+      "prompt": "Passage: 'Because permafrost thaws unevenly, foundations built without thermal pilings often tilt within a decade.' Summary (word bank): 'Uneven thawing compromises structural ___ unless thermal pilings are installed.' Which word-bank option fits grammatically and semantically?",
+      "options": [
+        "stability",
+        "stabilize",
+        "stable",
+        "tilt"
+      ],
+      "answer": "stability",
+      "explanation": "'Structural' is an adjective requiring a following noun. 'Stabilize' is a verb, 'stable' is an adjective, and 'tilt' (tilting) means the opposite of what thermal pilings preserve; 'stability' is the required noun.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · adjective + noun collocation check",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary completion word-form check reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against noun-slot syntax."
+        },
+        "explanation": "'Structural' requires a noun; 'stability' matches the meaning."
+      }
+    },
+    {
+      "id": "rdg-syn-29-06-03",
+      "type": "mcq",
+      "prompt": "Passage: 'To prevent cross-contamination, technicians sterilize every glass pipette in an autoclave before reuse.' Summary: 'Every glass pipette must be ___ prior to reuse.' Which option completes the passive transformation accurately?",
+      "options": [
+        "sterilized",
+        "sterilize",
+        "sterilization",
+        "autoclave"
+      ],
+      "answer": "sterilized",
+      "explanation": "The active verb 'sterilize' shifts to a passive form after 'must be', requiring the past participle 'sterilized'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · active-to-passive transformation",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Passive voice in summary completion reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against passive auxiliary 'must be'."
+        },
+        "explanation": "Modal passive 'must be' requires a past participle."
+      }
+    },
+    {
+      "id": "rdg-syn-29-06-04",
+      "type": "mcq",
+      "prompt": "Passage: 'Although early batteries degraded after 300 cycles, solid-state electrolytes promise a dramatic extension of service life.' Summary (ONE WORD ONLY from the passage): 'Solid-state electrolytes could offer a substantial ___ in battery lifespan.' Which word from the passage fits?",
+      "options": [
+        "extension",
+        "extended",
+        "promise",
+        "degraded"
+      ],
+      "answer": "extension",
+      "explanation": "'A substantial ___ in' requires a singular countable noun. 'Extension' matches both the grammar ('a ... extension in') and the paraphrase ('dramatic' -> 'substantial', 'service life' -> 'lifespan').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · nominalization and preposition check",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Noun-phrase matching in summary completion reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against singular article + preposition."
+        },
+        "explanation": "'A substantial ... in' requires the singular noun 'extension'."
+      }
+    },
+    {
+      "id": "rdg-syn-29-06-05",
+      "type": "mcq",
+      "prompt": "Passage: 'Urban heat islands intensify overnight because asphalt and concrete release stored solar energy slowly.' Summary: 'The gradual ___ of heat from paved surfaces keeps nighttime urban temperatures elevated.' Which option fits both meaning and syntax?",
+      "options": [
+        "release",
+        "releasing",
+        "released",
+        "intensity"
+      ],
+      "answer": "release",
+      "explanation": "'The gradual ___ of' requires a noun functioning as the head of a noun phrase ('the gradual release of heat'). 'Release' serves as an uncountable/singular noun here, whereas 'releasing' (without 'of' or as a gerund with 'gradual') and 'released' (adjective/participle) do not fit 'the gradual ___ of'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · verb-to-noun conversion in 'the + adj + ___ + of'",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Zero-derivation noun check in summary completion reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against determiner + adjective + noun + 'of' frame."
+        },
+        "explanation": "'The gradual release of heat' is the nominalized equivalent of 'release stored solar energy slowly'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Summary completion syntax and word-limit strategy reference only.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Grammatical transformation checks for summary gaps reference only. All excerpts, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

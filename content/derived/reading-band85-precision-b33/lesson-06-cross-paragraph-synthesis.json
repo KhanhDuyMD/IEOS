@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-prc-33-06",
+  "title": "Reading Multi-Select: Cross-Paragraph Synthesis",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Synthesizing scattered evidence across multiple paragraphs to answer IELTS 'Choose TWO/THREE' multi-select and global summary items accurately",
+  "objectives": [
+    "Track a single target theme (causes, benefits, objections, or criteria) across non-adjacent paragraphs without stopping after the first match.",
+    "Reject 'partially true / wrong-category' options that accurately quote a detail from the passage but answer a different question (e.g., listing a consequence when the prompt asks for a cause).",
+    "Combine two separate paragraph statements to verify an overarching synthesis option that never appears in a single sentence."
+  ],
+  "concepts": [
+    {
+      "name": "Category filtering across distributed paragraphs",
+      "explanation": "IELTS multi-select questions ('Which TWO factors contributed to...', 'Which TWO criticisms were raised...') deliberately scatter valid answers across different paragraphs and mix them with true-but-irrelevant details from the same paragraphs. Before scanning, lock in the exact target category (e.g., 'economic causes' vs. 'environmental effects').",
+      "examples": [
+        "Prompt asks for TWO causes of reef bleaching. Paragraph A mentions warm currents (cause) and tourism job losses (consequence); Paragraph C mentions agricultural runoff (cause). 'Tourism job losses' is true in the text but wrong-category."
+      ]
+    },
+    {
+      "name": "Cross-paragraph logical synthesis (A + B -> C)",
+      "explanation": "At Band 8.5+, one correct option in a multi-select or global summary set may synthesize two separate facts: Paragraph 1 states that 'battery density doubled', and Paragraph 4 states that 'heavier batteries had previously prevented regional flights'. Together, they support the option 'Improved battery density removed a weight barrier to regional aviation.'",
+      "examples": [
+        "Paragraph A: 'Sensor X operates without external power.' + Paragraph C: 'Deep-mine tunnels lack electrical cabling.' -> Synthesis: 'Sensor X is suited to unpowered deep-mine tunnels.'"
+      ]
+    },
+    {
+      "name": "Eliminating 'half-right' composite distractors",
+      "explanation": "High-difficulty options often pair one verified fact from Paragraph 1 with one fabricated or contradicted detail from Paragraph 3 (e.g., 'Both X and Y reduced costs', when X reduced costs and Y increased them). Verify every clause in an option independently.",
+      "examples": [
+        "Option: 'Railways lowered freight rates and eliminated coastal shipping.' -> Check both halves: lowered freight rates (true in Para B), eliminated coastal shipping (false in Para D—coastal shipping grew)."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain why a statement can be 100% factually true in a passage yet still be a wrong answer in a 'Choose TWO' question."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice tagging each candidate option with its logical category (cause, effect, objection, or limitation) before matching."},
+    {"type": "guided", "minutes": 6, "instruction": "Combine two short paragraph excerpts to verify a synthesized claim and reject a 'half-right' composite option."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs testing cross-paragraph synthesis and multi-select filtering."},
+    {"type": "review", "minutes": 3, "instruction": "For each composite option, verify both clauses separately against the relevant paragraph."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-prc-33-06-01",
+      "type": "mcq",
+      "prompt": "Read the two excerpts: [Para A] 'In 1995, the port introduced automated customs manifests, cutting ship clearance times from three days to four hours.' [Para C] 'Faster dockside turnaround lowered spoilage for perishable fruit exporters, though local stevedore unions protested overtime reductions.' Which option accurately synthesizes BOTH paragraphs without including a wrong-category error if asked for economic/operational outcomes of automation?",
+      "options": [
+        "Automation accelerated ship clearance, which in turn reduced fruit spoilage while triggering labor friction.",
+        "Local stevedore unions introduced automated customs manifests to help fruit exporters.",
+        "Automated customs manifests eliminated spoilage entirely and raised stevedore overtime.",
+        "Ship clearance times rose to three days after fruit exporters adopted automated manifests."
+      ],
+      "answer": "Automation accelerated ship clearance, which in turn reduced fruit spoilage while triggering labor friction.",
+      "explanation": "This option accurately links Para A ('cutting ship clearance times') to Para C ('lowered spoilage' and 'unions protested overtime reductions') without reversing causality or overstating ('eliminated').",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · two-paragraph cause-and-effect synthesis",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Cross-paragraph synthesis for multi-select questions reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Para A + Para C links."
+        },
+        "explanation": "Accurately synthesizes clearance speed, spoilage drop, and union protest."
+      }
+    },
+    {
+      "id": "rdg-prc-33-06-02",
+      "type": "mcq",
+      "prompt": "Read the excerpts: [Para B] 'Tidal-lagoon turbines generate predictable electricity twice daily, unlike wind farms that depend on erratic weather.' [Para D] 'However, silt accumulation behind lagoon walls requires costly dredging every five years, and estuarine birds lose feeding mudflats.' A question asks: 'Which pair of statements lists ONLY drawbacks of tidal lagoons?'",
+      "options": [
+        "Periodic dredging expenses and loss of avian feeding habitat.",
+        "Erratic weather dependence and costly five-year dredging.",
+        "Predictable twice-daily output and loss of feeding mudflats.",
+        "Silt accumulation behind walls and unreliable daily generation."
+      ],
+      "answer": "Periodic dredging expenses and loss of avian feeding habitat.",
+      "explanation": "Para D supplies both drawbacks ('costly dredging' and 'birds lose feeding mudflats'). The other options mix in a benefit ('predictable output'), a wind-farm trait ('erratic weather'), or a contradiction ('unreliable').",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · category filtering (drawbacks only)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Multi-select category filtering reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Para D drawbacks."
+        },
+        "explanation": "Only option A contains two genuine tidal-lagoon drawbacks."
+      }
+    },
+    {
+      "id": "rdg-prc-33-06-03",
+      "type": "mcq",
+      "prompt": "Read the excerpts: [Para A] 'Geothermal district heating requires drilling two-kilometer wells, an upfront capital outlay few small towns can afford.' [Para C] 'Where abandoned coal mines already exist beneath towns, flooded shafts provide ready-made thermal reservoirs at a fraction of drilling costs.' What cross-paragraph synthesis is valid?",
+      "options": [
+        "Repurposing flooded coal shafts overcomes the high drilling barrier that limits geothermal heating in small towns.",
+        "Small towns prefer drilling new two-kilometer wells because abandoned coal mines lack thermal water.",
+        "Abandoned coal mines completely eliminate all maintenance costs for district heating.",
+        "Geothermal heating is only viable in cities that never relied on coal mining."
+      ],
+      "answer": "Repurposing flooded coal shafts overcomes the high drilling barrier that limits geothermal heating in small towns.",
+      "explanation": "Combining Para A (drilling cost barrier for small towns) with Para C (flooded mine shafts cut drilling costs) yields the synthesis that repurposed shafts overcome the cost barrier.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · problem-solution cross-paragraph synthesis",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Multi-paragraph problem-solution synthesis reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Para A barrier + Para C solution."
+        },
+        "explanation": "Para C's flooded shafts directly address Para A's drilling outlay barrier."
+      }
+    },
+    {
+      "id": "rdg-prc-33-06-04",
+      "type": "mcq",
+      "prompt": "Read the excerpts: [Para B] 'Museum digitizers photographed 12,000 cuneiform tablets in high-resolution 3D, allowing scholars worldwide to rotate inscriptions online.' [Para E] 'Nevertheless, curators warn that digital models cannot convey clay firing temperature or subtle chisel-angle wear visible only under raking physical light.' Which composite statement avoids the 'half-right' trap?",
+      "options": [
+        "3D digitization expands global access to tablet geometry, yet physical inspection remains essential for material cues.",
+        "3D digitization expands global access and fully captures clay firing temperature under raking light.",
+        "Curators halted 3D photography because online rotation distorted cuneiform inscriptions.",
+        "Scholars worldwide can now measure chisel-angle wear accurately without visiting museums."
+      ],
+      "answer": "3D digitization expands global access to tablet geometry, yet physical inspection remains essential for material cues.",
+      "explanation": "Option A accurately pairs Para B (global access to 3D inscriptions) with Para E (limitations regarding firing temperature and chisel-angle wear). Option B is a half-right composite trap that reverses Para E.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · rejecting half-right composite distractors",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Composite statement verification across paragraphs reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Para B benefit + Para E constraint."
+        },
+        "explanation": "Both halves of option A match Para B and Para E respectively."
+      }
+    },
+    {
+      "id": "rdg-prc-33-06-05",
+      "type": "mcq",
+      "prompt": "Read the excerpts: [Para A] 'Early vertical farms failed commercially because artificial LED lighting consumed prohibitive electricity.' [Para C] 'Recent red-blue spectrum LEDs cut power demand by 60%.' [Para D] 'Even with cheaper lighting, vertical farms still struggle to match field-grown grain on calories per dollar, restricting profits to fast-growing leafy greens.' Which pair of conclusions is jointly supported?",
+      "options": [
+        "LED efficiency gains eased electricity costs, yet caloric economics still confine profitability to leafy crops.",
+        "LED efficiency gains made vertical farms cheaper than field agriculture for staple grains.",
+        "Electricity costs rose by 60% after red-blue LEDs were introduced for leafy greens.",
+        "Early vertical farms succeeded with grain crops before switching to leafy greens."
+      ],
+      "answer": "LED efficiency gains eased electricity costs, yet caloric economics still confine profitability to leafy crops.",
+      "explanation": "Synthesizing Para A + C + D shows that red-blue LEDs reduced the early electricity bottleneck ('cut power demand by 60%'), while Para D establishes that calorie-per-dollar economics still limit profitability to fast-growing leafy greens.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · three-paragraph synthesis",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Multi-paragraph global summary synthesis reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Para A, C, and D."
+        },
+        "explanation": "Integrates Para A/C lighting progress with Para D crop-profitability constraint."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Multi-select and cross-paragraph synthesis patterns reference only.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Category filtering and composite option verification reference only. All passages, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

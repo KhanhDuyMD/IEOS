@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
+import { AgentInsightsPanel } from './AgentInsightsPanel';
 import {
   BookOpen,
   GraduationCap,
@@ -1413,6 +1414,7 @@ function ProgressPage() {
           </section>
           <DiagnosticRetestPanel />
           <SpeakingEvidencePanel />
+          <AgentInsightsPanel />
           <div className="progress-goal-grid" aria-label="Tiến độ tới mục tiêu">
             {progress.skills.map((skill) => (
               <div className="progress-goal-card" key={skill.skill}>

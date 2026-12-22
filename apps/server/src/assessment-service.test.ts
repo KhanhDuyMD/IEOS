@@ -311,4 +311,54 @@ describe('assessSpeakingTranscript', () => {
     expect(mocks.recordAgentRun.mock.calls[1]?.[1].errorMessage).toBe('Speaking assessment provider failed');
     expect(JSON.stringify(mocks.recordAgentRun.mock.calls)).not.toContain(transcript);
   });
+
+  it('appends deterministic fluencyMetrics evidence to examiner prompt and tutorFeedback while keeping UNGRADED guardrails', async () => {
+    const assessment = {
+      overallBand: 6.5,
+      fluencyCoherence: 6.5,
+      lexicalResource: 6,
+      grammaticalRangeAccuracy: 6,
+      pronunciation: 6.5,
+      confidence: 0.75,
+      strengths: ['Relevant vocabulary'],
+      priorityProblems: ['Hesitations'],
+      evidence: [{ criterion: 'Lexical Resource', excerpt: 'I enjoy studying', explanation: 'Natural phrasing.' }],
+      recommendedFocus: ['Use discourse markers'],
+    };
+    mocks.structured.mockResolvedValueOnce(assessment);
+
+    const fluencyMetrics = {
+      wordCount: 14,
+      durationSeconds: 15,
+      wordsPerMinute: 56,
+      pauseCount: 3,
+      longestPauseSeconds: 2,
+      pauseRatio: 0.327,
+      fillerCount: 5,
+      fluencySignals: ['Tốc độ nói chậm (< 100 WPM) — nên luyện nối ý mượt hơn để tăng độ trôi chảy (slow pace).'],
+    };
+
+    const result = await assessSpeakingTranscript({} as never, {
+      transcript,
+      prompt: 'Describe your studies.',
+      sessionId: 'speaking-3',
+      context: { fluencyMetrics },
+    });
+
+    expect(result.examinerEstimate.status).toBe('UNGRADED');
+    expect(result.examinerEstimate.band).toBeNull();
+    expect(result.assessment.overallBand).toBeNull();
+    expect(result.assessment.fluencyCoherence).toBeNull();
+    expect(result.assessment.pronunciation).toBeNull();
+    expect(result.assessment.fluencyMetrics).toEqual(fluencyMetrics);
+    expect(result.tutorFeedback.strengths).toEqual(['Relevant vocabulary']);
+    expect(result.tutorFeedback.nextSteps.some((item) => item.includes('56 WPM'))).toBe(true);
+    expect(result.tutorFeedback.nextSteps.some((item) => item.includes('3 pauses >= 1.2s'))).toBe(true);
+    expect(result.tutorFeedback.nextSteps.some((item) => item.includes('5 detected'))).toBe(true);
+
+    const userPrompt = mocks.structured.mock.calls[0]?.[0]?.messages?.[1]?.content as string;
+    expect(userPrompt).toContain('Measured acoustic fluency metrics (deterministic):');
+    expect(userPrompt).toContain('56 WPM');
+    expect(userPrompt).toContain('Long pauses (>=1.2s): 3');
+  });
 });

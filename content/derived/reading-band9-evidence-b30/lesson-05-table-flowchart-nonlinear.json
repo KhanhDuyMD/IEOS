@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-b9e-30-05",
+  "title": "Reading: Table & Flowchart Completion Across Non-Linear Paragraphs",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Completing tables and flowcharts accurately when passage information appears out of chronological or row order, while enforcing word-limit and grammar constraints",
+  "objectives": [
+    "Locate non-linear process steps or table-cell facts using column headers, category anchors, and temporal markers ('prior to', 'subsequently', 'meanwhile').",
+    "Respect strict word/number limits ('NO MORE THAN TWO WORDS AND/OR A NUMBER') by stripping redundant modifiers and avoiding duplicated prepositions.",
+    "Verify grammatical fit and exact-word spelling directly from the passage rather than paraphrasing completion gaps."
+  ],
+  "concepts": [
+    {
+      "name": "Non-linear order in tables and flowcharts",
+      "explanation": "Unlike TFNG or standard sentence completion, table and flowchart items frequently jump backward or across paragraphs—for example, when an author explains the final outcome first and then flashes back ('To achieve this, engineers first...'), or groups comparison rows by theme rather than passage sequence.",
+      "examples": [
+        "Passage: 'Before packaging, the roasted beans undergo rapid air cooling; earlier in the line, optical sorters remove defective hulls.' -> Flowchart Step 1 = optical sorters/sorting; Step 3 = air cooling."
+      ]
+    },
+    {
+      "name": "Row/column cross-anchoring for tables",
+      "explanation": "Before scanning the passage, read both the row label (e.g., '1920s Method') and the column header (e.g., 'Primary Limitation'). You are searching for the intersection of both concepts, not just the first mention of the row label.",
+      "examples": [
+        "Row: 'Salt-marsh restoration' | Column: 'Main obstacle' -> Scan for 'salt-marsh' + limitation words ('hindered by', 'constrained', 'shortage of')."
+      ]
+    },
+    {
+      "name": "Word-limit and boundary-word traps",
+      "explanation": "IELTS completion answers must be copied verbatim from the passage and fit both the word limit and the surrounding syntax. Never repeat a word already printed before or after the blank (e.g., if the prompt reads 'a sharp rise in ___', write 'salinity', not 'in salinity').",
+      "examples": [
+        "Prompt (ONE WORD ONLY): 'stored inside a ___' | Passage: 'housed within an underground vault' -> Answer: 'vault' (NOT 'underground vault', which is two words, and NOT 'a vault')."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three temporal markers ('prior to', 'once', 'following') that reverse chronological order inside a single sentence."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice cross-anchoring a table cell by combining its row label and column header before scanning."},
+    {"type": "guided", "minutes": 6, "instruction": "Check word-count rules (hyphenated words = 1 word) and boundary prepositions/articles on sample flowchart blanks."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing non-linear table/flowchart completion."},
+    {"type": "review", "minutes": 3, "instruction": "Double-check that every chosen completion answer is copied verbatim from the excerpt and obeys the stated word limit."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-b9e-30-05-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'The finished glass sheets are annealed in a slow-cooling kiln to relieve internal stress, though only after molten silica has been floated across a bath of liquid tin.' Flowchart: Step 1: Float molten silica on liquid tin -> Step 2: Anneal sheets in a [ONE WORD ONLY] -> Step 3: Relieve internal stress. Which word from the excerpt correctly fills the blank?",
+      "options": [
+        "kiln",
+        "slow-cooling",
+        "bath",
+        "stress"
+      ],
+      "answer": "kiln",
+      "explanation": "The flowchart says 'Anneal sheets in a ___'. In the passage, 'annealed in a slow-cooling kiln' gives the noun 'kiln' (1 word) that fits 'a ___'. 'Slow-cooling' is an adjective and lacks the noun.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · flowchart ONE WORD ONLY syntax fit",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Flowchart completion word-limit and grammar-fit rules reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against ONE WORD ONLY and article-noun fit."
+        },
+        "explanation": "'Kiln' is the exact singular noun matching 'in a ___' within the one-word limit."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-05-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Prior to deploying acoustic buoys, marine biologists calibrate hydrophones in freshwater tanks; once buoy deployment is complete, satellite uplinks transmit daily click counts.' Flowchart: Step 1: Calibrate [NO MORE THAN TWO WORDS] -> Step 2: Deploy acoustic buoys -> Step 3: Transmit daily click counts. Which answer is both chronologically accurate and grammatically valid?",
+      "options": [
+        "hydrophones",
+        "acoustic buoys",
+        "satellite uplinks",
+        "daily click"
+      ],
+      "answer": "hydrophones",
+      "explanation": "'Prior to deploying acoustic buoys' signals that calibration happens BEFORE deployment—making 'hydrophones' Step 1, even though 'deploying acoustic buoys' appears earlier in the sentence.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · reverse-chronology 'Prior to' flowchart",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Non-linear sequence markers ('prior to') in flowchart tasks reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against temporal ordering."
+        },
+        "explanation": "'Prior to' places hydrophone calibration before buoy deployment."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-05-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Whereas early tidal turbines suffered from biofouling by barnacles, modern composite blades resist marine growth, yet still face grid-connection bottlenecks along remote coastlines.' Table row: 'Modern composite blades' | Column: 'Current challenge: ___' (NO MORE THAN TWO WORDS). Which entry is exact and within the word limit?",
+      "options": [
+        "grid-connection bottlenecks",
+        "biofouling by barnacles",
+        "remote coastlines",
+        "marine growth"
+      ],
+      "answer": "grid-connection bottlenecks",
+      "explanation": "Cross-anchoring 'Modern composite blades' + 'Current challenge' points to 'yet still face grid-connection bottlenecks'. Under IELTS counting rules, hyphenated 'grid-connection' counts as one word, so 'grid-connection bottlenecks' is two words.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · table cross-anchoring and hyphenated word count",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Table completion cross-anchoring and hyphenated-word counting rules reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against IELTS hyphenated word-count convention."
+        },
+        "explanation": "'Grid-connection bottlenecks' matches the modern blades' challenge and counts as two words."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-05-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Paragraph B notes that limestone facades darken within twenty years due to sulfur emissions. Paragraph D adds that sandstone monuments, by contrast, flake rapidly under freeze-thaw cycles, while granite inlays resist both decay mechanisms.' Table: 'Sandstone' | 'Primary cause of damage: ___' (NO MORE THAN TWO WORDS). Which option is correct?",
+      "options": [
+        "freeze-thaw cycles",
+        "sulfur emissions",
+        "decay mechanisms",
+        "twenty years"
+      ],
+      "answer": "freeze-thaw cycles",
+      "explanation": "Paragraph D links 'sandstone monuments' specifically to 'freeze-thaw cycles' (2 words: hyphenated 'freeze-thaw' + 'cycles'). 'Sulfur emissions' belongs to limestone in Paragraph B.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · non-linear cross-paragraph table lookup",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Table completion across separate paragraphs reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against cross-paragraph row attribution."
+        },
+        "explanation": "Sandstone's damage cause is located in Paragraph D ('freeze-thaw cycles'), not Paragraph B."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-05-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Workers sort harvested cork bark by thickness; the densest slabs are punched into bottle stoppers, whereas thinner offcuts are ground into granules for insulation panels.' Flowchart prompt (ONE WORD ONLY): 'Thinner offcuts -> ground into ___ -> used in insulation panels.' Which completion is valid?",
+      "options": [
+        "granules",
+        "into granules",
+        "cork granules",
+        "panels"
+      ],
+      "answer": "granules",
+      "explanation": "The prompt already contains 'into', so writing 'into granules' duplicates the preposition and exceeds ONE WORD ONLY. 'Cork granules' is not verbatim and is two words. Only 'granules' is verbatim, singular-limit compliant, and syntactically clean.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · boundary-preposition and verbatim check",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Verbatim copying and boundary-word checks in completion tasks reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against verbatim and boundary-word rules."
+        },
+        "explanation": "'Granules' avoids duplicating 'into' and obeys the ONE WORD ONLY limit."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Table and flowchart completion strategies used as pedagogical reference only. All excerpts, MCQs, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Non-linear sequence and cross-anchoring completion techniques used as pedagogical reference only. All excerpts, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

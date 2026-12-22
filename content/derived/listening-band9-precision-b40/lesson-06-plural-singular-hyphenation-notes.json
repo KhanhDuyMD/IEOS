@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-prc-40-06",
+  "title": "Listening Band 9 Precision: Avoiding Plural/Singular & Hyphenation Losses in Note Completion",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Avoiding plural/singular & hyphenation losses in note completion",
+  "objectives": [
+    "Use surrounding grammar (articles, determiners, subject-verb agreement) to predict whether a note-completion gap requires a singular or plural noun.",
+    "Preserve exact word-limit compliance when compound modifiers or numbers are hyphenated (e.g., 'one-way', 'state-of-the-art', 'low-cost').",
+    "Catch unstressed final '-s' endings in fast connected speech before a consonant or pause."
+  ],
+  "concepts": [
+    {
+      "name": "Grammatical prediction of singular vs. plural",
+      "explanation": "Before the audio starts, inspect the words around the gap. An article ('a/an') forces a singular countable noun; quantifiers ('several', 'a range of', 'various') or a plural verb ('help', 'cause') usually require a plural countable noun or an uncountable noun.",
+      "examples": [
+        "'Note: causes damage to ___ (no article + countable) -> roots / pipes (plural), not root / pipe.'"
+      ]
+    },
+    {
+      "name": "Hyphenated compounds under ONE WORD / TWO WORDS limits",
+      "explanation": "In IELTS Listening, a hyphenated word such as 'part-time', 'twenty-four', or 'self-guided' counts as ONE word. If the instruction says 'ONE WORD ONLY' and you write 'part time' as two separate words, it fails the word-limit rule.",
+      "examples": [
+        "'Instruction: ONE WORD AND/OR A NUMBER -> write \"twenty-five\" or \"25\", and \"eco-friendly\" (hyphenated) rather than \"eco friendly\".'"
+      ]
+    },
+    {
+      "name": "Acoustic masking of final '-s'",
+      "explanation": "In connected speech, a final '-s' before a word starting with 's-', 'sh-', or 'z-' (e.g., 'ancient sites survived') can blend into the next sound. Always cross-check acoustics against the note's grammar.",
+      "examples": [
+        "'Audio: ...collects rainwater in underground tanks... -> Note: stored in underground ___ -> tanks.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Check how 'a', 'many', and bare noun gaps signal singular, plural, or uncountable answers."},
+    {"type": "teach", "minutes": 6, "instruction": "Review IELTS word-count rules for hyphenated compounds ('short-term', 'well-being') versus open two-word phrases."},
+    {"type": "guided", "minutes": 6, "instruction": "Audit sample note-completion items where a missing '-s' or missing hyphen would cost the mark."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on plural/singular accuracy and hyphenation in note completion."},
+    {"type": "review", "minutes": 3, "instruction": "Verify that every chosen form obeys both the note's grammar and the stated word limit."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-prc-40-06-01",
+      "type": "mcq",
+      "prompt": "Note gap (ONE WORD ONLY): 'Flooding damaged several historic ___ along the canal.' Audio snippet: 'Last winter's surge flooded a number of historic warehouses along the towpath.' Which entry is accurate?",
+      "options": [
+        "warehouses",
+        "warehouse",
+        "historic warehouses",
+        "warehousing"
+      ],
+      "answer": "warehouses",
+      "explanation": "'Several' requires a plural countable noun ('warehouses'), and 'historic' is already printed before the gap.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 4 · plural agreement after 'several'",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 3 (Climate); note completion singular/plural grammar check reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'several' + plural noun and ONE WORD ONLY."
+        },
+        "explanation": "'Warehouse' fails plural agreement; 'historic warehouses' exceeds ONE WORD ONLY."
+      }
+    },
+    {
+      "id": "lis-prc-40-06-02",
+      "type": "mcq",
+      "prompt": "Note gap (ONE WORD ONLY): 'Visitors can borrow a ___ audio guide at the desk.' Audio snippet: 'The gallery offers a self-guided audio tour—just pick up a handset at reception.' Which entry fits the ONE WORD ONLY limit?",
+      "options": [
+        "self-guided",
+        "self guided",
+        "handset",
+        "audio"
+      ],
+      "answer": "self-guided",
+      "explanation": "A hyphenated compound ('self-guided') counts as ONE word in IELTS and fits 'a ___ audio guide'; 'self guided' without a hyphen is two words and fails the limit.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 2 · hyphenated compound as one word",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 01 Form/Note Completion; IELTS hyphenation word-count rule reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS hyphenated-word counting rule."
+        },
+        "explanation": "Hyphenated 'self-guided' counts as one word and completes the adjective slot."
+      }
+    },
+    {
+      "id": "lis-prc-40-06-03",
+      "type": "mcq",
+      "prompt": "Note gap (ONE WORD ONLY): 'Soil samples showed high levels of ___.' Audio snippet: 'Lab tests detected elevated concentrations of heavy metals, especially zinc.' Which entry fits both the meaning and grammar?",
+      "options": [
+        "metals",
+        "metal",
+        "heavy metals",
+        "samples"
+      ],
+      "answer": "metals",
+      "explanation": "Under ONE WORD ONLY, 'heavy metals' is too long; 'levels of metals' preserves the plural heard in the audio ('heavy metals').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 4 · word-limit trimming with plural retention",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 6 (Science and technology); note completion word-limit and plural retention reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against ONE WORD ONLY and plural 'metals'."
+        },
+        "explanation": "'Metals' fits the one-word limit and matches the audio's plural form."
+      }
+    },
+    {
+      "id": "lis-prc-40-06-04",
+      "type": "mcq",
+      "prompt": "Note gap (ONE WORD ONLY): 'The internship is a ___ position running from June to August.' Audio snippet: 'It's a full-time placement over the summer, thirty-five hours a week.' Which entry is accurate?",
+      "options": [
+        "full-time",
+        "full time",
+        "thirty-five",
+        "summer"
+      ],
+      "answer": "full-time",
+      "explanation": "'Full-time' is a standard hyphenated compound modifier (counting as one word) that modifies 'position' directly.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 1 · hyphenated compound modifier",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 01 Form/Note Completion; compound adjective hyphenation reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against hyphenated 'full-time'."
+        },
+        "explanation": "Without the hyphen, 'full time' is two words and would be marked wrong under ONE WORD ONLY."
+      }
+    },
+    {
+      "id": "lis-prc-40-06-05",
+      "type": "mcq",
+      "prompt": "Note gap (ONE WORD ONLY): 'Early telescopes suffered from distorted ___ near the lens edge.' Audio snippet: 'Early glassmakers struggled to polish curvature evenly, producing blurred images around the rim.' Which entry fits the grammar and audio?",
+      "options": [
+        "images",
+        "image",
+        "blurred images",
+        "lenses"
+      ],
+      "answer": "images",
+      "explanation": "Because there is no article ('a/an') before 'distorted ___', a singular countable 'image' would be ungrammatical; 'images' matches both the plural audio ('blurred images') and ONE WORD ONLY.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 4 · zero-article plural check",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 6 (Science and technology); zero-article plural noun check in Section 4 notes reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against zero-article grammar and plural 'images'."
+        },
+        "explanation": "'Distorted image' without 'a' is ungrammatical; 'blurred images' exceeds ONE WORD ONLY."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=COACHING FLY19/Collins Listening  for IELTS + CD/Listening For IELTS (Collins).pdf; locator=Units 3 & 6 (note completion singular/plural grammar and word limits). Pedagogical reference only; all snippets, options, and answer keys are original.",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=Chapter 01 Form/Note Completion (hyphenation and word-count compliance). Pedagogical reference only; all snippets, options, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

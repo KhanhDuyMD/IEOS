@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-mst-43-04",
+  "title": "Reading Mastery: Summary Completion When Paraphrases Shift Word Class",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Solving summary completion items (both passage-word and wordlist formats) when the summary restructures grammar and shifts nouns, verbs, adjectives, and adverbs",
+  "objectives": [
+    "Predict the exact part of speech and grammatical role (singular/plural noun, past participle, transitive verb, adverb) required by a summary blank before scanning.",
+    "Match passage ideas across word-class boundaries (e.g., verb 'fragilely balanced' -> noun 'fragility'; adjective 'scarce' -> noun 'scarcity').",
+    "Verify that a chosen word fits both the passage meaning and the summary's syntactic frame without altering polarity or agency."
+  ],
+  "concepts": [
+    {
+      "name": "Grammatical slot diagnosis before scanning",
+      "explanation": "IELTS summary blanks are heavily paraphrased, so scanning for the exact surrounding words often fails. First, inspect the words immediately before and after the gap: 'a/an ___ of' demands a singular countable or abstract noun; 'had been ___ by' demands a past participle; '___ reduced' demands an adverb.",
+      "examples": [
+        "Summary: 'The team noted a marked ___ in coastal erosion.' -> Needs a noun ('decline', 'reduction', 'slowing') even if the passage says 'erosion slowed markedly'."
+      ]
+    },
+    {
+      "name": "Cross-class paraphrasing patterns",
+      "explanation": "Academic summaries routinely nominalize verbs and adjectives from the passage (e.g., 'failed to coordinate' -> 'lack of coordination'; 'easily corroded' -> 'susceptibility to corrosion') or convert passive participles into active nouns.",
+      "examples": [
+        "Passage: 'Because archive staff were reluctant to digitize fragile maps...' | Summary: 'Staff ___ slowed the digitization of fragile maps.' -> 'reluctance' (adjective -> noun)."
+      ]
+    },
+    {
+      "name": "Checking voice and agency in wordlist summaries",
+      "explanation": "When a summary shifts from active to passive (or vice versa), a word-class match alone is not enough. Make sure you do not swap the agent and the recipient, or pick an antonym that happens to be the right part of speech.",
+      "examples": [
+        "Passage: 'Predators suppressed rodent numbers.' | Summary: 'Rodent populations were ___ by predators.' -> 'curbed' / 'suppressed', not 'boosted'."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Convert these passage phrases into noun phrases suitable for a summary gap: 'widely accessible', 'rapidly deteriorated', 'failed to comply'."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice diagnosing the exact grammatical slot (part of speech, number, voice) of a summary gap before reading the passage."},
+    {"type": "guided", "minutes": 6, "instruction": "Map a two-sentence passage excerpt onto a paraphrased summary and highlight every word-class shift."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing word-class shifts in summary completion."},
+    {"type": "review", "minutes": 3, "instruction": "For each item, check that the chosen option satisfies both meaning and syntax."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-mst-43-04-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Although engineers expected the ceramic coating to resist thermal shock, hair-line cracks appeared as soon as the kiln cooled rapidly.'\n\nSummary: 'Contrary to engineers' expectations, the ceramic coating showed unexpected ___ when subjected to rapid cooling.'\n\nWhich word from the wordlist best completes the summary?",
+      "options": [
+        "fragility",
+        "fragile",
+        "resistance",
+        "resisted"
+      ],
+      "answer": "fragility",
+      "explanation": "The blank follows the adjective 'unexpected' and serves as the object of 'showed', requiring a noun. Because 'hair-line cracks appeared' despite expectations of resistance, 'fragility' (noun) fits both grammar and meaning.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Summary completion · adjective/clause to noun shift",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 5: Summary completion with a wordlist and grammar prediction; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against noun slot after 'unexpected'."
+        },
+        "explanation": "Requires nominalizing the passage's failure to resist cracking."
+      }
+    },
+    {
+      "id": "rdg-mst-43-04-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Municipalities that rely on a single desalination plant risk severe supply disruptions whenever coastal algae blooms force temporary intake closures.'\n\nSummary: 'Cities with heavy ___ on one desalination facility face acute shortages if algal blooms halt water intake.'\n\nWhich word best completes the summary?",
+      "options": [
+        "dependence",
+        "dependent",
+        "rely",
+        "independence"
+      ],
+      "answer": "dependence",
+      "explanation": "'rely on' (verb) in the passage shifts to a noun phrase 'heavy ___ on' in the summary. 'Dependence' is the required noun matching both syntax and meaning.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Summary completion · verb to noun nominalization",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary completion part-of-speech matching; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'rely on' -> 'dependence on'."
+        },
+        "explanation": "Converts the verb 'rely' into the collocating noun 'dependence'."
+      }
+    },
+    {
+      "id": "rdg-mst-43-04-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Because nineteenth-century telegraph clerks worked without standardized abbreviations, messages sent across regional borders were often misread by receiving operators.'\n\nSummary: 'In the absence of uniform codes, cross-border telegrams were ___ interpreted by operators at the destination.'\n\nWhich word best completes the summary?",
+      "options": [
+        "erroneously",
+        "erroneous",
+        "error",
+        "accurately"
+      ],
+      "answer": "erroneously",
+      "explanation": "The blank sits between 'were' and the past participle 'interpreted', requiring an adverb. 'Misread' corresponds to 'erroneously' (adverb), whereas 'erroneous' is an adjective and 'error' is a noun.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Summary completion · passive verb to adverb + participle",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Predicting adverbs in summary completion; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against adverbial slot before 'interpreted'."
+        },
+        "explanation": "Splits 'misread' into adverb ('erroneously') + participle ('interpreted')."
+      }
+    },
+    {
+      "id": "rdg-mst-43-04-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'When light-rail carriages were widened by twenty centimetres, wheelchair users could board without staff assistance, yet platform edges had to be shaved back at considerable expense.'\n\nSummary: 'Expanding carriage width improved independent boarding for wheelchair passengers, though it ___ costly alterations to station platforms.'\n\nWhich word best completes the summary?",
+      "options": [
+        "necessitated",
+        "necessary",
+        "necessity",
+        "avoided"
+      ],
+      "answer": "necessitated",
+      "explanation": "The clause 'though it ___ costly alterations' requires a past-tense transitive verb. 'had to be shaved back' paraphrases 'necessitated' (verb).",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Summary completion · modal obligation to transitive verb",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Cross-class paraphrasing in academic summaries; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against past-tense verb slot."
+        },
+        "explanation": "Transforms passive obligation ('had to be shaved back') into active transitive verb ('necessitated')."
+      }
+    },
+    {
+      "id": "rdg-mst-43-04-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Critics warn that soil-carbon credits lose credibility when satellite estimates cannot distinguish temporary cover crops from permanent woodland.'\n\nSummary: 'The ___ of soil-carbon offsets is undermined if remote sensing fails to separate short-lived crops from lasting forest.'\n\nWhich word from the passage (ONE WORD ONLY) would fit the summary gap accurately?",
+      "options": [
+        "credibility",
+        "credible",
+        "distinguish",
+        "temporary"
+      ],
+      "answer": "credibility",
+      "explanation": "'The ___ of soil-carbon offsets' requires a noun, and 'lose credibility' maps directly to 'The credibility... is undermined'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Summary completion · voice shift with exact passage noun",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "One-word summary completion with active-to-passive shift; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'lose credibility' -> 'credibility... is undermined'."
+        },
+        "explanation": "Demonstrates how active object ('credibility') becomes passive subject in a summary."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Summary completion grammar and paraphrase strategy reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Unit 5 summary completion with wordlist and word-class prediction reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

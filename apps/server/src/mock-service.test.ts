@@ -470,6 +470,44 @@ describe('mock response lifecycle helpers', () => {
     expect(mockResultSchema.parse(result)).toEqual(result);
   });
 
+  it('includes assessed Writing band and tutorFeedback in buildMockResult when provided', () => {
+    const exercises = {
+      LISTENING: [makeExercise('l1', 'LISTENING', 'A')],
+      READING: [makeExercise('r1', 'READING', 'B')],
+      WRITING: [makeExercise('w1', 'WRITING', undefined, 'TASK_1'), makeExercise('w2', 'WRITING', undefined, 'TASK_2')],
+      SPEAKING: [makeExercise('s1', 'SPEAKING', undefined, 'PART_1')],
+    };
+    const response = mockResponseSchema.parse({
+      LISTENING: [{ exerciseId: 'l1', answer: 'A' }],
+      READING: [{ exerciseId: 'r1', answer: 'C' }],
+      WRITING: [{ exerciseId: 'w2', answer: 'Public investment in transit reduces congestion and urban pollution significantly.' }],
+      SPEAKING: [],
+    });
+    const writingAssessment = {
+      overallBand: 6.5,
+      taskResponse: 6.5,
+      coherenceCohesion: 6.5,
+      lexicalResource: 6.5,
+      grammaticalRangeAccuracy: 6.5,
+      confidence: 0.7,
+      strengths: ['Clear thesis'],
+      priorityProblems: ['Add concrete examples'],
+      evidence: [],
+      recommendedFocus: ['Expand body paragraphs'],
+    };
+    const result = buildMockResult(
+      exercises,
+      response,
+      new Date('2026-09-14T00:00:00.000Z'),
+      undefined,
+      writingAssessment,
+      '### Writing\nWriting estimate: Band 6.5',
+    );
+    expect(result.sections.WRITING).toMatchObject({ status: 'ASSESSED', writingAssessment });
+    expect(result.tutorFeedback).toContain('Band 6.5');
+    expect(mockResultSchema.parse(result)).toEqual(result);
+  });
+
   it('scores optional parenthesized fragments and preserves slash alternatives', () => {
     const exercises = {
       LISTENING: [

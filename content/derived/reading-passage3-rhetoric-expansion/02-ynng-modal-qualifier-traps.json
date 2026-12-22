@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-p3-exp-02",
+  "title": "Passage 3: YNNG Subtle Modal & Qualifier Traps",
+  "level": "IELTS Academic 7.0–8.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Resolving Yes / No / Not Given (YNNG) items in IELTS Reading Passage 3 where modals, frequency adverbs, quantifiers, and scope qualifiers create subtle contradictions or missing claims",
+  "objectives": [
+    "Distinguish 'NO' (explicitly contradicted scope, certainty, or frequency) from 'NOT GIVEN' (an unstated comparison, motive, or future guarantee).",
+    "Spot modal-strength shifts ('may contribute to' vs. 'inevitably causes') and quantifier mismatches ('several', 'rarely', 'predominantly' vs. 'all', 'always', 'solely').",
+    "Verify every element of a YNNG statement—subject, verb certainty, and qualifying condition—against the writer's exact wording."
+  ],
+  "concepts": [
+    {
+      "name": "Modality and certainty mismatches (NO vs. NOT GIVEN)",
+      "explanation": "When the passage hedges ('can sometimes trigger', 'is plausible') and the statement asserts certainty ('inevitably triggers', 'is proven'), the statement is NO—not NOT GIVEN—because the writer's hedged claim directly contradicts an absolute claim. Conversely, if the passage states a fact without commenting on its necessity or future permanence, an added modal like 'should' or 'will eventually' is often NOT GIVEN.",
+      "examples": [
+        "Passage: 'Elevated cortisol may impair short-term recall under acute stress.' | Statement: 'Elevated cortisol always impairs short-term recall.' -> NO (contradicts hedged scope).",
+        "Passage: 'The archive digitized 12,000 letters in 2021.' | Statement: 'The archive ought to digitize its remaining diaries next.' -> NOT GIVEN (no normative claim)."
+      ]
+    },
+    {
+      "name": "Quantifier and frequency traps",
+      "explanation": "IELTS Passage 3 frequently pairs 'most', 'many', 'rarely', or 'largely' in the text with 'all', 'exclusively', 'never', or 'solely' in the question. A statement that turns a partial or predominant pattern into an exceptionless rule contradicts the text (NO).",
+      "examples": [
+        "Passage: 'Urban heat islands are driven primarily, though not exclusively, by dark asphalt.' | Statement: 'Dark asphalt is the sole cause of urban heat islands.' -> NO."
+      ]
+    },
+    {
+      "name": "Unstated comparisons and hidden conditionals",
+      "explanation": "A favorite NOT GIVEN trap introduces a comparison ('more effective than', 'earlier than', 'the primary reason') when the passage only describes one item in isolation, or turns a correlation into a deliberate motive.",
+      "examples": [
+        "Passage: 'City A expanded bike lanes and recorded fewer collisions.' | Statement: 'City A reduced collisions more rapidly than neighboring municipalities.' -> NOT GIVEN."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Review the logical boundary between NO (contradicts a stated hedge or quantifier) and NOT GIVEN (adds an unverified comparison or value judgment)."},
+    {"type": "teach", "minutes": 6, "instruction": "Analyze how modal verbs ('could', 'must', 'tend to') and qualifiers ('primarily', 'only under') alter truth value in Passage 3."},
+    {"type": "guided", "minutes": 6, "instruction": "Underline the exact qualifier in a Passage 3 sentence and test whether a candidate YNNG statement narrows, widens, or invents a condition."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs classifying YNNG statements and diagnosing why specific modal/qualifier traps fail."},
+    {"type": "review", "minutes": 3, "instruction": "Check each missed item by isolating the single word (modal, adverb, or comparative) that flipped YES to NO or NOT GIVEN."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-p3-02-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"While algorithmic grading tools can flag surface-level grammatical errors with impressive consistency, they remain poorly equipped to evaluate originality of argument—a limitation that makes full automation of university essay assessment premature.\"\n\nEvaluate the statement against the writer's views: 'Algorithmic grading tools are incapable of detecting any aspect of writing quality accurately.'",
+      "options": [
+        "NO — the writer acknowledges that these tools consistently identify surface-level grammar errors.",
+        "YES — the writer states that automated essay assessment is premature and unreliable.",
+        "NOT GIVEN — the writer does not mention whether grammatical errors count as writing quality.",
+        "YES — the writer argues that computers cannot evaluate originality or mechanics."
+      ],
+      "answer": "NO — the writer acknowledges that these tools consistently identify surface-level grammar errors.",
+      "explanation": "The absolute phrase 'incapable of detecting any aspect' directly contradicts the writer's concession that the tools 'flag surface-level grammatical errors with impressive consistency.'",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · YNNG absolute quantifier ('any aspect')",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG quantifier and concession-clause traps reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'can flag surface-level grammatical errors with impressive consistency'."
+        },
+        "explanation": "'Incapable of detecting any aspect' contradicts the stated consistency on grammar errors."
+      }
+    },
+    {
+      "id": "rdg-p3-02-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"Microplastics have now been detected in Arctic sea ice as well as deep-sea trenches, prompting marine ecologists to investigate how ingestion alters the feeding behavior of filter-feeding mollusks.\"\n\nEvaluate the statement against the writer's views: 'Filter-feeding mollusks ingest more microplastics in deep-sea trenches than in Arctic sea ice.'",
+      "options": [
+        "NOT GIVEN — the passage mentions both habitats and ongoing research, but makes no comparison of ingestion rates between them.",
+        "NO — microplastics are found in Arctic sea ice rather than in mollusk habitats.",
+        "YES — deep-sea trenches contain higher concentrations of microplastics than Arctic ice.",
+        "NO — marine ecologists have already proved that ingestion rates are identical in both regions."
+      ],
+      "answer": "NOT GIVEN — the passage mentions both habitats and ongoing research, but makes no comparison of ingestion rates between them.",
+      "explanation": "Both 'Arctic sea ice' and 'deep-sea trenches' appear in the text, which baits readers into guessing YES or NO, but the text never compares ingestion quantities between the two locations.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · YNNG unstated comparison",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "YNNG comparison-not-stated trap reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against absence of any comparative rate between habitats."
+        },
+        "explanation": "Shared keywords ('Arctic sea ice', 'deep-sea trenches') mask a missing comparison."
+      }
+    },
+    {
+      "id": "rdg-p3-02-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"Sleep deprivation rarely produces a uniform decline across all cognitive tasks; rather, sustained attention deteriorates markedly, whereas well-practiced procedural routines may remain surprisingly intact.\"\n\nEvaluate the statement against the writer's views: 'Lack of sleep inevitably degrades performance on every type of cognitive task.'",
+      "options": [
+        "NO — the writer states that well-practiced procedural routines can remain intact.",
+        "YES — the writer notes that sustained attention deteriorates markedly when sleep is lost.",
+        "NOT GIVEN — the writer does not specify how many hours of sleep deprivation cause a decline.",
+        "NO — the writer claims that sleep deprivation improves sustained attention."
+      ],
+      "answer": "NO — the writer states that well-practiced procedural routines can remain intact.",
+      "explanation": "The statement combines 'inevitably' and 'every type of cognitive task', which directly contradicts 'rarely produces a uniform decline across all cognitive tasks' and the exception for procedural routines.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · YNNG 'rarely' vs. 'inevitably' + 'every'",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG frequency adverb and universal quantifier mismatch reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'rarely produces a uniform decline' and 'may remain surprisingly intact'."
+        },
+        "explanation": "Universal 'every' + 'inevitably' contradicts the writer's explicit exception."
+      }
+    },
+    {
+      "id": "rdg-p3-02-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"Museums that return looted artifacts to their countries of origin often cite ethical obligations; nevertheless, the legal frameworks governing restitution vary so sharply across jurisdictions that a voluntary return by one institution rarely sets a binding precedent for others.\"\n\nEvaluate the statement against the writer's views: 'A museum's voluntary return of an artifact usually compels other museums in different jurisdictions to do the same.'",
+      "options": [
+        "NO — the writer explains that differing legal frameworks mean one return seldom creates a binding precedent.",
+        "YES — museums frequently cite ethical obligations when returning looted artifacts.",
+        "NOT GIVEN — the writer does not mention whether museums want to return artifacts.",
+        "NOT GIVEN — the passage discusses legal frameworks rather than voluntary returns."
+      ],
+      "answer": "NO — the writer explains that differing legal frameworks mean one return seldom creates a binding precedent.",
+      "explanation": "'Usually compels' directly opposes 'rarely sets a binding precedent', making the statement NO.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · YNNG 'rarely' vs. 'usually compels'",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "YNNG modal force and frequency reversal reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'rarely sets a binding precedent for others'."
+        },
+        "explanation": "'Rarely sets a binding precedent' contradicts 'usually compels'."
+      }
+    },
+    {
+      "id": "rdg-p3-02-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"Although early geothermal plants were confined to volcanic regions with shallow heat reservoirs, advances in closed-loop drilling may eventually allow baseload geothermal power in sedimentary basins far from tectonic boundaries.\"\n\nEvaluate the statement against the writer's views: 'Closed-loop drilling will inevitably make geothermal power cheaper than solar energy in sedimentary basins.'",
+      "options": [
+        "NOT GIVEN — the writer mentions potential geographic expansion ('may eventually allow'), but says nothing about cost relative to solar energy.",
+        "YES — closed-loop drilling is expected to make geothermal energy viable outside volcanic zones.",
+        "NO — geothermal plants are permanently restricted to volcanic regions.",
+        "NO — solar energy is already cheaper than geothermal power in sedimentary basins."
+      ],
+      "answer": "NOT GIVEN — the writer mentions potential geographic expansion ('may eventually allow'), but says nothing about cost relative to solar energy.",
+      "explanation": "The passage discusses technical feasibility ('may eventually allow baseload geothermal power'), not cost competitiveness or solar energy. Adding both an unstated comparison ('cheaper than solar') and certainty ('inevitably') yields NOT GIVEN.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · YNNG unstated cost comparison + certainty shift",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG extraneous metric/comparison trap reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against absence of cost or solar comparison."
+        },
+        "explanation": "Neither cost nor solar energy is mentioned in the excerpt."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; title=Hacker IELTS READING.pdf; pedagogical reference for YNNG modal and quantifier traps.",
+      "sourceId=src-624fd01c786c4f12; title=Improve-Your-IELTS-Reading-Skills.pdf; pedagogical reference for NO vs. NOT GIVEN boundary diagnosis. All passages, questions, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

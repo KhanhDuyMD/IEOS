@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-prc-33-04",
+  "title": "Reading Completion: Exact-Word Extraction for Short Answers & Sentences",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Applying strict word-limit, grammatical-fit, and non-duplication rules when extracting exact words from IELTS Reading passages",
+  "objectives": [
+    "Enforce IELTS word-limit rules ('NO MORE THAN TWO WORDS AND/OR A NUMBER', hyphenated compounds, articles) before finalizing an extracted answer.",
+    "Avoid word-duplication errors where the prompt already supplies a preposition, article, or head noun that appears adjacent to the target phrase in the passage.",
+    "Check grammatical category (singular vs. plural noun, bare infinitive vs. gerund, adjective vs. noun) so the extracted word fits the sentence-completion gap verbatim without altering passage morphology."
+  ],
+  "concepts": [
+    {
+      "name": "Verbatim extraction without morphological alteration",
+      "explanation": "In IELTS sentence completion and short-answer questions using words from the passage, you must copy the exact word(s) as printed—without changing singular to plural or verb to gerund. If your candidate word requires adding '-s' or '-ing' to fit the gap, you have either misread the grammar around the gap or selected the wrong span in the text.",
+      "examples": [
+        "Gap: 'Inspectors relied on ___ to detect micro-fractures.' | Passage: '...detected micro-fractures through ultrasonic scanning.' -> Answer: 'ultrasonic scanning' (not 'ultrasonic scans')."
+      ]
+    },
+    {
+      "name": "Word-limit and boundary traps (articles and repeated words)",
+      "explanation": "When the limit is 'ONE WORD ONLY' or 'NO MORE THAN TWO WORDS', dropping unnecessary articles ('a', 'an', 'the') is essential unless an article is structurally required—and in IELTS gaps, the article or preposition is almost always printed outside the blank. Never repeat a word already printed right before or after the blank.",
+      "examples": [
+        "Gap: 'The expedition abandoned its route because of a sudden ___.' | Passage: '...halted by a sudden rockslide.' -> Answer: 'rockslide' (NOT 'a rockslide', because 'a' is already before the blank, and NOT 'sudden rockslide', because 'sudden' is already before the blank)."
+      ]
+    },
+    {
+      "name": "Hyphenated words and number counting",
+      "explanation": "Under IELTS scoring conventions, a hyphenated compound (e.g., 'low-cost', 'short-term') counts as ONE word. Numbers written in digits (e.g., '45', '1998') count as ONE number. Always check whether the prompt permits 'AND/OR A NUMBER' before writing digits.",
+      "examples": [
+        "Limit: 'ONE WORD AND/OR A NUMBER' -> '18 months' = 1 number + 1 word (valid); 'eighteen months' = 2 words (invalid under ONE WORD)."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "State how hyphenated compounds and numeric digits are counted under IELTS Reading word limits."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice checking the words immediately before and after a sentence-completion blank to prevent accidental word duplication."},
+    {"type": "guided", "minutes": 6, "instruction": "Predict the exact part of speech required by a gap before scanning the excerpt for a verbatim match."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs testing exact-word extraction, word limits, and grammatical fit."},
+    {"type": "review", "minutes": 3, "instruction": "Re-read every completed sentence aloud to confirm zero repeated words and exact verbatim spelling."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-prc-33-04-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Before synthetic dyes arrived in the 1850s, Venetian textile workshops achieved deep crimson hues by grinding dried cochineal insects imported from highland plantations.' Complete the sentence (NO MORE THAN TWO WORDS): 'Prior to the 1850s, Venetian workshops produced crimson dye from crushed ___.'",
+      "options": [
+        "cochineal insects",
+        "dried cochineal insects",
+        "the cochineal",
+        "highland plantations"
+      ],
+      "answer": "cochineal insects",
+      "explanation": "'Crushed' paraphrases 'grinding', and the limit is NO MORE THAN TWO WORDS. 'dried cochineal insects' has three words, 'the cochineal' is ungrammatical/incomplete, and 'highland plantations' is the origin rather than the crushed material.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · sentence completion two-word limit",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Sentence completion word-limit and paraphrase alignment reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against two-word limit and 'grinding' -> 'crushed'."
+        },
+        "explanation": "'cochineal insects' fits the 2-word limit and grammatical slot."
+      }
+    },
+    {
+      "id": "rdg-prc-33-04-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Although sonar buoys mapped the sunken barge within hours, divers could not recover the cargo because of a relentless winter swell.' Complete the sentence (ONE WORD ONLY): 'Recovery of the cargo was prevented by a relentless ___.'",
+      "options": [
+        "swell",
+        "winter swell",
+        "a swell",
+        "swells"
+      ],
+      "answer": "swell",
+      "explanation": "Under ONE WORD ONLY, 'winter swell' exceeds the limit and 'a swell' duplicates 'a' already printed before the blank. 'swells' alters the singular passage noun 'swell', whereas 'swell' fits verbatim.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · avoiding duplication and plural alteration",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Exact-word extraction without morphology changes reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'a relentless ___' boundary."
+        },
+        "explanation": "Only 'swell' satisfies ONE WORD ONLY and verbatim singular form."
+      }
+    },
+    {
+      "id": "rdg-prc-33-04-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Unlike conventional concrete, which cracks under freeze-thaw cycles, the Roman harbor mortar incorporated volcanic ash that crystallized into a water-resistant mineral binder.' Answer the short-answer question (NO MORE THAN TWO WORDS): 'What volcanic material gave Roman harbor mortar its water resistance?'",
+      "options": [
+        "volcanic ash",
+        "ash",
+        "mineral binder",
+        "harbor mortar"
+      ],
+      "answer": "volcanic ash",
+      "explanation": "Although 'ash' alone is one word, 'volcanic ash' is the exact two-word noun phrase naming the volcanic material within the NO MORE THAN TWO WORDS limit (note: 'mineral binder' is the resulting crystallized product, not the volcanic input).",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · short-answer exact noun phrase",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Short-answer precision and modifier retention reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'incorporated volcanic ash'."
+        },
+        "explanation": "'volcanic ash' is the exact input material within the 2-word limit."
+      }
+    },
+    {
+      "id": "rdg-prc-33-04-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'To prevent cross-contamination during pollen analysis, technicians sealed each sediment core inside a temperature-controlled sleeve for 14 days before subsampling.' Answer the question (ONE WORD AND/OR A NUMBER): 'For how long were sediment cores kept inside temperature-controlled sleeves?'",
+      "options": [
+        "14 days",
+        "fourteen days",
+        "14",
+        "temperature-controlled 14 days"
+      ],
+      "answer": "14 days",
+      "explanation": "'ONE WORD AND/OR A NUMBER' permits one number ('14') plus one word ('days'). 'fourteen days' uses two words (violating ONE WORD), while '14' alone omits the unit required by 'For how long'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · ONE WORD AND/OR A NUMBER counting",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "IELTS number + word counting convention reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against '14 days' counting rule."
+        },
+        "explanation": "'14 days' is 1 number + 1 word and includes the time unit."
+      }
+    },
+    {
+      "id": "rdg-prc-33-04-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Rather than replacing human translators outright, neural post-editing tools shifted the workload toward verifying domain-specific terminology and tone.' Complete the sentence (ONE WORD ONLY): 'Neural tools redirected translators' effort from full drafting to checking tone and ___.'",
+      "options": [
+        "terminology",
+        "domain-specific terminology",
+        "workload",
+        "verifying"
+      ],
+      "answer": "terminology",
+      "explanation": "Under ONE WORD ONLY, 'domain-specific terminology' is two words (hyphenated 'domain-specific' + 'terminology' = 2 words). 'checking' already paraphrases 'verifying', so the parallel noun slot after 'tone and ___' requires 'terminology'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · hyphenated compound word count under ONE WORD ONLY",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Sentence completion hyphenated-word limit trap reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against ONE WORD ONLY + parallel noun structure."
+        },
+        "explanation": "'domain-specific terminology' is 2 words; 'terminology' is the exact 1-word head noun."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Short-answer and sentence-completion exact extraction rules reference only.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Word-limit and grammatical-fit verification reference only. All passages, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

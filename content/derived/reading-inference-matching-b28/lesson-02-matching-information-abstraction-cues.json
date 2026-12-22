@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-inf-28-02",
+  "title": "Reading: Matching Information ('Which Paragraph Contains') via Abstraction Cues",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Decoding abstract prompt descriptors into concrete textual realizations and managing non-sequential paragraph searches in Matching Information tasks",
+  "objectives": [
+    "Translate abstract noun phrases in questions (e.g., 'a financial incentive', 'an unexpected side effect') into concrete real-world examples to scan for.",
+    "Recognize that Matching Information items do not follow passage order and that a single paragraph may contain more than one answer.",
+    "Avoid keyword-only traps where a paragraph mentions a related term without fulfilling the exact abstract category requested."
+  ],
+  "concepts": [
+    {
+      "name": "Unpacking abstraction cues",
+      "explanation": "Unlike Matching Headings (which targets the whole paragraph's main idea), Matching Information ('Which paragraph contains the following information?') targets one specific detail buried anywhere inside a paragraph. Questions use abstract labels—such as 'a comparison of two measurement methods', 'a reference to an accidental discovery', or 'criticism of current regulations'—that never appear verbatim in the text. Before scanning, predict 2–3 concrete forms that abstraction could take.",
+      "examples": [
+        "Prompt: 'a mention of an unintended consequence' -> Concrete cues: 'unforeseen', 'by-product', 'side effect', 'ironically', or a story where an intervention caused an unexpected outcome.",
+        "Prompt: 'an explanation of why a project was delayed' -> Concrete cues: 'postponed', 'stalled', 'funding shortfall', 'court injunction', 'supply bottleneck'."
+      ]
+    },
+    {
+      "name": "Non-sequential order and reuse of paragraphs",
+      "explanation": "Matching Information answers are NOT in passage order. Moreover, if the rubric says 'NB: You may use any letter more than once', at least one paragraph usually holds two answers while another paragraph holds none. Scanning paragraph-by-paragraph and checking all remaining prompts against each paragraph is far faster than hunting one prompt at a time.",
+      "examples": [
+        "Strategy: Read Paragraph A once, then scan your 5–6 prompts to see if any abstract category matches a concrete detail in Paragraph A before moving to Paragraph B."
+      ]
+    },
+    {
+      "name": "Category-mismatch distractors",
+      "explanation": "A paragraph may contain a keyword from the prompt (e.g., 'cost' or 'equipment') without satisfying the abstract relation required (e.g., 'a comparison of costs between two regions'). Always verify that both the noun and the abstract relationship (comparison, cause, objection, example) are present.",
+      "examples": [
+        "Prompt: 'a reason why older instruments were preferred'. Text in Para B: 'Older instruments were heavier and harder to calibrate.' -> Trap! This states a disadvantage of older instruments, not a reason they were preferred."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall two structural differences between Matching Headings and Matching Information in IELTS Reading."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice converting abstract prompt phrases ('a commercial application', 'a statistical anomaly') into concrete textual clues."},
+    {"type": "guided", "minutes": 6, "instruction": "Apply the paragraph-first sweep method so you check multiple prompts during a single pass through each paragraph."},
+    {"type": "independent", "minutes": 9, "instruction": "Complete the five original MCQs testing abstraction-cue decoding and category-mismatch traps."},
+    {"type": "review", "minutes": 3, "instruction": "Confirm that your selected paragraph fulfills the exact abstract relationship, not merely a shared topic word."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-inf-28-02-01",
+      "type": "mcq",
+      "prompt": "A Matching Information prompt asks you to find 'an example of an unintended ecological consequence'. Which sentence in a passage about river dams best satisfies this abstraction cue?",
+      "options": [
+        "By trapping nutrient-rich silt upstream, the reservoir inadvertently starved downstream fisheries of plankton.",
+        "Engineers designed the spillway to withstand a once-in-a-century flood event.",
+        "Hydroelectric turbines generated 40 percent of the province's winter electricity.",
+        "Local officials debated whether the reservoir should also supply irrigation canals."
+      ],
+      "answer": "By trapping nutrient-rich silt upstream, the reservoir inadvertently starved downstream fisheries of plankton.",
+      "explanation": "'Inadvertently' signals an unintended outcome, and 'starved downstream fisheries of plankton' is a concrete ecological consequence.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Information (abstraction to concrete cue)",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 07 (Matching Information: paraphrasing abstract categories); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against unintended-consequence cue."
+        },
+        "explanation": "Only the first sentence depicts an unplanned ecological effect."
+      }
+    },
+    {
+      "id": "rdg-inf-28-02-02",
+      "type": "mcq",
+      "prompt": "You are searching for 'a contrast between public perception and empirical data'. Which excerpt matches this abstract requirement?",
+      "options": [
+        "Although commuters routinely blame cyclists for congestion, municipal traffic counts show delivery vans cause 68% of lane blockages.",
+        "Municipal traffic counts recorded 14,000 vehicles crossing the bridge each morning.",
+        "Cycling advocates proposed painted bike lanes along three arterial avenues.",
+        "Both buses and delivery vans must obey the 30 km/h downtown speed limit."
+      ],
+      "answer": "Although commuters routinely blame cyclists for congestion, municipal traffic counts show delivery vans cause 68% of lane blockages.",
+      "explanation": "'Commuters routinely blame...' represents public perception, 'municipal traffic counts show...' represents empirical data, and 'Although' marks the contrast.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Information (contrast cues)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 4 (Matching information to paragraphs); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against perception-vs-data structure."
+        },
+        "explanation": "The sentence explicitly juxtaposes popular belief with measured traffic counts."
+      }
+    },
+    {
+      "id": "rdg-inf-28-02-03",
+      "type": "mcq",
+      "prompt": "Prompt: 'a reason why an earlier dating technique was abandoned'. Paragraph C states: 'Radiocarbon dating revolutionized archaeology in the 1950s, yet its 50,000-year ceiling forced paleoanthropologists studying older hominin sites to switch to potassium-argon dating.' Why is Paragraph C a valid match?",
+      "options": [
+        "It gives the specific limitation (50,000-year ceiling) that caused researchers to move away from the earlier method.",
+        "It mentions the exact decade (1950s) when the technique was first invented.",
+        "It names two different scientific disciplines in the same sentence.",
+        "It uses the word 'revolutionized', which always signals a historical turning point."
+      ],
+      "answer": "It gives the specific limitation (50,000-year ceiling) that caused researchers to move away from the earlier method.",
+      "explanation": "'Forced ... to switch to' realizes 'was abandoned', and 'its 50,000-year ceiling' supplies the reason.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Information (causal paraphrase)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 07 (Matching Information: cause-and-abandonment cues); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against causal paraphrase."
+        },
+        "explanation": "The 50,000-year limit explains why researchers switched away from radiocarbon dating for older sites."
+      }
+    },
+    {
+      "id": "rdg-inf-28-02-04",
+      "type": "mcq",
+      "prompt": "In a 6-paragraph passage (A–F) with 5 Matching Information questions and the note 'You may use any letter more than once', you have already matched Questions 1–4 to Paragraphs B, D, E, and F. Question 5 asks for 'a financial incentive offered to early adopters'. You notice Paragraph B also mentions a tax rebate for first-time buyers. What should you conclude?",
+      "options": [
+        "Paragraph B can still be the answer for Question 5 because the rubric explicitly permits reusing letters.",
+        "Paragraph B must be ruled out because each paragraph can only hold one Matching Information answer.",
+        "The answer must be in Paragraph A or C since those two letters have not been used yet.",
+        "Question 5 must be answered with 'NOT GIVEN' because no unused paragraph mentions money."
+      ],
+      "answer": "Paragraph B can still be the answer for Question 5 because the rubric explicitly permits reusing letters.",
+      "explanation": "When 'You may use any letter more than once' appears, reusing a paragraph is normal and leaving one or two paragraphs unused (such as A and C) is equally common.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Information (task mechanics)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 4 (NB reuse rule in Matching Information); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS rubric rules."
+        },
+        "explanation": "A tax rebate for first-time buyers directly matches 'financial incentive offered to early adopters', and reuse is allowed."
+      }
+    },
+    {
+      "id": "rdg-inf-28-02-05",
+      "type": "mcq",
+      "prompt": "Prompt: 'an admission by the author that existing evidence is inconclusive'. Which sentence is a category-mismatch trap rather than a genuine match?",
+      "options": [
+        "Critics argue that Dr. Patel's data are incomplete, though our own trials clearly confirm a 12% yield gain.",
+        "Until multi-year soil samples are analyzed, it remains premature to claim the microbe boosts yields.",
+        "Whether these laboratory results hold up in arid climates is still an open question.",
+        "Our preliminary figures are encouraging, but they cannot yet rule out seasonal rainfall variation."
+      ],
+      "answer": "Critics argue that Dr. Patel's data are incomplete, though our own trials clearly confirm a 12% yield gain.",
+      "explanation": "The first option attributes incompleteness to critics attacking someone else's data while asserting the author's own trials 'clearly confirm' the result—the opposite of an authorial admission of inconclusive evidence.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Information (attribution & stance trap)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 07 (Matching Information: verifying speaker attribution); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against attribution and stance."
+        },
+        "explanation": "The sentence rejects incompleteness for the author's own work rather than admitting it."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Ch. 07 (Matching Information). Methodological principles used as pedagogical reference only. All explanations, scenarios, MCQs, and answer keys are original; no source exercises were copied.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Unit 4 (Matching Information). Methodological principles used as pedagogical reference only. All explanations, scenarios, MCQs, and answer keys are original; no source exercises were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-inf-32-01",
+  "title": "Listening Section 1: Detecting Corrected Bookings, Room Numbers & Fees",
+  "level": "IELTS Academic 7.5–8.5",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Tracking multi-turn self-corrections, conditional fee adjustments, and room or reference reassignments in Section 1 transactional dialogues",
+  "objectives": [
+    "Distinguish initial booking proposals from final confirmed details when speakers revise dates, room numbers, or rates mid-sentence.",
+    "Track stacked fee modifications—such as early-bird discounts, refundable deposits, and waived surcharges—to calculate or identify the exact payable amount.",
+    "Verify alphanumeric room codes and booking references against subtle phonetic or digit-swap corrections."
+  ],
+  "concepts": [
+    {
+      "name": "Multi-stage self-corrections beyond simple 'no, sorry'",
+      "explanation": "At Band 8.5 precision, Section 1 distractors rarely stop at a single correction. A receptionist or caller may propose an option, confirm part of it, and then override it due to a system update, capacity cap, or eligibility rule. Always hold the answer provisionally until the speaker moves to the next form field.",
+      "examples": [
+        "Worked example: 'We can put you in Studio 4B—actually, 4B is being repainted, so let's use 6D. Oh, wait, 6D doesn't have a projector, so 6C it is.' -> Confirmed room: '6C'.",
+        "Transition signal: When the speaker says 'Right, I've locked that in. Now, what about your phone number?', the previous field is finalized."
+      ]
+    },
+    {
+      "name": "Net fee vs. gross rate, deposits, and conditional waivers",
+      "explanation": "Speakers frequently mention a standard tariff, a refundable deposit, and a membership or off-peak discount in rapid succession. Read the form label carefully to see whether the blank asks for the total payable now, the monthly fee only, or the discounted rate.",
+      "examples": [
+        "Worked example: 'The hall hire is £180, plus a £50 refundable key deposit, though community groups get £30 off the hire.' -> Hire fee for a community group (excluding deposit): '150'.",
+        "Unit rule: Never duplicate currency symbols (£, $) or units ('per night') already printed on the form."
+      ]
+    },
+    {
+      "name": "Digit swaps, teen/ty contrasts, and phonetic room suffixes",
+      "explanation": "Fast speech blurs '-teen' versus '-ty' stress (e.g., 14 vs. 40) and paired digits (e.g., 218 vs. 280). Listen for stress placement, syllable count, and follow-up clarifications such as 'that's one-four' or 'B for Bravo, not D'.",
+      "examples": [
+        "Worked example: 'Suite 315—sorry, three-five-oh, on the third floor.' -> '350'.",
+        "Spelling cue: Phonetic anchors ('S as in Sierra') override any ambiguous consonant heard earlier."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List five common discourse markers speakers use to cancel or revise a previously stated booking detail."},
+    {"type": "teach", "minutes": 6, "instruction": "Analyze how Section 1 dialogues layer a base price, a surcharge, and a conditional discount before confirming the final figure."},
+    {"type": "guided", "minutes": 6, "instruction": "Read short transactional exchanges and highlight the exact phrase that locks in the final room number or fee."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original Band 8.5 MCQs testing corrected bookings, room numbers, and fee calculations."},
+    {"type": "review", "minutes": 3, "instruction": "Check each selected answer against the prompt's word/number limit and pre-printed currency or unit labels."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-inf-32-01-01",
+      "type": "mcq",
+      "prompt": "Form field (ONE NUMBER): 'Confirmed conference room: ___'. Audio: 'I've penciled your workshop into Room 204—oh, hang on, the maintenance log says 204's air-con is offline. Let's shift you to 214. Actually, 214 only seats twenty and you have twenty-eight delegates, so I'm moving you across the corridor to 240.' Which room number should you write?",
+      "options": [
+        "240",
+        "214",
+        "204",
+        "28"
+      ],
+      "answer": "240",
+      "explanation": "Room 204 has offline air-conditioning and 214 is too small (seats 20 vs. 28 delegates), so the coordinator confirms Room 240.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 1 · multi-stage room correction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "PDF pp. 10–14 (Unit 1 Form completion & self-correction traps); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against final confirmed room 240."
+        },
+        "explanation": "Track all three room mentions and select only the final confirmed room after capacity constraints are checked."
+      }
+    },
+    {
+      "id": "lis-inf-32-01-02",
+      "type": "mcq",
+      "prompt": "Form field (ONE NUMBER): 'Monthly studio rent (after student discount, excluding deposit): £___'. Audio: 'A standard studio is £740 a month, plus a £200 security deposit. Full-time postgraduates receive £60 off the monthly rent, and since you're paying by direct debit, we waive the £25 admin fee.' What should you write?",
+      "options": [
+        "680",
+        "740",
+        "880",
+        "655"
+      ],
+      "answer": "680",
+      "explanation": "Standard rent is £740 minus the £60 postgraduate discount = £680. The £200 deposit is explicitly excluded, and the £25 admin fee is waived rather than deducted from rent.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 1 · conditional fee calculation",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 28–35 (Chapter 01 Section 1 number & fee distractors); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against net rent arithmetic (£740 - £60 = £680)."
+        },
+        "explanation": "Exclude the security deposit and waived admin fee; apply only the £60 monthly rent discount."
+      }
+    },
+    {
+      "id": "lis-inf-32-01-03",
+      "type": "mcq",
+      "prompt": "Form field (ONE WORD AND/OR A NUMBER): 'Updated check-in date: ___'. Audio: 'You originally requested Friday the thirteenth of November, didn't you? That wing is closed for rewiring until the fifteenth, so the earliest we can check you in is Monday the sixteenth—wait, no, the fifteenth is Sunday, isn't it? Sorry, Tuesday the seventeenth is our first open weekday, unless you want Sunday evening on the fifteenth.' Caller: 'Sunday evening works best.' What is the confirmed check-in date?",
+      "options": [
+        "15 November",
+        "16 November",
+        "17 November",
+        "13 November"
+      ],
+      "answer": "15 November",
+      "explanation": "Although the receptionist initially jumps to Monday/Tuesday, she clarifies that Sunday evening on the 15th is available, and the caller confirms 'Sunday evening works best.'",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 1 · date revision & caller confirmation",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "PDF pp. 11–15 (Unit 1 dates & calendar corrections); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against caller confirmation of Sunday evening (15th)."
+        },
+        "explanation": "Wait for the second speaker's confirmation rather than assuming the receptionist's weekday suggestion is final."
+      }
+    },
+    {
+      "id": "lis-inf-32-01-04",
+      "type": "mcq",
+      "prompt": "Form field (ONE CODE): 'Access code for evening lab: ___'. Audio: 'Your temporary code is K-7-4-M—no, that's last semester's prefix. New bookings start with R, followed by eight-one-nine... sorry, transpose those last two: eight-nine-one, and end with D for Delta, not B.' Which code should you record?",
+      "options": [
+        "R891D",
+        "R819D",
+        "R891B",
+        "K74M"
+      ],
+      "answer": "R891D",
+      "explanation": "The prefix changes from K to R, '819' is corrected by transposing the last two digits to '891', and the final letter is confirmed as 'D for Delta'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 1 · alphanumeric transposition correction",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 36–41 (Chapter 01 alphanumeric & spelling traps); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against prefix R, transposed digits 891, and phonetic anchor D."
+        },
+        "explanation": "Transposing the last two digits of 819 yields 891, combined with prefix R and final letter D."
+      }
+    },
+    {
+      "id": "lis-inf-32-01-05",
+      "type": "mcq",
+      "prompt": "Form field (ONE NUMBER): 'Total amount charged today: $___'. Audio: 'The weekend pass is $120. Since you're adding the guided boat tour at $35, that's $155. However, you don't pay the $35 boat fee until you board at the pier—we only process the pass online now, minus your $15 voucher.' How much is charged today?",
+      "options": [
+        "105",
+        "140",
+        "155",
+        "120"
+      ],
+      "answer": "105",
+      "explanation": "The $35 boat tour is paid later at the pier, so only the $120 weekend pass is processed today, minus the $15 voucher = $105.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 1 · split-payment timing distractor",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "PDF pp. 12–15 (Unit 1 payment timing & net totals); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against today's charge ($120 - $15 = $105)."
+        },
+        "explanation": "Pay attention to 'charged today': exclude deferred pier payments and deduct the $15 voucher from the $120 pass."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=COACHING FLY19/Collins Listening  for IELTS + CD/Listening For IELTS (Collins).pdf; locator=PDF pp. 8–15 (Unit 1 form completion, self-correction & number precision). Pedagogical reference only; all items and keys are original.",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=PDF pp. 28–43 (Chapter 01 Section 1 distractors). Pedagogical reference only; all dialogues, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

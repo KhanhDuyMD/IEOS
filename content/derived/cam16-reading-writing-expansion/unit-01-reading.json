@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cam16-unit01-reading-tfng-ynng",
+  "title": "Reading Strategy: True/False/Not Given vs. Yes/No/Not Given",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Distinguishing factual contradiction from unstated claims and separating writer opinions from passage facts in IELTS Academic Reading",
+  "objectives": [
+    "Tell apart FALSE/NO (direct contradiction) from NOT GIVEN (missing or unconfirmed comparison/detail).",
+    "Spot qualifying adverbs and scope words ('only', 'primarily', 'eventually', 'all') that flip a statement's truth value.",
+    "Distinguish factual verification tasks (TRUE/FALSE/NOT GIVEN) from writer-attitude tasks (YES/NO/NOT GIVEN)."
+  ],
+  "concepts": [
+    {
+      "name": "Contradiction vs. Absence of Evidence",
+      "explanation": "Choose FALSE (or NO) only when the passage explicitly states the opposite of the claim. If the text discusses the general topic without confirming or denying the specific comparison, cause, or timeframe in the statement, choose NOT GIVEN."
+    },
+    {
+      "name": "Qualifier and Scope Traps",
+      "explanation": "IELTS statements frequently narrow or exaggerate a passage claim using words like 'solely', 'every', 'never', or 'more effective than'. Check whether the passage uses a hedged qualifier ('mainly', 'in some cases') that contradicts an absolute statement."
+    },
+    {
+      "name": "Facts vs. Writer's Claims",
+      "explanation": "TRUE/FALSE/NOT GIVEN tests objective information reported in the text, whereas YES/NO/NOT GIVEN tests whether a statement agrees with the author's own viewpoint or evaluation—be careful not to confuse a cited critic's opinion with the writer's stance."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Review the functional difference between FALSE/NO (explicitly contradicted) and NOT GIVEN (neither confirmed nor denied)."},
+    {"type": "teach", "minutes": 6, "instruction": "Analyze how scope modifiers ('solely', 'primarily', 'all') and unstated comparisons create classic IELTS distractors."},
+    {"type": "guided", "minutes": 6, "instruction": "Test two short academic extracts by underlining the exact predicate and qualifier before deciding TRUE, FALSE, or NOT GIVEN."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs covering factual contradiction, unstated comparisons, qualifier shifts, and writer-stance attribution."},
+    {"type": "review", "minutes": 4, "instruction": "Verify each answer against the exact sentence in the extract rather than relying on background knowledge."}
+  ],
+  "exercises": [
+    {
+      "id": "c16-u01-01",
+      "type": "mcq",
+      "prompt": "True/False/Not Given: Passage extract: 'Underwater tidal turbines generate predictable electricity because ocean currents follow lunar cycles, though salt-water corrosion raises maintenance costs above those of onshore wind farms.' Statement: 'Tidal turbines produce cheaper electricity overall than onshore wind farms.' What is the correct answer?",
+      "options": [
+        "NOT GIVEN",
+        "FALSE",
+        "TRUE",
+        "YES"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The passage mentions higher maintenance costs for tidal turbines, but it does not state whether overall electricity production is cheaper or more expensive than onshore wind.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Passage 1 · True/False/Not Given (unstated overall comparison)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 1 Reading Passage 1 (pp. 17–20) & Test 2 Passage 1 (pp. 39–42); True/False/Not Given comparison-gap strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "Higher maintenance cost alone does not establish total cost per unit of electricity, so the overall cost comparison is NOT GIVEN."
+      }
+    },
+    {
+      "id": "c16-u01-02",
+      "type": "mcq",
+      "prompt": "True/False/Not Given: Passage extract: 'Early municipal waterworks relied primarily on gravity-fed aqueducts, supplemented during dry summers by horse-drawn pump carts.' Statement: 'Early municipal waterworks depended exclusively on gravity-fed aqueducts.' What is the correct answer?",
+      "options": [
+        "FALSE",
+        "NOT GIVEN",
+        "TRUE",
+        "NO"
+      ],
+      "answer": "FALSE",
+      "explanation": "'Exclusively' directly contradicts 'primarily ..., supplemented ... by horse-drawn pump carts', so the statement is FALSE.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True/False/Not Given (qualifier contradiction)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 3 Reading Passage 1 (pp. 62–65) & Test 4 Passage 1 (pp. 83–86); qualifier-shift strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the qualifier contrast ('primarily' + supplement vs. 'exclusively')."
+        },
+        "explanation": "A supplementary method existed in dry summers, proving dependence was not exclusive."
+      }
+    },
+    {
+      "id": "c16-u01-03",
+      "type": "mcq",
+      "prompt": "Yes/No/Not Given (writer's claims): Passage extract: 'Several urban planners argue that glass skyscrapers symbolize civic ambition, yet I remain unconvinced that reflective facades justify the extra cooling load they impose on city grids.' Statement: 'The writer believes reflective glass facades are worth their energy cost.' What is the correct answer?",
+      "options": [
+        "NO",
+        "NOT GIVEN",
+        "YES",
+        "FALSE"
+      ],
+      "answer": "NO",
+      "explanation": "The writer explicitly says 'I remain unconvinced that reflective facades justify the extra cooling load', which directly contradicts the statement; because the task asks about the writer's claims, the label is NO.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Passage 2/3 · Yes/No/Not Given (writer stance)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 2 Reading Passage 2 (p. 47) & Test 4 Passage 2–3 (pp. 90, 95); Yes/No/Not Given writer-stance strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against first-person writer evaluation and Yes/No/Not Given rubric."
+        },
+        "explanation": "The planners' view is positive, but the writer's own claim ('unconvinced') is NO."
+      }
+    },
+    {
+      "id": "c16-u01-04",
+      "type": "mcq",
+      "prompt": "True/False/Not Given: Passage extract: 'In 1924, botanist Clara Vance catalogued forty-two alpine moss species on Mount Kestrel before relocating her laboratory to Edinburgh.' Statement: 'Clara Vance discovered new alpine moss species during her later work in Edinburgh.' What is the correct answer?",
+      "options": [
+        "NOT GIVEN",
+        "FALSE",
+        "TRUE",
+        "NO"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The extract confirms she moved her laboratory to Edinburgh, but says nothing about what she discovered there.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True/False/Not Given (post-event detail gap)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 1 Reading Passage 1 (p. 19) & Test 3 Passage 3 (p. 72); biographical timeline gap strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original biographical extract."
+        },
+        "explanation": "Familiar keywords ('Edinburgh', 'alpine moss') appear, yet no discovery in Edinburgh is mentioned or ruled out."
+      }
+    },
+    {
+      "id": "c16-u01-05",
+      "type": "mcq",
+      "prompt": "When answering a True/False/Not Given block of 6 questions in IELTS Academic Reading, which habit most reliably prevents wasted time and false negatives?",
+      "options": [
+        "Read the statement's main claim and qualifier first, locate the matching passage span in order, and test whether the text confirms, contradicts, or omits that exact relationship.",
+        "Skim only the first sentence of each paragraph and guess NOT GIVEN whenever a word looks unfamiliar.",
+        "Change every FALSE answer to NO so it works for both factual and opinion tasks.",
+        "Use your own scientific knowledge if the passage does not mention the date or outcome."
+      ],
+      "answer": "Read the statement's main claim and qualifier first, locate the matching passage span in order, and test whether the text confirms, contradicts, or omits that exact relationship.",
+      "explanation": "TFNG questions generally follow passage order, and isolating the core claim plus qualifier lets you verify confirm vs. contradict vs. omit accurately.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True/False/Not Given workflow",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Tests 1–4 Reading True/False/Not Given sections (pp. 19, 41, 64, 86); sequential verification workflow reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Academic Reading TFNG task conventions."
+        },
+        "explanation": "Only the first option pairs sequential scanning with exact claim-and-qualifier verification."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ed7b11bac7f3ad33"],
+    "locators": [
+      "sourceId=src-ed7b11bac7f3ad33; sha256=4faa373aea992df56af91adf3744073cff6aa7124cf0c20a7ce9920d8ca00105; file=CAMBRIDGE IELTS/CAMBRIDGE 16/Cam 16.pdf; locator=Tests 1-4 Reading Passages (pp. 17-20, 39-52, 62-65, 70-73, 83-95). True/False/Not Given and Yes/No/Not Given task structures used as pedagogical reference only. All lesson text, extracts, options, and answer keys are original; no source passages or questions were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

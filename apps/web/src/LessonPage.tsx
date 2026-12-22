@@ -148,6 +148,8 @@ export function lessonPracticeAnswerInput(lessonId: string, exerciseId: string, 
   return { answer, ...(context?.exerciseIds.includes(exerciseId) ? { sessionId: context.sessionId } : {}) };
 }
 
+const LIBRARY_PAGE_SIZE = 24;
+
 export default function LessonPage() {
   const [params, setParams] = useSearchParams();
   const [lessons, setLessons] = useState<LessonRoadmapSummary[]>([]);
@@ -162,6 +164,7 @@ export default function LessonPage() {
   const [bandTierFilter, setBandTierFilter] = useState<'ALL' | LessonBandTier>('ALL');
   const [questionTypeFilter, setQuestionTypeFilter] = useState<'ALL' | LessonQuestionType>('ALL');
   const [search, setSearch] = useState('');
+  const [libraryPage, setLibraryPage] = useState(1);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [feedback, setFeedback] = useState<Record<string, PracticeAttemptSnapshot>>({});
   const [busy, setBusy] = useState<string | null>(null);
@@ -228,6 +231,18 @@ export default function LessonPage() {
     && (bandTierFilter === 'ALL' || lesson.bandTier === bandTierFilter)
     && (questionTypeFilter === 'ALL' || lesson.questionTypes.includes(questionTypeFilter))
     && `${lesson.title} ${lesson.summary} ${lesson.sourceTitle} ${lesson.objectives.join(' ')}`.toLocaleLowerCase('vi').includes(search.toLocaleLowerCase('vi'))), [libraryLessons, skill, statusFilter, bandTierFilter, questionTypeFilter, search]);
+
+  useEffect(() => {
+    setLibraryPage(1);
+  }, [skill, statusFilter, bandTierFilter, questionTypeFilter, search]);
+
+  const libraryTotalPages = Math.max(1, Math.ceil(visibleLibrary.length / LIBRARY_PAGE_SIZE));
+  const safeLibraryPage = Math.min(libraryPage, libraryTotalPages);
+  const libraryStartIndex = (safeLibraryPage - 1) * LIBRARY_PAGE_SIZE;
+  const pagedLibrary = useMemo(
+    () => visibleLibrary.slice(libraryStartIndex, libraryStartIndex + LIBRARY_PAGE_SIZE),
+    [visibleLibrary, libraryStartIndex],
+  );
   const completed = lessons.filter((lesson) => lesson.status === 'COMPLETED').length;
   const libraryCompleted = libraryLessons.filter((lesson) => lesson.status === 'COMPLETED').length;
   const progressPercent = lessons.length ? Math.round((completed / lessons.length) * 100) : 0;
@@ -485,9 +500,9 @@ export default function LessonPage() {
                 </label>
               </div>
               <div className="lesson-module-list">
-                {visibleLibrary.map((lesson, index) => (
+                {pagedLibrary.map((lesson, index) => (
                   <article key={lesson.id} className={`lesson-module ${statusClass(lesson.status)}`}>
-                    <div className="lesson-module-number">{String(index + 1).padStart(2, '0')}</div>
+                    <div className="lesson-module-number">{String(libraryStartIndex + index + 1).padStart(2, '0')}</div>
                     <div className="lesson-module-copy">
                       <div className="lesson-module-badges">
                         <span className={`lesson-skill-pill lesson-skill-${lesson.skill.toLowerCase()}`}>{skillNames[lesson.skill]}</span>
@@ -510,6 +525,27 @@ export default function LessonPage() {
                   </article>
                 ))}
               </div>
+              {visibleLibrary.length > 0 && (
+                <div className="lesson-pagination" data-testid="library-pagination" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', marginTop: '1rem' }}>
+                  <button
+                    type="button"
+                    className="button button-secondary"
+                    disabled={safeLibraryPage <= 1}
+                    onClick={() => setLibraryPage((p) => Math.max(1, p - 1))}
+                  >
+                    Trang trước
+                  </button>
+                  <span>Trang {safeLibraryPage} / {libraryTotalPages} · {visibleLibrary.length} bài học</span>
+                  <button
+                    type="button"
+                    className="button button-secondary"
+                    disabled={safeLibraryPage >= libraryTotalPages}
+                    onClick={() => setLibraryPage((p) => Math.min(libraryTotalPages, p + 1))}
+                  >
+                    Trang sau
+                  </button>
+                </div>
+              )}
               {visibleLibrary.length === 0 && (
                 <p className="empty-state">Không có bài học nào khớp với bộ lọc hiện tại.</p>
               )}

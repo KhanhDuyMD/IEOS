@@ -2,10 +2,10 @@ import { create } from 'zustand';
 import type { DashboardSnapshot, DiagnosticResultSnapshot, DiagnosticStartSnapshot, ErrorPatternSnapshot, MockReadinessSnapshot, MockSessionSnapshot, PracticeAttemptSnapshot, PracticeExerciseSnapshot, ShadowingAttemptSnapshot, ShadowingClipSnapshot, TutorReply, VocabularyItemSnapshot, VocabularyReviewResult, VocabularyReviewSnapshot } from '@ielts/shared';
 import { ApiRequestError, api, apiErrorMessage, optionalString, record, uploadAudio } from './store-api';
 import { mockDraftProtectionError, acknowledgeMockDraft, mockDraftOrders, mockDraftProtection, mockSaveError, nextMockPendingResponse, persistMockSessionId, readMockPendingResponses, refreshMockPendingBaseRevision, removeMockPendingResponse, sameMockDraft, sameMockResponse, shouldPersistMockSession } from './store-mock-storage';
-import { TutorPlanFailedError, tutorPlanRunStatuses, type ProviderView, isStudyPlanSnapshot, normalizePlanWorkspace, normalizeProgressReport, type AgentRunConsole, type AppState, type DiagnosticPlanJob, type DueQueueItem, type MockAnalytics, type PracticeResult, type ProgressSnapshot, type SpeakingEvidenceItem, type TutorJobCenter, type TutorPlanRunStatus, type WritingDraftSnapshot, type WritingExercise, type WritingSession } from './store-types';
+import { TutorPlanFailedError, tutorPlanRunStatuses, type ProviderView, isStudyPlanSnapshot, normalizePlanWorkspace, normalizeProgressReport, type AgentRunConsole, type AgentRunsSummary, type AppState, type DiagnosticPlanJob, type DueQueueItem, type MockAnalytics, type PracticeResult, type ProgressSnapshot, type RemediationPlanResult, type RemediationRequest, type SpeakingEvidenceItem, type TutorJobCenter, type TutorPlanRunStatus, type WritingDraftSnapshot, type WritingExercise, type WritingSession } from './store-types';
 export { ApiRequestError, api } from './store-api';
 export { getPersistedMockSessionId, mockResponseAfterAcknowledgement, mockResponseToSave, preserveSavedMockRecordingRefs, sameMockResponse, sameSavedMockResponse, shouldReplaceSavedMockResponse, type MockPendingResponse } from './store-mock-storage';
-export { TutorPlanFailedError, type AgentRunConsole, type AgentRunStatus, type AgentRunSummary, type DueQueueItem, type LocalAssessmentReviewInput, type MockAnalytics, type PlanTaskAction, type PlanTaskStatus, type PlanWorkspaceSnapshot, type PlanWorkspaceTask, type ProgressReportSnapshot, type SpeakingEvidenceItem, type TutorJobCenter, type TutorPlanRunStatus, type WritingAssessmentReview } from './store-types';
+export { TutorPlanFailedError, type AgentRunConsole, type AgentRunsSummary, type AgentRunStatus, type AgentRunSummary, type DueQueueItem, type LocalAssessmentReviewInput, type MockAnalytics, type PlanTaskAction, type PlanTaskStatus, type PlanWorkspaceSnapshot, type PlanWorkspaceTask, type ProgressReportSnapshot, type RemediationPlanResult, type RemediationRecommendedLesson, type RemediationRequest, type RemediationWeakSignal, type SpeakingEvidenceItem, type TutorJobCenter, type TutorPlanRunStatus, type WritingAssessmentReview } from './store-types';
 
 function isMissingContract(error: unknown): boolean {
   return error instanceof ApiRequestError && [404, 405, 501].includes(error.status);
@@ -640,6 +640,10 @@ export const useAppStore = create<AppState>((set, get) => ({
   },
   sendTutorMessage: (skill, messages) =>
     api<TutorReply>('/api/v1/tutor/chat', { method: 'POST', body: JSON.stringify({ skill, messages }) }),
+  requestRemediationPlan: (input: RemediationRequest = {}) =>
+    api<RemediationPlanResult>('/api/v1/agent/remediate', { method: 'POST', body: JSON.stringify(input) }),
+  fetchAgentRunsSummary: () =>
+    api<AgentRunsSummary>('/api/v1/agent/runs/summary'),
   startDiagnostic: () => api<DiagnosticStartSnapshot>('/api/v1/diagnostic/sessions', { method: 'POST', body: '{}' }),
   completeDiagnostic: (diagnosticId, input) => api<DiagnosticResultSnapshot>(`/api/v1/diagnostic/sessions/${diagnosticId}/complete`, { method: 'POST', body: JSON.stringify(input) }),
   startDiagnosticRetest: (skill) => api<DiagnosticStartSnapshot>(`/api/v1/diagnostic/retest/${skill}`, { method: 'POST', body: '{}' }),

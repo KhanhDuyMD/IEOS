@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-nun-45-05",
+  "title": "Reading Nuance: Eliminating Plausible-but-Unverified MCQ Distractors",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Systematically rejecting IELTS Reading multiple-choice distractors that sound logical or repeat passage keywords without textual proof",
+  "objectives": [
+    "Recognize 'world-knowledge' distractors that are scientifically or socially plausible but absent from the passage.",
+    "Detect 'keyword-salad' distractors that recombine real words from the paragraph into an untrue relationship.",
+    "Spot 'scope-creep' distractors that replace a cautious qualifier ('often', 'in certain cases') with an absolute ('always', 'invariably')."
+  ],
+  "concepts": [
+    {
+      "name": "World-Knowledge Plausibility Trap",
+      "explanation": "In Band 8–9 MCQs, one option often states a true real-world fact about the topic (e.g., 'Renewable energy reduces carbon emissions') that the paragraph never actually discusses. IELTS Reading tests textual fidelity, not background knowledge.",
+      "examples": [
+        "Text discusses battery recycling costs. Distractor: 'Lithium batteries are essential for electric vehicles.' (True in life, unverified in text.)"
+      ]
+    },
+    {
+      "name": "Keyword-Salad Recombination",
+      "explanation": "Test writers take two or three high-salience nouns from the target paragraph and link them with the wrong verb or cause-effect arrow. Always verify the exact predicate connecting the nouns.",
+      "examples": [
+        "Text: 'Rising sea temperatures bleached the coral, which reduced fish shelter.'",
+        "Trap: 'Reduced fish shelter caused sea temperatures to rise.'"
+      ]
+    },
+    {
+      "name": "Scope Creep and Quantifier Inflation",
+      "explanation": "Watch for 'all', 'every', 'exclusively', 'guaranteed', or 'permanently' in MCQ options when the passage uses 'some', 'tends to', 'primarily', or 'under lab conditions'.",
+      "examples": [
+        "Text: 'Under controlled lighting, the pigment retained its color for six months.'",
+        "Trap: 'The pigment never fades under any conditions.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List the four classic MCQ distractor types: outside knowledge, reversed cause, scope creep, and wrong attribution."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice checking every clause of an MCQ option against the text rather than matching isolated nouns."},
+    {"type": "guided", "minutes": 6, "instruction": "Eliminate three options explicitly with a one-word reason ('unverified', 'reversed', 'too extreme') before confirming the answer."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs designed around plausible-but-unverified distractors."},
+    {"type": "review", "minutes": 3, "instruction": "Never select an option solely because it sounds reasonable or contains familiar passage words."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-nun-45-05-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Medieval guilds regulated apprenticeship lengths and raw-material standards in European cities, yet they rarely standardized retail prices across neighboring towns, which were instead shaped by local harvest fluctuations.' According to the excerpt, what did medieval guilds do?",
+      "options": [
+        "They governed training duration and input quality within cities.",
+        "They set uniform retail prices across neighboring European towns.",
+        "They controlled local harvest fluctuations to stabilize urban food supplies.",
+        "They abolished apprenticeship fees to attract rural workers."
+      ],
+      "answer": "They governed training duration and input quality within cities.",
+      "explanation": "'Governed training duration and input quality' accurately paraphrases 'regulated apprenticeship lengths and raw-material standards'. Price standardization is negated ('rarely'), harvest control is reversed, and fee abolition is unverified.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ Distractor Elimination",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Multiple Choice distractor patterns reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against passage predicates."
+        },
+        "explanation": "Each wrong option either contradicts 'rarely', distorts harvest causality, or invents unmentioned fees."
+      }
+    },
+    {
+      "id": "rdg-nun-45-05-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Although bilingual infants sometimes produce smaller vocabularies in each individual language at 18 months than monolingual peers, their combined conceptual vocabulary—counting words across both languages—matches or exceeds monolingual norms.' Which statement is supported by the excerpt?",
+      "options": [
+        "Measuring both languages together shows bilingual infants match or surpass monolingual vocabulary size.",
+        "Bilingual infants are permanently delayed in language acquisition throughout primary school.",
+        "Monolingual infants learn grammar faster because they hear fewer confusing sounds.",
+        "At 18 months, bilingual infants always know fewer total concepts than monolinguals."
+      ],
+      "answer": "Measuring both languages together shows bilingual infants match or surpass monolingual vocabulary size.",
+      "explanation": "Option A paraphrases 'combined conceptual vocabulary... matches or exceeds monolingual norms'. The others introduce unverified school delays, unmentioned grammar claims, or reversed 'always fewer' claims.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ World-Knowledge & Scope Traps",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Multiple Choice plausibility vs. textual proof reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'combined conceptual vocabulary'."
+        },
+        "explanation": "Plausible-sounding ideas about primary school or grammar confusion are absent from the excerpt."
+      }
+    },
+    {
+      "id": "rdg-nun-45-05-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Acoustic monitoring in boreal forests revealed that nocturnal owls shifted their hunting calls to slightly higher frequencies near busy highways, a behavioral adjustment that minimized masking by low-frequency traffic rumble.' Why did the owls alter their calls?",
+      "options": [
+        "To prevent road noise from drowning out their vocalizations",
+        "To warn other nocturnal predators away from busy highways",
+        "Because highway traffic permanently damaged their hearing",
+        "Because higher-frequency calls travel farther in dense forests than low-frequency ones"
+      ],
+      "answer": "To prevent road noise from drowning out their vocalizations",
+      "explanation": "'Minimized masking by low-frequency traffic rumble' means preventing road noise from obscuring their calls. The other options are plausible ecological ideas that are unverified in the text.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ Causal Precision",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Multiple Choice causal distractor elimination reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'minimized masking'."
+        },
+        "explanation": "Even though 'hearing damage' or 'predator warnings' sound plausible, only 'masking by traffic rumble' is stated."
+      }
+    },
+    {
+      "id": "rdg-nun-45-05-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'In controlled greenhouse trials, inoculating tomato roots with mycorrhizal fungi boosted phosphorus uptake by 22 percent under drought stress, though the same treatment offered negligible benefit in well-watered, heavily fertilized soil.' What can be concluded from the excerpt?",
+      "options": [
+        "The fungal treatment's benefit depended on dry, nutrient-limited conditions.",
+        "Mycorrhizal fungi increase tomato yields by 22 percent on all commercial farms.",
+        "Heavy fertilization destroys mycorrhizal fungi before they reach tomato roots.",
+        "Well-watered tomatoes absorb less phosphorus than drought-stressed tomatoes."
+      ],
+      "answer": "The fungal treatment's benefit depended on dry, nutrient-limited conditions.",
+      "explanation": "Option A captures the contrast between drought stress (+22%) and well-watered/heavily fertilized soil (negligible benefit). The other options overgeneralize ('all commercial farms') or invent mechanisms ('destroys fungi').",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ Conditional Scope",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Multiple Choice conditional boundary reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against experimental conditions."
+        },
+        "explanation": "Greenhouse trial results under specific conditions cannot be generalized to 'all commercial farms'."
+      }
+    },
+    {
+      "id": "rdg-nun-45-05-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Curators originally attributed the ceramic bowl's cobalt-blue glaze to Persian workshops, but X-ray fluorescence revealed trace manganese impurities characteristic of fifteenth-century Jingdezhen kilns.' What did the X-ray fluorescence test establish?",
+      "options": [
+        "The bowl's chemical trace elements point to a Chinese rather than Persian origin.",
+        "Persian workshops exported manganese impurities to Jingdezhen in the fifteenth century.",
+        "The bowl was painted by Persian artisans working inside Jingdezhen kilns.",
+        "X-ray fluorescence cannot distinguish Persian glazes from Chinese ones."
+      ],
+      "answer": "The bowl's chemical trace elements point to a Chinese rather than Persian origin.",
+      "explanation": "Jingdezhen kilns are Chinese, and the trace manganese impurities overturned the original Persian attribution. The other options are unverified or contradict the test's success.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ Keyword Recombination",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Multiple Choice keyword-salad distractor reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'attributed... but X-ray fluorescence revealed'."
+        },
+        "explanation": "Distractor B recombines 'Persian', 'manganese', and 'Jingdezhen' into an invented trade claim."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Multiple Choice distractor patterns reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Multiple Choice textual proof vs. plausibility reference only. All excerpts, explanations, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,2714 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-7-test-3",
+  "title": "IELTS Compass Academic Mock 43 (Cambridge 7 Test 3, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 7/Cambridge Practice Tests for IELTS 7.pdf",
+      "sha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "bytes": 24880674,
+      "catalogSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "pages": 177
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-70e6c3247150b16b",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge7-test3/CD2-AudioTrack 01.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test3\\CD2-AudioTrack 01.mp3",
+        "sha256": "d4169c581e59d1b40ac7ebed14a1db66490ce3c65c4557c64dbabb4ab1dc133f",
+        "bytes": 7297152,
+        "member": "CD2-AudioTrack 01.mp3"
+      },
+      "2": {
+        "sourceId": "src-de7392cc6d926afb",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge7-test3/CD2-AudioTrack 02.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test3\\CD2-AudioTrack 02.mp3",
+        "sha256": "aab6bd252a392973db2f46975e4645bea6dd0936aeeb97548017da45896973f0",
+        "bytes": 6201344,
+        "member": "CD2-AudioTrack 02.mp3"
+      },
+      "3": {
+        "sourceId": "src-4e9f3b98ab46a189",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge7-test3/CD2-AudioTrack 03.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test3\\CD2-AudioTrack 03.mp3",
+        "sha256": "f9a11414bbc7c14b26f804b95ea7ff533cd37f39953cf8b74d584b0228ee272e",
+        "bytes": 6135808,
+        "member": "CD2-AudioTrack 03.mp3"
+      },
+      "4": {
+        "sourceId": "src-fed05c0e8c2113cf",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge7-test3/CD2-AudioTrack 04.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test3\\CD2-AudioTrack 04.mp3",
+        "sha256": "d8299d21d549d97a2f31cbf86d730c76084b5eb9703e772d8aa4ed0a075d7f58",
+        "bytes": 6338560,
+        "member": "CD2-AudioTrack 04.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-7d56a8200fc3e9a1",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+    "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+    "listeningLocator": "pdf-page=157;test=3;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=158;test=3;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-70e6c3247150b16b": {
+      "sourceId": "src-70e6c3247150b16b",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test3\\CD2-AudioTrack 01.mp3",
+      "sha256": "d4169c581e59d1b40ac7ebed14a1db66490ce3c65c4557c64dbabb4ab1dc133f",
+      "bytes": 7297152
+    },
+    "src-de7392cc6d926afb": {
+      "sourceId": "src-de7392cc6d926afb",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test3\\CD2-AudioTrack 02.mp3",
+      "sha256": "aab6bd252a392973db2f46975e4645bea6dd0936aeeb97548017da45896973f0",
+      "bytes": 6201344
+    },
+    "src-4e9f3b98ab46a189": {
+      "sourceId": "src-4e9f3b98ab46a189",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test3\\CD2-AudioTrack 03.mp3",
+      "sha256": "f9a11414bbc7c14b26f804b95ea7ff533cd37f39953cf8b74d584b0228ee272e",
+      "bytes": 6135808
+    },
+    "src-fed05c0e8c2113cf": {
+      "sourceId": "src-fed05c0e8c2113cf",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test3\\CD2-AudioTrack 04.mp3",
+      "sha256": "d8299d21d549d97a2f31cbf86d730c76084b5eb9703e772d8aa4ed0a075d7f58",
+      "bytes": 6338560
+    }
+  },
+  "passages": {
+    "pdf-pages=66-67;test=3;reading-passage=1": {
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "sha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "pages": [
+        66,
+        67
+      ],
+      "locator": "pdf-pages=66-67;test=3;reading-passage=1"
+    },
+    "pdf-pages=71-72;test=3;reading-passage=2": {
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "sha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "pages": [
+        71,
+        72
+      ],
+      "locator": "pdf-pages=71-72;test=3;reading-passage=2"
+    },
+    "pdf-pages=75-76;test=3;reading-passage=3": {
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "sha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "pages": [
+        75,
+        76
+      ],
+      "locator": "pdf-pages=75-76;test=3;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=57;test=3;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-70e6c3247150b16b",
+      "audioSourceId": "src-70e6c3247150b16b",
+      "audioLocator": "file=CD2-AudioTrack 01.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 business",
+          "answer": "business",
+          "answerKeyText": "business",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nExample: Type of job required: Part-time\nQuestion 1. Student is studying ______"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 third",
+          "answer": "third",
+          "answerKeyText": "third",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 2. Student is in the ______ year of the course."
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=3",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "3 Sports Centre / Sport Centre",
+          "answer": [
+            "Sports Centre",
+            "Sport Centre"
+          ],
+          "answerKeyText": "Sports Centre / Sport Centre",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below. Write NO MORE THAN TWO WORDS for each answer.\n\nPosition Available: Receptionist | Problem: evening lectures\nQuestion 3. Where: in the ______"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=4",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "4 cleaner / a cleaner",
+          "answer": [
+            "cleaner",
+            "a cleaner"
+          ],
+          "answerKeyText": "cleaner / a cleaner",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below. Write NO MORE THAN TWO WORDS for each answer.\n\nWhere: in the Child Care Centre | Problem: too early\nQuestion 4. Position Available: ______"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 Library",
+          "answer": "Library",
+          "answerKeyText": "Library",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below. Write NO MORE THAN TWO WORDS for each answer.\n\nPosition Available: Clerical Assistant | Problem: evening lectures\nQuestion 5. Where: in the ______"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 International House",
+          "answer": "International House",
+          "answerKeyText": "International House",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSTUDENT DETAILS — Name: Anita Newman\nQuestion 6. Address: ______"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 B659",
+          "answer": "B659",
+          "answerKeyText": "B659",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSTUDENT DETAILS — Address\nQuestion 7. Room No. ______"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=8",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "8 office assistant / an office assistant",
+          "answer": [
+            "office assistant",
+            "an office assistant"
+          ],
+          "answerKeyText": "office assistant / an office assistant",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSTUDENT DETAILS — Other skills: Speaks some Japanese\nQuestion 8. Position available: ______ at the English Language Centre"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 answer the phone / answer phone",
+          "answer": [
+            "answer the phone",
+            "answer phone"
+          ],
+          "answerKeyText": "answer the phone / answer phone",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSTUDENT DETAILS — Duties\nQuestion 9. Respond to enquiries and ______"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 11.30",
+          "answer": "11.30",
+          "answerKeyText": "11.30",
+          "audioRef": "src-70e6c3247150b16b",
+          "audioSourceId": "src-70e6c3247150b16b",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nSTUDENT DETAILS — Time of interview\nQuestion 10. Friday at ______ a.m."
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=59;test=3;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-de7392cc6d926afb",
+      "audioSourceId": "src-de7392cc6d926afb",
+      "audioLocator": "file=CD2-AudioTrack 02.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nSPONSORED WALKING HOLIDAY\nQuestion 11. On the holiday, you will be walking for\n\nA. 6 days.\nB. 8 days.\nC. 10 days."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nSPONSORED WALKING HOLIDAY\nQuestion 12. What proportion of the sponsorship money goes to charity?\n\nA. 1/3 to charity (2/3 to holiday)\nB. 2/3 to charity (1/3 to holiday)\nC. all (100%) to charity"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nSPONSORED WALKING HOLIDAY\nQuestion 13. Each walker’s sponsorship money goes to one\n\nA. student.\nB. teacher.\nC. school."
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nSPONSORED WALKING HOLIDAY\nQuestion 14. When you start the trek you must be\n\nA. interested in getting fit.\nB. already quite fit.\nC. already very fit."
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nSPONSORED WALKING HOLIDAY\nQuestion 15. As you walk you will carry\n\nA. all of your belongings.\nB. some of your belongings.\nC. none of your belongings."
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nChoose the correct letter, A, B or C.\n\nSPONSORED WALKING HOLIDAY\nQuestion 16. The Semira Region has a long tradition of\n\nA. making carpets.\nB. weaving blankets.\nC. carving wood."
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 forest",
+          "answer": "forest",
+          "answerKeyText": "forest",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the form below. Write ONE WORD ONLY for each answer.\n\nITINERARY — Day 3\nQuestion 17. spend all day in a ______"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 temple",
+          "answer": "temple",
+          "answerKeyText": "temple",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the form below. Write ONE WORD ONLY for each answer.\n\nITINERARY — Day 6\nQuestion 18. see a ______ with old carvings"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 waterfall",
+          "answer": "waterfall",
+          "answerKeyText": "waterfall",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the form below. Write ONE WORD ONLY for each answer.\n\nITINERARY — Day 8\nQuestion 19. swim in a ______"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 village",
+          "answer": "village",
+          "answerKeyText": "village",
+          "audioRef": "src-de7392cc6d926afb",
+          "audioSourceId": "src-de7392cc6d926afb",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the form below. Write ONE WORD ONLY for each answer.\n\nITINERARY — Day 9\nQuestion 20. visit a ______"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=61;test=3;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-4e9f3b98ab46a189",
+      "audioSourceId": "src-4e9f3b98ab46a189",
+      "audioLocator": "file=CD2-AudioTrack 03.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 cigar",
+          "answer": "cigar",
+          "answerKeyText": "cigar",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nOCEAN RESEARCH — The Robotic Float Project\nQuestion 21. Float is shaped like a ______"
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=22",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "22 13 countries / 13 different countries",
+          "answer": [
+            "13 countries",
+            "13 different countries"
+          ],
+          "answerKeyText": "13 countries / 13 different countries",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nOCEAN RESEARCH — The Robotic Float Project\nQuestion 22. Scientists from ______ have worked on the project so far"
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 activated",
+          "answer": "activated",
+          "answerKeyText": "activated",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nComplete the diagram below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nTHE OPERATIONAL CYCLE\nQuestion 23. Float dropped into ocean and ______ by satellite"
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=24",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "24 50 km / 50 kms",
+          "answer": [
+            "50 km",
+            "50 kms"
+          ],
+          "answerKeyText": "50 km / 50 kms",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nComplete the diagram below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nTHE OPERATIONAL CYCLE\nQuestion 24. Average distance travelled: ______"
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 temperature",
+          "answer": "temperature",
+          "answerKeyText": "temperature",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nComplete the diagram below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nTHE OPERATIONAL CYCLE\nQuestion 25. Float records changes in salinity and ______"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nIn what time period can data from the float projects help with the following things?\nWrite the correct letter, A, B or C, next to questions 26–30.\n\nA. At present\nB. In the near future\nC. In the long-term future\n\nQuestion 26. understanding of El Niño"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nIn what time period can data from the float projects help with the following things?\nWrite the correct letter, A, B or C, next to questions 26–30.\n\nA. At present\nB. In the near future\nC. In the long-term future\n\nQuestion 27. understanding of climate change"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nIn what time period can data from the float projects help with the following things?\nWrite the correct letter, A, B or C, next to questions 26–30.\n\nA. At present\nB. In the near future\nC. In the long-term future\n\nQuestion 28. naval rescues"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nIn what time period can data from the float projects help with the following things?\nWrite the correct letter, A, B or C, next to questions 26–30.\n\nA. At present\nB. In the near future\nC. In the long-term future\n\nQuestion 29. sustainable fishing practices"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-4e9f3b98ab46a189",
+          "audioSourceId": "src-4e9f3b98ab46a189",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nIn what time period can data from the float projects help with the following things?\nWrite the correct letter, A, B or C, next to questions 26–30.\n\nA. At present\nB. In the near future\nC. In the long-term future\n\nQuestion 30. crop selection"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=64;test=3;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-fed05c0e8c2113cf",
+      "audioSourceId": "src-fed05c0e8c2113cf",
+      "audioLocator": "file=CD2-AudioTrack 04.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=64;test=3;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=64;test=3;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nChoose the correct letter, A, B or C.\n\nHotels and the tourist industry\nQuestion 31. According to the speaker, how might a guest feel when staying in a luxury hotel?\n\nA. impressed with the facilities\nB. depressed by the experience\nC. concerned at the high costs"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=64;test=3;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=64;test=3;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nChoose the correct letter, A, B or C.\n\nHotels and the tourist industry\nQuestion 32. According to recent research, luxury hotels overlook the need to\n\nA. provide for the demands of important guests.\nB. create a comfortable environment.\nC. offer an individual and personal welcome."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=64;test=3;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=64;test=3;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nChoose the correct letter, A, B or C.\n\nHotels and the tourist industry\nQuestion 33. The company focused their research on\n\nA. a wide variety of hotels.\nB. large, luxury hotel chains.\nC. exotic holiday hotels."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=64;test=3;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=64;test=3;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nChoose the correct letter, A, B or C.\n\nHotels and the tourist industry\nQuestion 34. What is the impact of the outside environment on a hotel guest?\n\nA. It has a considerable effect.\nB. It has a very limited effect.\nC. It has no effect whatsoever."
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 business",
+          "answer": "business",
+          "answerKeyText": "business",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nA company providing luxury serviced apartments aims to:\nQuestion 35. cater specifically for ______ travellers"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 kitchen",
+          "answer": "kitchen",
+          "answerKeyText": "kitchen",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nA company providing luxury serviced apartments aims to:\nQuestion 36. provide a stylish ______ for guests to use"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 world",
+          "answer": "world",
+          "answerKeyText": "world",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nA company providing luxury serviced apartments aims to:\nQuestion 37. set a trend throughout the ______ which becomes permanent"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 escape",
+          "answer": "escape",
+          "answerKeyText": "escape",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTraditional holiday hotels attract people by:\nQuestion 38. offering the chance to ______ their ordinary routine life"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 baby",
+          "answer": "baby",
+          "answerKeyText": "baby",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTraditional holiday hotels attract people by:\nQuestion 39. making sure that they are cared for in all respects — like a ______"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 chocolate",
+          "answer": "chocolate",
+          "answerKeyText": "chocolate",
+          "audioRef": "src-fed05c0e8c2113cf",
+          "audioSourceId": "src-fed05c0e8c2113cf",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=65;test=3;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=157;test=3;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nTraditional holiday hotels attract people by:\nQuestion 40. leaving small treats in their rooms — e.g. cosmetics or ______"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=66-67;test=3;skill=READING;passage=1",
+      "passageRef": "pdf-pages=66-67;test=3;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 1. Ants use the same channels of communication as humans do."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 2. City life is one factor that encourages the development of intelligence."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 3. Ants can build large cities more quickly than humans do."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 4. Some ants can find their way by making calculations based on distance and position."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 5. In one experiment, foraging teams were able to use their sense of smell to find food."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nDo the following statements agree with the information given in Reading Passage 1? In boxes 1–6 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 6. The essay, ‘In the company of ants’, explores ant communication."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nComplete the summary using the list of words, A–O, below. Write the correct letter, A–O, in boxes 7–13 on your answer sheet.\n\nAnts as farmers\nAnts have sophisticated methods of farming, including herding livestock and growing crops, which are in many ways similar to those used in human agriculture. The ants cultivate a large number of different species of edible fungi which convert [7] ______ into a form which they can digest. They use their own natural [8] ______ as weed-killers and also use unwanted materials as [9] ______. Genetic analysis shows they constantly upgrade these fungi by developing new species and by [10] ______ species with neighbouring ant colonies. In fact, the farming methods of ants could be said to be more advanced than human agribusiness, since they use [11] ______ methods, they do not affect the [12] ______ and do not waste [13] ______.\n\nList of words:\nA. aphids\nB. agricultural\nC. cellulose\nD. exchanging\nE. energy\nF. fertilizers\nG. food\nH. fungi\nI. growing\nJ. interbreeding\nK. natural\nL. other species\nM. secretions\nN. sustainable\nO. environment\n\nQuestion 7. Choose the letter for gap [7]."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 M",
+          "answer": "M",
+          "answerKeyText": "M",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nComplete the summary using the list of words, A–O, below. Write the correct letter, A–O, in boxes 7–13 on your answer sheet.\n\nAnts as farmers\nAnts have sophisticated methods of farming, including herding livestock and growing crops, which are in many ways similar to those used in human agriculture. The ants cultivate a large number of different species of edible fungi which convert [7] ______ into a form which they can digest. They use their own natural [8] ______ as weed-killers and also use unwanted materials as [9] ______. Genetic analysis shows they constantly upgrade these fungi by developing new species and by [10] ______ species with neighbouring ant colonies. In fact, the farming methods of ants could be said to be more advanced than human agribusiness, since they use [11] ______ methods, they do not affect the [12] ______ and do not waste [13] ______.\n\nList of words:\nA. aphids\nB. agricultural\nC. cellulose\nD. exchanging\nE. energy\nF. fertilizers\nG. food\nH. fungi\nI. growing\nJ. interbreeding\nK. natural\nL. other species\nM. secretions\nN. sustainable\nO. environment\n\nQuestion 8. Choose the letter for gap [8]."
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nComplete the summary using the list of words, A–O, below. Write the correct letter, A–O, in boxes 7–13 on your answer sheet.\n\nAnts as farmers\nAnts have sophisticated methods of farming, including herding livestock and growing crops, which are in many ways similar to those used in human agriculture. The ants cultivate a large number of different species of edible fungi which convert [7] ______ into a form which they can digest. They use their own natural [8] ______ as weed-killers and also use unwanted materials as [9] ______. Genetic analysis shows they constantly upgrade these fungi by developing new species and by [10] ______ species with neighbouring ant colonies. In fact, the farming methods of ants could be said to be more advanced than human agribusiness, since they use [11] ______ methods, they do not affect the [12] ______ and do not waste [13] ______.\n\nList of words:\nA. aphids\nB. agricultural\nC. cellulose\nD. exchanging\nE. energy\nF. fertilizers\nG. food\nH. fungi\nI. growing\nJ. interbreeding\nK. natural\nL. other species\nM. secretions\nN. sustainable\nO. environment\n\nQuestion 9. Choose the letter for gap [9]."
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nComplete the summary using the list of words, A–O, below. Write the correct letter, A–O, in boxes 7–13 on your answer sheet.\n\nAnts as farmers\nAnts have sophisticated methods of farming, including herding livestock and growing crops, which are in many ways similar to those used in human agriculture. The ants cultivate a large number of different species of edible fungi which convert [7] ______ into a form which they can digest. They use their own natural [8] ______ as weed-killers and also use unwanted materials as [9] ______. Genetic analysis shows they constantly upgrade these fungi by developing new species and by [10] ______ species with neighbouring ant colonies. In fact, the farming methods of ants could be said to be more advanced than human agribusiness, since they use [11] ______ methods, they do not affect the [12] ______ and do not waste [13] ______.\n\nList of words:\nA. aphids\nB. agricultural\nC. cellulose\nD. exchanging\nE. energy\nF. fertilizers\nG. food\nH. fungi\nI. growing\nJ. interbreeding\nK. natural\nL. other species\nM. secretions\nN. sustainable\nO. environment\n\nQuestion 10. Choose the letter for gap [10]."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 N",
+          "answer": "N",
+          "answerKeyText": "N",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nComplete the summary using the list of words, A–O, below. Write the correct letter, A–O, in boxes 7–13 on your answer sheet.\n\nAnts as farmers\nAnts have sophisticated methods of farming, including herding livestock and growing crops, which are in many ways similar to those used in human agriculture. The ants cultivate a large number of different species of edible fungi which convert [7] ______ into a form which they can digest. They use their own natural [8] ______ as weed-killers and also use unwanted materials as [9] ______. Genetic analysis shows they constantly upgrade these fungi by developing new species and by [10] ______ species with neighbouring ant colonies. In fact, the farming methods of ants could be said to be more advanced than human agribusiness, since they use [11] ______ methods, they do not affect the [12] ______ and do not waste [13] ______.\n\nList of words:\nA. aphids\nB. agricultural\nC. cellulose\nD. exchanging\nE. energy\nF. fertilizers\nG. food\nH. fungi\nI. growing\nJ. interbreeding\nK. natural\nL. other species\nM. secretions\nN. sustainable\nO. environment\n\nQuestion 11. Choose the letter for gap [11]."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 O",
+          "answer": "O",
+          "answerKeyText": "O",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nComplete the summary using the list of words, A–O, below. Write the correct letter, A–O, in boxes 7–13 on your answer sheet.\n\nAnts as farmers\nAnts have sophisticated methods of farming, including herding livestock and growing crops, which are in many ways similar to those used in human agriculture. The ants cultivate a large number of different species of edible fungi which convert [7] ______ into a form which they can digest. They use their own natural [8] ______ as weed-killers and also use unwanted materials as [9] ______. Genetic analysis shows they constantly upgrade these fungi by developing new species and by [10] ______ species with neighbouring ant colonies. In fact, the farming methods of ants could be said to be more advanced than human agribusiness, since they use [11] ______ methods, they do not affect the [12] ______ and do not waste [13] ______.\n\nList of words:\nA. aphids\nB. agricultural\nC. cellulose\nD. exchanging\nE. energy\nF. fertilizers\nG. food\nH. fungi\nI. growing\nJ. interbreeding\nK. natural\nL. other species\nM. secretions\nN. sustainable\nO. environment\n\nQuestion 12. Choose the letter for gap [12]."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=66-67;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Ant Intelligence\n\nComplete the summary using the list of words, A–O, below. Write the correct letter, A–O, in boxes 7–13 on your answer sheet.\n\nAnts as farmers\nAnts have sophisticated methods of farming, including herding livestock and growing crops, which are in many ways similar to those used in human agriculture. The ants cultivate a large number of different species of edible fungi which convert [7] ______ into a form which they can digest. They use their own natural [8] ______ as weed-killers and also use unwanted materials as [9] ______. Genetic analysis shows they constantly upgrade these fungi by developing new species and by [10] ______ species with neighbouring ant colonies. In fact, the farming methods of ants could be said to be more advanced than human agribusiness, since they use [11] ______ methods, they do not affect the [12] ______ and do not waste [13] ______.\n\nList of words:\nA. aphids\nB. agricultural\nC. cellulose\nD. exchanging\nE. energy\nF. fertilizers\nG. food\nH. fungi\nI. growing\nJ. interbreeding\nK. natural\nL. other species\nM. secretions\nN. sustainable\nO. environment\n\nQuestion 13. Choose the letter for gap [13]."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=71-72;test=3;skill=READING;passage=2",
+      "passageRef": "pdf-pages=71-72;test=3;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 has seven sections, A–G.\nChoose the correct headings for sections A–F from the list of headings below.\nWrite the correct number, i–x, in boxes 14–19 on your answer sheet.\n\nList of Headings\ni. The results of the research into blood-variants\nii. Dental evidence\niii. Greenberg's analysis of the dental and linguistic evidence\niv. Developments in the methods used to study early population movements\nv. Indian migration from Canada to the U.S.A.\nvi. Further genetic evidence relating to the three-wave theory\nvii. Long-standing questions about prehistoric migration to America\nviii. Conflicting views of the three-wave theory, based on non-genetic evidence\nix. Questions about the causes of prehistoric migration to America\nx. How analysis of blood-variants measures the closeness of the relationship between different populations\n\nExample: Section G -> viii\n\nQuestion 14. Section A"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 has seven sections, A–G.\nChoose the correct headings for sections A–F from the list of headings below.\nWrite the correct number, i–x, in boxes 14–19 on your answer sheet.\n\nList of Headings\ni. The results of the research into blood-variants\nii. Dental evidence\niii. Greenberg's analysis of the dental and linguistic evidence\niv. Developments in the methods used to study early population movements\nv. Indian migration from Canada to the U.S.A.\nvi. Further genetic evidence relating to the three-wave theory\nvii. Long-standing questions about prehistoric migration to America\nviii. Conflicting views of the three-wave theory, based on non-genetic evidence\nix. Questions about the causes of prehistoric migration to America\nx. How analysis of blood-variants measures the closeness of the relationship between different populations\n\nExample: Section G -> viii\n\nQuestion 15. Section B"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 x",
+          "answer": "x",
+          "answerKeyText": "x",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 has seven sections, A–G.\nChoose the correct headings for sections A–F from the list of headings below.\nWrite the correct number, i–x, in boxes 14–19 on your answer sheet.\n\nList of Headings\ni. The results of the research into blood-variants\nii. Dental evidence\niii. Greenberg's analysis of the dental and linguistic evidence\niv. Developments in the methods used to study early population movements\nv. Indian migration from Canada to the U.S.A.\nvi. Further genetic evidence relating to the three-wave theory\nvii. Long-standing questions about prehistoric migration to America\nviii. Conflicting views of the three-wave theory, based on non-genetic evidence\nix. Questions about the causes of prehistoric migration to America\nx. How analysis of blood-variants measures the closeness of the relationship between different populations\n\nExample: Section G -> viii\n\nQuestion 16. Section C"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 i",
+          "answer": "i",
+          "answerKeyText": "i",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 has seven sections, A–G.\nChoose the correct headings for sections A–F from the list of headings below.\nWrite the correct number, i–x, in boxes 14–19 on your answer sheet.\n\nList of Headings\ni. The results of the research into blood-variants\nii. Dental evidence\niii. Greenberg's analysis of the dental and linguistic evidence\niv. Developments in the methods used to study early population movements\nv. Indian migration from Canada to the U.S.A.\nvi. Further genetic evidence relating to the three-wave theory\nvii. Long-standing questions about prehistoric migration to America\nviii. Conflicting views of the three-wave theory, based on non-genetic evidence\nix. Questions about the causes of prehistoric migration to America\nx. How analysis of blood-variants measures the closeness of the relationship between different populations\n\nExample: Section G -> viii\n\nQuestion 17. Section D"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 vi",
+          "answer": "vi",
+          "answerKeyText": "vi",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 has seven sections, A–G.\nChoose the correct headings for sections A–F from the list of headings below.\nWrite the correct number, i–x, in boxes 14–19 on your answer sheet.\n\nList of Headings\ni. The results of the research into blood-variants\nii. Dental evidence\niii. Greenberg's analysis of the dental and linguistic evidence\niv. Developments in the methods used to study early population movements\nv. Indian migration from Canada to the U.S.A.\nvi. Further genetic evidence relating to the three-wave theory\nvii. Long-standing questions about prehistoric migration to America\nviii. Conflicting views of the three-wave theory, based on non-genetic evidence\nix. Questions about the causes of prehistoric migration to America\nx. How analysis of blood-variants measures the closeness of the relationship between different populations\n\nExample: Section G -> viii\n\nQuestion 18. Section E"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 ii",
+          "answer": "ii",
+          "answerKeyText": "ii",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 has seven sections, A–G.\nChoose the correct headings for sections A–F from the list of headings below.\nWrite the correct number, i–x, in boxes 14–19 on your answer sheet.\n\nList of Headings\ni. The results of the research into blood-variants\nii. Dental evidence\niii. Greenberg's analysis of the dental and linguistic evidence\niv. Developments in the methods used to study early population movements\nv. Indian migration from Canada to the U.S.A.\nvi. Further genetic evidence relating to the three-wave theory\nvii. Long-standing questions about prehistoric migration to America\nviii. Conflicting views of the three-wave theory, based on non-genetic evidence\nix. Questions about the causes of prehistoric migration to America\nx. How analysis of blood-variants measures the closeness of the relationship between different populations\n\nExample: Section G -> viii\n\nQuestion 19. Section F"
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=73;test=3;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=73;test=3;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nThe discussion of Williams’s research indicates the periods at which early people are thought to have migrated along certain routes. There are six routes, A–F, marked on the map below.\nComplete the table below. Write the correct letter, A–F, in boxes 20 and 21 on your answer sheet.\n\nEarly Population Movement to the Americas\nQuestion 20. Route for period: 15,000 or more (years ago)"
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=73;test=3;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=73;test=3;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nThe discussion of Williams’s research indicates the periods at which early people are thought to have migrated along certain routes. There are six routes, A–F, marked on the map below.\nComplete the table below. Write the correct letter, A–F, in boxes 20 and 21 on your answer sheet.\n\nEarly Population Movement to the Americas\nQuestion 21. Route for period: 600 to 700 (years ago)"
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 refers to the three-wave theory of early migration to the Americas. It also suggests in which of these three waves the ancestors of various groups of modern native Americans first reached the continent.\nClassify the groups named in the table below as originating from:\nA. the first wave\nB. the second wave\nC. the third wave\n\nWrite the correct letter, A, B or C, in boxes 22–25 on your answer sheet.\n\nQuestion 22. Name of group: Inuit"
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 refers to the three-wave theory of early migration to the Americas. It also suggests in which of these three waves the ancestors of various groups of modern native Americans first reached the continent.\nClassify the groups named in the table below as originating from:\nA. the first wave\nB. the second wave\nC. the third wave\n\nWrite the correct letter, A, B or C, in boxes 22–25 on your answer sheet.\n\nQuestion 23. Name of group: Apache"
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 refers to the three-wave theory of early migration to the Americas. It also suggests in which of these three waves the ancestors of various groups of modern native Americans first reached the continent.\nClassify the groups named in the table below as originating from:\nA. the first wave\nB. the second wave\nC. the third wave\n\nWrite the correct letter, A, B or C, in boxes 22–25 on your answer sheet.\n\nQuestion 24. Name of group: Pima-Papago"
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nReading Passage 2 refers to the three-wave theory of early migration to the Americas. It also suggests in which of these three waves the ancestors of various groups of modern native Americans first reached the continent.\nClassify the groups named in the table below as originating from:\nA. the first wave\nB. the second wave\nC. the third wave\n\nWrite the correct letter, A, B or C, in boxes 22–25 on your answer sheet.\n\nQuestion 25. Name of group: Ticuna"
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=74;test=3;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=71-72;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=74;test=3;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Population movements and genetics\n\nChoose the correct letter, A, B, C or D. Write the correct letter in box 26 on your answer sheet.\n\nQuestion 26. Christy Turner’s research involved the examination of\n\nA. teeth from both prehistoric and modern Americans and Asians.\nB. thousands of people who live in either the New or the Old World.\nC. dental specimens from the majority of prehistoric Americans.\nD. the eating habits of American and Asian populations."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=75-76;test=3;skill=READING;passage=3",
+      "passageRef": "pdf-pages=75-76;test=3;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=77;test=3;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=77;test=3;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 27–33 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 27. Forest problems of Mediterranean countries are to be discussed at the next meeting of experts."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=77;test=3;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=77;test=3;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 27–33 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 28. Problems in Nordic countries were excluded because they are outside the European Economic Community."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=77;test=3;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=77;test=3;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 27–33 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 29. Forests are a renewable source of raw material."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=77;test=3;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=77;test=3;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 27–33 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 30. The biological functions of forests were recognised only in the twentieth century."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=77;test=3;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=77;test=3;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 27–33 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 31. Natural forests still exist in parts of Europe."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=77;test=3;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=77;test=3;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 27–33 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 32. Forest policy should be limited by national boundaries."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=77;test=3;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=77;test=3;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nDo the following statements agree with the information given in Reading Passage 3? In boxes 27–33 on your answer sheet, write:\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this\n\nQuestion 33. The Strasbourg conference decided that a forest policy must allow for the possibility of change."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=78;test=3;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 J",
+          "answer": "J",
+          "answerKeyText": "J",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=78;test=3;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nLook at the following statements issued by the conference.\nWhich six of the following statements, A–J, refer to the resolutions that were issued?\nMatch the statements with the appropriate resolutions (Questions 34–39).\nWrite the correct letter, A–J, in boxes 34–39 on your answer sheet.\n\nA. All kinds of species of trees should be preserved.\nB. Fragile mountain forests should be given priority in research programs.\nC. The surviving natural forests of Europe do not need priority treatment.\nD. Research is to be better co-ordinated throughout Europe.\nE. Information on forest fires should be collected and shared.\nF. Loss of leaves from trees should be more extensively and carefully monitored.\nG. Resources should be allocated to research into tree diseases.\nH. Skiing should be encouraged in thinly populated areas.\nI. Soil imbalances such as acidification, should be treated with compounds of nitrogen and sulphur.\nJ. Information is to be systematically gathered on any decline in the condition of forests.\n\nQuestion 34. Resolution 1"
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=78;test=3;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=78;test=3;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nLook at the following statements issued by the conference.\nWhich six of the following statements, A–J, refer to the resolutions that were issued?\nMatch the statements with the appropriate resolutions (Questions 34–39).\nWrite the correct letter, A–J, in boxes 34–39 on your answer sheet.\n\nA. All kinds of species of trees should be preserved.\nB. Fragile mountain forests should be given priority in research programs.\nC. The surviving natural forests of Europe do not need priority treatment.\nD. Research is to be better co-ordinated throughout Europe.\nE. Information on forest fires should be collected and shared.\nF. Loss of leaves from trees should be more extensively and carefully monitored.\nG. Resources should be allocated to research into tree diseases.\nH. Skiing should be encouraged in thinly populated areas.\nI. Soil imbalances such as acidification, should be treated with compounds of nitrogen and sulphur.\nJ. Information is to be systematically gathered on any decline in the condition of forests.\n\nQuestion 35. Resolution 2"
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=78;test=3;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=78;test=3;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nLook at the following statements issued by the conference.\nWhich six of the following statements, A–J, refer to the resolutions that were issued?\nMatch the statements with the appropriate resolutions (Questions 34–39).\nWrite the correct letter, A–J, in boxes 34–39 on your answer sheet.\n\nA. All kinds of species of trees should be preserved.\nB. Fragile mountain forests should be given priority in research programs.\nC. The surviving natural forests of Europe do not need priority treatment.\nD. Research is to be better co-ordinated throughout Europe.\nE. Information on forest fires should be collected and shared.\nF. Loss of leaves from trees should be more extensively and carefully monitored.\nG. Resources should be allocated to research into tree diseases.\nH. Skiing should be encouraged in thinly populated areas.\nI. Soil imbalances such as acidification, should be treated with compounds of nitrogen and sulphur.\nJ. Information is to be systematically gathered on any decline in the condition of forests.\n\nQuestion 36. Resolution 3"
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=78;test=3;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=78;test=3;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nLook at the following statements issued by the conference.\nWhich six of the following statements, A–J, refer to the resolutions that were issued?\nMatch the statements with the appropriate resolutions (Questions 34–39).\nWrite the correct letter, A–J, in boxes 34–39 on your answer sheet.\n\nA. All kinds of species of trees should be preserved.\nB. Fragile mountain forests should be given priority in research programs.\nC. The surviving natural forests of Europe do not need priority treatment.\nD. Research is to be better co-ordinated throughout Europe.\nE. Information on forest fires should be collected and shared.\nF. Loss of leaves from trees should be more extensively and carefully monitored.\nG. Resources should be allocated to research into tree diseases.\nH. Skiing should be encouraged in thinly populated areas.\nI. Soil imbalances such as acidification, should be treated with compounds of nitrogen and sulphur.\nJ. Information is to be systematically gathered on any decline in the condition of forests.\n\nQuestion 37. Resolution 4"
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=78;test=3;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=78;test=3;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nLook at the following statements issued by the conference.\nWhich six of the following statements, A–J, refer to the resolutions that were issued?\nMatch the statements with the appropriate resolutions (Questions 34–39).\nWrite the correct letter, A–J, in boxes 34–39 on your answer sheet.\n\nA. All kinds of species of trees should be preserved.\nB. Fragile mountain forests should be given priority in research programs.\nC. The surviving natural forests of Europe do not need priority treatment.\nD. Research is to be better co-ordinated throughout Europe.\nE. Information on forest fires should be collected and shared.\nF. Loss of leaves from trees should be more extensively and carefully monitored.\nG. Resources should be allocated to research into tree diseases.\nH. Skiing should be encouraged in thinly populated areas.\nI. Soil imbalances such as acidification, should be treated with compounds of nitrogen and sulphur.\nJ. Information is to be systematically gathered on any decline in the condition of forests.\n\nQuestion 38. Resolution 5"
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=78;test=3;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=78;test=3;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nLook at the following statements issued by the conference.\nWhich six of the following statements, A–J, refer to the resolutions that were issued?\nMatch the statements with the appropriate resolutions (Questions 34–39).\nWrite the correct letter, A–J, in boxes 34–39 on your answer sheet.\n\nA. All kinds of species of trees should be preserved.\nB. Fragile mountain forests should be given priority in research programs.\nC. The surviving natural forests of Europe do not need priority treatment.\nD. Research is to be better co-ordinated throughout Europe.\nE. Information on forest fires should be collected and shared.\nF. Loss of leaves from trees should be more extensively and carefully monitored.\nG. Resources should be allocated to research into tree diseases.\nH. Skiing should be encouraged in thinly populated areas.\nI. Soil imbalances such as acidification, should be treated with compounds of nitrogen and sulphur.\nJ. Information is to be systematically gathered on any decline in the condition of forests.\n\nQuestion 39. Resolution 6"
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=78;test=3;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=75-76;test=3;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=78;test=3;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=158;test=3;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — Forests of Europe\n\nChoose the correct letter, A, B, C or D. Write the correct letter in box 40 on your answer sheet.\n\nQuestion 40. What is the best title for Reading Passage 3?\n\nA. The biological, economic and recreational role of forests\nB. Plans to protect the forests of Europe\nC. The priority of European research into ecosystems\nD. Proposals for a world-wide policy on forest management"
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=79;test=3;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=79;test=3;skill=WRITING;task_1",
+          "title": "Bar chart: percentage change in average house prices in five cities (1990–2002 compared with 1989).",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=79;test=3;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe chart below shows information about changes in average house prices in five different cities between 1990 and 2002 compared with the average house prices in 1989.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nSee the original bar chart (Percentage change in average house prices in five cities — 1990–2002 compared with 1989) in the local source PDF on page 79."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=80;test=3;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=80;test=3;skill=WRITING;task_2",
+          "title": "Essay: factors contributing to job satisfaction and how realistic it is for all workers.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=80;test=3;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nAs most people spend a major part of their adult life at work, job satisfaction is an important element of individual wellbeing.\n\nWhat factors contribute to job satisfaction?\nHow realistic is the expectation of job satisfaction for all workers?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_1",
+          "title": "Topic: Cold weather.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: Cold weather\n\n- Have you ever been in very cold weather? [When?]\n- How often is the weather cold where you come from?\n- Are some parts of your country colder than others? [Why?]\n- Would you prefer to live in a hot place or a cold place? [Why?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_2",
+          "title": "Cue card: a competition that you took part in.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe a competition (e.g. TV, college/work or sports competition) that you took part in.\n\nYou should say:\n- what kind of competition it was and how you found out about it\n- what you had to do\n- what the prizes were\n\nand explain why you chose to take part in this competition.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_3",
+          "title": "Discussion: competitions in school; sporting competitions.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=81;test=3;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nCompetitions in school\n- Why do you think some school teachers use competitions as class activities?\n- Do you think it is a good thing to give prizes to children who do well at school? Why?\n- Would you say that schools for young children have become more or less competitive since you were that age? Why?\n\nSporting competitions\n- What are the advantages and disadvantages of intensive training for young sportspeople?\n- Some people think that competition leads to a better performance from sports stars. Others think it just makes players feel insecure. What is your opinion?\n- Do you think that it is possible to become too competitive in sport? In what way?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioArchiveAndMemberHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 157-158; diagrams/tables/forms transcribed from rendered PDF pages 57, 58, 60, 62, 63, 73, 74, 75.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "foundation-takenotes-u06-band-55-65-distractor-analysis",
+  "title": "IELTS 5.5–6.5 Study Notes: Distractor Patterns and Score Diagnostics",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["READING", "WRITING"],
+  "topic": "Diagnosing Reading qualifier traps, distinguishing False vs. Not Given, and using score logs to break Band 6.0 plateaus",
+  "objectives": [
+    "Identify qualifier and scope traps ('always', 'only', 'most', 'exclusively') when auditing Reading mistakes in a Keyword Table.",
+    "Distinguish False (direct contradiction) from Not Given (missing comparison or unstated claim) accurately.",
+    "Use dated four-skill score logs to diagnose plateaus and allocate weekly practice time strategically."
+  ],
+  "concepts": [
+    {
+      "name": "Qualifier and scope distractors",
+      "explanation": "At Band 5.5–6.5, students usually locate the right paragraph, yet still miss questions because of small qualifiers. Changing 'some researchers' to 'all scientists' or 'often' to 'always' flips a statement from True to False.",
+      "examples": [
+        "Passage: 'Only a handful of cities banned diesel vans.' vs. Statement: 'Most cities banned diesel vans.' -> FALSE."
+      ]
+    },
+    {
+      "name": "False vs. Not Given boundary",
+      "explanation": "Mark FALSE only when the passage states the opposite or makes the statement impossible. Mark NOT GIVEN when the passage mentions the topic but never confirms or denies the specific comparison, reason, or quantity in the question.",
+      "examples": [
+        "Passage: 'The library opened in 1998 and has 40,000 books.' | Statement: 'It is the largest library in the region.' -> NOT GIVEN."
+      ]
+    },
+    {
+      "name": "Score-log diagnostics for Band 6.0 plateaus",
+      "explanation": "Recording Listening, Reading, Writing, and Speaking scores across test dates shows whether Overall is held back by one lagging productive skill (commonly Writing or Speaking) or by timed accuracy drops in Reading.",
+      "examples": [
+        "L 6.5 | R 6.5 | W 5.5 | S 6.0 -> Overall 6.0; raising W by 0.5–1.0 moves Overall to 6.5."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall a recent Reading question where you found the right paragraph but still chose the wrong answer."},
+    {"type": "teach", "minutes": 6, "instruction": "Study how qualifier shifts and unstated comparisons create Band 6.0 Reading traps, and how score logs guide weekly focus."},
+    {"type": "guided", "minutes": 6, "instruction": "Compare two sample sentences to decide whether the passage contradicts the claim (False) or leaves it unverified (Not Given)."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on distractor analysis, False/Not Given logic, and score diagnostics."},
+    {"type": "review", "minutes": 3, "instruction": "Write one qualifier-check rule in your Keyword Table for your next Reading passage."}
+  ],
+  "exercises": [
+    {
+      "id": "fnt-u06-01",
+      "type": "mcq",
+      "prompt": "Passage: 'While early prototypes of the water filter relied exclusively on charcoal, modern versions combine ceramic membranes with UV light.' Statement: 'Current models of the water filter use only charcoal.' Is the statement TRUE, FALSE, or NOT GIVEN?",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN",
+        "Cannot be determined without knowing the brand name"
+      ],
+      "answer": "FALSE",
+      "explanation": "The passage directly contradicts 'only charcoal' for current/modern models, stating that modern versions combine ceramic membranes with UV light.",
+      "difficulty": 4.5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Strategy · qualifier and time-shift traps",
+        "difficulty": 4.5,
+        "band": null,
+        "source": {
+          "sourceId": "src-7063bc48d1e0e6ae",
+          "title": "Sổ tay học IELTS (Take note).pdf",
+          "locator": "PDF pp. 18–25 (5.5–6.5 Take-note handbook: My keyword table — spotting how test writers trick candidates); distractor reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS TFNG logic."
+        },
+        "explanation": "'Early prototypes' used charcoal only; 'modern versions' do not, making the statement FALSE."
+      }
+    },
+    {
+      "id": "fnt-u06-02",
+      "type": "mcq",
+      "prompt": "Passage: 'Dr. Patel published her first study on urban bees in 2016 and later led a three-year survey across twelve parks.' Statement: 'Dr. Patel's 2016 study received more media attention than her park survey.' Is the statement TRUE, FALSE, or NOT GIVEN?",
+      "options": [
+        "NOT GIVEN",
+        "TRUE",
+        "FALSE",
+        "Both TRUE and FALSE depending on the park"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "Both studies are mentioned, but the passage says nothing about media attention or which study received more coverage.",
+      "difficulty": 4.5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Strategy · False vs. Not Given comparisons",
+        "difficulty": 4.5,
+        "band": null,
+        "source": {
+          "sourceId": "src-7063bc48d1e0e6ae",
+          "title": "Sổ tay học IELTS (Take note).pdf",
+          "locator": "PDF pp. 18–25 (5.5–6.5 Take-note handbook: My keyword table — verifying passage evidence); TFNG reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS TFNG evidence rules."
+        },
+        "explanation": "Unstated comparisons between two mentioned facts are NOT GIVEN."
+      }
+    },
+    {
+      "id": "fnt-u06-03",
+      "type": "mcq",
+      "prompt": "A learner's 'My score' log shows three consecutive dates: L 6.5, R 6.5, W 5.5, S 6.0 (Overall 6.0). To reach Overall 6.5 most efficiently, how should their 'My weekly plan' adjust?",
+      "options": [
+        "Keep maintenance drills for Listening/Reading, and dedicate focused revision blocks to Writing Task 1/2 error patterns.",
+        "Spend 100% of weekly hours on Listening because it is already at 6.5.",
+        "Stop logging Writing errors and only read vocabulary lists.",
+        "Take full mock tests every single day without reviewing mistakes."
+      ],
+      "answer": "Keep maintenance drills for Listening/Reading, and dedicate focused revision blocks to Writing Task 1/2 error patterns.",
+      "explanation": "The average of (6.5 + 6.5 + 5.5 + 6.0) / 4 is 6.125 (rounds to 6.0); raising Writing to 6.0–6.5 pushes the average to 6.25+ (rounds to 6.5).",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "Study Strategy · score diagnostics and planning",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-7063bc48d1e0e6ae",
+          "title": "Sổ tay học IELTS (Take note).pdf",
+          "locator": "PDF pp. 2–10, 26–27 (5.5–6.5 Take-note handbook: My weekly plan & My score); diagnostic reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS band-rounding rules."
+        },
+        "explanation": "Targeting the lowest skill (Writing 5.5) unlocks the Overall 6.5 threshold."
+      }
+    },
+    {
+      "id": "fnt-u06-04",
+      "type": "mcq",
+      "prompt": "Which cohesive device in a Task 2 paragraph introduces a genuine concession rather than a simple addition?",
+      "options": [
+        "Admittedly, expanding highways can ease congestion in the short term; however, it often encourages more car ownership.",
+        "Moreover, expanding highways can ease congestion in the short term; furthermore, it encourages more car ownership.",
+        "In addition, expanding highways can ease congestion; similarly, it encourages more car ownership.",
+        "Therefore, expanding highways can ease congestion; consequently, it encourages more car ownership."
+      ],
+      "answer": "Admittedly, expanding highways can ease congestion in the short term; however, it often encourages more car ownership.",
+      "explanation": "'Admittedly... however...' acknowledges an opposing point before countering it, which strengthens Band 6.5+ Coherence and Cohesion.",
+      "difficulty": 4.5,
+      "metadata": {
+        "skill": "WRITING",
+        "part": "Writing Coherence · concessive linking",
+        "difficulty": 4.5,
+        "band": null,
+        "source": {
+          "sourceId": "src-7063bc48d1e0e6ae",
+          "title": "Sổ tay học IELTS (Take note).pdf",
+          "locator": "PDF pp. 28–37 (5.5–6.5 Take-note handbook: My writing note — cohesion & argument structure); reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Coherence & Cohesion criteria."
+        },
+        "explanation": "'Admittedly... however...' signals concession followed by rebuttal."
+      }
+    },
+    {
+      "id": "fnt-u06-05",
+      "type": "mcq",
+      "prompt": "In your Keyword Table, which passage phrase accurately paraphrases 'a sharp decline in birth rates'?",
+      "options": [
+        "a steep drop in fertility",
+        "a gradual rise in life expectancy",
+        "a stable pattern in population growth",
+        "a minor shift in migration"
+      ],
+      "answer": "a steep drop in fertility",
+      "explanation": "'Sharp' = 'steep', 'decline' = 'drop', and 'birth rates' closely corresponds to 'fertility'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Strategy · noun-phrase paraphrase",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-7063bc48d1e0e6ae",
+          "title": "Sổ tay học IELTS (Take note).pdf",
+          "locator": "PDF pp. 18–25 (5.5–6.5 Take-note handbook: My keyword table); paraphrase-matching reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against demographic vocabulary."
+        },
+        "explanation": "'Steep drop in fertility' matches both direction and magnitude."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-7063bc48d1e0e6ae"],
+    "locators": [
+      "sourceId=src-7063bc48d1e0e6ae; sha256=eee052071c73826fe03b137ae04f7f650db2bbf3dd18196b1d330ae4d4231237; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Sổ tay học IELTS (Take note).pdf; locator=PDF pp. 2–10, 18–37 (My weekly plan, My keyword table, My score, My writing note). Distractor analysis and score diagnostics used as pedagogical reference only; all items are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

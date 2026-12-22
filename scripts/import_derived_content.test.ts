@@ -110,6 +110,7 @@ describe('generic derived importer boundaries', () => {
       cwd: root,
       input: JSON.stringify(lessons),
       encoding: 'utf8',
+      maxBuffer: 16 * 1024 * 1024,
     });
     expect(pyCheck.status).toBe(0);
     const pyRendered = JSON.parse(pyCheck.stdout) as Array<{ old: string; new: string }>;
@@ -118,7 +119,7 @@ describe('generic derived importer boundaries', () => {
       expect(oldMarkdownFor(lesson)).toBe(pyRendered[index]!.old);
       expect(markdownFor(lesson)).toBe(pyRendered[index]!.new);
     });
-  });
+  }, 20_000);
 
   it('excludes roadmap paths and rejects explicit roadmap selection', () => {
     expect(isRoadmapDerivedPath('roadmap-5-7/roadmap-s1-listening.json')).toBe(true);

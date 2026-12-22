@@ -49,7 +49,14 @@ export function scoreObjectiveSkill(
 export function hasResponseContent(item: MockResponse['LISTENING'][number]): boolean {
   return [item.answer, item.transcript, item.recordingRef].some((value) => typeof value === 'string' && value.trim().length > 0);
 }
-export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, response: MockResponse, submittedAt = new Date(), speakingAssessment?: SpeakingAssessment): MockResult {
+export function buildMockResult(
+  exercises: Record<MockSkill, MockExercise[]>,
+  response: MockResponse,
+  submittedAt = new Date(),
+  speakingAssessment?: SpeakingAssessment,
+  writingAssessment?: import('@ielts/shared').WritingAssessment,
+  tutorFeedback?: string,
+): MockResult {
   const sections = {} as Record<MockSkill, MockSectionResult>;
   for (const skill of mockSkills) {
     const byId = new Map(exercises[skill].map((exercise) => [exercise.id, exercise]));
@@ -87,19 +94,22 @@ export function buildMockResult(exercises: Record<MockSkill, MockExercise[]>, re
     const total = exercises[skill].length;
     const sectionStatus = skill === 'LISTENING' || skill === 'READING'
       ? 'SCORED'
-      : skill === 'SPEAKING' && speakingAssessment
+      : (skill === 'SPEAKING' && speakingAssessment) || (skill === 'WRITING' && writingAssessment)
         ? 'ASSESSED'
         : 'UNGRADED';
     sections[skill] = sectionStatus === 'SCORED'
       ? { status: 'SCORED', total, answered, unanswered: total - answered - invalid, invalid, correct, incorrect, incorrectExerciseIds }
       : sectionStatus === 'ASSESSED'
-        ? { status: 'ASSESSED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null, assessment: { ...speakingAssessment!, overallBand: null, fluencyCoherence: null, pronunciation: null } }
+        ? skill === 'WRITING'
+          ? { status: 'ASSESSED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null, writingAssessment: writingAssessment! }
+          : { status: 'ASSESSED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null, assessment: { ...speakingAssessment!, overallBand: null, fluencyCoherence: null, pronunciation: null } }
         : { status: 'UNGRADED', total, answered, unanswered: total - answered - invalid, invalid, correct: null, incorrect: null };
   }
   return mockResultSchema.parse({
     status: 'SUBMITTED',
     submittedAt: submittedAt.toISOString(),
     sections,
+    ...(tutorFeedback ? { tutorFeedback } : {}),
     totals: {
       total: mockSkills.reduce((sum, skill) => sum + sections[skill].total, 0),
       answered: mockSkills.reduce((sum, skill) => sum + sections[skill].answered, 0),

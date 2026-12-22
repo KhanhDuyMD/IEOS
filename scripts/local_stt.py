@@ -97,7 +97,16 @@ def transcribe(model: Any, audio_path: Path) -> dict[str, object]:
             vad_filter=True,
             condition_on_previous_text=False,
         )
-        text = " ".join(segment.text.strip() for segment in segments if segment.text.strip()).strip()
+        segment_list = [
+            {
+                "start": round(float(s.start), 2),
+                "end": round(float(s.end), 2),
+                "text": s.text.strip(),
+            }
+            for s in segments
+            if s.text.strip()
+        ]
+        text = " ".join(item["text"] for item in segment_list).strip()
     except Exception as exc:
         raise SttError(f"transcription failed for '{audio_path}': {exc}") from exc
 
@@ -110,6 +119,8 @@ def transcribe(model: Any, audio_path: Path) -> dict[str, object]:
         "text": text,
         "language": getattr(info, "language", None),
         "duration": duration,
+        "durationSeconds": round(duration, 2),
+        "segments": segment_list,
     }
 
 

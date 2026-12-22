@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-fln-44-06",
+  "title": "Reading Fluency: Rapid Final-Pass Verification of Exact Words and Limits",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Running a 90-second end-of-test audit on word-count ceilings, exact spelling, hyphenated compounds, plural endings, and duplicate-free answers",
+  "objectives": [
+    "Audit every gap-fill answer against the exact rubric limit ('ONE WORD ONLY', 'NO MORE THAN TWO WORDS AND/OR A NUMBER').",
+    "Catch silent Band 8.5->9.0 point leaks: dropped plural '-s', paraphrased words instead of exact passage words, and duplicated prepositions/articles.",
+    "Verify how hyphenated words and numbers count under official IELTS Reading rules."
+  ],
+  "concepts": [
+    {
+      "name": "Word-count and hyphenation rules",
+      "explanation": "In IELTS Reading, a hyphenated compound written as one token in the passage (e.g., 'low-cost', 'short-term') counts as ONE word. By contrast, an unhyphenated two-word phrase ('solar panels') counts as TWO words and fails a 'ONE WORD ONLY' instruction. Numbers (e.g., '1998', '45%') are only valid when the rubric explicitly includes 'AND/OR A NUMBER'.",
+      "examples": [
+        "Rubric: 'ONE WORD ONLY'. Passage: 'cost-effective insulation'. Valid 1-word answer: 'insulation' (or 'cost-effective' if an adjective is needed), NOT 'cost-effective insulation' (2 words)."
+      ]
+    },
+    {
+      "name": "Exact-word copy vs. accidental paraphrase",
+      "explanation": "When the instruction says 'Choose ONE WORD from the passage', you must copy the exact word form as printed—never invent a synonym or alter the part of speech. Also check whether the word before the gap (e.g., 'a', 'an', 'the', 'of') is already printed on the question sheet so you do not write it twice.",
+      "examples": [
+        "Duplicate-word trap: Prompt says 'the loss of ___'. Passage says 'the loss of biodiversity'. Answer: 'biodiversity', NOT 'of biodiversity'."
+      ]
+    },
+    {
+      "name": "Plural '-s' and subject-verb agreement check",
+      "explanation": "Reading the completed sentence quickly in your final pass catches 90% of singular/plural errors. If the prompt verb is plural ('require', 'have') or follows 'several/many', the noun in the gap almost certainly needs its plural '-s' from the passage.",
+      "examples": [
+        "Agreement check: 'Several coastal ___ were relocated.' Passage: 'coastal villages'. Answer: 'villages', NOT 'village'."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "State how hyphenated words, numbers, and articles are counted in IELTS Reading gap-fills."},
+    {"type": "teach", "minutes": 6, "instruction": "Review the 90-second final-pass checklist: (1) rubric limit, (2) exact spelling, (3) plural '-s', (4) no duplicated words."},
+    {"type": "guided", "minutes": 6, "instruction": "Audit five draft student answers against sample rubrics and passage snippets to spot disqualifying slips."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing rapid final-pass verification."},
+    {"type": "review", "minutes": 3, "instruction": "Adopt the habit of checking rubric word limits before transferring any Reading answer."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-fln-44-06-01",
+      "type": "mcq",
+      "prompt": "Rubric: 'Choose ONE WORD ONLY from the passage for each answer.'\nPassage snippet: 'Municipal planners installed permeable concrete strips along three busy avenues to absorb sudden cloudbursts.'\nQuestion: 'To cope with heavy rain, planners added ___ strips along major streets.'\n\nWhich answer passes final-pass verification?",
+      "options": [
+        "permeable",
+        "permeable concrete",
+        "porous",
+        "concrete strips"
+      ],
+      "answer": "permeable",
+      "explanation": "'ONE WORD ONLY' rules out two-word answers ('permeable concrete', 'concrete strips'), and 'porous' is a paraphrase not printed in the passage. Only 'permeable' is one exact word from the passage that fits before 'strips'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Final-Pass Audit · ONE WORD ONLY & exact copy",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Word-limit and exact-word rules in completion tasks; pedagogical reference only. Original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against ONE WORD ONLY and exact passage lexis."
+        },
+        "explanation": "Eliminates two-word phrases and outside synonyms."
+      }
+    },
+    {
+      "id": "rdg-fln-44-06-02",
+      "type": "mcq",
+      "prompt": "Rubric: 'Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.'\nPassage snippet: 'Between 2016 and 2021, tidal turbines generated roughly 14 megawatts of electricity for the island grid.'\nQuestion: 'Tidal turbines supplied approximately ___ of power to the island.'\n\nWhich answer is both accurate and free of duplicated words?",
+      "options": [
+        "14 megawatts",
+        "14 megawatts of",
+        "roughly 14 megawatts",
+        "14 megawatts of electricity"
+      ],
+      "answer": "14 megawatts",
+      "explanation": "'approximately' already paraphrases 'roughly', and 'of power' follows the blank. Therefore '14 megawatts' (one number + one word) fits cleanly without duplicating 'roughly' or 'of' and stays within the limit.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Final-Pass Audit · avoiding duplicated modifiers/prepositions",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Checking surrounding words in completion answers; pedagogical reference only. Original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against surrounding 'approximately' and 'of power'."
+        },
+        "explanation": "Prevents redundant 'roughly' and trailing 'of'."
+      }
+    },
+    {
+      "id": "rdg-fln-44-06-03",
+      "type": "mcq",
+      "prompt": "Rubric: 'Choose ONE WORD ONLY from the passage.'\nPassage snippet: 'During prolonged droughts, deep-diving whales shifted toward squid-rich trenches, whereas harbour seals relied on shallow-water flatfish.'\nQuestion: 'Unlike harbour seals, whales targeted ___ habitats when drought persisted.'\n\nWhich answer is valid under IELTS word-counting rules?",
+      "options": [
+        "squid-rich",
+        "squid-rich trenches",
+        "deep-diving",
+        "shallow-water"
+      ],
+      "answer": "squid-rich",
+      "explanation": "A hyphenated word ('squid-rich') counts as ONE word in IELTS Reading and modifies 'habitats' accurately for whales. 'squid-rich trenches' is two words, 'deep-diving' describes the whales rather than habitats, and 'shallow-water' belongs to harbour seals.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Final-Pass Audit · hyphenated compounds",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Hyphenated word counting in IELTS Reading; pedagogical reference only. Original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against hyphenated single-word rule and noun-modifier fit."
+        },
+        "explanation": "Applies hyphenated compound counting and group alignment together."
+      }
+    },
+    {
+      "id": "rdg-fln-44-06-04",
+      "type": "mcq",
+      "prompt": "Rubric: 'Choose ONE WORD ONLY from the passage.'\nPassage snippet: 'Inspectors rejected three batches of timber because fungal spores had penetrated the outer sapwood layers.'\nQuestion: 'Three timber shipments failed inspection after ___ entered the outer sapwood.'\n\nWhich answer satisfies both exactness and grammatical agreement?",
+      "options": [
+        "spores",
+        "spore",
+        "fungal spores",
+        "fungus"
+      ],
+      "answer": "spores",
+      "explanation": "Under 'ONE WORD ONLY', 'fungal spores' is too long, 'fungus' is not in the passage, and 'spore' drops the plural '-s' printed in the text ('fungal spores')—which would also be ungrammatical without an article ('a spore'). 'spores' is exact.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Final-Pass Audit · plural '-s' precision",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Plural accuracy and exact-word verification; pedagogical reference only. Original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'fungal spores' and countable plural grammar."
+        },
+        "explanation": "Catches the common dropped-'-s' error."
+      }
+    },
+    {
+      "id": "rdg-fln-44-06-05",
+      "type": "mcq",
+      "prompt": "Rubric: 'Choose ONE WORD ONLY from the passage. (Numbers are NOT permitted unless stated.)'\nPassage snippet: 'By 1894, roughly forty-two per cent of urban households subscribed to piped water, though rural parishes still depended on communal wells.'\nQuestion: 'Nearly ___ of city homes had piped water connections by 1894, unlike rural parishes.'\n\nWhich answer would lose the mark in a strict final-pass audit if the rubric says 'ONE WORD ONLY' (without 'AND/OR A NUMBER')?",
+      "options": [
+        "Using '42%' instead of checking that the rubric forbids numbers—in fact, the prompt itself has no valid 1-word exact match here, signaling a misread gap.",
+        "Writing '42%' is always accepted even when 'AND/OR A NUMBER' is omitted from the rubric.",
+        "Writing 'forty-two per cent' counts as one word because 'forty-two' is hyphenated.",
+        "Writing 'subscribed' fits the blank grammatically after 'Nearly'."
+      ],
+      "answer": "Using '42%' instead of checking that the rubric forbids numbers—in fact, the prompt itself has no valid 1-word exact match here, signaling a misread gap.",
+      "explanation": "In a real audit, seeing 'ONE WORD ONLY' (without 'AND/OR A NUMBER') flags both '42%' (a number/symbol) and 'forty-two per cent' (three words) as invalid, alerting you immediately to re-read the passage for a single-word quantifier (such as 'half' or 'two-fifths') rather than forcing an illegal format.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Final-Pass Audit · rubric mismatch alarm",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Using word-limit constraints as an error-detection signal; pedagogical reference only. Original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against strict ONE WORD ONLY rubric rules."
+        },
+        "explanation": "Teaches candidates to treat rubric-format conflicts as an immediate signal to re-check the text."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Final-pass word limit, hyphenation, and exact-word audit strategy reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Plural accuracy and duplicate-word avoidance reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

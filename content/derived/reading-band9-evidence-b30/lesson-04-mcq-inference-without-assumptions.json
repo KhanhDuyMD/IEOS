@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-b9e-30-04",
+  "title": "Reading: Solving MCQ Inference Questions Without Outside Assumptions",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Solving multiple-choice inference and implication questions strictly from textual entailment without importing real-world assumptions",
+  "objectives": [
+    "Distinguish valid textual entailment (what must be true given the passage) from plausible real-world extrapolation (what sounds sensible in everyday life).",
+    "Reject extreme or over-generalized MCQ options ('only', 'proves', 'entirely') that stretch a hedged passage inference.",
+    "Trace implicit cause-effect and contrast links across two adjacent sentences when the conclusion is not stated in a single clause."
+  ],
+  "concepts": [
+    {
+      "name": "Textual entailment vs. world-knowledge leaps",
+      "explanation": "In IELTS Reading, 'infer' or 'imply' never means 'guess using your background knowledge'. A valid inference is a conclusion logically forced by combining two facts in the text. If an option relies on an unstated real-world link—even a scientifically true one—it is a distractor.",
+      "examples": [
+        "Passage: 'The archive digitized 90% of its pre-1900 newspapers, yet researchers still travel in person to inspect color lithographs.' -> Valid inference: Digitization did not preserve all visual qualities needed for lithograph research. Invalid leap: 'Travel grants for historians have increased.'"
+      ]
+    },
+    {
+      "name": "The 'scope inflation' distractor pattern",
+      "explanation": "MCQ distractors often take a real textual implication and inflate its scope with words like 'solely', 'permanently', 'impossible', or 'universal'. Band 9 readers match the degree of certainty in the option to the degree of certainty in the passage.",
+      "examples": [
+        "Passage: 'Late-night blue light can delay melatonin onset in sensitive individuals.' -> Valid: 'Some people may experience shifted sleep timing after evening screen use.' Trap: 'Evening screens prevent sleep in all adults.'"
+      ]
+    },
+    {
+      "name": "Bridging two-sentence implications",
+      "explanation": "Inference answers frequently synthesize Sentence A (a condition or constraint) and Sentence B (an outcome or behavior). Look for pronominal links ('this shortfall', 'such delays') that connect the premise to the implied consequence.",
+      "examples": [
+        "Sentence A: 'Cold-chain vaccines require continuous refrigeration at -20 °C.' Sentence B: 'Rural clinics in the survey averaged four-hour daily grid outages without backup generators.' -> Implication: Maintaining vaccine potency in those clinics is operationally compromised."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Define the difference between a logical inference grounded in text and an unsupported real-world assumption."},
+    {"type": "teach", "minutes": 6, "instruction": "Analyze how extreme modifiers ('solely', 'inevitably', 'completely') turn a true premise into an invalid MCQ option."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice combining two adjacent sentences to derive a safe, text-bounded implication."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing inference without outside assumptions."},
+    {"type": "review", "minutes": 3, "instruction": "For every chosen inference option, point to the exact two phrases in the excerpt that force it."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-b9e-30-04-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Although high-speed rail slashed travel time between the two capitals from six hours to two, domestic airlines did not reduce daily flights on the route until regional airports introduced baggage-transfer fees.' What can be inferred from the excerpt?",
+      "options": [
+        "Travel-time savings alone were insufficient to make passengers abandon flying on that route.",
+        "High-speed rail tickets were more expensive than domestic airfares.",
+        "Regional airports introduced baggage fees specifically to help railway operators.",
+        "Most travelers preferred six-hour train journeys over two-hour flights."
+      ],
+      "answer": "Travel-time savings alone were insufficient to make passengers abandon flying on that route.",
+      "explanation": "Airlines kept their daily flight schedule despite the rail speedup and only cut flights after baggage fees appeared—entailing that speed alone did not trigger the drop in air demand. Ticket prices, airport motives, and passenger preferences on six-hour trains are unstated assumptions.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · textual entailment vs unstated motives",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Inference MCQ evidence-grounding rules reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against strict textual entailment."
+        },
+        "explanation": "Only the insufficiency of travel-time savings alone is logically forced by the sequence of events."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-04-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'In 1995, the island's seed bank stored 4,000 native plant accessions in ambient-temperature vaults. Following an unusually humid monsoon that ruined a third of the collection, curators installed dehumidified cold rooms—yet germination tests a decade later still showed viability losses in oil-rich seeds.' What is implied about the cold rooms?",
+      "options": [
+        "They did not fully prevent deterioration across every category of stored seed.",
+        "They failed because staff forgot to monitor monsoon humidity levels.",
+        "They were less effective than ambient-temperature vaults for all native plants.",
+        "They were installed primarily to double the total number of accessions."
+      ],
+      "answer": "They did not fully prevent deterioration across every category of stored seed.",
+      "explanation": "Because oil-rich seeds still lost viability a decade after cold rooms were installed, the cold rooms did not completely stop deterioration for all seed types. Staff negligence, overall inferiority to ambient vaults, and expansion goals are outside assumptions.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · hedged implication from outcome",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Inference MCQ without extrapolation reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against hedged-scope inference."
+        },
+        "explanation": "Persistent viability loss in oil-rich seeds implies cold storage did not protect every seed type completely."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-04-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Automated essay-scoring software correlates closely with human graders on length and syntactic variety, yet struggles to penalize factually fabricated examples that sound fluent.' Which conclusion is directly supported without outside assumptions?",
+      "options": [
+        "A fluent essay containing invented facts could receive a higher score from the software than its factual accuracy warrants.",
+        "Human graders never make mistakes when checking factual accuracy.",
+        "Automated scoring software should be banned from university admissions.",
+        "Longer essays always receive higher scores from human graders."
+      ],
+      "answer": "A fluent essay containing invented facts could receive a higher score from the software than its factual accuracy warrants.",
+      "explanation": "If the software rewards fluency/length/syntax while failing to penalize fluent fabrications, it follows that a fluently written fabricated essay may be over-scored. The other options introduce unstated extremes ('never', 'always') or policy prescriptions ('banned').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · rejecting normative and extreme leaps",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Eliminating over-generalized MCQ inference options reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against logical implication rules."
+        },
+        "explanation": "Failing to penalize fluent fabrications entails potential over-scoring of inaccurate but fluent essays."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-04-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Pharmacologist L. Okafor observed that patients taking the new anticoagulant reported fewer headaches when they switched to taking it after dinner rather than at breakfast. Because the trial lacked a placebo control, however, she declined to revise the official dosing leaflet.' Why did Okafor refrain from changing the leaflet?",
+      "options": [
+        "She could not rule out that the improvement stemmed from factors other than timing, such as expectation.",
+        "She believed headaches were unrelated to the anticoagulant in any patient.",
+        "Hospital regulations forbid revising leaflets after a trial begins.",
+        "Patients who took the drug at breakfast had higher blood pressure."
+      ],
+      "answer": "She could not rule out that the improvement stemmed from factors other than timing, such as expectation.",
+      "explanation": "The explicit reason given is 'Because the trial lacked a placebo control'—meaning alternative explanations (like expectation/placebo effects) could not be excluded. Regulations and blood pressure are invented outside details.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · scientific-method inference",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Cause-and-effect inference in research passages reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against experimental-design entailment."
+        },
+        "explanation": "Lacking a placebo control prevents ruling out non-pharmacological effects."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-04-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Unlike bronze tools, which can be melted down and recast when broken, fired ceramic vessels leave durable shards in the archaeological record even after brief use. Consequently, early settlements that relied heavily on wooden bowls and baskets may appear sparsely populated in surface surveys.' What does the writer imply about surface surveys?",
+      "options": [
+        "They can underestimate population size at sites where perishable containers were preferred over pottery.",
+        "They are more accurate for Bronze Age sites than for ceramic-using settlements.",
+        "Bronze tools were rarely used in early settlements because they were recast.",
+        "Wooden bowls were invented later than fired ceramic vessels."
+      ],
+      "answer": "They can underestimate population size at sites where perishable containers were preferred over pottery.",
+      "explanation": "If ceramic shards persist while wood/baskets decay, settlements using wooden bowls/baskets leave fewer durable traces and 'may appear sparsely populated'—meaning surveys can underestimate their population. The other options make unsupported chronological or comparative claims.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · multi-sentence comparative inference",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Passage 3 multi-sentence inference synthesis reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against archaeological preservation logic."
+        },
+        "explanation": "Relying on perishable wood/baskets makes a settlement look sparsely populated in surface surveys."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=MCQ inference and distractor-scope strategies used as pedagogical reference only. All excerpts, MCQs, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Text-bounded inference and implication techniques used as pedagogical reference only. All excerpts, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

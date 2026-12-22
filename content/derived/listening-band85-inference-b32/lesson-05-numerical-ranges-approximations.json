@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-inf-32-05",
+  "title": "Listening Inference: Recognizing Paraphrased Numerical Ranges & Approximations",
+  "level": "IELTS Academic 7.5–8.5",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Mapping spoken approximations, ratios, fractions, and boundary qualifiers ('just shy of', 'upward of', 'between X and Y') to exact MCQ options",
+  "objectives": [
+    "Translate common spoken approximations ('roughly a third', 'just under four-fifths', 'nearly double') into exact percentages or figures.",
+    "Distinguish upper-bound qualifiers ('at most', 'no more than', 'capped at') from lower-bound qualifiers ('at least', 'upward of', 'in excess of').",
+    "Avoid keyword traps where an MCQ option repeats a raw number from the audio in the wrong direction or timeframe."
+  ],
+  "concepts": [
+    {
+      "name": "Directional approximations: 'just under' vs. 'upward of'",
+      "explanation": "High-band Listening MCQs rarely repeat '48%' verbatim; instead, the audio says 'just shy of half' or 'slightly below 50%', while a distractor says 'over 50%'. Always note the direction (above vs. below) and distance ('marginally' vs. 'far') relative to the benchmark.",
+      "examples": [
+        "Worked example: 'Upward of three-quarters of respondents' -> 'more than 75%' (lower bound = 75%).",
+        "Worked example: 'Barely a fifth' -> 'just under 20%' (upper bound = 20%, typically ~18–20%)."
+      ]
+    },
+    {
+      "name": "Proportional multipliers, ratios, and halves/quarters",
+      "explanation": "Speakers frequently express change using multipliers ('twofold', 'halved', 'dropped by a third') rather than raw differences. Check whether a percentage refers to the change ('rose by 25%') or the final share ('now accounts for 25%').",
+      "examples": [
+        "Worked example: 'Enrollment stood at 400 in 2018 and climbed by half again by 2023.' -> 400 + 200 = 600 (not 200 and not 800).",
+        "Ratio check: 'A three-to-one ratio' = 75% to 25% (3 out of 4 parts)."
+      ]
+    },
+    {
+      "name": "Range compression and midpoint vs. endpoint traps",
+      "explanation": "When a speaker gives a range ('anywhere from twelve to eighteen weeks'), an MCQ may paraphrase it as 'up to 18 weeks', 'at least 12 weeks', or 'around 15 weeks'. Reject options that flip the endpoints (e.g., 'more than 18 weeks') or treat the maximum as guaranteed.",
+      "examples": [
+        "Worked example: 'Approval takes no fewer than six weeks and rarely exceeds ten.' -> Correct match: 'between 6 and 10 weeks'.",
+        "Trap: 'always takes ten weeks' confuses the upper limit with a fixed duration."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Convert five spoken fractions ('three-quarters', 'two-fifths', 'a sixth', 'seven out of ten', 'one in twenty') into percentages."},
+    {"type": "teach", "minutes": 6, "instruction": "Contrast upper-bound ('short of', 'capped at') and lower-bound ('in excess of', 'upward of') expressions."},
+    {"type": "guided", "minutes": 6, "instruction": "Match short spoken statistical statements to paraphrased numerical ranges without falling for endpoint flips."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original Band 8.5 MCQs testing paraphrased numerical ranges and approximations."},
+    {"type": "review", "minutes": 3, "instruction": "Double-check every directional boundary ('more than' vs. 'fewer than') and base-value calculation."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-inf-32-05-01",
+      "type": "mcq",
+      "prompt": "Audio: 'In our pilot survey of 200 commuters, just shy of three-quarters said they would switch to tram transit if peak fares were frozen.' Which MCQ option accurately reflects this finding?",
+      "options": [
+        "Slightly under 75% of surveyed commuters",
+        "Exactly 75% of surveyed commuters",
+        "More than three-quarters of surveyed commuters",
+        "Roughly 25% of surveyed commuters"
+      ],
+      "answer": "Slightly under 75% of surveyed commuters",
+      "explanation": "'Three-quarters' equals 75%, and 'just shy of' means slightly below that benchmark—so slightly under 75%.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Inference · fraction-to-percentage approximation",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "PDF pp. 72–79 (Unit 9 statistics, proportions & paraphrased numbers); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'just shy of three-quarters' (< 75%)."
+        },
+        "explanation": "'Just shy of' indicates marginally below; 'three-quarters' is 75%."
+      }
+    },
+    {
+      "id": "lis-inf-32-05-02",
+      "type": "mcq",
+      "prompt": "Audio: 'Battery degradation was once severe, but under the new thermal protocol, capacity loss after 500 cycles is capped at no more than a tenth—down from nearly a third previously.' What is the maximum capacity loss under the new protocol?",
+      "options": [
+        "At most 10%",
+        "At least 10%",
+        "Roughly 33%",
+        "Between 10% and 33%"
+      ],
+      "answer": "At most 10%",
+      "explanation": "'A tenth' is 10%, and 'capped at no more than' sets an upper bound ('at most 10%'). 'Nearly a third' (~33%) was the previous rate.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Inference · upper-bound vs. historical benchmark",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 60–68 (Paraphrased percentages & boundary qualifiers); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'capped at no more than a tenth' (<= 10%)."
+        },
+        "explanation": "'No more than a tenth' paraphrases as 'at most 10%'; ignore the previous 33% figure."
+      }
+    },
+    {
+      "id": "lis-inf-32-05-03",
+      "type": "mcq",
+      "prompt": "Audio: 'The archive initially budgeted £40,000 for digitization, though unforeseen conservation work pushed final spending upward of £55,000.' Which statement is accurate?",
+      "options": [
+        "Final expenditure exceeded £55,000",
+        "Final expenditure was slightly below £55,000",
+        "Final expenditure remained around £40,000",
+        "Conservation work saved £15,000"
+      ],
+      "answer": "Final expenditure exceeded £55,000",
+      "explanation": "'Upward of X' means 'more than X' (exceeding £55,000), not below £55,000.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Inference · 'upward of' lower-bound meaning",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "PDF pp. 74–79 (Unit 9 numerical qualifiers); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'upward of £55,000' (> £55,000)."
+        },
+        "explanation": "'Upward of' means above or exceeding the stated threshold."
+      }
+    },
+    {
+      "id": "lis-inf-32-05-04",
+      "type": "mcq",
+      "prompt": "Audio: 'Membership stood at 1,200 in January. By June it had grown by half again, before dipping slightly by 100 in August.' What was the membership figure in June?",
+      "options": [
+        "1,800",
+        "1,700",
+        "600",
+        "2,400"
+      ],
+      "answer": "1,800",
+      "explanation": "'Grown by half again' means adding 50% of 1,200 (+600) to reach 1,800 in June. The dip of 100 happened later in August.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Inference · proportional growth & timeframe target",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 62–70 (Numerical calculation & timeframe traps); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against June figure (1,200 + 600 = 1,800)."
+        },
+        "explanation": "Add half of 1,200 (600) for June's total (1,800), and ignore August's later drop."
+      }
+    },
+    {
+      "id": "lis-inf-32-05-05",
+      "type": "mcq",
+      "prompt": "Audio: 'Fieldwork permits normally clear in six to nine weeks, though during the summer backlog applicants should brace for anything up to three months.' Which option accurately summarizes the processing time?",
+      "options": [
+        "Usually 6–9 weeks, but potentially as long as 12 weeks in summer",
+        "Always at least three months regardless of season",
+        "Never longer than nine weeks even during summer",
+        "Between nine and twelve weeks year-round"
+      ],
+      "answer": "Usually 6–9 weeks, but potentially as long as 12 weeks in summer",
+      "explanation": "Three months corresponds to roughly 12 weeks; 'anything up to' marks an upper ceiling during the summer backlog, contrasting with the normal 6–9 weeks.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Inference · unit conversion & conditional range",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "PDF pp. 75–79 (Unit 9 time-unit conversion & range paraphrasing); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 6-9 weeks normal and up to 3 months (~12 weeks) summer cap."
+        },
+        "explanation": "Convert 'three months' to ~12 weeks and preserve the distinction between normal and summer-backlog timelines."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=COACHING FLY19/Collins Listening  for IELTS + CD/Listening For IELTS (Collins).pdf; locator=PDF pp. 72–79 (Unit 9 numerical approximations & paraphrased ranges). Pedagogical reference only; all excerpts, options, and keys are original.",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=PDF pp. 60–70 (Numerical paraphrasing & distractors). Pedagogical reference only; all excerpts, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

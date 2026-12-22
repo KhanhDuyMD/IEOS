@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-inf-34-06",
+  "title": "Reading Band 8.5: Scanning Dates, Percentages, and Proper Nouns Without Losing Macro-Context",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using high-contrast anchors (years, figures, named entities) to locate evidence rapidly while reading the surrounding discourse frame to avoid scope errors",
+  "objectives": [
+    "Use dates, percentages, and proper nouns as fast landing beacons without treating the first match as an automatic answer.",
+    "Verify the denominator, baseline year, and subject-of-action around a scanned figure before confirming a claim.",
+    "Track discourse shifts ('however', 'subsequently revised', 'among urban respondents only') that modify a scanned statistic across the wider paragraph."
+  ],
+  "concepts": [
+    {
+      "name": "Anchor landing vs. context verification",
+      "explanation": "Numbers and capitalised names stand out visually, making them ideal scanning anchors. However, Band 8+ passages often place a decoy figure in the first clause—such as a projected target, an outdated 1990s estimate, or a subset figure—before stating the actual outcome one sentence later.",
+      "examples": [
+        "Text: 'Initial forecasts in 2012 projected a 40% drop, yet audited 2018 figures showed only an 11% reduction.' -> Scanning '40%' without reading 'projected' vs. 'audited' leads to the wrong figure."
+      ]
+    },
+    {
+      "name": "Checking denominators, units, and subgroup scope",
+      "explanation": "A percentage is meaningless without its base ('35% of surveyed clinics' vs. '35% of all national hospitals'). Similarly, check whether a date marks when a policy was proposed, enacted, or repealed.",
+      "examples": [
+        "Text: 'Although passed in 1998, the Clean Waterways Act did not take effect until 2003.' -> Question asking when enforcement began -> 2003, not 1998."
+      ]
+    },
+    {
+      "name": "Macro-context check across paragraph boundaries",
+      "explanation": "After locating a proper noun or date, read at least one sentence before and after it—and check the paragraph's topic sentence—to confirm whether the figure supports the author's main argument or serves as a counterexample.",
+      "examples": [
+        "Text: 'Proponents frequently cite Bergen's 2019 pilot, where ridership rose 18%. Yet Bergen's compact peninsula geography makes it an outlier.' -> Macro-context shows Bergen's 18% is cited as a non-generalisable outlier, not proof of universal success."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Explain why stopping as soon as your eye hits a matching year or percentage can cause Band 8+ reading errors."
+    },
+    {
+      "type": "teach",
+      "minutes": 6,
+      "instruction": "Apply the Land-Frame-Verify loop: (1) scan the anchor, (2) read the full sentence + discourse marker, (3) check the paragraph's macro-purpose."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Practice distinguishing projected vs. actual figures, enactment vs. proposal dates, and subset vs. total percentages."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete the five original Band 8.5 MCQs on context-aware scanning."
+    },
+    {
+      "type": "review",
+      "minutes": 5,
+      "instruction": "Review any missed items by identifying which context frame (date role, denominator, or counterexample role) was overlooked."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rdg-inf-34-06-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Municipalities enthusiastically cite the 2016 Antwerp freight-consolidation scheme, which cut inner-city van trips by 22%. Yet Antwerp's dense medieval core—already closed to heavy lorries—differs sharply from sprawling North American suburbs.'\n\nWhy does the writer mention the 22% figure from Antwerp in 2016?",
+      "options": [
+        "To illustrate a widely cited success whose local conditions limit its transferability elsewhere.",
+        "To prove that freight-consolidation schemes reduce van trips by 22% in every city.",
+        "To argue that Antwerp's medieval street grid made the 2016 scheme a failure.",
+        "To show that North American suburbs have already achieved a 22% drop in van trips."
+      ],
+      "answer": "To illustrate a widely cited success whose local conditions limit its transferability elsewhere.",
+      "explanation": "Scanning '2016' and '22%' alone might suggest universal endorsement, but the macro-context ('Yet Antwerp's dense medieval core ... differs sharply') frames the Antwerp result as context-dependent.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Scanning proper noun & percentage with macro-context",
+        "difficulty": 3,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Scanning proper nouns/figures + paragraph function reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Yet ... differs sharply' macro-frame."
+        },
+        "explanation": "Antwerp's 22% reduction is real but framed as geographically specific."
+      }
+    },
+    {
+      "id": "rdg-inf-34-06-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Although Parliament enacted the Maritime Safety Charter in 1894, coastal inspections remained voluntary until a 1906 amendment mandated annual hull audits, cutting shipwreck fatalities by nearly a third over the following decade.'\n\nAccording to the excerpt, when did mandatory hull inspections actually begin?",
+      "options": [
+        "1906",
+        "1894",
+        "1916",
+        "Before 1894"
+      ],
+      "answer": "1906",
+      "explanation": "1894 is the decoy date of the initial charter, when inspections 'remained voluntary'. Mandatory hull audits began with the '1906 amendment'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Scanning dates (enactment vs. mandatory enforcement)",
+        "difficulty": 3,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Scanning chronological milestones and qualifiers reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'remained voluntary until a 1906 amendment mandated'."
+        },
+        "explanation": "1906 marks the shift from voluntary to mandatory inspections."
+      }
+    },
+    {
+      "id": "rdg-inf-34-06-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'In the 2021 National Commuter Survey, 64% of respondents who lived within two kilometres of a rail station reported cycling at least twice a week; across the entire metropolitan sample, however, regular cycling stood at just 14%.'\n\nWhat does the 64% figure represent?",
+      "options": [
+        "The proportion of frequent cyclists among a specific subgroup living close to rail stations.",
+        "The share of all metropolitan residents who cycle at least twice a week.",
+        "The percentage increase in cycling across the city since 2021.",
+        "The proportion of survey respondents who commute exclusively by train."
+      ],
+      "answer": "The proportion of frequent cyclists among a specific subgroup living close to rail stations.",
+      "explanation": "Checking the denominator of '64%' reveals it applies only to 'respondents who lived within two kilometres of a rail station', in contrast to the 14% city-wide rate.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Scanning percentages (subgroup denominator check)",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Scanning statistical scope and denominators reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'within two kilometres of a rail station' denominator."
+        },
+        "explanation": "64% is a subgroup rate, distinct from the 14% metropolitan-wide figure."
+      }
+    },
+    {
+      "id": "rdg-inf-34-06-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Early press releases in 2019 touted Solaris Bioplastics as breaking down 90% within six weeks; independent field trials published by Zurich Materials Lab in 2023 found less than 12% degradation after six months in cool alpine soil.'\n\nHow does the 2023 Zurich Materials Lab finding relate to the 2019 claim?",
+      "options": [
+        "It indicates that real-world degradation in cool soil was dramatically slower than initial promotional claims.",
+        "It confirms that Solaris Bioplastics decomposes 90% in alpine soil within six weeks.",
+        "It shows that Solaris Bioplastics was withdrawn from the market in 2019.",
+        "It demonstrates that alpine soil accelerates plastic breakdown compared with laboratory compost."
+      ],
+      "answer": "It indicates that real-world degradation in cool soil was dramatically slower than initial promotional claims.",
+      "explanation": "Comparing the 2019 press-release figure (90% in 6 weeks) against the 2023 field trial (<12% in 6 months) shows a sharp discrepancy between promotional claims and cool-soil performance.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Scanning proper nouns & contrasting figures across time",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Scanning promotional vs. independent data reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 2019 press release vs. 2023 field trial."
+        },
+        "explanation": "Less than 12% after 6 months contradicts the 90% in 6 weeks promotional claim."
+      }
+    },
+    {
+      "id": "rdg-inf-34-06-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Between 2005 and 2015, enrolment in the regional forestry diploma doubled from 180 to 360 students—a headline figure that masked a sharp contraction in field-ecology electives after budget cuts in 2011.'\n\nWhat is the writer's broader point in citing the 2005–2015 enrolment figures?",
+      "options": [
+        "Overall enrolment growth obscured a qualitative narrowing of the curriculum's field-ecology offerings.",
+        "Budget cuts in 2011 forced total student enrolment below 180 students.",
+        "Field-ecology electives doubled in size between 2005 and 2015.",
+        "The forestry diploma had no enrolment changes after 2011."
+      ],
+      "answer": "Overall enrolment growth obscured a qualitative narrowing of the curriculum's field-ecology offerings.",
+      "explanation": "The macro-context phrase 'a headline figure that masked a sharp contraction' shows that the 180-to-360 doubling is introduced specifically to contrast rising headcount with shrinking field-ecology coursework.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Scanning numerical trends vs. macro-argument",
+        "difficulty": 5,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Macro-context interpretation of numerical trends reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'headline figure that masked' framing."
+        },
+        "explanation": "'Masked a sharp contraction' frames the enrolment doubling as concealing curriculum narrowing."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Context-aware scanning strategy reference only. All excerpts, MCQs, and answer keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Scanning dates, figures, and proper nouns with macro-context reference only. All excerpts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

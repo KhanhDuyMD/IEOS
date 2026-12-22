@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-ssc-26-02",
+  "title": "Reading: Distinguishing True, False, and Not Given",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Applying strict logical verification to separate factual agreement (TRUE), direct contradiction (FALSE), and unstated information (NOT GIVEN)",
+  "objectives": [
+    "Break each statement into its subject, action/relationship, and qualifier before checking the passage.",
+    "Distinguish direct contradiction (FALSE) from missing scope or unconfirmed comparison (NOT GIVEN).",
+    "Spot extreme quantifiers and modal shifts ('all', 'only', 'always', 'impossible') that turn plausible statements into FALSE."
+  ],
+  "concepts": [
+    {
+      "name": "The contradiction test: FALSE vs. NOT GIVEN",
+      "explanation": "A statement is TRUE only if every element of its meaning is confirmed by the passage. It is FALSE if the passage states something that makes the statement impossible or directly contradicts its claim. It is NOT GIVEN if the topic is mentioned, even with shared vocabulary, yet the passage neither confirms nor rules out the specific claim.",
+      "examples": [
+        "Passage: 'The museum opened in 1984 and added a sculpture wing in 1995.' Statement: 'The sculpture wing was part of the original 1984 building.' -> FALSE (contradicts 'added in 1995').",
+        "Statement: 'The sculpture wing cost more than the 1984 building.' -> NOT GIVEN (cost is never mentioned)."
+      ]
+    },
+    {
+      "name": "Qualifiers, frequency adverbs, and absolutes",
+      "explanation": "IELTS TFNG items frequently hinge on a single qualifier. Words like 'all', 'exclusively', 'never', and 'the first' are easy to falsify if the passage uses 'most', 'primarily', 'rarely', or 'one of the earliest'. Conversely, if the passage says 'some researchers believe X' and the statement says 'X is proven', that overstatement is FALSE.",
+      "examples": [
+        "Passage: 'Few commuters adopted the ferry pass.' Statement: 'No commuters used the ferry pass.' -> FALSE ('few' means some did, contradicting 'no')."
+      ]
+    },
+    {
+      "name": "Unstated comparisons and causal links",
+      "explanation": "When a statement introduces a comparison ('faster than', 'more popular than') or a cause ('because of') between two facts that both appear separately in the text, do not infer the link. Unless the passage explicitly states the comparison or causal relationship, the answer is NOT GIVEN.",
+      "examples": [
+        "Passage: 'Sales of e-bikes rose in 2022. Fuel prices also climbed.' Statement: 'High fuel prices caused the rise in e-bike sales.' -> NOT GIVEN (co-occurrence without stated causation)."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Define the exact difference between FALSE and NOT GIVEN in IELTS Academic Reading."},
+    {"type": "teach", "minutes": 6, "instruction": "Examine how qualifiers ('only', 'most', 'some') and unstated comparisons create TFNG traps."},
+    {"type": "guided", "minutes": 6, "instruction": "Underline the subject, claim, and qualifier in a sample statement before testing it against a short factual paragraph."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing TRUE, FALSE, and NOT GIVEN reasoning."},
+    {"type": "review", "minutes": 3, "instruction": "Verify that you never used outside world knowledge to mark a statement TRUE or FALSE."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-ssc-26-02-01",
+      "type": "mcq",
+      "prompt": "Passage: 'During the 1970s, Finnish librarians began deploying mobile book vans to reach remote farming villages, a service that proved especially popular among elderly residents.' Statement: 'Mobile book vans were used exclusively by elderly residents in Finnish villages.' How should this statement be classified?",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN",
+        "TRUE if inferred from 'especially popular'"
+      ],
+      "answer": "FALSE",
+      "explanation": "'Especially popular among elderly residents' implies that other residents also used the service, just to a lesser degree. Saying they were used 'exclusively' by elderly residents directly contradicts the passage.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG qualifier contradiction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "True/False/Not Given qualifier trap rules reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against quantifier logic."
+        },
+        "explanation": "'Exclusively' contradicts 'especially popular among'."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-02-02",
+      "type": "mcq",
+      "prompt": "Passage: 'Archaeologists excavated three pottery kilns at the riverside site in 2016. Chemical analysis of the ash showed that oak had been the primary fuel.' Statement: 'Oak produced higher kiln temperatures than other local woods.' How should this statement be classified?",
+      "options": [
+        "NOT GIVEN",
+        "TRUE",
+        "FALSE",
+        "FALSE because ash cannot show temperature"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The passage confirms that oak was the primary fuel, but says nothing about kiln temperatures or how oak compared with other woods in heat output. Do not use outside knowledge.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG unstated comparison",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Distinguishing unstated comparisons from contradictions reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against passage scope."
+        },
+        "explanation": "No temperature comparison is stated in the passage, so it is NOT GIVEN."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-02-03",
+      "type": "mcq",
+      "prompt": "Passage: 'Although early prototypes of the seawater desalinator required daily membrane cleaning, the commercial model released in 2020 operates for up to six weeks without maintenance.' Statement: 'The 2020 commercial desalinator needs less frequent maintenance than the early prototypes.' How should this statement be classified?",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN",
+        "NOT GIVEN because membrane cleaning is not maintenance"
+      ],
+      "answer": "TRUE",
+      "explanation": "Daily cleaning vs. operating up to six weeks without maintenance confirms that the 2020 model requires less frequent maintenance.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG paraphrased comparison",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "TFNG paraphrase verification reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'daily' vs 'six weeks without maintenance'."
+        },
+        "explanation": "Six weeks without maintenance is less frequent than daily cleaning."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-02-04",
+      "type": "mcq",
+      "prompt": "Passage: 'In 2015, the city council banned single-use plastic bags at municipal markets, and overall landfill waste dropped by 8% the following year.' Statement: 'The plastic bag ban was the main reason overall landfill waste fell by 8% in 2016.' How should this statement be classified?",
+      "options": [
+        "NOT GIVEN",
+        "TRUE",
+        "FALSE",
+        "TRUE because 2016 is the year after 2015"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The passage reports two sequential facts joined by 'and', but never claims that the plastic bag ban caused—much less was the main reason for—the 8% drop in landfill waste.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG unstated causation",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Evaluating causal claims in TFNG tasks reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checking sequence vs. causation."
+        },
+        "explanation": "Chronological sequence ('and ... the following year') does not establish causation."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-02-05",
+      "type": "mcq",
+      "prompt": "Passage: 'While historians once assumed that medieval glassmakers kept their formulas secret from competitors, surviving guild ledgers show that recipes were routinely exchanged between workshops in northern Italy.' Statement: 'Medieval glassmakers in northern Italy never shared their recipes with rival workshops.' How should this statement be classified?",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN",
+        "TRUE because historians assumed this"
+      ],
+      "answer": "FALSE",
+      "explanation": "The passage introduces the old assumption ('once assumed') only to refute it with 'surviving guild ledgers show that recipes were routinely exchanged'. Thus 'never shared' is directly FALSE.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG concession-clause trap",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Concession clauses ('While... once assumed') in TFNG items reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against main clause refutation."
+        },
+        "explanation": "The main clause states recipes were routinely exchanged, contradicting 'never shared'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Hacker IELTS READING.pdf; locator=True/False/Not Given strategy and qualifier traps used as pedagogical reference only. All explanations, excerpts, MCQs, and answer keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Factual verification and unstated-comparison checks used as pedagogical reference only. All explanations, excerpts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

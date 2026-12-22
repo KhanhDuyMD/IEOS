@@ -1,0 +1,2641 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-7-test-2",
+  "title": "IELTS Compass Academic Mock 42 (Cambridge 7 Test 2, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 7/Cambridge Practice Tests for IELTS 7.pdf",
+      "sha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "bytes": 24880674,
+      "catalogSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "pages": 177
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-623cec77fd08a235",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge7-test2/CD1-AudioTrack 05.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test2\\CD1-AudioTrack 05.mp3",
+        "sha256": "41cb4ce4a9be3afce606172ccb1bb3d9810913dc017050db93a25faf20de084c",
+        "bytes": 6635520,
+        "member": "CD1-AudioTrack 05.mp3"
+      },
+      "2": {
+        "sourceId": "src-907d71139a694420",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge7-test2/CD1-AudioTrack 06.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test2\\CD1-AudioTrack 06.mp3",
+        "sha256": "793379d73813ca5cac90fe2b0e99f9b0c46753c02eaa7cd0f7754fce265bf7df",
+        "bytes": 5036032,
+        "member": "CD1-AudioTrack 06.mp3"
+      },
+      "3": {
+        "sourceId": "src-8048a65503c086ec",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge7-test2/CD1-AudioTrack 07.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test2\\CD1-AudioTrack 07.mp3",
+        "sha256": "3c7e0fdee1770ccd8b670b88c71192459ffd1f8e55a54fe3fb1facca3b947d37",
+        "bytes": 6848512,
+        "member": "CD1-AudioTrack 07.mp3"
+      },
+      "4": {
+        "sourceId": "src-109c6c66c7acea9e",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge7-test2/CD1-AudioTrack 08.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test2\\CD1-AudioTrack 08.mp3",
+        "sha256": "ef1bd406cd987ceb9f38ade337c8d1510d546c49d658a36b62794645c74bb341",
+        "bytes": 7055360,
+        "member": "CD1-AudioTrack 08.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-7d56a8200fc3e9a1",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+    "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+    "listeningLocator": "pdf-page=155;test=2;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=156;test=2;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-623cec77fd08a235": {
+      "sourceId": "src-623cec77fd08a235",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test2\\CD1-AudioTrack 05.mp3",
+      "sha256": "41cb4ce4a9be3afce606172ccb1bb3d9810913dc017050db93a25faf20de084c",
+      "bytes": 6635520
+    },
+    "src-907d71139a694420": {
+      "sourceId": "src-907d71139a694420",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test2\\CD1-AudioTrack 06.mp3",
+      "sha256": "793379d73813ca5cac90fe2b0e99f9b0c46753c02eaa7cd0f7754fce265bf7df",
+      "bytes": 5036032
+    },
+    "src-8048a65503c086ec": {
+      "sourceId": "src-8048a65503c086ec",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test2\\CD1-AudioTrack 07.mp3",
+      "sha256": "3c7e0fdee1770ccd8b670b88c71192459ffd1f8e55a54fe3fb1facca3b947d37",
+      "bytes": 6848512
+    },
+    "src-109c6c66c7acea9e": {
+      "sourceId": "src-109c6c66c7acea9e",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge7-test2\\CD1-AudioTrack 08.mp3",
+      "sha256": "ef1bd406cd987ceb9f38ade337c8d1510d546c49d658a36b62794645c74bb341",
+      "bytes": 7055360
+    }
+  },
+  "passages": {
+    "pdf-pages=41-42;test=2;reading-passage=1": {
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "sha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "pages": [
+        41,
+        42
+      ],
+      "locator": "pdf-pages=41-42;test=2;reading-passage=1"
+    },
+    "pdf-pages=45-46;test=2;reading-passage=2": {
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "sha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "pages": [
+        45,
+        46
+      ],
+      "locator": "pdf-pages=45-46;test=2;reading-passage=2"
+    },
+    "pdf-pages=50-51;test=2;reading-passage=3": {
+      "sourceId": "src-7d56a8200fc3e9a1",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+      "sha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+      "pages": [
+        50,
+        51
+      ],
+      "locator": "pdf-pages=50-51;test=2;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=34;test=2;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-623cec77fd08a235",
+      "audioSourceId": "src-623cec77fd08a235",
+      "audioLocator": "file=CD1-AudioTrack 05.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 27 Bank Road",
+          "answer": "27 Bank Road",
+          "answerKeyText": "27 Bank Road",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Address\nQuestion 1. ______, Greendale"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=2",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "2 dentist / a dentist",
+          "answer": [
+            "dentist",
+            "a dentist"
+          ],
+          "answerKeyText": "dentist / a dentist",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Occupation\nQuestion 2. ______ (Contact number: 730453)"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 Sable",
+          "answer": "Sable",
+          "answerKeyText": "Sable",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Type of car (Manufacturer: Hewton, Year: 1997)\nQuestion 3. Model: ______"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 Northern Star",
+          "answer": "Northern Star",
+          "answerKeyText": "Northern Star",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Previous insurance company\nQuestion 4. ______"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 stolen",
+          "answer": "stolen",
+          "answerKeyText": "stolen",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Any insurance claims in the last five years? (Yes)\nQuestion 5. Car was ______ in 1999"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 Paynter",
+          "answer": "Paynter",
+          "answerKeyText": "Paynter",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Name(s) of other driver(s)\nQuestion 6. Simon ______"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 brother-in-law",
+          "answer": "brother-in-law",
+          "answerKeyText": "brother-in-law",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Relationship to main driver\nQuestion 7. ______"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=8",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "8 travel to work / travelling to work / traveling to work / to work / work",
+          "answer": [
+            "travel to work",
+            "travelling to work",
+            "traveling to work",
+            "to work",
+            "work"
+          ],
+          "answerKeyText": "travel to work / travelling to work / traveling to work / to work / work",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Uses of car\nQuestion 8. social; ______"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 Red Flag",
+          "answer": "Red Flag",
+          "answerKeyText": "Red Flag",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Recommended Insurance arrangement\nQuestion 9. Name of company: ______"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 450",
+          "answer": "450",
+          "answerKeyText": "450",
+          "audioRef": "src-623cec77fd08a235",
+          "audioSourceId": "src-623cec77fd08a235",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the form below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nCAR INSURANCE — Recommended Insurance arrangement\nQuestion 10. Annual cost: $______"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=35;test=2;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-907d71139a694420",
+      "audioSourceId": "src-907d71139a694420",
+      "audioLocator": "file=CD1-AudioTrack 06.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 City Bridge",
+          "answer": "City Bridge",
+          "answerKeyText": "City Bridge",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nLabel the map below. Write NO MORE THAN TWO WORDS for each answer.\n\nBoat Trip Map (Stop A: Green Banks; Stop C: Roman Landing)\nQuestion 11. STOP B (south bank): ______"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 Newtown",
+          "answer": "Newtown",
+          "answerKeyText": "Newtown",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nLabel the map below. Write NO MORE THAN TWO WORDS for each answer.\n\nBoat Trip Map (Stop A: Green Banks; Stop C: Roman Landing)\nQuestion 12. STOP D (north bank, east of Stop C): ______"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 6.30",
+          "answer": "6.30",
+          "answerKeyText": "6.30",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nComplete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSTOP A (Main Booking Office) — First boat: 8 a.m.\nQuestion 13. Last boat: ______ p.m."
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=14",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "14 garden / formal garden",
+          "answer": [
+            "garden",
+            "formal garden"
+          ],
+          "answerKeyText": "garden / formal garden",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nComplete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSTOP A (Attraction: Palace) — Further Information\nQuestion 14. has lovely ______"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=15",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "15 Restaurant / Tower Restaurant",
+          "answer": [
+            "Restaurant",
+            "Tower Restaurant"
+          ],
+          "answerKeyText": "Restaurant / Tower Restaurant",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nComplete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSTOP B — Attraction\nQuestion 15. ______"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=16",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "16 view / views",
+          "answer": [
+            "view",
+            "views"
+          ],
+          "answerKeyText": "view / views",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nComplete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSTOP B — Further Information\nQuestion 16. has good ______ of city centre"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 history",
+          "answer": "history",
+          "answerKeyText": "history",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nComplete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSTOP C (Attraction: Museum) — Further Information\nQuestion 17. bookshop specialising in the ______ of the local area"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 7 screen",
+          "answer": "7 screen",
+          "answerKeyText": "7 screen",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nComplete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nSTOP D (Attraction: Entertainment Complex) — Further Information\nQuestion 18. ______ cinema; bowling alley; video games arcade"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 every 20 minutes",
+          "answer": "every 20 minutes",
+          "answerKeyText": "every 20 minutes",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 19. How often do the Top Bus Company tours run?"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=20",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "20 Central Station / from Central Station / the Central Station / from the Central Station",
+          "answer": [
+            "Central Station",
+            "from Central Station",
+            "the Central Station",
+            "from the Central Station"
+          ],
+          "answerKeyText": "Central Station / from Central Station / the Central Station / from the Central Station",
+          "audioRef": "src-907d71139a694420",
+          "audioSourceId": "src-907d71139a694420",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nWrite NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 20. Where can you catch a Number One Sightseeing Tour from?"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=37;test=2;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-8048a65503c086ec",
+      "audioSourceId": "src-8048a65503c086ec",
+      "audioLocator": "file=CD1-AudioTrack 07.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nQuestion 21. The Antarctic Centre was established in Christchurch because\n\nA. New Zealand is a member of the Antarctic Treaty.\nB. Christchurch is geographically well positioned.\nC. the climate of Christchurch is suitable."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nQuestion 22. One role of the Antarctic Centre is to\n\nA. provide expeditions with suitable equipment.\nB. provide researchers with financial assistance.\nC. ensure that research is internationally relevant."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nQuestion 23. The purpose of the Visitors’ Centre is to\n\nA. provide accommodation.\nB. run training sessions.\nC. show people what Antarctica is like."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nQuestion 24. Dr Merrywhether says that Antarctica is\n\nA. unlike any other country.\nB. extremely beautiful.\nC. too cold for tourists."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nQuestion 25. According to Dr Merrywhether, Antarctica is very cold because\n\nA. of the shape of the continent.\nB. it is surrounded by a frozen sea.\nC. it is an extremely dry continent."
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nQuestion 26. Dr Merrywhether thinks Antarctica was part of another continent because\n\nA. he has done his own research in the area.\nB. there is geological evidence of this.\nC. it is very close to South America."
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=27",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "27 1882 to 1883 / 1882-1883 / 1882 to 83 / 1882-83",
+          "answer": [
+            "1882 to 1883",
+            "1882-1883",
+            "1882 to 83",
+            "1882-83"
+          ],
+          "answerKeyText": "1882 to 1883 / 1882-1883 / 1882 to 83 / 1882-83",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write ONE WORD AND/OR TWO NUMBERS for each answer.\n\nANTARCTIC TREATY — 1st International Polar Year\nQuestion 27. Date: ______"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 signed",
+          "answer": "signed",
+          "answerKeyText": "signed",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write ONE WORD AND/OR TWO NUMBERS for each answer.\n\nANTARCTIC TREATY — 1959\nQuestion 28. Event: Antarctic Treaty was ______"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=29-30",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "29&30 IN EITHER ORDER: A, D",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L29",
+              "L30"
+            ],
+            "answers": [
+              "A",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=155;test=2;skill=LISTENING;questions=29-30"
+          },
+          "answerKeyText": "A, D",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=29-30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nChoose TWO letters, A–E.\nWhich TWO achievements of the Antarctic Treaty are mentioned by the speakers?\n\nA. no military use\nB. animals protected\nC. historic sites preserved\nD. no nuclear testing\nE. fishing rights protected\n\nQuestion 29. Choose one of the two letters (A–E) in either order for Questions 29 and 30."
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=29-30",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "29&30 IN EITHER ORDER: A, D",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L29",
+              "L30"
+            ],
+            "answers": [
+              "A",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=155;test=2;skill=LISTENING;questions=29-30"
+          },
+          "answerKeyText": "A, D",
+          "audioRef": "src-8048a65503c086ec",
+          "audioSourceId": "src-8048a65503c086ec",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=29-30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nChoose TWO letters, A–E.\nWhich TWO achievements of the Antarctic Treaty are mentioned by the speakers?\n\nA. no military use\nB. animals protected\nC. historic sites preserved\nD. no nuclear testing\nE. fishing rights protected\n\nQuestion 30. Choose one of the two letters (A–E) in either order for Questions 29 and 30."
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=39;test=2;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-109c6c66c7acea9e",
+      "audioSourceId": "src-109c6c66c7acea9e",
+      "audioLocator": "file=CD1-AudioTrack 08.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nChoose the correct letter, A, B or C.\n\nLeft and Right Handedness in Sport\nQuestion 31. Anita first felt the Matthews article was of value when she realised\n\nA. how it would help her difficulties with left-handedness.\nB. the relevance of connections he made with music.\nC. the impressive size of his research project."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nChoose the correct letter, A, B or C.\n\nLeft and Right Handedness in Sport\nQuestion 32. Anita feels that the findings on handedness will be of value in\n\nA. helping sportspeople identify their weaknesses.\nB. aiding sportspeople as they plan tactics for each game.\nC. developing suitable training programmes for sportspeople."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nChoose the correct letter, A, B or C.\n\nLeft and Right Handedness in Sport\nQuestion 33. Anita feels that most sports coaches\n\nA. know nothing about the influence of handedness.\nB. focus on the wrong aspects of performance.\nC. underestimate what science has to offer sport."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nChoose the correct letter, A, B or C.\n\nLeft and Right Handedness in Sport\nQuestion 34. A German study showed there was greater ‘mixed handedness’ in musicians who\n\nA. started playing instruments in early youth.\nB. play a string instrument such as the violin.\nC. practise a great deal on their instrument."
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=39;test=2;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nChoose the correct letter, A, B or C.\n\nLeft and Right Handedness in Sport\nQuestion 35. Studies on ape behaviour show that\n\nA. apes which always use the same hand to get food are most successful.\nB. apes have the same proportion of left- and right-handers as humans.\nC. more apes are left-handed than right-handed."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=36",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "36 2 directions / two directions",
+          "answer": [
+            "2 directions",
+            "two directions"
+          ],
+          "answerKeyText": "2 directions / two directions",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nHockey (Best laterality: mixed laterality)\nQuestion 36. hockey stick has to be used in ______"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 confident",
+          "answer": "confident",
+          "answerKeyText": "confident",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nHockey (Best laterality: mixed laterality)\nQuestion 37. mixed-handed players found to be much more ______ than others"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 vision",
+          "answer": "vision",
+          "answerKeyText": "vision",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nTennis (Best laterality: single laterality)\nQuestion 38. gives a larger relevant field of ______"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 corrections",
+          "answer": "corrections",
+          "answerKeyText": "corrections",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nTennis (Best laterality: single laterality)\nQuestion 39. cross-lateral players make ______ too late"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 balance",
+          "answer": "balance",
+          "answerKeyText": "balance",
+          "audioRef": "src-109c6c66c7acea9e",
+          "audioSourceId": "src-109c6c66c7acea9e",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=40;test=2;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nGymnastics (Best laterality: cross laterality)\nQuestion 40. gymnasts’ ______ is important for performances"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=41-42;test=2;skill=READING;passage=1",
+      "passageRef": "pdf-pages=41-42;test=2;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nDo the following statements agree with the claims of the writer in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 1. Only two Japanese pagodas have collapsed in 1400 years."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nDo the following statements agree with the claims of the writer in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 2. The Hanshin earthquake of 1995 destroyed the pagoda at the Toji temple."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nDo the following statements agree with the claims of the writer in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 3. The other buildings near the Toji pagoda had been built in the last 30 years."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nDo the following statements agree with the claims of the writer in Reading Passage 1? In boxes 1–4 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 4. The builders of pagodas knew how to absorb some of the power produced by severe weather conditions."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nClassify the following as typical of:\nA. both Chinese and Japanese pagodas\nB. only Chinese pagodas\nC. only Japanese pagodas\n\nWrite the correct letter, A, B or C, in boxes 5–10 on your answer sheet.\n\nQuestion 5. easy interior access to top"
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nClassify the following as typical of:\nA. both Chinese and Japanese pagodas\nB. only Chinese pagodas\nC. only Japanese pagodas\n\nWrite the correct letter, A, B or C, in boxes 5–10 on your answer sheet.\n\nQuestion 6. tiles on eaves"
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nClassify the following as typical of:\nA. both Chinese and Japanese pagodas\nB. only Chinese pagodas\nC. only Japanese pagodas\n\nWrite the correct letter, A, B or C, in boxes 5–10 on your answer sheet.\n\nQuestion 7. use as observation post"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nClassify the following as typical of:\nA. both Chinese and Japanese pagodas\nB. only Chinese pagodas\nC. only Japanese pagodas\n\nWrite the correct letter, A, B or C, in boxes 5–10 on your answer sheet.\n\nQuestion 8. size of eaves up to half the width of the building"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nClassify the following as typical of:\nA. both Chinese and Japanese pagodas\nB. only Chinese pagodas\nC. only Japanese pagodas\n\nWrite the correct letter, A, B or C, in boxes 5–10 on your answer sheet.\n\nQuestion 9. original religious purpose"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nClassify the following as typical of:\nA. both Chinese and Japanese pagodas\nB. only Chinese pagodas\nC. only Japanese pagodas\n\nWrite the correct letter, A, B or C, in boxes 5–10 on your answer sheet.\n\nQuestion 10. floors fitting loosely over each other"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 11–13 on your answer sheet.\n\nQuestion 11. In a Japanese pagoda, the shinbashira\n\nA. bears the full weight of the building.\nB. bends under pressure like a tree.\nC. connects the floors with the foundations.\nD. stops the floors moving too far."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 11–13 on your answer sheet.\n\nQuestion 12. Shuzo Ishida performs experiments in order to\n\nA. improve skyscraper design.\nB. be able to build new pagodas.\nC. learn about the dynamics of pagodas.\nD. understand ancient mathematics."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=41-42;test=2;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Why pagodas don't fall down\n\nChoose the correct letter, A, B, C or D. Write the correct letter in boxes 11–13 on your answer sheet.\n\nQuestion 13. The storeys of a Japanese pagoda are\n\nA. linked only by wood.\nB. fastened only to the central pillar.\nC. fitted loosely on top of each other.\nD. joined by special weights."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=45-46;test=2;skill=READING;passage=2",
+      "passageRef": "pdf-pages=45-46;test=2;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nReading Passage 2 has seven paragraphs, A–G.\nWhich paragraph contains the following information?\nWrite the correct letter, A–G, in boxes 14–17 on your answer sheet.\nNB You may use any letter more than once.\n\nQuestion 14. a cost involved in purifying domestic water"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nReading Passage 2 has seven paragraphs, A–G.\nWhich paragraph contains the following information?\nWrite the correct letter, A–G, in boxes 14–17 on your answer sheet.\nNB You may use any letter more than once.\n\nQuestion 15. the stages in the development of the farming industry"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nReading Passage 2 has seven paragraphs, A–G.\nWhich paragraph contains the following information?\nWrite the correct letter, A–G, in boxes 14–17 on your answer sheet.\nNB You may use any letter more than once.\n\nQuestion 16. the term used to describe hidden costs"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nReading Passage 2 has seven paragraphs, A–G.\nWhich paragraph contains the following information?\nWrite the correct letter, A–G, in boxes 14–17 on your answer sheet.\nNB You may use any letter more than once.\n\nQuestion 17. one effect of chemicals on water sources"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nDo the following statements agree with the claims of the writer in Reading Passage 2? In boxes 18–21 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 18. Several species of wildlife in the British countryside are declining."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nDo the following statements agree with the claims of the writer in Reading Passage 2? In boxes 18–21 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 19. The taste of food has deteriorated in recent years."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nDo the following statements agree with the claims of the writer in Reading Passage 2? In boxes 18–21 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 20. The financial costs of environmental damage are widely recognised."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nDo the following statements agree with the claims of the writer in Reading Passage 2? In boxes 18–21 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 21. One of the costs calculated by Professor Pretty was illness caused by food."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=22",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "22 food bills / food costs",
+          "answer": [
+            "food bills",
+            "food costs"
+          ],
+          "answerKeyText": "food bills / food costs",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nComplete the summary below. Choose NO MORE THAN THREE WORDS from the passage for each answer. Write your answers in boxes 22–26 on your answer sheet.\n\nProfessor Pretty concludes that our [22] ______ are higher than most people realise, because we make three different types of payment. He feels it is realistic to suggest that Britain should reduce its reliance on [23] ______. Although most farmers would be unable to adapt to [24] ______, Professor Pretty wants the government to initiate change by establishing what he refers to as a [25] ______. He feels this would help to change the attitudes of both [26] ______ and ______.\n\nQuestion 22. Write the answer for gap [22]."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=23",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "23 intensive farming / modern intensive farming",
+          "answer": [
+            "intensive farming",
+            "modern intensive farming"
+          ],
+          "answerKeyText": "intensive farming / modern intensive farming",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nComplete the summary below. Choose NO MORE THAN THREE WORDS from the passage for each answer. Write your answers in boxes 22–26 on your answer sheet.\n\nProfessor Pretty concludes that our [22] ______ are higher than most people realise, because we make three different types of payment. He feels it is realistic to suggest that Britain should reduce its reliance on [23] ______. Although most farmers would be unable to adapt to [24] ______, Professor Pretty wants the government to initiate change by establishing what he refers to as a [25] ______. He feels this would help to change the attitudes of both [26] ______ and ______.\n\nQuestion 23. Write the answer for gap [23]."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 organic farming",
+          "answer": "organic farming",
+          "answerKeyText": "organic farming",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nComplete the summary below. Choose NO MORE THAN THREE WORDS from the passage for each answer. Write your answers in boxes 22–26 on your answer sheet.\n\nProfessor Pretty concludes that our [22] ______ are higher than most people realise, because we make three different types of payment. He feels it is realistic to suggest that Britain should reduce its reliance on [23] ______. Although most farmers would be unable to adapt to [24] ______, Professor Pretty wants the government to initiate change by establishing what he refers to as a [25] ______. He feels this would help to change the attitudes of both [26] ______ and ______.\n\nQuestion 24. Write the answer for gap [24]."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 Greener Food Standard",
+          "answer": "Greener Food Standard",
+          "answerKeyText": "Greener Food Standard",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nComplete the summary below. Choose NO MORE THAN THREE WORDS from the passage for each answer. Write your answers in boxes 22–26 on your answer sheet.\n\nProfessor Pretty concludes that our [22] ______ are higher than most people realise, because we make three different types of payment. He feels it is realistic to suggest that Britain should reduce its reliance on [23] ______. Although most farmers would be unable to adapt to [24] ______, Professor Pretty wants the government to initiate change by establishing what he refers to as a [25] ______. He feels this would help to change the attitudes of both [26] ______ and ______.\n\nQuestion 25. Write the answer for gap [25]."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=26",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "26 farmers and consumers / consumers and farmers / farmers, consumers / consumers, farmers",
+          "answer": [
+            "farmers and consumers",
+            "consumers and farmers",
+            "farmers, consumers",
+            "consumers, farmers"
+          ],
+          "answerKeyText": "farmers and consumers / consumers and farmers / farmers, consumers / consumers, farmers",
+          "passageLocator": "pdf-pages=45-46;test=2;reading-passage=2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — The True Cost of Food\n\nComplete the summary below. Choose NO MORE THAN THREE WORDS from the passage for each answer. Write your answers in boxes 22–26 on your answer sheet.\n\nProfessor Pretty concludes that our [22] ______ are higher than most people realise, because we make three different types of payment. He feels it is realistic to suggest that Britain should reduce its reliance on [23] ______. Although most farmers would be unable to adapt to [24] ______, Professor Pretty wants the government to initiate change by establishing what he refers to as a [25] ______. He feels this would help to change the attitudes of both [26] ______ and ______.\n\nQuestion 26. Write the answer for gap [26]."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=50-51;test=2;skill=READING;passage=3",
+      "passageRef": "pdf-pages=50-51;test=2;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 ii",
+          "answer": "ii",
+          "answerKeyText": "ii",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x",
+            "xi"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nReading Passage 3 has six sections, A–F.\nChoose the correct heading for sections B, C, E and F from the list of headings below.\nWrite the correct number, i–xi, in boxes 27–30 on your answer sheet.\n\nList of Headings\ni. MIRTP as a future model\nii. Identifying the main transport problems\niii. Preference for motorised vehicles\niv. Government authorities’ instructions\nv. Initial improvements in mobility and transport modes\nvi. Request for improved transport in Makete\nvii. Transport improvements in the northern part of the district\nviii. Improvements in the rail network\nix. Effects of initial MIRTP measures\nx. Co-operation of district officials\nxi. Role of wheelbarrows and donkeys\n\nExamples: Section A -> vi; Section D -> ix\n\nQuestion 27. Section B"
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 v",
+          "answer": "v",
+          "answerKeyText": "v",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x",
+            "xi"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nReading Passage 3 has six sections, A–F.\nChoose the correct heading for sections B, C, E and F from the list of headings below.\nWrite the correct number, i–xi, in boxes 27–30 on your answer sheet.\n\nList of Headings\ni. MIRTP as a future model\nii. Identifying the main transport problems\niii. Preference for motorised vehicles\niv. Government authorities’ instructions\nv. Initial improvements in mobility and transport modes\nvi. Request for improved transport in Makete\nvii. Transport improvements in the northern part of the district\nviii. Improvements in the rail network\nix. Effects of initial MIRTP measures\nx. Co-operation of district officials\nxi. Role of wheelbarrows and donkeys\n\nExamples: Section A -> vi; Section D -> ix\n\nQuestion 28. Section C"
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 x",
+          "answer": "x",
+          "answerKeyText": "x",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x",
+            "xi"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nReading Passage 3 has six sections, A–F.\nChoose the correct heading for sections B, C, E and F from the list of headings below.\nWrite the correct number, i–xi, in boxes 27–30 on your answer sheet.\n\nList of Headings\ni. MIRTP as a future model\nii. Identifying the main transport problems\niii. Preference for motorised vehicles\niv. Government authorities’ instructions\nv. Initial improvements in mobility and transport modes\nvi. Request for improved transport in Makete\nvii. Transport improvements in the northern part of the district\nviii. Improvements in the rail network\nix. Effects of initial MIRTP measures\nx. Co-operation of district officials\nxi. Role of wheelbarrows and donkeys\n\nExamples: Section A -> vi; Section D -> ix\n\nQuestion 29. Section E"
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 i",
+          "answer": "i",
+          "answerKeyText": "i",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x",
+            "xi"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nReading Passage 3 has six sections, A–F.\nChoose the correct heading for sections B, C, E and F from the list of headings below.\nWrite the correct number, i–xi, in boxes 27–30 on your answer sheet.\n\nList of Headings\ni. MIRTP as a future model\nii. Identifying the main transport problems\niii. Preference for motorised vehicles\niv. Government authorities’ instructions\nv. Initial improvements in mobility and transport modes\nvi. Request for improved transport in Makete\nvii. Transport improvements in the northern part of the district\nviii. Improvements in the rail network\nix. Effects of initial MIRTP measures\nx. Co-operation of district officials\nxi. Role of wheelbarrows and donkeys\n\nExamples: Section A -> vi; Section D -> ix\n\nQuestion 30. Section F"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 31–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 31. MIRTP was divided into five phases."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 31–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 32. Prior to the start of MIRTP the Makete district was almost inaccessible during the rainy season."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 31–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 33. Phase I of MIRTP consisted of a survey of household expenditure on transport."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 31–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 34. The survey concluded that one-fifth or 20% of the household transport requirement was outside the local area."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? In boxes 31–35 on your answer sheet, write:\nYES if the statement agrees with the claims of the writer\nNO if the statement contradicts the claims of the writer\nNOT GIVEN if it is impossible to say what the writer thinks about this\n\nQuestion 35. MIRTP hoped to improve the movement of goods from Makete district to the country’s capital."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=53;test=2;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=53;test=2;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nComplete each sentence with the correct ending, A–J, below. Write the correct letter, A–J, in boxes 36–39 on your answer sheet.\n\nA. provided the people of Makete with experience in running bus and truck services.\nB. was especially successful in the northern part of the district.\nC. differed from earlier phases in that the community became less actively involved.\nD. improved paths used for transport up and down hillsides.\nE. was no longer a problem once the roads had been improved.\nF. cost less than locally made wheelbarrows.\nG. was done only at the request of local people who were willing to lend a hand.\nH. was at first considered by MIRTP to be affordable for the people of the district.\nI. hindered attempts to make the existing transport services more efficient.\nJ. was thought to be the most important objective of Phase III.\n\nQuestion 36. Construction of footbridges, steps and handrails"
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=53;test=2;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 I",
+          "answer": "I",
+          "answerKeyText": "I",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=53;test=2;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nComplete each sentence with the correct ending, A–J, below. Write the correct letter, A–J, in boxes 36–39 on your answer sheet.\n\nA. provided the people of Makete with experience in running bus and truck services.\nB. was especially successful in the northern part of the district.\nC. differed from earlier phases in that the community became less actively involved.\nD. improved paths used for transport up and down hillsides.\nE. was no longer a problem once the roads had been improved.\nF. cost less than locally made wheelbarrows.\nG. was done only at the request of local people who were willing to lend a hand.\nH. was at first considered by MIRTP to be affordable for the people of the district.\nI. hindered attempts to make the existing transport services more efficient.\nJ. was thought to be the most important objective of Phase III.\n\nQuestion 37. Frequent breakdown of buses and trucks in Makete"
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=53;test=2;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=53;test=2;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nComplete each sentence with the correct ending, A–J, below. Write the correct letter, A–J, in boxes 36–39 on your answer sheet.\n\nA. provided the people of Makete with experience in running bus and truck services.\nB. was especially successful in the northern part of the district.\nC. differed from earlier phases in that the community became less actively involved.\nD. improved paths used for transport up and down hillsides.\nE. was no longer a problem once the roads had been improved.\nF. cost less than locally made wheelbarrows.\nG. was done only at the request of local people who were willing to lend a hand.\nH. was at first considered by MIRTP to be affordable for the people of the district.\nI. hindered attempts to make the existing transport services more efficient.\nJ. was thought to be the most important objective of Phase III.\n\nQuestion 38. The improvement of secondary roads and paths"
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=53;test=2;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=53;test=2;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nComplete each sentence with the correct ending, A–J, below. Write the correct letter, A–J, in boxes 36–39 on your answer sheet.\n\nA. provided the people of Makete with experience in running bus and truck services.\nB. was especially successful in the northern part of the district.\nC. differed from earlier phases in that the community became less actively involved.\nD. improved paths used for transport up and down hillsides.\nE. was no longer a problem once the roads had been improved.\nF. cost less than locally made wheelbarrows.\nG. was done only at the request of local people who were willing to lend a hand.\nH. was at first considered by MIRTP to be affordable for the people of the district.\nI. hindered attempts to make the existing transport services more efficient.\nJ. was thought to be the most important objective of Phase III.\n\nQuestion 39. The isolation of Makete for part of the year"
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=53;test=2;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=50-51;test=2;reading-passage=3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=53;test=2;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — Makete Integrated Rural Transport Project\n\nChoose the correct letter, A, B, C or D. Write the correct letter in box 40 on your answer sheet.\n\nQuestion 40. Which of the following phrases best describes the main aim of Reading Passage 3?\n\nA. to suggest that projects such as MIRTP are needed in other countries\nB. to describe how MIRTP was implemented and how successful it was\nC. to examine how MIRTP promoted the use of donkeys\nD. to warn that projects such as MIRTP are likely to have serious problems"
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=54;test=2;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=54;test=2;skill=WRITING;task_1",
+          "title": "Line graph: consumption of fish and some different kinds of meat in a European country (1979–2004).",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=54;test=2;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe graph below shows the consumption of fish and some different kinds of meat in a European country between 1979 and 2004.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nSee the original line graph (Fish and meat consumption — 1979–2004) in the local source PDF on page 54."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=55;test=2;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=55;test=2;skill=WRITING;task_2",
+          "title": "Essay: fixed punishments for each type of crime vs taking circumstances and motivation into account.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=55;test=2;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people believe that there should be fixed punishments for each type of crime. Others, however, argue that the circumstances of an individual crime, and the motivation for committing it, should always be taken into account when deciding on the punishment.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_1",
+          "title": "Topic: Laughing.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: Laughing\n\n- What kinds of thing make you laugh?\n- Do you like making other people laugh? [Why/Why not?]\n- Do you think it’s important for people to laugh? [Why/Why not?]\n- Is laughing the same as feeling happy, do you think? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_2",
+          "title": "Cue card: an idea you had for improving something at work or college.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe an idea you had for improving something at work or college.\n\nYou should say:\n- when and where you had your idea\n- what your idea was\n- who you told about your idea\n\nand explain why you thought your idea would make an improvement.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-7d56a8200fc3e9a1",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+          "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+          "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_3",
+          "title": "Discussion: ideas and education; ideas in the workplace.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-7d56a8200fc3e9a1",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 7\\Cambridge Practice Tests for IELTS 7.pdf",
+            "sourceSha256": "c6c1faad7e2da5e26167357a1a165fa92650045478aa4cba034b46a536f7143a",
+            "questionLocator": "pdf-page=56;test=2;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nIdeas and education\n- Some people think that education should be about memorising the important ideas of the past. Do you agree or disagree? Why?\n- Should education encourage students to have their own new ideas? Why?\n- How do you think teachers could help students to develop and share their own ideas?\n\nIdeas in the workplace\n- Should employers encourage their workers to have new ideas about improving the company? Why?\n- Do you think people sometimes dislike ideas just because they are new? Why?\n- What is more difficult: having new ideas or putting them into practice? Which is more important for a successful company?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioArchiveAndMemberHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 155-156; diagrams/tables/forms transcribed from rendered PDF pages 34, 35, 36, 38, 40, 41, 48.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

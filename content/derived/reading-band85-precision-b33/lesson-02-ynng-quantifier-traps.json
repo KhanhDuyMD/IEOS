@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-prc-33-02",
+  "title": "Reading YNNG: Quantifier & Frequency-Adverb Traps",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Evaluating YES / NO / NOT GIVEN claims hingeing on frequency adverbs and quantifiers such as 'invariably', 'seldom', and 'predominantly'",
+  "objectives": [
+    "Map exact scope boundaries between absolute adverbs ('invariably', 'always', 'never') and qualified adverbs ('predominantly', 'typically', 'seldom', 'occasionally').",
+    "Distinguish NO (explicit exception or opposite frequency in the text) from NOT GIVEN (the text states an event occurs without specifying how often).",
+    "Verify quantifier shifts ('all', 'most', 'a minority of') before committing to a YES or NO verdict."
+  ],
+  "concepts": [
+    {
+      "name": "Absolute vs. hedged frequency adverbs",
+      "explanation": "IELTS YNNG items routinely test whether a candidate notices a shift from a hedged claim ('predominantly', 'usually', 'in most cases') to an absolute claim ('invariably', 'without exception', 'exclusively'). If the passage explicitly mentions exceptions—or uses 'predominantly' to imply exceptions exist—an 'invariably' statement is NO.",
+      "examples": [
+        "Passage: 'Deep-sea hydrothermal vents are predominantly colonized by chemosynthetic bacteria.' -> Claim: 'Vents are invariably colonized by chemosynthetic bacteria.' = NO (or check whether exceptions are implied/stated)."
+      ]
+    },
+    {
+      "name": "Negative-polarity adverbs ('seldom', 'rarely', 'scarcely')",
+      "explanation": "'Seldom' and 'rarely' mean 'almost never' (a low but non-zero frequency). Replacing 'seldom' with 'never' (absolute zero) or 'frequently' (high frequency) creates a contradiction (NO). Conversely, if the text only says 'some researchers use method X' without commenting on frequency, claiming 'researchers seldom use method X' is NOT GIVEN.",
+      "examples": [
+        "Passage: 'Peer reviewers seldom replicate raw code before publication.' -> Claim: 'Peer reviewers never replicate raw code.' = NO."
+      ]
+    },
+    {
+      "name": "Unquantified facts vs. quantified claims (NOT GIVEN trap)",
+      "explanation": "When a passage states a general fact ('Volcanic ash disrupts regional aviation') without any quantifier or frequency marker, a question statement that inserts 'predominantly' or 'seldom' cannot be verified as true or false—it is NOT GIVEN.",
+      "examples": [
+        "Passage: 'Migratory warblers alter their song pitch near highways.' -> Claim: 'Highway noise predominantly affects juvenile warblers.' = NOT GIVEN (age-group predominance is unmentioned)."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Rank 'invariably', 'predominantly', 'occasionally', 'seldom', and 'never' on a 0%–100% frequency scale."},
+    {"type": "teach", "minutes": 6, "instruction": "Examine why turning 'predominantly' into 'invariably' produces NO, whereas adding 'predominantly' to an unquantified statement produces NOT GIVEN."},
+    {"type": "guided", "minutes": 6, "instruction": "Test three short Passage 3 sentences against quantifier-shifted statements to separate NO from NOT GIVEN."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs focusing on quantifier and frequency-adverb traps."},
+    {"type": "review", "minutes": 3, "instruction": "For every NO answer, underline the exact word in the excerpt that proves the frequency mismatch."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-prc-33-02-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Urban heat-island mitigation programs predominantly rely on reflective roofing, though several Mediterranean municipalities have achieved comparable cooling through shaded pedestrian arcades.' Evaluate the claim: 'Urban heat-island programs invariably rely on reflective roofing.'",
+      "options": [
+        "NO — the excerpt states they rely 'predominantly' on roofing and cites municipalities using shaded arcades instead.",
+        "YES — reflective roofing is mentioned as the main strategy in urban programs.",
+        "NOT GIVEN — the excerpt does not mention whether reflective roofing is used outside the Mediterranean.",
+        "YES — 'predominantly' and 'invariably' both mean standard practice."
+      ],
+      "answer": "NO — the excerpt states they rely 'predominantly' on roofing and cites municipalities using shaded arcades instead.",
+      "explanation": "'Invariably' means 'without exception', which directly contradicts 'predominantly' and the explicit counterexample of shaded pedestrian arcades.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG 'predominantly' vs. 'invariably'",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG quantifier and frequency-adverb contradiction patterns reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'predominantly' + explicit exception."
+        },
+        "explanation": "'Invariably' is contradicted by 'predominantly' and the arcade counterexample."
+      }
+    },
+    {
+      "id": "rdg-prc-33-02-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Although archival photographs of nineteenth-century shipyards exist, they seldom capture the hazardous rigging work performed above the main deck.' Evaluate the claim: 'Nineteenth-century shipyard photographs never show rigging work above the main deck.'",
+      "options": [
+        "NO — 'seldom' indicates the photographs rarely show it, not that they never do.",
+        "YES — 'seldom' and 'never' both express a negative observation.",
+        "NOT GIVEN — the excerpt does not specify which shipyards were photographed.",
+        "YES — hazardous rigging work was prohibited from being photographed."
+      ],
+      "answer": "NO — 'seldom' indicates the photographs rarely show it, not that they never do.",
+      "explanation": "'Seldom' means 'infrequently' (some examples exist), whereas 'never' asserts zero instances, making the claim NO.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG 'seldom' vs. 'never'",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "YNNG negative-frequency adverb precision reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'seldom' vs. 'never' distinction."
+        },
+        "explanation": "'Seldom' allows rare instances; 'never' rules out all instances."
+      }
+    },
+    {
+      "id": "rdg-prc-33-02-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Neuroscientists have observed that bilingual speakers activate both lexical systems when naming concrete objects in laboratory tasks.' Evaluate the claim: 'Bilingual speakers predominantly activate both lexical systems during everyday conversation.'",
+      "options": [
+        "NOT GIVEN — neither the frequency ('predominantly') nor everyday conversation is established.",
+        "YES — activating both systems in lab tasks proves it happens predominantly in daily speech.",
+        "NO — the excerpt states bilinguals only activate one lexical system at a time.",
+        "NO — concrete objects are rarely named in everyday conversation."
+      ],
+      "answer": "NOT GIVEN — neither the frequency ('predominantly') nor everyday conversation is established.",
+      "explanation": "The excerpt reports an observation in laboratory tasks without stating how often it occurs ('predominantly') or whether it applies to everyday conversation.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG unquantified text vs. 'predominantly' claim",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG unstated frequency and context scope trap reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against missing frequency and setting."
+        },
+        "explanation": "Frequency and everyday-conversation scope are both absent from the excerpt."
+      }
+    },
+    {
+      "id": "rdg-prc-33-02-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Conventional economic models assume that consumers invariably select the lowest-priced option when product specifications are identical, yet field audits show that brand familiarity overrides price in nearly a third of pharmacy purchases.' Evaluate the claim: 'The author believes consumers invariably choose the cheapest identical product.'",
+      "options": [
+        "NO — the author attributes 'invariably' to conventional models and uses field audits to contradict it.",
+        "YES — 'invariably select the lowest-priced option' appears verbatim in the excerpt.",
+        "NOT GIVEN — the excerpt does not state what consumers buy outside pharmacies.",
+        "YES — two-thirds of pharmacy purchases still follow conventional models."
+      ],
+      "answer": "NO — the author attributes 'invariably' to conventional models and uses field audits to contradict it.",
+      "explanation": "The word 'invariably' describes what conventional models assume, which the author then refutes ('yet field audits show') with evidence that brand familiarity overrides price nearly a third of the time.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG attributed 'invariably' refuted by author",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "YNNG writer's view vs. cited model assumption reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'yet field audits show' refutation."
+        },
+        "explanation": "The author rejects the 'invariably' assumption using pharmacy audit data."
+      }
+    },
+    {
+      "id": "rdg-prc-33-02-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Seed-bank germination protocols are routinely calibrated for temperate crops, whereas tropical recalcitrant seeds—which lose viability if dried—have historically received far less systematic attention.' Evaluate the claim: 'Seed-bank protocols have seldom been systematically tailored to tropical recalcitrant seeds.'",
+      "options": [
+        "YES — 'far less systematic attention' aligns with 'seldom been systematically tailored'.",
+        "NO — tropical recalcitrant seeds are calibrated just as routinely as temperate crops.",
+        "NOT GIVEN — the excerpt does not mention whether tropical seeds can be dried.",
+        "NO — 'routinely calibrated' applies equally to all seed types in seed banks."
+      ],
+      "answer": "YES — 'far less systematic attention' aligns with 'seldom been systematically tailored'.",
+      "explanation": "The contrast ('routinely calibrated for temperate crops, whereas tropical recalcitrant seeds... received far less systematic attention') accurately paraphrases 'seldom been systematically tailored'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG paraphrase of low frequency ('seldom')",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG accurate frequency paraphrase reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against contrastive 'whereas' clause."
+        },
+        "explanation": "'Far less systematic attention' supports 'seldom been systematically tailored'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=YNNG quantifier and frequency-adverb trap patterns reference only.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=YNNG scope and frequency calibration reference only. All passages, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

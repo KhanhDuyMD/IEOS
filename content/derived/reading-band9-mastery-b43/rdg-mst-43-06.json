@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-mst-43-06",
+  "title": "Reading Mastery: Rapid Re-Check Strategies for Borderline TFNG Items",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Applying a fast, systematic 3-point audit to resolve borderline TRUE / FALSE / NOT GIVEN items under exam time pressure",
+  "objectives": [
+    "Run a 15-second 3-point audit (Subject/Agent, Relation/Polarity, Boundary/Qualifier) on any TFNG item that feels ambiguous.",
+    "Break ties between FALSE and NOT GIVEN by asking whether the passage's facts make the statement logically impossible (FALSE) or merely unverified (NOT GIVEN).",
+    "Break ties between TRUE and NOT GIVEN by checking whether an implied step in the statement relies on outside world knowledge rather than explicit text."
+  ],
+  "concepts": [
+    {
+      "name": "The 3-point TFNG audit (Subject, Relation, Boundary)",
+      "explanation": "When a TFNG item feels borderline, do not re-read the whole paragraph. Compare only the located evidence sentence(s) against the statement across three axes: (1) Subject/Agent — is it the exact same group or thing? (2) Relation/Polarity — same direction (cause/effect, increase/decrease, comparison)? (3) Boundary/Qualifier — same time, place, frequency, and certainty?",
+      "examples": [
+        "Passage: 'Only two of the twelve coastal stations recorded tidal surges above 2 metres.' | Statement: 'Most coastal stations recorded surges above 2 metres.' -> Boundary/quantity clash (2/12 vs. 'most') -> FALSE."
+      ]
+    },
+    {
+      "name": "The impossibility test (FALSE vs. NOT GIVEN)",
+      "explanation": "Ask: 'Could the statement still be true without contradicting anything in the passage?' If yes, the answer is NOT GIVEN. If the passage's facts make the statement impossible, the answer is FALSE.",
+      "examples": [
+        "Passage: 'The archive was digitized in 2018.' | Statement: 'The archive was digitized by external contractors in 2018.' -> Could still be true (who digitized it is unstated) -> NOT GIVEN.",
+        "Passage: 'The archive was digitized solely by university librarians in 2018.' | Statement: 'External contractors assisted in digitizing the archive in 2018.' -> Impossible given 'solely' -> FALSE."
+      ]
+    },
+    {
+      "name": "The outside-knowledge guard (TRUE vs. NOT GIVEN)",
+      "explanation": "High-band candidates sometimes infer TRUE using real-world logic (e.g., 'if a bridge was closed for repairs, commuters must have been delayed'). Unless the passage states that commuters were delayed, mark NOT GIVEN.",
+      "examples": [
+        "Passage: 'The railway bridge closed for structural repairs for six weeks.' | Statement: 'Passengers experienced longer journey times during the six-week repair.' -> NOT GIVEN (plausible, but unstated)."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Name the three axes of the rapid TFNG audit: Subject/Agent, Relation/Polarity, and Boundary/Qualifier."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice the 'impossibility test' to separate FALSE from NOT GIVEN in under 15 seconds per item."},
+    {"type": "guided", "minutes": 6, "instruction": "Audit three borderline TFNG pairs and mark which axis resolves each tie."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs applying rapid re-check strategies to borderline TFNG items."},
+    {"type": "review", "minutes": 3, "instruction": "Confirm that none of your TRUE answers relied on unstated real-world assumptions."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-mst-43-06-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'In 1998, the city library transferred its rare map collection to a climate-controlled basement vault.'\n\nStatement: 'The city library moved its rare maps underground in 1998 to protect them from humidity.'\n\nUsing the rapid TFNG audit, what is the correct verdict?",
+      "options": [
+        "NOT GIVEN — 'basement' confirms underground, but the specific motive ('to protect them from humidity') is unstated.",
+        "TRUE — 'climate-controlled' implies the library moved the maps because of humidity.",
+        "FALSE — the passage says the maps were moved in 1998, not underground.",
+        "TRUE — basements are always cooler and drier than upper floors."
+      ],
+      "answer": "NOT GIVEN — 'basement' confirms underground, but the specific motive ('to protect them from humidity') is unstated.",
+      "explanation": "Subject, year, and underground location match, but the causal purpose ('to protect them from humidity') is not stated—'climate-controlled' covers temperature/air generally, and inferring a specific humidity motive uses outside assumption.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "TFNG re-check · unstated motive (TRUE vs. NG)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "TFNG verification and avoiding outside assumptions; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against unstated causal motive."
+        },
+        "explanation": "Applies the outside-knowledge guard to an unstated purpose."
+      }
+    },
+    {
+      "id": "rdg-mst-43-06-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Of the nine regional rail lines upgraded before 2015, only two achieved the projected twenty-percent reduction in energy use.'\n\nStatement: 'Most of the regional rail lines upgraded before 2015 met their twenty-percent energy-saving target.'\n\nUsing the rapid TFNG audit, what is the correct verdict?",
+      "options": [
+        "FALSE — 'only two' out of nine contradicts 'most'.",
+        "NOT GIVEN — the passage does not say how the other seven lines performed.",
+        "TRUE — 'twenty-percent reduction' matches 'twenty-percent energy-saving target'.",
+        "NOT GIVEN — 'achieved' is weaker than 'met'."
+      ],
+      "answer": "FALSE — 'only two' out of nine contradicts 'most'.",
+      "explanation": "On the Boundary/Qualifier axis, 2 out of 9 is a minority, making 'most' logically impossible.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "TFNG re-check · quantity boundary (FALSE vs. NG)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "TFNG quantifier checks; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'only two' of nine vs. 'most'."
+        },
+        "explanation": "Resolves FALSE vs. NOT GIVEN via exact numerical impossibility."
+      }
+    },
+    {
+      "id": "rdg-mst-43-06-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Unlike commercial timber plantations, undisturbed old-growth cedar stands harbour thick moss mats that retain rainwater long after a storm passes.'\n\nStatement: 'Commercial timber plantations hold less storm rainwater in moss mats than undisturbed old-growth cedar stands.'\n\nUsing the rapid TFNG audit, what is the correct verdict?",
+      "options": [
+        "TRUE — the 'Unlike...' contrast directly supports the comparative statement.",
+        "NOT GIVEN — the passage does not measure exact rainfall volumes in plantations.",
+        "FALSE — commercial timber plantations harbour thicker moss mats than cedar stands.",
+        "NOT GIVEN — 'harbour' does not mean 'hold'."
+      ],
+      "answer": "TRUE — the 'Unlike...' contrast directly supports the comparative statement.",
+      "explanation": "'Unlike commercial timber plantations' explicitly contrasts them with old-growth cedar stands on the property of harbouring rainwater-retaining moss mats, confirming the directional comparison ('less... than').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "TFNG re-check · directional comparison",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Implicit comparative structures ('Unlike X, Y...') in TFNG; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Unlike' contrast."
+        },
+        "explanation": "Confirms that an explicit 'Unlike' contrast supports a qualitative comparison without needing numbers."
+      }
+    },
+    {
+      "id": "rdg-mst-43-06-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'The port authority's 2022 dredging programme deepened the main shipping channel exclusively to accommodate larger container vessels.'\n\nStatement: 'Improving recreational yacht access was one of the aims of the 2022 dredging programme.'\n\nUsing the rapid TFNG audit, what is the correct verdict?",
+      "options": [
+        "FALSE — 'exclusively to accommodate larger container vessels' rules out any other aim.",
+        "NOT GIVEN — recreational yachts are not mentioned in the excerpt.",
+        "TRUE — deepening a channel automatically benefits recreational yachts too.",
+        "NOT GIVEN — the passage does not state whether yachts used the channel after 2022."
+      ],
+      "answer": "FALSE — 'exclusively to accommodate larger container vessels' rules out any other aim.",
+      "explanation": "Even though yachts are not named, 'exclusively' closes the set of aims to larger container vessels alone. Adding a second aim ('one of the aims') is therefore logically impossible -> FALSE.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "TFNG re-check · exclusivity markers ('exclusively' / 'solely')",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Exclusivity markers in FALSE vs. NOT GIVEN; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'exclusively'."
+        },
+        "explanation": "Demonstrates why 'exclusively' turns an unmentioned item into FALSE rather than NOT GIVEN."
+      }
+    },
+    {
+      "id": "rdg-mst-43-06-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Although solar-powered desalination units operated reliably along the southern coast, maintenance crews struggled to source replacement membranes during winter storms.'\n\nStatement: 'Replacement membranes were harder to obtain in winter than in summer.'\n\nUsing the rapid TFNG audit, what is the correct verdict?",
+      "options": [
+        "NOT GIVEN — the passage notes winter supply difficulty without comparing it to summer.",
+        "TRUE — winter storms obviously make supply harder than calm summer weather.",
+        "FALSE — the passage says desalination units operated reliably all year.",
+        "FALSE — maintenance crews only worked during the winter."
+      ],
+      "answer": "NOT GIVEN — the passage notes winter supply difficulty without comparing it to summer.",
+      "explanation": "The passage mentions difficulty during winter storms, but says nothing about summer availability. Supplying 'than in summer' from real-world intuition would violate the text-only rule.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "TFNG re-check · unstated comparison baseline",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Unstated comparative baselines in TFNG; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against missing summer baseline."
+        },
+        "explanation": "Catches an unstated comparative baseline ('than in summer')."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=TFNG rapid verification and outside-knowledge guard reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=TFNG exclusivity and quantifier verification reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

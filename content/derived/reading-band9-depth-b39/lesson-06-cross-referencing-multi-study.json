@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-dpt-39-06",
+  "title": "Reading: Cross-Referencing Dates, Terms, and Researchers in Multi-Study Passages",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Preventing attribution mix-ups when IELTS passages cite multiple researchers, dates, technical terms, and overlapping experiments",
+  "objectives": [
+    "Build a quick mental or margin grid mapping Researcher -> Year -> Method/Term -> Finding while scanning.",
+    "Spot 'cross-wiring' distractors that pair Researcher A's name with Researcher B's date, location, or conclusion.",
+    "Track anaphoric pronouns ('the latter team', 'her subsequent trial', 'that earlier cohort') across paragraph boundaries."
+  ],
+  "concepts": [
+    {
+      "name": "Cross-wired attribution distractors",
+      "explanation": "In Matching Features and multi-study MCQs, IELTS test writers routinely combine a true researcher name with a finding, year, or technical term belonging to a different study in the same paragraph. Verify every link in the chain: who, when, and what.",
+      "examples": [
+        "Text: 'In 2018, Patel tested ceramic membranes, whereas Gomez (2021) trialed graphene sheets.' -> Trap: 'Patel introduced graphene sheets in 2018.'"
+      ]
+    },
+    {
+      "name": "Anaphoric chains ('the former', 'the latter', 'this method')",
+      "explanation": "Multi-study passages avoid repeating long names by using 'the former', 'the latter', 'their rival', or 'that protocol'. Misreading 'the latter' as the first-mentioned researcher reverses attribution.",
+      "examples": [
+        "'Alvarez favored thermal ablation, while Cho advocated cryo-preservation; the latter approach required half the energy.' -> 'Half the energy' belongs to Cho's cryo-preservation."
+      ]
+    },
+    {
+      "name": "Distinguishing replicated vs. revised findings across dates",
+      "explanation": "When the same researcher appears in two different years (e.g., 2014 vs. 2022), later work often qualifies or overturns the earlier conclusion. Check the timestamp before attributing a final stance.",
+      "examples": [
+        "'Although Lin's 2014 survey linked salinity to coral bleaching, her 2020 meta-analysis isolated heatwaves as the primary driver.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three reference words ('the latter', 'such cohorts', 'her follow-up') that link findings back to an earlier researcher."},
+    {"type": "teach", "minutes": 5, "instruction": "Practice building a 3-column scan map (Researcher | Year/Site | Key Term/Finding) on a dense multi-study paragraph."},
+    {"type": "guided", "minutes": 6, "instruction": "Identify and eliminate cross-wired distractors that swap dates or terms between two cited teams."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs testing multi-study cross-referencing precision."},
+    {"type": "review", "minutes": 4, "instruction": "Verify each answer by tracing every name, date, and technical term back to its exact clause."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-dpt-39-06-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'In 2016, Okafor's team measured permafrost thaw using ground-penetrating radar in Yukon valleys, whereas Lindqvist (2019) analyzed satellite gravimetry across northern Siberia. Only the latter study detected deep-aquifer drainage beneath intact surface moss.' Which statement is accurate?",
+      "options": [
+        "Lindqvist's 2019 satellite gravimetry study identified deep-aquifer drainage in northern Siberia.",
+        "Okafor used satellite gravimetry in 2016 to detect deep-aquifer drainage in Yukon valleys.",
+        "Both Okafor and Lindqvist documented deep-aquifer drainage beneath Yukon moss.",
+        "Okafor's 2019 radar survey focused on northern Siberia."
+      ],
+      "answer": "Lindqvist's 2019 satellite gravimetry study identified deep-aquifer drainage in northern Siberia.",
+      "explanation": "'The latter study' refers to Lindqvist (2019), who used satellite gravimetry in northern Siberia and detected deep-aquifer drainage.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Cross-referencing ('the latter' + location/method)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching Features: avoiding cross-wired researcher/method pairs (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'the latter' anaphoric reference."
+        },
+        "explanation": "'The latter study' maps to Lindqvist (2019) in northern Siberia."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-06-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Keller initially coined \"urban heat archipelago\" in 2009 to describe isolated park cooling zones, but Navarro (2015) repurposed the term for fragmented asphalt corridors—a shift Keller endorsed in his 2020 monograph.' According to the excerpt, how did the term's usage evolve?",
+      "options": [
+        "Navarro's 2015 redefinition was later accepted by Keller in 2020.",
+        "Keller rejected Navarro's 2015 redefinition in his 2020 monograph.",
+        "Navarro coined the term in 2009 to describe isolated park cooling zones.",
+        "In 2020, Keller returned the term to its original 2009 park-zone meaning."
+      ],
+      "answer": "Navarro's 2015 redefinition was later accepted by Keller in 2020.",
+      "explanation": "Keller coined it in 2009, Navarro repurposed it in 2015, and Keller 'endorsed' that shift in 2020.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Cross-referencing (terminology evolution across dates)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Tracking technical terms across multiple citations and dates (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 2009 -> 2015 -> 2020 timeline."
+        },
+        "explanation": "'Endorsed' confirms Keller accepted Navarro's 2015 shift."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-06-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'While Sato's 2012 fermentation trial yielded 12 percent ethanol using wild yeast, Morales (2017) doubled that yield with engineered thermophiles; however, a 2021 audit by Chen showed Morales's bioreactor fouled after 40 hours, making Sato's robust strain cheaper over month-long runs.' Which researcher demonstrated a cost advantage for long-duration operation?",
+      "options": [
+        "Chen (2021), by showing Morales's bioreactor fouled quickly compared with Sato's strain",
+        "Morales (2017), by doubling ethanol yield with engineered thermophiles",
+        "Sato (2012), by running a month-long audit of Morales's bioreactor",
+        "Morales (2021), by proving wild yeast fouled after 40 hours"
+      ],
+      "answer": "Chen (2021), by showing Morales's bioreactor fouled quickly compared with Sato's strain",
+      "explanation": "Sato ran the 2012 trial, Morales doubled yield in 2017, and Chen's 2021 audit demonstrated the fouling flaw that made Sato's strain cheaper over month-long runs.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Cross-referencing (three-study chain)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Multi-researcher attribution in Passage 3 (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Chen (2021) audit attribution."
+        },
+        "explanation": "Chen's 2021 audit established the long-run cost advantage of Sato's strain."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-06-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Both the 1998 Kyoto cohort and the 2006 Bergen cohort tracked sleep-apnea patients for a decade, yet only the Scandinavian sample controlled for shift-work schedules.' What can be concluded from the excerpt?",
+      "options": [
+        "The 2006 Bergen cohort accounted for shift-work schedules, whereas the 1998 Kyoto cohort did not.",
+        "The 1998 Kyoto cohort was conducted in Scandinavia over a ten-year period.",
+        "Neither cohort monitored sleep-apnea patients for more than ten years.",
+        "The 2006 Bergen cohort failed to record shift-work schedules."
+      ],
+      "answer": "The 2006 Bergen cohort accounted for shift-work schedules, whereas the 1998 Kyoto cohort did not.",
+      "explanation": "Bergen (Norway) is the Scandinavian sample, so 'only the Scandinavian sample controlled for shift-work' means Bergen did while Kyoto did not.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Cross-referencing (geographic synonym substitution)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Resolving geographic and cohort paraphrases (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Bergen -> Scandinavian sample link."
+        },
+        "explanation": "Bergen is the Scandinavian cohort that controlled for shift work."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-06-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Early radiocarbon dates from Site A (1984) placed pottery arrival at 3200 BCE, a figure later pushed back to 3800 BCE when Alvarez re-dated charred rice husks in 2018; meanwhile, Site B's 2011 excavation still stands at 3100 BCE.' Which pairing of site, date of excavation/analysis, and pottery age is accurate?",
+      "options": [
+        "Site A — re-dated in 2018 — 3800 BCE",
+        "Site B — re-dated in 2018 — 3800 BCE",
+        "Site A — excavated in 2011 — 3100 BCE",
+        "Site B — dated in 1984 — 3200 BCE"
+      ],
+      "answer": "Site A — re-dated in 2018 — 3800 BCE",
+      "explanation": "Site A was originally dated in 1984 (3200 BCE) and re-dated by Alvarez in 2018 to 3800 BCE; Site B was excavated in 2011 and remains at 3100 BCE.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Cross-referencing (nested dates: analysis year vs. artifact age)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Separating publication/analysis years from historical dates (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Site A / 2018 / 3800 BCE alignment."
+        },
+        "explanation": "Correctly aligns Site A with Alvarez's 2018 re-dating to 3800 BCE."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Matching Features and multi-study cross-referencing (pedagogical reference only).",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Tracking researchers, dates, and technical terms (pedagogical reference only). All passages, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

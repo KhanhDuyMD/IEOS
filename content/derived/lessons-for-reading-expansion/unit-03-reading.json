@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lessons-for-reading-u03-writer-purpose-tfng-ynng",
+  "title": "Reading Strategy: Writer's Purpose & True/False/Not Given vs. Yes/No/Not Given",
+  "level": "IELTS Academic 6.0–7.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Identifying the writer's purpose and stance, and accurately distinguishing factual contradiction from missing evidence in TFNG and YNNG tasks",
+  "objectives": [
+    "Identify a writer's overall purpose (to inform, warn, evaluate, or persuade) from evaluative verbs, hedges, and concession clauses.",
+    "Distinguish TRUE/FALSE/NOT GIVEN (factual agreement with the text) from YES/NO/NOT GIVEN (agreement with the writer's claims or opinions).",
+    "Avoid common FALSE vs. NOT GIVEN confusions caused by unstated comparisons or missing causal links."
+  ],
+  "concepts": [
+    {
+      "name": "Skimming for writer's purpose and stance",
+      "explanation": "Authors signal their purpose through framing words: neutral reporting ('surveyed', 'recorded') indicates an informative overview, whereas evaluative language ('misleading', 'overlooked', 'urgently requires') signals critique or persuasion.",
+      "examples": [
+        "'Although digital ads promise pinpoint accuracy, independent audits reveal widespread bot traffic.' -> Purpose: To challenge industry claims with audit evidence."
+      ]
+    },
+    {
+      "name": "FALSE/NO vs. NOT GIVEN boundary",
+      "explanation": "Choose FALSE (or NO) only when the text contains an explicit statement that directly contradicts the prompt. Choose NOT GIVEN when the prompt introduces a new comparison, motive, or outcome that the passage neither confirms nor denies.",
+      "examples": [
+        "Text: 'City A banned billboard ads in 2019.' | Prompt: 'City A's ban reduced traffic accidents.' -> NOT GIVEN (the passage does not state the effect on accidents)."
+      ]
+    },
+    {
+      "name": "Tracking qualifiers and absolutes",
+      "explanation": "IELTS statements often turn a qualified claim ('some', 'often', 'mainly') into an absolute one ('all', 'never', 'exclusively'). Such exaggeration usually makes the statement FALSE or NO.",
+      "examples": [
+        "Text: 'Most viewers ignore pre-roll ads.' | Prompt: 'All viewers ignore pre-roll ads.' -> FALSE."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Read two short openings—one news-style report and one opinionated commentary—and name the writer's primary purpose in each."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Review the decision rule separating TRUE/YES (paraphrased match), FALSE/NO (direct contradiction or qualifier distortion), and NOT GIVEN (absent link or comparison)."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Test three statements against a short media-regulation extract, explaining why one is FALSE and another is NOT GIVEN."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete the five original MCQs covering writer's purpose, TFNG, and YNNG reasoning."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Highlight the exact qualifier or missing link that justifies each answer."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lfr-u03-01",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the writer's main purpose.\n\nExtract: 'When streaming platforms began bundling sponsored podcasts as \"editorial recommendations\", few listeners noticed the blurred line between journalism and paid promotion. Regulators have since fined two major networks, yet disclosure rules remain patchwork across borders. Unless uniform labelling becomes mandatory, audiences will continue to mistake commercial scripts for independent reporting.'\n\nWhat is the writer's primary purpose in this extract?",
+      "options": [
+        "To argue for stricter, consistent labelling of sponsored audio content",
+        "To celebrate the rapid growth of podcast advertising revenue",
+        "To explain the technical equipment needed to record a podcast",
+        "To summarize the history of radio broadcasting in the 1950s"
+      ],
+      "answer": "To argue for stricter, consistent labelling of sponsored audio content",
+      "explanation": "Evaluative phrases ('blurred line', 'patchwork') and the conditional warning ('Unless uniform labelling becomes mandatory...') show the writer is advocating for consistent disclosure rules.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Skimming to identify the writer's purpose",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 4 'Media' (book p. 32; PDF p. 34) & Unit 6 'Advertising' (book p. 48; PDF p. 50); skimming to identify writer's purpose reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "The closing 'Unless...' warning makes the persuasive purpose explicit."
+      }
+    },
+    {
+      "id": "lfr-u03-02",
+      "type": "mcq",
+      "prompt": "Read the extract and evaluate the statement.\n\nExtract: 'In 2021, a coastal municipality replaced sodium-vapour streetlamps with shielded amber LEDs along four kilometres of beachfront. Follow-up surveys found that hatchling sea turtles disoriented by artificial light fell by 62 percent, while pedestrian visibility scores remained unchanged.'\n\nStatement: 'Switching to shielded amber LEDs made it harder for pedestrians to see along the beachfront.'",
+      "options": [
+        "FALSE — the extract states that pedestrian visibility scores remained unchanged.",
+        "TRUE — the extract notes a 62 percent drop in visibility.",
+        "NOT GIVEN — the extract mentions sea turtles but not pedestrians.",
+        "TRUE — amber LEDs are dimmer than sodium-vapour lamps."
+      ],
+      "answer": "FALSE — the extract states that pedestrian visibility scores remained unchanged.",
+      "explanation": "The statement claims pedestrian visibility got worse ('made it harder'), which directly contradicts 'pedestrian visibility scores remained unchanged.'",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True / False / Not Given",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 8 'The Environment' (book pp. 62–69; PDF pp. 64–71) & Unit 6 'Advertising' (book p. 51; PDF p. 53); TFNG/YNNG verification reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Remained unchanged' directly contradicts 'made it harder to see'."
+      }
+    },
+    {
+      "id": "lfr-u03-03",
+      "type": "mcq",
+      "prompt": "Read the extract and evaluate the statement.\n\nExtract: 'Many cosmetic brands advertise \"dermatologist-tested\" creams in bold lettering on front labels. Legal guidelines in several jurisdictions allow this phrase as long as a qualified specialist oversaw basic skin-patch checks, regardless of whether the panel included thirty participants or three hundred.'\n\nStatement: 'Creams tested on three hundred participants are more effective than those tested on thirty.'",
+      "options": [
+        "NOT GIVEN — the extract mentions sample sizes of thirty and three hundred but says nothing about product effectiveness.",
+        "TRUE — larger test panels always guarantee better skincare results.",
+        "FALSE — the extract states that thirty-person panels are more reliable.",
+        "FALSE — cosmetic brands are banned from using the phrase 'dermatologist-tested'."
+      ],
+      "answer": "NOT GIVEN — the extract mentions sample sizes of thirty and three hundred but says nothing about product effectiveness.",
+      "explanation": "Although 'thirty' and 'three hundred' appear in the text, the passage only discusses legal labelling rules, not whether larger panels correspond to more effective creams.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Detecting Not Given comparison traps",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 6 'Advertising' (book pp. 46–53; PDF pp. 48–55); True/False/Not Given strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "The comparison of effectiveness is completely absent from the extract."
+      }
+    },
+    {
+      "id": "lfr-u03-04",
+      "type": "mcq",
+      "prompt": "Read the writer's argument and decide whether the statement agrees with the writer's views (YES / NO / NOT GIVEN).\n\nExtract: 'Critics often blame youth disengagement on smartphone screens alone, yet that diagnosis is overly convenient. When local councils shut down public libraries, sports halls, and affordable transit routes, teenagers lose the physical spaces where civic habits used to form.'\n\nStatement: 'The writer believes smartphone screens are the sole cause of declining youth civic engagement.'",
+      "options": [
+        "NO — the writer calls that view 'overly convenient' and points to closures of public spaces and transit.",
+        "YES — the writer agrees that smartphones alone explain youth disengagement.",
+        "NOT GIVEN — the writer never mentions smartphones or public spaces.",
+        "YES — the writer argues that libraries should be replaced by smartphone apps."
+      ],
+      "answer": "NO — the writer calls that view 'overly convenient' and points to closures of public spaces and transit.",
+      "explanation": "The writer explicitly rejects the 'smartphone screens alone' explanation as 'overly convenient' and highlights the loss of libraries, sports halls, and transit routes.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Yes / No / Not Given (writer's views)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 8 'The Environment' (book p. 66; PDF p. 68) & Practice 1 (book p. 42; PDF p. 44); Yes/No/Not Given reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Overly convenient' plus alternative structural causes directly oppose 'sole cause'."
+      }
+    },
+    {
+      "id": "lfr-u03-05",
+      "type": "mcq",
+      "prompt": "Read the extract and evaluate the statement.\n\nExtract: 'Although tidal turbines generate predictable electricity without carbon emissions, subsea maintenance crews can only service the blades during brief slack-tide windows, driving up operating expenses compared with onshore wind farms.'\n\nStatement: 'Onshore wind farms are generally cheaper to maintain than tidal turbines.'",
+      "options": [
+        "TRUE — higher operating expenses for tidal turbines during narrow slack-tide windows imply lower costs for onshore wind farms.",
+        "FALSE — tidal turbines are cheaper to service than onshore wind farms.",
+        "NOT GIVEN — onshore wind farms are not mentioned in the extract.",
+        "FALSE — tidal turbines produce carbon emissions during maintenance."
+      ],
+      "answer": "TRUE — higher operating expenses for tidal turbines during narrow slack-tide windows imply lower costs for onshore wind farms.",
+      "explanation": "'Driving up operating expenses compared with onshore wind farms' directly establishes that tidal turbines cost more to operate/maintain than onshore wind, so onshore wind is cheaper.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True / False / Not Given (comparative paraphrase)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 8 'The Environment' (book pp. 62–69; PDF pp. 64–71); TFNG comparative paraphrase reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "Reversing the comparison ('higher for X compared with Y' -> 'cheaper for Y than X') preserves exact truth value."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-0d070741998ecb4d"],
+    "locators": [
+      "sourceId=src-0d070741998ecb4d; sha256=384bfc38e3f844f5b666eb59f9fa4646cea8ebc1542288a91853546240bac03a; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Lessons for IELTS/IELTS Lessons for Reading.pdf; locator=Unit 4 'Media' (book pp. 32–39; PDF pp. 34–41), Unit 6 'Advertising' (book pp. 46–53; PDF pp. 48–55), & Unit 8 'The Environment' (book pp. 62–69; PDF pp. 64–71). Writer's purpose, TFNG, and YNNG strategies used as pedagogical reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

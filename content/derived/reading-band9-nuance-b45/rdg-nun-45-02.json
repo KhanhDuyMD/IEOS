@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-nun-45-02",
+  "title": "Reading Nuance: Resolving YNNG Traps Involving Comparative & Superlative Shifts",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Detecting subtle shifts between absolute, comparative, and superlative claims in Yes/No/Not Given and True/False/Not Given questions",
+  "objectives": [
+    "Distinguish 'more X than Y' in the passage from 'the most X' in a question statement (comparative-to-superlative overreach).",
+    "Identify when a passage states two items differ or are both high without specifying which one exceeds the other (NOT GIVEN trap).",
+    "Recognize reversed comparisons ('A is less durable than B' vs. 'B is more fragile than A') as direct contradictions (NO/FALSE)."
+  ],
+  "concepts": [
+    {
+      "name": "Comparative vs. Superlative Overreach",
+      "explanation": "A passage may state that 'Method A is faster than Method B.' If the question claims 'Method A is the fastest technique available,' that is NOT GIVEN (unless the passage rules out all other methods). Conversely, if the passage calls Method B 'the slowest of all tested protocols' and the question calls Method A 'the slowest,' that is FALSE/NO.",
+      "examples": [
+        "Passage: 'Solar thermal storage costs less than lithium batteries for grid-scale duration.'",
+        "Trap statement: 'Solar thermal storage is the cheapest energy technology.' -> NOT GIVEN (only compared with lithium batteries)."
+      ]
+    },
+    {
+      "name": "Missing Directionality in Comparisons",
+      "explanation": "Passages often mention two groups or metrics ('Urban and rural clinics both reported staffing shortages') without ranking them. A statement claiming 'Urban clinics experienced worse shortages than rural ones' is NOT GIVEN.",
+      "examples": [
+        "Passage: 'Both ceramic and polymer membranes degraded under high salinity.'",
+        "Statement: 'Polymer membranes degraded faster than ceramic ones.' -> NOT GIVEN."
+      ]
+    },
+    {
+      "name": "Reversed Polarity and Equative Shifts",
+      "explanation": "Watch for 'as X as', 'twice as Y as', 'far fewer', and 'no longer more'. Changing 'almost as effective as' to 'more effective than' flips the claim to FALSE/NO.",
+      "examples": [
+        "Passage: 'Electric ferries are nearly as quiet as sailboats.'",
+        "Statement: 'Electric ferries are quieter than sailboats.' -> FALSE/NO."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Review the difference between FALSE/NO (explicitly contradicted) and NOT GIVEN (unverified comparison or missing ranking)."},
+    {"type": "teach", "minutes": 6, "instruction": "Examine how comparative modifiers ('more', 'fewer', 'nearly as') are altered in Band 8–9 YNNG items."},
+    {"type": "guided", "minutes": 6, "instruction": "Check both the comparator ('than X') and the scope ('of all', 'in Europe') before locking in YES/TRUE."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs on comparative and superlative YNNG/TFNG traps."},
+    {"type": "review", "minutes": 3, "instruction": "Always underline the exact comparative or superlative phrase in both the question and the text."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-nun-45-02-01",
+      "type": "mcq",
+      "prompt": "Passage: 'Among the four Nordic countries surveyed, Denmark recorded higher wind-energy integration than Norway, though Iceland led in geothermal output.' Statement: 'Denmark achieved the highest wind-energy integration of all Nordic countries surveyed.' How should this statement be judged?",
+      "options": [
+        "NOT GIVEN — Denmark beat Norway, but Sweden and Finland's wind figures are not stated.",
+        "TRUE — Denmark is explicitly named as having higher wind integration.",
+        "FALSE — Iceland led the survey in all renewable energy categories.",
+        "FALSE — Norway recorded higher wind-energy integration than Denmark."
+      ],
+      "answer": "NOT GIVEN — Denmark beat Norway, but Sweden and Finland's wind figures are not stated.",
+      "explanation": "Knowing Denmark > Norway among four countries does not establish that Denmark is the highest of all four; another country could be higher.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Comparative to Superlative Trap",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "TFNG/YNNG comparative & superlative distortion reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against set-size logic."
+        },
+        "explanation": "A pairwise comparison (Denmark > Norway) cannot prove a superlative across four countries."
+      }
+    },
+    {
+      "id": "rdg-nun-45-02-02",
+      "type": "mcq",
+      "prompt": "Passage: 'Newly planted mangrove belts attenuated wave height nearly as effectively as concrete seawalls during moderate storms.' Statement: 'New mangrove belts reduced wave height more effectively than concrete seawalls during moderate storms.' How should this statement be judged?",
+      "options": [
+        "FALSE — 'nearly as effectively as' means mangroves were slightly less effective, not more effective.",
+        "TRUE — both mangroves and seawalls reduced wave height effectively.",
+        "NOT GIVEN — the passage does not compare mangroves with concrete seawalls.",
+        "TRUE — moderate storms showed the superiority of natural barriers."
+      ],
+      "answer": "FALSE — 'nearly as effectively as' means mangroves were slightly less effective, not more effective.",
+      "explanation": "'Nearly as X as' indicates approaching equality from below, directly contradicting 'more effectively than'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Equative vs. Comparative Shift",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "TFNG qualifier and degree shifts reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against equative qualifier 'nearly'."
+        },
+        "explanation": "'Nearly as effectively as' caps performance below concrete seawalls, contradicting 'more effectively than'."
+      }
+    },
+    {
+      "id": "rdg-nun-45-02-03",
+      "type": "mcq",
+      "prompt": "Passage: 'Both deep-sea hydrothermal vents and Antarctic subglacial lakes harbor extremophile bacteria adapted to high pressure and minimal light.' Statement: 'Antarctic subglacial lakes contain a greater diversity of extremophile bacteria than deep-sea vents.' How should this statement be judged?",
+      "options": [
+        "NOT GIVEN — the passage mentions both habitats but makes no comparison of bacterial diversity.",
+        "TRUE — subglacial lakes have both high pressure and minimal light.",
+        "FALSE — deep-sea vents contain more bacteria than subglacial lakes.",
+        "FALSE — subglacial lakes do not harbor extremophile bacteria."
+      ],
+      "answer": "NOT GIVEN — the passage mentions both habitats but makes no comparison of bacterial diversity.",
+      "explanation": "Parallel mention ('Both A and B harbor...') does not compare quantities or diversity between A and B.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Unstated Comparison",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "TFNG unstated comparison trap reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against parallel coordination."
+        },
+        "explanation": "Shared properties in a 'both... and...' clause do not establish a comparative ranking."
+      }
+    },
+    {
+      "id": "rdg-nun-45-02-04",
+      "type": "mcq",
+      "prompt": "Passage: 'Whereas nineteenth-century telegraph cables required twice as much copper per kilometer as modern fiber-optic power lines, their signal latency was far less predictable.' Statement: 'Modern fiber-optic power lines use half as much copper per kilometer as nineteenth-century telegraph cables.' How should this statement be judged?",
+      "options": [
+        "TRUE — 'twice as much copper' in telegraph cables is mathematically equivalent to 'half as much' in modern lines.",
+        "FALSE — modern fiber-optic lines use twice as much copper as telegraph cables.",
+        "NOT GIVEN — the passage does not mention the copper content of modern lines.",
+        "FALSE — telegraph cables had more predictable latency than modern lines."
+      ],
+      "answer": "TRUE — 'twice as much copper' in telegraph cables is mathematically equivalent to 'half as much' in modern lines.",
+      "explanation": "If A uses twice as much as B, then B uses half as much as A. Recognizing valid reciprocal paraphrases prevents false-negative errors.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Reciprocal Quantitative Paraphrase",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "TFNG quantitative paraphrase reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against reciprocal ratio."
+        },
+        "explanation": "Reciprocal comparisons ('twice as much as' <-> 'half as much as') preserve truth value."
+      }
+    },
+    {
+      "id": "rdg-nun-45-02-05",
+      "type": "mcq",
+      "prompt": "Passage: 'No other alloy tested in the 2021 aerospace trial resisted thermal fatigue better than titanium aluminide.' Statement: 'Titanium aluminide demonstrated the strongest resistance to thermal fatigue of all alloys in the 2021 trial.' How should this statement be judged?",
+      "options": [
+        "TRUE — 'No other alloy... resisted better than X' is an exact paraphrase of 'X demonstrated the strongest resistance.'",
+        "NOT GIVEN — the passage does not state how many alloys were tested.",
+        "FALSE — other alloys resisted thermal fatigue better than titanium aluminide.",
+        "NOT GIVEN — 'strongest resistance' is broader than 'resisted better'."
+      ],
+      "answer": "TRUE — 'No other alloy... resisted better than X' is an exact paraphrase of 'X demonstrated the strongest resistance.'",
+      "explanation": "Negative comparative structures ('no other X... better than Y') logically entail a superlative within the stated group ('all alloys in the 2021 trial').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Negative Comparative as Superlative",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "TFNG negative comparative paraphrase reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against negative-comparative equivalence."
+        },
+        "explanation": "'No other X did better than Y' within a bounded trial equals 'Y was the best in that trial'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=TFNG/YNNG comparative & superlative traps reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=TFNG qualifier & degree shifts reference only. All excerpts, explanations, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

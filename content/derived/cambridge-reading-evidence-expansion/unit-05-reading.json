@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cambridge-reading-ev-u05-inference-purpose",
+  "title": "Reading Evidence: Passage 3 Inference Multiple Choice & Writer's Purpose",
+  "level": "IELTS Academic 6.5–8.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Answering Passage 3 four-option MCQs (A–D) on writer's purpose, rhetorical function, and implied conclusions",
+  "objectives": [
+    "Answer 'What is the writer doing in Section X?' questions by identifying rhetorical moves (illustrating a paradox, challenging a consensus, outlining a mechanism) rather than surface topic nouns.",
+    "Distinguish valid logical inferences from over-extrapolated claims and out-of-scope real-world assumptions.",
+    "Eliminate A–D distractors that borrow passage vocabulary while altering causality, modality, or target group."
+  ],
+  "concepts": [
+    {
+      "name": "Rhetorical function ('What is the writer doing?')",
+      "explanation": "Cambridge Passage 3 MCQs often ask what the writer is doing in a section—with options starting with gerunds such as 'providing a solution to...', 'highlighting the existence of...', 'justifying an opinion about...', or 'explaining the reasons for...'. Match the paragraph's overarching move, not an incidental example.",
+      "examples": [
+        "If a paragraph opens with a problem and offers no fix, 'providing a solution' is wrong even if 'solutions' is mentioned as absent."
+      ]
+    },
+    {
+      "name": "Bounded inference vs. wild extrapolation",
+      "explanation": "An inference must follow necessarily from the text without adding outside assumptions. If the passage says 'misconceptions about how the software operates make users feel intimidated', the implied barrier is misunderstanding—not that the software is poorly coded or replaces jobs.",
+      "examples": [
+        "Text: 'Users overestimate the maths required.' -> Valid inference: 'Misunderstandings make it appear harder than it is.'"
+      ]
+    },
+    {
+      "name": "Four-option distractor anatomy (A–D)",
+      "explanation": "Wrong options typically fall into three patterns: (1) True-in-another-section (right fact, wrong paragraph), (2) Degree/frequency distortion ('always' instead of 'often'), and (3) Plausible real-world stereotype not supported by the passage.",
+      "examples": [
+        "In an AI passage, 'fear of job loss' is a common stereotype—if the cited section discusses 'perceived complexity' instead, job loss is a distractor."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Read the MCQ stem WITHOUT the four options first; note if it names a specific section ('According to Section C') or asks for writer's purpose ('What is the writer doing')."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Summarize the named section's rhetorical move in one short clause (e.g., 'warns of a blind spot', 'contrasts two causes') before inspecting options A–D."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Diagnose three A–D distractors on a Passage 3 extract, labelling each as Off-Section, Overstated, or Unstated Stereotype."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete five original MCQs testing writer's purpose, section-bounded inference, media/public attitude inference, and analogy interpretation."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Verify that the chosen option's main verb ('highlights', 'explains', 'questions') matches the paragraph's actual rhetorical action."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "cam-ev-u05-01",
+      "type": "mcq",
+      "prompt": "Read Section A of a Passage 3 article and answer the question.\n\nSection A: 'Every spring, coastal councils invest millions in seawalls designed around twentieth-century tide tables. Yet satellite altimetry shows regional sea-level curves accelerating faster than those historical baselines, leaving newly poured concrete barriers already under-engineered for winter storm surges—a vulnerability few municipal budgets have begun to price in.'\n\nWhat is the writer doing in Section A?",
+      "options": [
+        "Highlighting the existence of an unaddressed problem.",
+        "Providing a detailed engineering solution to coastal erosion.",
+        "Defending municipal councils against satellite-data criticism.",
+        "Explaining why twentieth-century tide tables were deliberately falsified."
+      ],
+      "answer": "Highlighting the existence of an unaddressed problem.",
+      "explanation": "Section A introduces an urgent mismatch between old design baselines and accelerating sea levels ('a vulnerability few municipal budgets have begun to price in'), without offering a solution or alleging falsification.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 MCQ (writer's purpose in Section A)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Test 4 Reading Passage 3, Q33 (PDF p. 94); 'What is the writer doing in Section A?' rhetorical-function options reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "The paragraph diagnoses an overlooked vulnerability rather than proposing a fix."
+      }
+    },
+    {
+      "id": "cam-ev-u05-02",
+      "type": "mcq",
+      "prompt": "Read Section C and answer the inference question.\n\nSection C: 'When community clinics introduce diagnostic algorithms, patients rarely object to the speed of triage. Instead, hesitation stems from the widespread assumption that interpreting the system requires advanced programming fluency—when in reality, the nurse-facing dashboard operates no differently from a standard blood-pressure monitor.'\n\nAccording to Section C, why might some people be reluctant to accept diagnostic algorithms?",
+      "options": [
+        "Misunderstandings about how the tools operate make them appear more demanding than they are.",
+        "Patients fear the software will replace all nurses in hospital wards.",
+        "The clinic's triage dashboard slows down routine patient check-ins.",
+        "Most patients prefer to wait several years until algorithms are federally regulated."
+      ],
+      "answer": "Misunderstandings about how the tools operate make them appear more demanding than they are.",
+      "explanation": "'Widespread assumption that interpreting the system requires advanced programming fluency—when in reality...' directly supports 'misunderstandings about how the tools operate make them appear more demanding than they are'. Job replacement and regulation are unstated.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 MCQ (section-bounded inference)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Test 4 Reading Passage 3, Q34 (PDF p. 94); distinguishing misconception-based reluctance from job-loss stereotypes reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "The text contrasts perceived complexity with actual dashboard simplicity."
+      }
+    },
+    {
+      "id": "cam-ev-u05-03",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the best conclusion about news coverage.\n\nExtract: 'Broadcast segments on autonomous freight trucks overwhelmingly spotlight dramatic motorway near-misses, while routine million-kilometre safety audits barely merit a ticker line. Unsurprisingly, survey respondents who rely on evening television rate automated haulage as far riskier than logistics engineers' actuarial tables indicate.'\n\nWhat does the writer imply about television news coverage?",
+      "options": [
+        "Its focus on dramatic incidents encourages public distrust of automated haulage.",
+        "It devotes excessive total airtime to logistics engineering.",
+        "Its reports of motorway near-misses are fabricated by actors.",
+        "It proves that actuarial tables underestimate freight accidents."
+      ],
+      "answer": "Its focus on dramatic incidents encourages public distrust of automated haulage.",
+      "explanation": "'Overwhelmingly spotlight dramatic motorway near-misses' + 'Unsurprisingly, survey respondents... rate automated haulage as far riskier' implies that skewed coverage fuels public distrust.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 MCQ (implied media effect)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Test 4 Reading Passage 3, Q35 (PDF p. 94); media-framing inference in Passage 3 MCQs reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "'Unsurprisingly' links the sensational selection of stories to elevated risk perception."
+      }
+    },
+    {
+      "id": "cam-ev-u05-04",
+      "type": "mcq",
+      "prompt": "Read the extract and identify why the writer mentions an analogy.\n\nExtract: 'Expecting a single regional transit card to resolve urban gridlock is like widening one lane of a bridge while leaving the tollbooths at both ends untouched: vehicles simply queue at the next bottleneck.'\n\nWhy does the writer refer to 'widening one lane of a bridge'?",
+      "options": [
+        "To illustrate why fixing one isolated element fails when downstream constraints remain.",
+        "To argue that municipal budgets should fund bridge construction before transit cards.",
+        "To show that tollbooths are the main cause of regional transit-card failures.",
+        "To compare urban commuters unfavourably with highway drivers."
+      ],
+      "answer": "To illustrate why fixing one isolated element fails when downstream constraints remain.",
+      "explanation": "Analogies in Passage 3 clarify structural arguments—here, that partial interventions merely shift bottlenecks unless surrounding constraints are addressed.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 MCQ (analogy & rhetorical purpose)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-596d9f9d7c2df675",
+          "title": "Cambridge IELTS 15.pdf",
+          "locator": "Test 1 Reading Passage 3, Q32–35 (PDF p. 28) & Test 3 Passage 3, Q32–35 (PDF p. 72); interpreting writer analogies and examples in Passage 3 MCQs reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "The bridge analogy explains the bottleneck principle, not literal bridge funding."
+      }
+    },
+    {
+      "id": "cam-ev-u05-05",
+      "type": "mcq",
+      "prompt": "Read the concluding paragraph of a Passage 3 essay and identify the writer's overall stance.\n\nExtract: 'While early soil-carbon markets promised farmers effortless windfalls, measurement errors and drought reversals have tempered those expectations. Nevertheless, treating carbon credits as a modest supplement—rather than a replacement—for direct conservation grants still offers measurable ecological value.'\n\nWhich title best reflects the writer's conclusion?",
+      "options": [
+        "A realistic role for soil-carbon credits within broader conservation funding",
+        "Why soil-carbon markets should be abolished immediately",
+        "Proof that carbon credits guarantee effortless profits for farmers",
+        "The failure of direct conservation grants to slow drought"
+      ],
+      "answer": "A realistic role for soil-carbon credits within broader conservation funding",
+      "explanation": "The writer balances realism ('tempered those expectations') with qualified support ('modest supplement... still offers measurable ecological value'), rejecting both abolition and effortless-windfall hype.",
+      "difficulty": 7,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 MCQ (balanced conclusion / title inference)",
+        "difficulty": 7,
+        "band": null,
+        "source": {
+          "sourceId": "src-596d9f9d7c2df675",
+          "title": "Cambridge IELTS 15.pdf",
+          "locator": "Test 4 Reading Passage 3, Q40 (PDF p. 94); selecting a balanced passage title / overall writer stance reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "Academic conclusions in Passage 3 typically favour calibrated, conditional roles over extremes."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-596d9f9d7c2df675", "src-ed7b11bac7f3ad33"],
+    "locators": [
+      "sourceId=src-596d9f9d7c2df675; sha256=a24469a4319bdff90088859b82850e2f986a88e2e3b13e6547db117a20783298; file=CAMBRIDGE IELTS/CAMBRIDGE 15/Cambridge IELTS 15.pdf; locator=Test 1 Passage 3 Q32–35 (PDF p. 28), Test 3 Passage 3 Q32–35 (PDF p. 72), Test 4 Passage 3 Q40 (PDF p. 94).",
+      "sourceId=src-ed7b11bac7f3ad33; sha256=4faa373aea992df56af91adf3744073cff6aa7124cf0c20a7ce9920d8ca00105; file=CAMBRIDGE IELTS/CAMBRIDGE 16/Cam 16.pdf; locator=Test 4 Passage 3 Q33–35 (PDF p. 94). Used as pedagogical strategy reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

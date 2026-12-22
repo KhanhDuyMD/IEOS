@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-syn-37-04",
+  "title": "Reading: Completing Technical Flowcharts & Diagrams from Dense Prose",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Mapping non-linear, backward-referenced, and conditional process descriptions in dense academic prose onto IELTS flowcharts and labeled diagrams",
+  "objectives": [
+    "Reconstruct chronological and causal order when prose uses 'prior to', 'subsequent to', or passive participles.",
+    "Track conditional branches ('if turbidity exceeds...', 'otherwise') and feedback loops in technical diagrams.",
+    "Respect word-limit constraints and grammatical fit when extracting exact target words from the passage."
+  ],
+  "concepts": [
+    {
+      "name": "Reversing prose order into diagram sequence",
+      "explanation": "Technical descriptions in IELTS passages rarely list steps in neat 1-2-3 order. Phrases like 'Before entering the condenser, the vapour passes through a...' or 'Having been compressed, the gas...' invert the surface word order. Always anchor each box in the diagram by its input and output.",
+      "examples": [
+        "'Prior to kiln firing, clay tiles are air-dried on slatted racks.' -> Step 1: air-drying on slatted racks; Step 2: kiln firing."
+      ]
+    },
+    {
+      "name": "Conditional branches and bypass loops",
+      "explanation": "Flowcharts often split into two paths ('Pass' vs. 'Reject', 'High pressure' vs. 'Low pressure'). Scan for 'should X occur', 'unless', 'whereas', and 're-routed back to' to avoid placing a fallback step on the main forward path.",
+      "examples": [
+        "'Oversized granules are retained by the mesh and returned to the grinder, while finer powder drops into the hopper.' -> Mesh separates into two arrows."
+      ]
+    },
+    {
+      "name": "Exact-word extraction & part-of-speech check",
+      "explanation": "When a diagram label says 'NO MORE THAN TWO WORDS', check whether the blank requires a singular noun, plural noun, or gerund, and verify that adjectives or articles are not duplicated outside the blank.",
+      "examples": [
+        "Label: 'heat transferred to ____' -> needs a noun/noun phrase (e.g., 'adjacent brine'), not a verb."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List four temporal/causal connectors that reverse chronological order in prose."},
+    {"type": "teach", "minutes": 6, "instruction": "Trace inputs, transformations, and outputs in a two-branch technical process paragraph."},
+    {"type": "guided", "minutes": 6, "instruction": "Verify word-count and grammatical fit for sample diagram labels."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on technical flowchart and diagram completion."},
+    {"type": "review", "minutes": 3, "instruction": "Double-check every step's direction (forward vs. recycled) against the prose connectors."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-syn-37-04-01",
+      "type": "mcq",
+      "prompt": "Process text: 'Raw brine is pumped into shallow evaporation pans, though not before passing through a settling basin where suspended silt sinks to the floor.' In a flowchart showing [1. Brine pumped] -> [2. ____ ] -> [3. Evaporation pans], what belongs in box 2?",
+      "options": [
+        "settling basin",
+        "suspended silt",
+        "shallow pans",
+        "salt crystals"
+      ],
+      "answer": "settling basin",
+      "explanation": "'Though not before passing through a settling basin' places the settling basin chronologically between pumping and the evaporation pans.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · reversed temporal order ('not before')",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Flowchart completion sequence markers reference only. Process text and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'not before' sequencing."
+        },
+        "explanation": "The brine passes through the settling basin prior to entering the evaporation pans."
+      }
+    },
+    {
+      "id": "rdg-syn-37-04-02",
+      "type": "mcq",
+      "prompt": "Process text: 'Crushed ore enters a rotating drum where magnetised rollers lift iron-rich fragments onto a secondary belt; non-magnetic rock drops straight into a waste chute unless its silica content warrants re-milling.' Which item is diverted to the secondary belt?",
+      "options": [
+        "iron-rich fragments",
+        "non-magnetic rock",
+        "silica waste",
+        "crushed rollers"
+      ],
+      "answer": "iron-rich fragments",
+      "explanation": "Magnetised rollers specifically lift 'iron-rich fragments' onto the secondary belt, whereas non-magnetic rock drops into the waste chute.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · branching flowchart paths",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Diagram/flowchart branching logic reference only. Process text and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against active subject-object roles."
+        },
+        "explanation": "The secondary belt receives iron-rich fragments lifted by the rollers."
+      }
+    },
+    {
+      "id": "rdg-syn-37-04-03",
+      "type": "mcq",
+      "prompt": "Process text: 'Having been chilled to 4 °C, the wort is transferred to conical fermenters, where yeast converts dissolved sugars into ethanol and carbon dioxide.' Diagram label (NO MORE THAN TWO WORDS): 'Wort cooled to 4 °C -> moved to ____ -> yeast added.' Which completion fits both accurately and within the word limit?",
+      "options": [
+        "conical fermenters",
+        "chilled conical fermenters",
+        "yeast tanks",
+        "ethanol converters"
+      ],
+      "answer": "conical fermenters",
+      "explanation": "'conical fermenters' is two words, appears verbatim in the text, and names the destination vessel after chilling.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · word-limit & verbatim extraction",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Diagram labeling word-limit compliance reference only. Process text and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 2-word limit and text."
+        },
+        "explanation": "'chilled conical fermenters' exceeds the two-word limit; the other options are not in the text."
+      }
+    },
+    {
+      "id": "rdg-syn-37-04-04",
+      "type": "mcq",
+      "prompt": "Process text: 'To prevent thermal shock, exhaust gases from the turbine are not vented directly; instead, they preheat incoming compressed air inside a titanium heat exchanger before exiting via the stack.' In a diagram of the titanium heat exchanger, what flows IN alongside the compressed air?",
+      "options": [
+        "exhaust gases",
+        "thermal shock",
+        "cooling water",
+        "stack emissions"
+      ],
+      "answer": "exhaust gases",
+      "explanation": "Exhaust gases from the turbine pass through the titanium heat exchanger to preheat the incoming compressed air before exiting via the stack.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · heat-exchanger component mapping",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Following mechanism descriptions in technical diagrams reference only. Process text and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against heat-exchanger input streams."
+        },
+        "explanation": "Only exhaust gases and compressed air enter the heat exchanger; 'thermal shock' is an effect prevented, not a fluid."
+      }
+    },
+    {
+      "id": "rdg-syn-37-04-05",
+      "type": "mcq",
+      "prompt": "Process text: 'Sensors sample optical clarity every ten seconds; if turbidity remains below 1 NTU, water advances to UV disinfection, whereas readings above that threshold trigger a valve that routes the stream back to the sand filter.' What happens when turbidity exceeds 1 NTU?",
+      "options": [
+        "Water is redirected to the sand filter.",
+        "Water proceeds immediately to UV disinfection.",
+        "Optical sensors shut down for ten seconds.",
+        "The valve releases untreated water into the mains."
+      ],
+      "answer": "Water is redirected to the sand filter.",
+      "explanation": "'Readings above that threshold trigger a valve that routes the stream back to the sand filter' describes a conditional feedback loop.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · conditional feedback loop",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Conditional flowchart branches reference only. Process text and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against conditional 'whereas' branch."
+        },
+        "explanation": "Exceeding 1 NTU triggers the return valve to the sand filter, bypassing UV disinfection."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Flowchart and diagram completion strategies reference only. All process texts, MCQs, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Technical prose sequencing and word-limit rules reference only. No source passages or exercises copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

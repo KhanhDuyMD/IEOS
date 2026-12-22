@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "hacker-reading-u05-summary-completion",
+  "title": "Reading Strategy: Summary Completion (Word-Bank & Passage-Lift)",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using grammar prediction, paraphrase mapping, and word-limit checks in Summary Completion",
+  "objectives": [
+    "Distinguish the two IELTS Summary Completion formats: copying exact words from the passage within a word limit vs. selecting letters from a paraphrased word bank (A–H).",
+    "Predict the required part of speech and semantic category (singular/plural noun, verb, adjective) before scanning the passage.",
+    "Use the summary title and anchor nouns to locate the condensed section of the passage and avoid duplicate articles or prepositions."
+  ],
+  "concepts": [
+    {
+      "name": "Two formats require two habits",
+      "explanation": "In passage-lift Summary Completion ('Choose ONE WORD ONLY from the passage'), copy the exact word from the text without changing singular/plural form. In word-bank Summary Completion ('Complete the summary using the list of words, A–H'), the box usually contains synonyms or paraphrases of the passage's words.",
+      "examples": ["Passage: 'corrosion'. Passage-lift answer: 'corrosion'. Word-bank option: 'decay' or 'rust'."]
+    },
+    {
+      "name": "Predict grammar and collocation around the blank",
+      "explanation": "Check the words immediately before and after the gap ('an ___', 'led to ___', 'were ___ by') to lock down part of speech, countability, and verb form. Grammar filtering often eliminates half of a word bank immediately.",
+      "examples": ["'The sensors were ___ along riverbanks' requires a past-participle verb ('installed', 'placed'), not a noun."]
+    },
+    {
+      "name": "Locate the summary block via its title and first anchor",
+      "explanation": "Most IELTS summaries condense one contiguous 1–3 paragraph stretch of the passage (though occasional summaries span the whole text). Use the summary's heading and first proper noun or technical term to jump straight to that block.",
+      "examples": ["Title: 'Llamas in the Incan Empire' -> scan for 'Incan' or 'domesticated' to find the exact starting paragraph."]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Check whether the task requires exact passage words (with a word/number limit) or letters from a word bank."},
+    {"type": "teach", "minutes": 7, "instruction": "Practice predicting part of speech, singular/plural agreement, and semantic role before reading the target paragraph."},
+    {"type": "guided", "minutes": 6, "instruction": "Complete a short passage-lift item and a word-bank item, verifying that no printed preposition or article is duplicated."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original Summary Completion MCQs."},
+    {"type": "review", "minutes": 4, "instruction": "Re-read each completed summary sentence aloud to verify grammar, meaning, and word-limit compliance."}
+  ],
+  "exercises": [
+    {
+      "id": "hr-u05-01",
+      "type": "mcq",
+      "prompt": "Summary Completion (ONE WORD ONLY from the passage)\n\nExtract: 'Ancient Roman concrete survived centuries of seawater exposure because volcanic ash reacted with lime and seawater to grow interlocking mineral crystals inside tiny cracks.'\n\nSummary: 'Roman marine concrete resisted cracking because a reaction involving seawater, lime, and volcanic ash produced ___ that reinforced the structure.'\n\nWhich word completes the summary?",
+      "options": [
+        "crystals",
+        "mineral crystals",
+        "exposure",
+        "cracks"
+      ],
+      "answer": "crystals",
+      "explanation": "The instruction allows ONE WORD ONLY, which rules out the two-word phrase 'mineral crystals'. 'Crystals' is the exact one-word noun produced by the reaction ('grow interlocking mineral crystals').",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (ONE WORD ONLY limit)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 06 'Summary Completion' (PDF pp. 137–160 / book pp. 160–183); strict word-limit and exact-noun extraction reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against ONE WORD ONLY and the extract."
+        },
+        "explanation": "'crystals' fits both the one-word limit and the verb 'produced'."
+      }
+    },
+    {
+      "id": "hr-u05-02",
+      "type": "mcq",
+      "prompt": "Summary Completion (from a word bank)\n\nExtract: 'When city planners widened downtown bike lanes and removed curbside parking spaces, local cafe owners feared a drop in sales. Six months later, however, card-transaction data showed that foot and cycle shoppers spent more per week than motorists had previously.'\n\nSummary: 'Although cafe owners worried that removing street parking would reduce revenue, payment records revealed an unexpected ___ in weekly spending.'\n\nWord bank: A. decline  B. rise  C. ban  D. delay\n\nWhich option from the word bank fits the blank?",
+      "options": [
+        "B. rise",
+        "A. decline",
+        "C. ban",
+        "D. delay"
+      ],
+      "answer": "B. rise",
+      "explanation": "The passage says shoppers 'spent more per week than motorists had previously,' which is paraphrased by 'rise' (noun after 'an unexpected') in the word bank.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (word-bank synonym match)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 06 'Summary Completion' (PDF pp. 137–160 / book pp. 160–183); paraphrased word-bank selection reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract and word bank."
+        },
+        "explanation": "'rise' paraphrases 'spent more per week' and fits grammatically after 'an unexpected'."
+      }
+    },
+    {
+      "id": "hr-u05-03",
+      "type": "mcq",
+      "prompt": "Summary Completion (NO MORE THAN TWO WORDS from the passage)\n\nExtract: 'To keep migrating salmon from entering irrigation pumps, engineers installed underwater acoustic barriers that emit low-frequency pulses.'\n\nSummary: 'Fish are guided away from irrigation pumps by ___ that transmit low-frequency sound.'\n\nWhich answer is both grammatically accurate and within the word limit?",
+      "options": [
+        "acoustic barriers",
+        "underwater acoustic barriers",
+        "by acoustic barriers",
+        "irrigation pumps"
+      ],
+      "answer": "acoustic barriers",
+      "explanation": "'underwater acoustic barriers' has three words (exceeding NO MORE THAN TWO WORDS), and 'by acoustic barriers' duplicates the printed preposition 'by'. 'acoustic barriers' is two exact words that fit after 'by'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (word-limit & preposition check)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 06 'Summary Completion' (PDF pp. 137–160 / book pp. 160–183); trimming modifiers to fit word limit and avoiding duplicated prepositions reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against NO MORE THAN TWO WORDS and printed 'by'."
+        },
+        "explanation": "'acoustic barriers' is two exact passage words and fits after 'by'."
+      }
+    },
+    {
+      "id": "hr-u05-04",
+      "type": "mcq",
+      "prompt": "Summary Completion (grammar prediction)\n\nSummary sentence: 'Before 1890, glassmakers relied on ___ methods that produced uneven window panes.'\n\nEven before reading the passage, what grammatical form MUST fill the blank?",
+      "options": [
+        "An adjective or noun modifier describing 'methods'",
+        "A finite past-tense verb",
+        "A plural noun ending in -s",
+        "A preposition of time"
+      ],
+      "answer": "An adjective or noun modifier describing 'methods'",
+      "explanation": "The blank sits between the preposition 'on' and the plural noun 'methods', so it must be an adjective (e.g., 'manual', 'traditional') or noun adjunct modifying 'methods'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (part-of-speech prediction)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 06 'Summary Completion' (PDF pp. 137–160 / book pp. 160–183); syntactic prediction before scanning reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against English syntax in the summary sentence."
+        },
+        "explanation": "Position between 'on' and 'methods' requires a modifier."
+      }
+    },
+    {
+      "id": "hr-u05-05",
+      "type": "mcq",
+      "prompt": "Summary Completion (word-bank elimination)\n\nExtract: 'Because lithium batteries lose capacity in sub-zero weather, polar research stations often pair them with insulated thermal enclosures.'\n\nSummary: 'Cold temperatures reduce battery performance, so polar teams protect power packs inside ___ casings.'\n\nWord bank: A. insulated  B. fragile  C. conductive  D. temporary\n\nWhich word-bank option matches the extract?",
+      "options": [
+        "A. insulated",
+        "B. fragile",
+        "C. conductive",
+        "D. temporary"
+      ],
+      "answer": "A. insulated",
+      "explanation": "'insulated casings' directly matches 'insulated thermal enclosures' used to protect batteries from sub-zero cold.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (context-driven word bank)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 06 'Summary Completion' (PDF pp. 137–160 / book pp. 160–183); meaning verification in word-bank summaries reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract and word bank."
+        },
+        "explanation": "'insulated' matches both the meaning and adjective slot before 'casings'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Chapter 06 'Summary Completion' (PDF pp. 137–160 / book pp. 160–183). Passage-lift vs. word-bank strategies, grammar prediction, and word-limit checks used as pedagogical reference only; all extracts, summaries, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

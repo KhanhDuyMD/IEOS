@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-mst-43-02",
+  "title": "Reading Mastery: Resolving YNNG Traps Involving Modal & Frequency Shifts",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Diagnosing YES, NO, and NOT GIVEN items when the statement alters modal certainty ('may', 'must', 'cannot') or frequency ('occasionally', 'always', 'rarely') relative to the passage",
+  "objectives": [
+    "Distinguish a modal contradiction (passage says 'possible' vs. statement claims 'inevitable' -> NO) from an unstated modal degree (-> NOT GIVEN).",
+    "Test frequency shifts ('sometimes' vs. 'invariably', 'rarely' vs. 'never') against the exact truth conditions of the passage.",
+    "Avoid conflating an author's hedged hypothesis ('might explain') with a categorical claim ('accounts for')."
+  ],
+  "concepts": [
+    {
+      "name": "Modal certainty ladder (epistemic modality)",
+      "explanation": "Authors express certainty along a scale: impossible / never < unlikely / rarely < possible / might / can < probable / usually < certain / must / always. If the passage explicitly limits a claim to 'may' or 'in some cases', a statement asserting 'always' or 'inevitably' directly contradicts that hedged claim -> NO. Conversely, if the passage only mentions one effect without discussing frequency or necessity, adding 'always' or 'rarely' may be NOT GIVEN if no upper or lower bound is stated.",
+      "examples": [
+        "Passage: 'Soil salinity can reduce wheat yields under prolonged drought.' | Statement: 'Soil salinity inevitably reduces wheat yields whenever drought occurs.' -> NO (contradicts 'can' + 'prolonged').",
+        "Passage: 'Soil salinity reduces wheat yields in arid basins.' | Statement: 'Soil salinity is the most frequent cause of crop failure in arid basins.' -> NOT GIVEN (no frequency comparison)."
+      ]
+    },
+    {
+      "name": "Frequency shifts: 'rarely' vs. 'never' and 'often' vs. 'always'",
+      "explanation": "In IELTS YNNG/TFNG, 'rarely' or 'seldom' means the event happens occasionally (> 0%). Changing 'rarely' to 'never' (0%) is a contradiction -> NO. Changing 'often' (< 100%) to 'always' (100%) is also a contradiction -> NO.",
+      "examples": [
+        "Passage: 'Wild wolves seldom approach lit campsites.' | Statement: 'Wild wolves never approach lit campsites.' -> NO."
+      ]
+    },
+    {
+      "name": "Deontic modals: 'should' / 'need to' vs. 'will' / 'do'",
+      "explanation": "Do not confuse a recommendation ('regulators ought to audit...') with a factual prediction ('regulators will audit...') or a current practice ('regulators routinely audit...'). A normative recommendation neither proves nor disproves what actually happens -> usually NOT GIVEN unless the passage states whether it is followed.",
+      "examples": [
+        "Passage: 'Coastal councils ought to update flood maps every five years.' | Statement: 'Coastal councils update their flood maps every five years.' -> NOT GIVEN."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Order these modals from weakest to strongest certainty: 'must', 'might', 'unlikely to', 'tend to'."},
+    {"type": "teach", "minutes": 6, "instruction": "Review when a modal or frequency shift creates a logical contradiction (NO) versus an unverified extension (NOT GIVEN)."},
+    {"type": "guided", "minutes": 6, "instruction": "Circle every modal verb and frequency adverb in both the passage sentence and the YNNG statement before deciding."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing modal and frequency shifts in YNNG items."},
+    {"type": "review", "minutes": 3, "instruction": "For every NO answer, point to the exact word in the passage that makes the statement's certainty or frequency impossible."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-mst-43-02-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'While sleep deprivation can impair working memory in healthy adults, brief afternoon naps do not invariably restore reaction speed to baseline levels.'\n\nStatement: 'Short afternoon naps always return reaction speed to normal after sleep loss.'\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "NO — 'always return' directly contradicts 'do not invariably restore'.",
+        "YES — 'short afternoon naps' paraphrases 'brief afternoon naps'.",
+        "NOT GIVEN — the passage does not mention reaction speed.",
+        "NO — the passage states that afternoon naps worsen working memory."
+      ],
+      "answer": "NO — 'always return' directly contradicts 'do not invariably restore'.",
+      "explanation": "'Do not invariably restore' means restoration does not happen in every case, which directly contradicts the universal frequency claim 'always return'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "YNNG · 'not invariably' vs. 'always'",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG/TFNG qualifier and frequency traps; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'do not invariably' vs. 'always'."
+        },
+        "explanation": "Tests recognition of negated universal frequency ('not invariably')."
+      }
+    },
+    {
+      "id": "rdg-mst-43-02-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Museum conservators should monitor relative humidity continuously in galleries housing nineteenth-century parchment manuscripts.'\n\nStatement: 'Museum conservators currently monitor relative humidity without interruption in parchment galleries.'\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "NOT GIVEN — a recommendation ('should') does not state what conservators actually do.",
+        "YES — 'continuously' matches 'without interruption'.",
+        "NO — the passage says conservators refuse to monitor humidity.",
+        "YES — 'should monitor' means the practice is already mandatory and universal."
+      ],
+      "answer": "NOT GIVEN — a recommendation ('should') does not state what conservators actually do.",
+      "explanation": "The deontic modal 'should monitor' expresses what ought to happen, not whether museums currently perform continuous monitoring in practice.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "YNNG · deontic 'should' vs. factual present",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Distinguishing obligation/advice from factual statements in YNNG; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against deontic modal ('should') vs. factual claim."
+        },
+        "explanation": "Prevents treating a normative recommendation as evidence of current practice."
+      }
+    },
+    {
+      "id": "rdg-mst-43-02-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Although subterranean termites seldom damage pressure-treated cedar posts within the first decade, untreated pine stakes in the same soil plot are frequently hollowed out within eighteen months.'\n\nStatement: 'Subterranean termites never attack pressure-treated cedar posts during their first ten years in the ground.'\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "NO — 'seldom' allows occasional damage, contradicting 'never'.",
+        "YES — 'first decade' is an exact synonym for 'first ten years'.",
+        "NOT GIVEN — the passage does not mention subterranean termites.",
+        "NO — the passage says treated cedar is hollowed out within eighteen months."
+      ],
+      "answer": "NO — 'seldom' allows occasional damage, contradicting 'never'.",
+      "explanation": "'Seldom' means rarely, not zero percent of the time. Upgrading 'seldom' to 'never' creates a direct contradiction.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "YNNG · 'seldom' vs. 'never'",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Frequency adverb contradictions in YNNG/TFNG; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'seldom' vs. 'never'."
+        },
+        "explanation": "Highlights the trap of equating 'rarely/seldom' with 'never'."
+      }
+    },
+    {
+      "id": "rdg-mst-43-02-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Microplastic fibres shed during domestic laundry cycles may enter estuarine food webs through filter-feeding bivalves.'\n\nStatement: 'Filter-feeding bivalves are the primary pathway by which microplastics enter estuarine ecosystems.'\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "NOT GIVEN — the passage states a possible route ('may enter') without ranking it as primary.",
+        "YES — 'estuarine ecosystems' paraphrases 'estuarine food webs'.",
+        "NO — the passage proves bivalves block microplastics from entering food webs.",
+        "NO — the passage states that laundry fibres cannot reach estuaries."
+      ],
+      "answer": "NOT GIVEN — the passage states a possible route ('may enter') without ranking it as primary.",
+      "explanation": "Saying bivalves 'may' be a route neither confirms nor denies that they are the 'primary' (most important) pathway compared with other unmentioned routes.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "YNNG · hedged possibility vs. superlative ranking",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Hedging and unstated comparisons in YNNG; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'may enter' vs. 'primary pathway'."
+        },
+        "explanation": "Distinguishes an unranked possibility from a comparative 'primary' claim."
+      }
+    },
+    {
+      "id": "rdg-mst-43-02-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Even when automated captions achieve ninety-eight percent word accuracy in quiet studio recordings, they can still misrender domain-specific acronyms during live lecture broadcasts.'\n\nStatement: 'Automated captions remain capable of misinterpreting specialized acronyms in live lectures despite high accuracy in studio tests.'\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "YES — 'remain capable of misinterpreting' accurately matches 'can still misrender'.",
+        "NO — 'ninety-eight percent' proves acronyms are always transcribed accurately.",
+        "NOT GIVEN — the passage does not compare studio recordings with live lectures.",
+        "NO — the passage says automated captions fail completely in quiet studio recordings."
+      ],
+      "answer": "YES — 'remain capable of misinterpreting' accurately matches 'can still misrender'.",
+      "explanation": "Both modal strength ('can still' = 'remain capable of') and context ('quiet studio recordings' vs. 'live lecture broadcasts', 'domain-specific acronyms' = 'specialized acronyms') are preserved accurately.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "YNNG · accurate modal paraphrase",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Accurate modal paraphrasing in YES answers; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'can still misrender' = 'remain capable of misinterpreting'."
+        },
+        "explanation": "Confirms that preserved modal possibility yields YES."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=YNNG/TFNG modal and frequency qualifier strategy reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Deontic vs. epistemic modality and unstated comparisons in YNNG reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

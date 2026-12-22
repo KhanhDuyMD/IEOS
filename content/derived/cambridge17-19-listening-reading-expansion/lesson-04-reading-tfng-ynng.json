@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cam1719-lr-exp-04",
+  "title": "Reading Strategy: Resolving False/No vs. Not Given with Precision",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Distinguishing direct contradiction (FALSE / NO) from unstated comparisons, causal claims, or missing scope (NOT GIVEN) in IELTS Academic Reading",
+  "objectives": [
+    "Apply the contradiction test: label a statement FALSE/NO only when the text explicitly states the opposite.",
+    "Detect classic NOT GIVEN traps: unstated comparisons ('more than'), unstated motives ('in order to'), and narrower/broader scope.",
+    "Check quantifiers and qualifiers ('all', 'some', 'solely', 'initially') that frequently flip a statement from TRUE to FALSE."
+  ],
+  "concepts": [
+    {
+      "name": "The direct-contradiction rule for FALSE / NO",
+      "explanation": "A statement is FALSE (or NO for writer's claims) only if you can point to a sentence in the passage that makes the statement impossible. Missing information is never enough for FALSE.",
+      "examples": [
+        "Text: 'The canal was financed entirely by private merchants.' | Statement: 'Municipal taxes funded half of the canal.' -> FALSE (direct contradiction)."
+      ]
+    },
+    {
+      "name": "Unstated comparisons and unstated causes (NOT GIVEN)",
+      "explanation": "Passages often mention two items separately without comparing them, or describe an action without stating its motive or result. When a question inserts 'more successful than' or 'in order to', verify whether that link actually appears in the text.",
+      "examples": [
+        "Text: 'Solar installations rose in Spain and Portugal in 2023.' | Statement: 'Spain installed more solar panels than Portugal in 2023.' -> NOT GIVEN (no comparison)."
+      ]
+    },
+    {
+      "name": "Quantifier and frequency mismatches",
+      "explanation": "Words like 'always', 'only', 'every', or 'rarely' carry high risk. If a passage says 'most' or 'some' and the statement says 'all', the quantifier mismatch creates a direct contradiction (FALSE).",
+      "examples": [
+        "Text: 'Several participants reported mild fatigue, though none withdrew.' | Statement: 'Every participant experienced mild fatigue.' -> FALSE."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "State the single test that separates FALSE/NO from NOT GIVEN in IELTS Academic Reading."},
+    {"type": "teach", "minutes": 6, "instruction": "Review how quantifiers ('all', 'only', 'some') and unstated comparisons ('faster than') operate in Passage 1 and Passage 3."},
+    {"type": "guided", "minutes": 6, "instruction": "Evaluate short text-statement pairs by writing the exact opposite statement before choosing FALSE or NOT GIVEN."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing TRUE, FALSE, and NOT GIVEN edge cases."},
+    {"type": "review", "minutes": 3, "instruction": "Verify that you never relied on outside world knowledge to mark a statement TRUE or FALSE."}
+  ],
+  "exercises": [
+    {
+      "id": "cam1719-lr-04-01",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'Early mechanical clocks in fourteenth-century Europe lacked minute hands, so townspeople relied on bell chimes every hour to coordinate market openings.' Statement: 'Fourteenth-century European townspeople used minute hands on mechanical clocks to schedule market openings.' How should this statement be classified?",
+      "options": [
+        "FALSE",
+        "TRUE",
+        "NOT GIVEN",
+        "Cannot be determined without knowing the town names"
+      ],
+      "answer": "FALSE",
+      "explanation": "The passage explicitly states that early mechanical clocks 'lacked minute hands' and people relied on hourly bell chimes. Claiming they used minute hands directly contradicts the text.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TRUE/FALSE/NOT GIVEN direct contradiction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "title": "Cambridge Ielts 17.pdf",
+          "locator": "Reading Passage 1 TRUE/FALSE/NOT GIVEN contradiction pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'lacked minute hands'."
+        },
+        "explanation": "'Lacked minute hands' directly contradicts 'used minute hands'."
+      }
+    },
+    {
+      "id": "cam1719-lr-04-02",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'In 2019, the city planted 4,000 drought-tolerant street trees along southern boulevards and 2,500 along northern avenues.' Statement: 'The trees planted along southern boulevards survived at a higher rate than those along northern avenues.' How should this statement be classified?",
+      "options": [
+        "NOT GIVEN",
+        "TRUE",
+        "FALSE",
+        "YES"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The passage provides planting numbers (4,000 vs. 2,500) but gives zero information about survival rates in either area.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · NOT GIVEN unstated metric comparison",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "title": "Cambridge Ielts 17.pdf",
+          "locator": "Reading Passage 1 NOT GIVEN unstated comparison pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against absence of survival-rate data."
+        },
+        "explanation": "Planting counts are given, not survival rates, so the comparison is NOT GIVEN."
+      }
+    },
+    {
+      "id": "cam1719-lr-04-03",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'Although ceramicist Elena Vance initially trained as an industrial chemist, her studio later became famous for hand-thrown stoneware rather than laboratory glassware.' Statement: 'Elena Vance's background was originally in chemistry before she gained recognition for stoneware.' How should this statement be classified?",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN",
+        "NO"
+      ],
+      "answer": "TRUE",
+      "explanation": "'Initially trained as an industrial chemist' matches 'background was originally in chemistry', and 'later became famous for hand-thrown stoneware' matches 'gained recognition for stoneware'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TRUE via synonym paraphrase",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "title": "Cambridge Ielts 17.pdf",
+          "locator": "Reading Passage 1 synonym-paraphrase TRUE pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'initially trained' -> 'originally' and 'became famous' -> 'gained recognition'."
+        },
+        "explanation": "Every element of the statement is accurately paraphrased in the excerpt."
+      }
+    },
+    {
+      "id": "cam1719-lr-04-04",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'While most alpine lichens enter dormancy when temperatures drop below freezing, a handful of high-altitude species continue slow photosynthesis inside sunlit snowpacks.' Statement: 'All alpine lichens stop photosynthesizing once temperatures fall below freezing.' How should this statement be classified?",
+      "options": [
+        "FALSE",
+        "NOT GIVEN",
+        "TRUE",
+        "YES"
+      ],
+      "answer": "FALSE",
+      "explanation": "The passage says 'most' enter dormancy while 'a handful of high-altitude species continue slow photosynthesis'. Claiming 'All' stop photosynthesizing directly contradicts the exception.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · quantifier contradiction ('most' vs 'all')",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "title": "Cambridge Ielts 17.pdf",
+          "locator": "Reading quantifier-trap FALSE pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'most' + 'a handful... continue' vs. 'All... stop'."
+        },
+        "explanation": "'A handful... continue slow photosynthesis' disproves 'All... stop'."
+      }
+    },
+    {
+      "id": "cam1719-lr-04-05",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'The author argues that open-plan offices were promoted to spark spontaneous collaboration, yet employees frequently wear noise-canceling headphones to shield themselves from constant chatter.' Statement: 'The writer believes employers introduced open-plan offices primarily to reduce real-estate costs.' How should this statement be classified?",
+      "options": [
+        "NOT GIVEN",
+        "NO",
+        "YES",
+        "FALSE"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The writer states open-plan offices were promoted to spark collaboration, but says nothing at all about real-estate costs or whether cost reduction was a motive. Without an exclusivity marker like 'solely', a second unmentioned motive is NOT GIVEN, not NO.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YES/NO/NOT GIVEN unstated motive trap",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-cf31513ddd0f9427",
+          "title": "Cambridge Ielts 17.pdf",
+          "locator": "Reading Passage 3 YES/NO/NOT GIVEN motive trap reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against absence of cost/real-estate claims."
+        },
+        "explanation": "Real-estate costs are never mentioned, so the writer's view on that motive is NOT GIVEN."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-cf31513ddd0f9427"],
+    "locators": [
+      "sourceId=src-cf31513ddd0f9427; sha256=bbb99aa00d8ba08b5b676ec1185eeb4f304b7f81cb86ebe347c313dbda84e16c; file=Cambridge Ielts 17.pdf; locator=Reading TRUE/FALSE/NOT GIVEN and YES/NO/NOT GIVEN strategies used as pedagogical reference only. All excerpts, concepts, MCQs, and explanations are 100% original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

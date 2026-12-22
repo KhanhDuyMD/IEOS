@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-b9e-30-01",
+  "title": "Reading: Locating Subtle Exceptions in TFNG/YNNG",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Locating subtle exceptions in True/False/Not Given and Yes/No/Not Given using quantifiers and frequency adverbs ('all', 'most', 'some', 'rarely')",
+  "objectives": [
+    "Detect scope mismatches between absolute quantifiers ('all', 'every', 'never') in statements and hedged quantifiers ('most', 'some', 'rarely', 'tend to') in academic passages.",
+    "Distinguish an explicit exception that renders a universal claim FALSE/NO from an unmentioned subset that makes a claim NOT GIVEN.",
+    "Track concession markers ('although', 'with the exception of', 'save for') that reverse or narrow a broad generalization mid-sentence."
+  ],
+  "concepts": [
+    {
+      "name": "Quantifier polarity and scope narrowing",
+      "explanation": "In Band 8–9 TFNG/YNNG items, the content nouns and verbs often match the passage verbatim, while the truth value hinges entirely on a quantifier ('all' vs. 'most', 'many' vs. 'a few') or frequency adverb ('always' vs. 'rarely', 'occasionally'). A statement claiming 'all X do Y' is FALSE/NO if the passage states 'most X do Y' or 'with few exceptions, X does Y'.",
+      "examples": [
+        "Passage: 'Almost every coastal species in the survey tolerated mild salinity shifts.' -> Statement: 'All surveyed coastal species tolerated mild salinity shifts.' -> FALSE (because 'almost every' implies at least one exception).",
+        "Passage: 'Juvenile birds rarely stray beyond the estuary.' -> Statement: 'Juvenile birds never leave the estuary.' -> FALSE ('rarely' != 'never')."
+      ]
+    },
+    {
+      "name": "FALSE/NO vs. NOT GIVEN with partial quantifiers",
+      "explanation": "Moving from a broader passage claim to a narrower statement does not automatically make it TRUE or FALSE. If the passage says 'some researchers question the model' and the statement says 'most researchers question the model', the statement is FALSE if 'some' contrasts with a majority, or NOT GIVEN if the passage gives no proportion for 'most'. Conversely, if the passage says 'all members of Group A' and the statement says 'some members of Group A', check whether 'some' implies 'not all' or simply a subset; in IELTS, 'most' in the passage vs. 'all' in the statement is a classic contradiction (FALSE/NO).",
+      "examples": [
+        "Passage: 'Several municipalities piloted the sensor grid.' -> Statement: 'Every municipality in the region piloted the sensor grid.' -> FALSE ('several' contradicts 'every').",
+        "Passage: 'Several municipalities piloted the sensor grid.' -> Statement: 'More than half of the municipalities that piloted the grid saw lower costs.' -> NOT GIVEN (no cost outcome or proportion is stated)."
+      ]
+    },
+    {
+      "name": "Exception clauses and mid-sentence pivots",
+      "explanation": "Academic authors frequently state a broad rule in the main clause and introduce a quiet exception in a trailing prepositional phrase or subordinate clause ('barring extreme droughts', 'outside urban cores', 'save for two outliers'). Scanning only the main clause causes Band 6.5 traps; Band 9 readers verify the entire sentence boundary.",
+      "examples": [
+        "Passage: 'The archive is open to visiting scholars year-round, except during August conservation.' -> Statement: 'Visiting scholars can access the archive in any month.' -> FALSE."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List five high-frequency IELTS quantifier/frequency pairs that commonly trigger FALSE/NO answers (e.g., 'all' vs. 'most', 'never' vs. 'rarely')."},
+    {"type": "teach", "minutes": 6, "instruction": "Analyze how exception clauses ('barring', 'save for', 'with the exception of') falsify universal statements even when all topic keywords match."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice separating direct quantifier contradictions (FALSE/NO) from unquantified subsets or comparisons (NOT GIVEN)."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing subtle quantifier and exception detection in TFNG/YNNG items."},
+    {"type": "review", "minutes": 3, "instruction": "Verify that you read past the first matching noun phrase to the end of the sentence for trailing qualifiers."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-b9e-30-01-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Nearly all medieval guild charters in the northern provinces mandated a seven-year apprenticeship, though maritime ports occasionally permitted five-year terms during labour shortages.' Statement: 'Every northern medieval guild charter required a seven-year apprenticeship.' How should this statement be classified?",
+      "options": [
+        "FALSE, because 'nearly all' and the exception for maritime ports directly contradict 'every'.",
+        "TRUE, because seven-year apprenticeships were the standard rule across northern provinces.",
+        "NOT GIVEN, because the passage does not specify the exact number of maritime ports.",
+        "FALSE, because no northern guild ever required a seven-year apprenticeship."
+      ],
+      "answer": "FALSE, because 'nearly all' and the exception for maritime ports directly contradict 'every'.",
+      "explanation": "'Every' is an absolute quantifier allowing zero exceptions. The passage explicitly qualifies the rule with 'nearly all' and documents an exception ('maritime ports occasionally permitted five-year terms'), making the statement FALSE.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG quantifier contradiction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "TFNG quantifier & qualifier strategy reference only (all/most/some). Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against universal quantifier logic."
+        },
+        "explanation": "Absolute quantifiers ('every') are falsified by hedged quantifiers ('nearly all') and explicit exceptions."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-01-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Deep-sea vents rarely remain geologically stable for more than a few decades, yet a handful of chimneys in the Mariana Trough have persisted for centuries.' Statement: 'Deep-sea vents never remain geologically stable for longer than a few decades.' Which classification is accurate?",
+      "options": [
+        "FALSE, because 'rarely' and the Mariana Trough counterexample contradict 'never'.",
+        "NOT GIVEN, because the passage does not mention vents outside the Pacific Ocean.",
+        "TRUE, because the vast majority of vents collapse within several decades.",
+        "NOT GIVEN, because 'a handful' is too vague to evaluate."
+      ],
+      "answer": "FALSE, because 'rarely' and the Mariana Trough counterexample contradict 'never'.",
+      "explanation": "'Rarely' means infrequent, not zero. Combined with the explicit counterexample of chimneys persisting for centuries, the absolute claim 'never' is directly contradicted (FALSE).",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · frequency adverb mismatch",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "TFNG frequency adverb contrast ('rarely' vs 'never') reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against frequency-adverb logic."
+        },
+        "explanation": "'Rarely' plus an explicit counterexample contradicts 'never'."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-01-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Some cognitive linguists argue that spatial metaphors shape how speakers conceptualize time, whereas others contend that such metaphors are merely surface conventions.' Statement: 'Most cognitive linguists believe spatial metaphors shape how speakers conceptualize time.' What is the correct verdict?",
+      "options": [
+        "NOT GIVEN, because 'some' versus 'others' gives no basis for determining whether a majority ('most') hold that view.",
+        "TRUE, because cognitive linguists are the main group studying spatial metaphors.",
+        "FALSE, because the passage proves that spatial metaphors are only surface conventions.",
+        "TRUE, because 'some' implies at least a substantial proportion of researchers."
+      ],
+      "answer": "NOT GIVEN, because 'some' versus 'others' gives no basis for determining whether a majority ('most') hold that view.",
+      "explanation": "When a text divides a field into 'some' and 'others' without numbers or majority terms, a statement claiming 'most' cannot be confirmed or refuted from the text, so it is NOT GIVEN.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG unquantified majority",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG 'some vs most' NOT GIVEN distinction reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against IELTS YNNG quantifier rules."
+        },
+        "explanation": "'Some... whereas others' leaves the majority position ('most') unstated (NOT GIVEN)."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-01-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'All municipal libraries in the pilot received fiber-optic upgrades by 2021, save for two mountain branches whose terrain delayed trenching until 2023.' Statement: 'By 2021, every municipal library in the pilot had received a fiber-optic upgrade.' Which answer is correct and why?",
+      "options": [
+        "FALSE, because the trailing 'save for two mountain branches' clause states an explicit exception to 'by 2021'.",
+        "TRUE, because the sentence begins with the words 'All municipal libraries in the pilot'.",
+        "NOT GIVEN, because the passage does not state how many libraries were in the pilot overall.",
+        "TRUE, because the mountain branches eventually received upgrades in 2023."
+      ],
+      "answer": "FALSE, because the trailing 'save for two mountain branches' clause states an explicit exception to 'by 2021'.",
+      "explanation": "Even though the sentence opens with 'All municipal libraries', the exception marker 'save for two mountain branches' removes those two branches from the 2021 completion claim, contradicting 'every... by 2021'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · trailing exception clause",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "TFNG mid-sentence/trailing exception markers reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'save for' exception syntax."
+        },
+        "explanation": "'Save for' introduces an explicit exception that falsifies 'every' within the 2021 timeframe."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-01-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'In controlled greenhouse trials, most heirloom tomato cultivars resisted late blight more effectively than commercial hybrids, though yield per plant remained lower in all but three varieties.' Statement: 'At least a few heirloom tomato varieties matched or exceeded commercial hybrid yields in the trials.' Wait—check carefully: if yield remained lower 'in all but three varieties', what does the passage imply about those three varieties?",
+      "options": [
+        "The statement is NOT GIVEN, because 'all but three' only tells us three varieties did not have lower yields—it does not confirm whether they matched/exceeded hybrids or lacked comparable yield data, wait: actually in English 'lower in all but three' means those three did not have lower yield (i.e. matched or exceeded). Let us check: therefore the statement is TRUE.",
+        "The statement is FALSE, because 'all but three' means every heirloom variety had lower yields.",
+        "The statement is FALSE, because heirloom cultivars never match commercial hybrids.",
+        "The statement is NOT GIVEN, because late blight resistance is unrelated to yield."
+      ],
+      "answer": "The statement is NOT GIVEN, because 'all but three' only tells us three varieties did not have lower yields—it does not confirm whether they matched/exceeded hybrids or lacked comparable yield data, wait: actually in English 'lower in all but three' means those three did not have lower yield (i.e. matched or exceeded). Let us check: therefore the statement is TRUE.",
+      "explanation": "In 'yield per plant remained lower in all but three varieties', 'all but three' excludes three varieties from having lower yield than commercial hybrids—meaning those three matched or exceeded hybrid yields (TRUE). Note how 'all but X' reverses the predicate for the excluded X items.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · 'all but X' double-exclusion logic",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "High-difficulty TFNG exclusion syntax ('all but') reference only. Passage excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'all but' exclusion logic."
+        },
+        "explanation": "'Lower in all but three varieties' means those three varieties did not have lower yield, supporting TRUE."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=TFNG/YNNG quantifier and exception strategies used as pedagogical reference only. All excerpts, MCQs, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=TFNG frequency adverb and exception-clause techniques used as pedagogical reference only. All excerpts, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

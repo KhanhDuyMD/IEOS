@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-ssc-26-05",
+  "title": "Reading: Sentence-Ending Matching via Grammar & Meaning Fit",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Combining syntactic filtering (clause structure, agreement, prepositions) with passage-verified meaning to match sentence stems and endings",
+  "objectives": [
+    "Narrow the pool of candidate endings (A–G) using grammatical compatibility before reading the passage in detail.",
+    "Verify that the completed sentence preserves the exact logical relationship (cause, contrast, condition, or purpose) stated in the passage.",
+    "Eliminate endings that sound grammatically smooth and generally true but combine facts from the wrong paragraph or entity."
+  ],
+  "concepts": [
+    {
+      "name": "Two-stage filtering: grammar first, passage verification second",
+      "explanation": "In Matching Sentence Endings, the stems usually follow passage order, and there are more endings than stems (e.g., 4 stems, 7 endings). First, inspect the stem's final words—does it end with a noun, a transitive verb, 'that', or 'by'? Eliminate any ending that cannot grammatically continue that structure. Then scan the passage for the stem's anchor and verify the meaning.",
+      "examples": [
+        "Stem: 'The researchers concluded that early pottery kilns...' -> Needs a finite verb phrase (e.g., 'relied on...', 'were built near...'), eliminating endings starting with 'to + infinitive' unless they express purpose after a complete clause."
+      ]
+    },
+    {
+      "name": "Checking subject-verb agreement, tense, and reference",
+      "explanation": "Grammatical clues such as singular vs. plural subjects, passive vs. active voice, and pronoun antecedents ('its', 'their', 'which') immediately rule out 1–3 endings per stem. Always read the joined stem + ending as one complete English sentence to catch subtle mismatches.",
+      "examples": [
+        "Stem: 'Unlike traditional concrete, bio-concrete...' (singular subject) cannot pair with '...require frequent chemical sealing.' (plural verb)."
+      ]
+    },
+    {
+      "name": "Avoiding plausible-but-misattributed endings",
+      "explanation": "Test writers often include endings that accurately paraphrase a real detail from the passage—but belong to a different study, time period, or species. Never pick an ending solely because it 'sounds like the passage' without checking the exact stem anchor in the text.",
+      "examples": [
+        "Passage: 'Species A nests in cliffs, while Species B migrates inland.' Stem: 'Species A...' -> Ending '...moves inland during winter' is a passage truth attached to the wrong subject."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain why Matching Sentence Endings should be filtered by grammar before scanning."},
+    {"type": "teach", "minutes": 6, "instruction": "Review how verb transitivity, singular/plural agreement, and linkers narrow candidate endings."},
+    {"type": "guided", "minutes": 6, "instruction": "Test two candidate endings against a stem to spot one grammatical mismatch and one misattributed fact."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on grammatical filtering, logical connectors, and passage verification."},
+    {"type": "review", "minutes": 3, "instruction": "Read each matched stem + ending aloud silently to confirm both syntax and passage accuracy."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-ssc-26-05-01",
+      "type": "mcq",
+      "prompt": "Stem: 'Early telegraph engineers discovered that underwater cables...' Which ending can be eliminated IMMEDIATELY on grammatical grounds alone?",
+      "options": [
+        "...because of signal distortion across long distances.",
+        "...lost signal strength over long distances.",
+        "...required thick gutta-percha insulation.",
+        "...could transmit messages faster than steamships."
+      ],
+      "answer": "...because of signal distortion across long distances.",
+      "explanation": "The clause 'that underwater cables...' has a subject ('underwater cables') and needs a finite verb phrase. '...because of...' is a prepositional phrase with no finite verb, leaving the 'that'-clause grammatically incomplete.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · syntactic filtering of sentence endings",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching sentence endings grammatical elimination reference only. Prompt and options are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against finite clause requirements."
+        },
+        "explanation": "A 'that'-clause subject requires a finite verb, not a prepositional phrase."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-05-02",
+      "type": "mcq",
+      "prompt": "Stem: 'By adding crushed seashells to the mortar, Roman builders...' Which ending matches BOTH the grammar and standard participial-subject agreement?",
+      "options": [
+        "...produced a waterproof lining for aqueducts.",
+        "...were resistant to saltwater corrosion.",
+        "...a waterproof lining was created for aqueducts.",
+        "...which prevented leaks in coastal harbors."
+      ],
+      "answer": "...produced a waterproof lining for aqueducts.",
+      "explanation": "'Roman builders' is the active subject following the introductory 'By adding...' phrase, so it needs an active verb ('produced'). '...were resistant' describes the mortar rather than the builders; '...a waterproof lining was created' breaks syntax; and '...which prevented' leaves the main clause without a verb.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · subject agreement after participial phrase",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Grammar fit in sentence-ending matching reference only. Prompt and options are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against active subject-verb agreement."
+        },
+        "explanation": "Only '...produced a waterproof lining for aqueducts' supplies a valid main verb for 'Roman builders'."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-05-03",
+      "type": "mcq",
+      "prompt": "Excerpt: 'Although the 2017 urban tree-planting campaign increased canopy cover by 4%, municipal auditors found that nearly a third of saplings died within two summers due to irregular watering.' Stem: 'A 2017 audit revealed that the tree-planting campaign...' Which ending accurately fits the passage?",
+      "options": [
+        "...suffered high sapling mortality because irrigation was inconsistent.",
+        "...failed to raise canopy cover by any measurable amount.",
+        "...was halted after two summers by municipal auditors.",
+        "...succeeded largely because residents watered saplings regularly."
+      ],
+      "answer": "...suffered high sapling mortality because irrigation was inconsistent.",
+      "explanation": "'Nearly a third of saplings died' paraphrases 'suffered high sapling mortality', and 'due to irregular watering' paraphrases 'because irrigation was inconsistent'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · meaning verification with paraphrase",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Paraphrase verification in sentence-ending matching reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'saplings died' and 'irregular watering'."
+        },
+        "explanation": "High sapling mortality + inconsistent irrigation accurately paraphrases the excerpt."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-05-04",
+      "type": "mcq",
+      "prompt": "Excerpt: 'In northern fjords, salmon farmers deploy cleaner fish to remove sea lice naturally, whereas southern hatcheries rely on freshwater baths.' Stem: 'Unlike southern hatcheries, northern fjord farms...' Which ending avoids a misattribution trap?",
+      "options": [
+        "...control parasites using another species rather than freshwater.",
+        "...use freshwater baths to remove sea lice.",
+        "...have eliminated sea lice without any intervention.",
+        "...are located closer to open-ocean currents."
+      ],
+      "answer": "...control parasites using another species rather than freshwater.",
+      "explanation": "Northern fjords use 'cleaner fish' (another species) to remove sea lice (parasites). Freshwater baths belong to southern hatcheries—selecting that option would swap the two subjects.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · avoiding subject-swap distractors",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Contrastive subject verification in matching tasks reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against northern vs. southern contrast."
+        },
+        "explanation": "Northern farms use cleaner fish, contrasting with southern freshwater baths."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-05-05",
+      "type": "mcq",
+      "prompt": "Excerpt: 'Professor Lin argues that bilingual children switch between languages not out of confusion, but to match the social context of their listener.' Stem: 'According to Professor Lin, bilingual children's language switching...' Which ending fits both grammar and meaning?",
+      "options": [
+        "...reflects sensitivity to who they are speaking with.",
+        "...indicates confusion between two grammatical systems.",
+        "...occurs only when adults prompt them to translate.",
+        "...to adapt to the listener's social background."
+      ],
+      "answer": "...reflects sensitivity to who they are speaking with.",
+      "explanation": "'Reflects sensitivity to who they are speaking with' supplies the required finite verb ('reflects') and accurately paraphrases 'to match the social context of their listener'. '...to adapt...' lacks a main verb, and '...indicates confusion' directly contradicts 'not out of confusion'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · combined grammar and polarity check",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Combined syntactic and semantic verification reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against finite verb and 'not out of confusion'."
+        },
+        "explanation": "Option A is both grammatically complete and faithful to Lin's claim."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Hacker IELTS READING.pdf; locator=Matching sentence endings syntax and paraphrase rules used as pedagogical reference only. All explanations, excerpts, MCQs, and answer keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Clause-fit and misattribution checks used as pedagogical reference only. All explanations, excerpts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

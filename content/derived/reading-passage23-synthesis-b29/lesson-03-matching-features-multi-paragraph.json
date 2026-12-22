@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-syn-29-03",
+  "title": "Reading Passage 2 & 3: Matching Features When Names Appear in Multiple Paragraphs",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Resolving Matching Features items accurately when researchers, institutions, or regions are cited across multiple non-adjacent paragraphs",
+  "objectives": [
+    "Collect every occurrence of a named researcher or entity across the passage rather than stopping at the first mention.",
+    "Distinguish what a researcher actually claimed from what another scholar says while critiquing or extending their work.",
+    "Use an entity-claim matrix to resolve overlapping names under Passage 2 and Passage 3 time pressure."
+  ],
+  "concepts": [
+    {
+      "name": "The first-mention trap in Matching Features",
+      "explanation": "In Passage 2 and Passage 3, a researcher's surname often appears in Paragraph B to introduce a baseline theory and again in Paragraph E where they revise or qualify their stance. Stopping at Paragraph B causes candidates to miss the tested claim—or misattribute a rival's rebuttal.",
+      "examples": [
+        "Paragraph B: 'Dr. Lin first proposed in 2012 that...' | Paragraph E: 'Lin later conceded that coastal salinity altered her initial projections.'"
+      ]
+    },
+    {
+      "name": "Attribution inside reported speech and critiques",
+      "explanation": "Passages frequently embed one researcher's name inside another researcher's critique ('Unlike Patel, Okafor argues that...'). Always check whose grammatical subject governs the verb of the claim.",
+      "examples": [
+        "'While Alvarez demonstrated early tool wear, it was Sato who linked those micro-striations to bone processing.' -> Linking striations to bone processing belongs to Sato, not Alvarez."
+      ]
+    },
+    {
+      "name": "Mapping entities before answering",
+      "explanation": "Because Matching Features items are not ordered sequentially in the text, scanning once to bracket all mentions of each listed name (A, B, C, D) lets you compare claims side by side instead of re-reading the entire passage for every question.",
+      "examples": [
+        "Tagging margins with initials (e.g., L, P, O) ensures late-passage concessions or follow-up studies are never overlooked."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain why Matching Features answers do not follow paragraph order in IELTS Reading."},
+    {"type": "teach", "minutes": 6, "instruction": "Review how contrasting linkers ('Unlike X, Y argues') shift attribution between two names in one sentence."},
+    {"type": "guided", "minutes": 6, "instruction": "Trace a researcher's name across two separated paragraphs to see how their position evolves."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs resolving multi-paragraph attribution problems."},
+    {"type": "review", "minutes": 3, "instruction": "For any error, highlight the exact grammatical subject and reporting verb."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-syn-29-03-01",
+      "type": "mcq",
+      "prompt": "Read the two excerpts: [Para B] 'Historian Clara Mendez initially attributed the port's 14th-century decline to silting.' [Para E] 'Drawing on newly digitized customs ledgers, Mendez later concluded that shifting overland trade routes outweighed harbor sedimentation.' Which claim should be matched to Mendez's final position?",
+      "options": [
+        "Reconfigured land-based commerce was more decisive than harbor silting.",
+        "Harbor sedimentation remained the sole cause of the port's decline.",
+        "Digitized customs ledgers failed to explain 14th-century trade patterns.",
+        "Overland routes collapsed before the harbor began to silt up."
+      ],
+      "answer": "Reconfigured land-based commerce was more decisive than harbor silting.",
+      "explanation": "Paragraph E updates Mendez's stance ('later concluded'), stating that shifting overland trade routes outweighed sedimentation.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · multi-paragraph stance update",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching Features multi-mention strategy reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Paragraph E update."
+        },
+        "explanation": "Paragraph E revises the earlier Paragraph B hypothesis."
+      }
+    },
+    {
+      "id": "rdg-syn-29-03-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Although Dr. Novak maintained that sleep spindles solely consolidate motor skills, Dr. Haddad's team—using Novak's own EEG dataset—demonstrated that spindles also predict overnight vocabulary retention.' Who demonstrated a link between sleep spindles and vocabulary retention?",
+      "options": [
+        "Dr. Haddad's team",
+        "Dr. Novak",
+        "Both Dr. Novak and Dr. Haddad jointly",
+        "Neither researcher; the dataset was inconclusive"
+      ],
+      "answer": "Dr. Haddad's team",
+      "explanation": "Even though Dr. Novak's dataset was used, the grammatical subject of 'demonstrated that spindles also predict overnight vocabulary retention' is 'Dr. Haddad's team'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · attribution inside contrastive clause",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Matching people to claims and avoiding name-proximity traps reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against grammatical subject."
+        },
+        "explanation": "Haddad's team made the vocabulary finding using Novak's dataset."
+      }
+    },
+    {
+      "id": "rdg-syn-29-03-03",
+      "type": "mcq",
+      "prompt": "In a Passage 3 article, 'Professor Chen' is cited in Paragraph A for inventing a glacier-coring drill, in Paragraph C for warning that meltwater skews ice-core bubbles, and in Paragraph F for endorsing satellite gravimetry. If a Matching Features item asks 'Who identified a methodological flaw in analyzing trapped gas samples?', which paragraph resolves the item?",
+      "options": [
+        "Paragraph C, where Chen warns that meltwater distorts ice-core bubbles",
+        "Paragraph A, where Chen invents the glacier-coring drill",
+        "Paragraph F, where Chen endorses satellite gravimetry",
+        "None of the paragraphs, because Chen is not a climatologist"
+      ],
+      "answer": "Paragraph C, where Chen warns that meltwater distorts ice-core bubbles",
+      "explanation": "'Skews ice-core bubbles' paraphrases 'a methodological flaw in analyzing trapped gas samples'. Checking all occurrences of Chen locates the exact match in Paragraph C.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · scanning all occurrences of a name",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Non-sequential matching across paragraphs reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against paragraph-level paraphrase."
+        },
+        "explanation": "Meltwater skewing ice-core bubbles directly matches trapped-gas analysis flaw."
+      }
+    },
+    {
+      "id": "rdg-syn-29-03-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: [Para C] 'Sociologist R. Bose argued that remote work weakens spontaneous mentorship.' [Para F] 'Reviewing Bose's 2018 survey, K. Lindqvist noted that the sample excluded engineering firms, though Lindqvist agreed that junior staff received fewer informal check-ins.' Which statement is true of Lindqvist?",
+      "options": [
+        "Lindqvist critiqued Bose's sample scope while endorsing the finding on junior check-ins.",
+        "Lindqvist rejected every aspect of Bose's 2018 survey.",
+        "Lindqvist conducted the original 2018 survey on engineering firms.",
+        "Lindqvist argued that remote work strengthens spontaneous mentorship."
+      ],
+      "answer": "Lindqvist critiqued Bose's sample scope while endorsing the finding on junior check-ins.",
+      "explanation": "Lindqvist both pointed out a limitation ('excluded engineering firms') and agreed with part of the result ('junior staff received fewer informal check-ins').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · partial agreement across researchers",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Nuanced agreement/disagreement attribution reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against dual-clause attribution."
+        },
+        "explanation": "Lindqvist combined a methodological critique with partial agreement."
+      }
+    },
+    {
+      "id": "rdg-syn-29-03-05",
+      "type": "mcq",
+      "prompt": "When three researchers (A, B, C) each appear in four different paragraphs of a Passage 3 text, what is the most reliable workflow to avoid misattribution?",
+      "options": [
+        "Mark every occurrence of A, B, and C first, then match each question against all marked lines for that name.",
+        "Read only the first mention of each name and infer their later views from the conclusion.",
+        "Match questions in numerical order by assuming Paragraph 1 corresponds to Question 1.",
+        "Eliminate any name that appears in more than one paragraph."
+      ],
+      "answer": "Mark every occurrence of A, B, and C first, then match each question against all marked lines for that name.",
+      "explanation": "Matching Features items are unordered and frequently test late-passage revisions or secondary citations; bracketing all mentions first prevents first-mention traps.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features workflow",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Time-efficient Matching Features scanning workflow reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against IELTS Matching Features best practice."
+        },
+        "explanation": "Bracketing all name occurrences ensures complete evidence before matching."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Matching Features multi-paragraph attribution reference only.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Researcher claim attribution and partial agreement reference only. All excerpts, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

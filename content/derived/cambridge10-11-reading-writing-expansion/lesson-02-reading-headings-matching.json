@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cam1011-rw-exp-02",
+  "title": "Reading: Paragraph Headings and Information Matching",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Selecting global paragraph headings over minor details and matching statements to paragraphs via conceptual paraphrase",
+  "objectives": [
+    "Distinguish a paragraph's central unifying purpose from a single illustrative example or statistic.",
+    "Track discourse pivots ('however', 'yet', 'by contrast') to avoid choosing a heading that only fits the first sentence.",
+    "Match paragraph-information statements using abstract nouns and paraphrases rather than exact word-spotting."
+  ],
+  "concepts": [
+    {
+      "name": "Global Heading vs. Local Detail Trap",
+      "explanation": "A strong heading summarizes what the entire paragraph does (e.g., explaining a mechanism, comparing two theories, or outlining a drawback). Distractor headings often lift a striking noun from one sentence—such as a specific animal, year, or city—that only serves as a brief example.",
+      "examples": [
+        "If a paragraph discusses three ways cities cool pavements and mentions Phoenix in one sentence, 'A successful cooling project in Phoenix' is too narrow; 'Practical methods for lowering urban surface temperatures' captures the whole paragraph."
+      ]
+    },
+    {
+      "name": "Mid-Paragraph Contrast Pivots",
+      "explanation": "Academic paragraphs frequently open with a familiar assumption or historical background in sentence 1, then pivot in sentence 2 or 3 with 'However', 'Yet', or 'In practice'. The real main idea usually sits after the pivot.",
+      "examples": [
+        "Sentence 1: 'Early wind turbines were praised as silent.' Sentence 2: 'However, gearboxes inside larger models generated low-frequency hums that triggered complaints.' -> The heading focuses on unexpected noise problems, not quiet operation."
+      ]
+    },
+    {
+      "name": "Paraphrased Information Matching",
+      "explanation": "Matching-information questions ask which paragraph contains a specific type of content (e.g., 'a reference to a failed commercial launch' or 'a comparison of two measurement methods'). Look for functional paraphrases ('did not attract buyers' = 'failed commercial launch') rather than repeated words.",
+      "examples": [
+        "Statement: 'an explanation of why a survey method produced skewed data' -> Look for words like 'respondents', 'self-reported', 'overestimated', or 'bias' rather than the exact phrase 'skewed data'."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain why reading only the first sentence of a paragraph can lead to choosing the wrong heading."},
+    {"type": "teach", "minutes": 6, "instruction": "Review the difference between an illustrative detail and a paragraph's unifying function."},
+    {"type": "guided", "minutes": 6, "instruction": "Map abstract stem phrases (like 'financial obstacle' or 'unexpected benefit') to concrete paragraph paraphrases."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on paragraph headings and matching-information strategy."},
+    {"type": "review", "minutes": 3, "instruction": "Check that your chosen heading covers at least two-thirds of the paragraph rather than one isolated example."}
+  ],
+  "exercises": [
+    {
+      "id": "cam1011-rw-02-01",
+      "type": "mcq",
+      "prompt": "Read the paragraph: 'For decades, marine biologists assumed deep-sea sponges fed solely by filtering drifting bacteria. Recent submersible footage, however, has revealed carnivorous species that trap tiny crustaceans on hooked spicules and digest them over several days. This discovery has forced researchers to revise estimates of how much organic carbon circulates on the ocean floor.' Which heading best fits the whole paragraph?",
+      "options": [
+        "Evidence that overturns a long-held view of sponge feeding",
+        "The anatomy of hooked spicules in shallow-water reefs",
+        "Why submersible cameras fail at extreme ocean depths",
+        "A comparison of crustacean diets in polar waters"
+      ],
+      "answer": "Evidence that overturns a long-held view of sponge feeding",
+      "explanation": "The paragraph opens with an old assumption ('assumed deep-sea sponges fed solely...'), pivots with 'however' to new footage of carnivorous sponges, and concludes with its broader scientific impact. Only the first option captures this full arc.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Headings (Contrast Pivot)",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-d22175c8096e482e",
+          "title": "Cambridge-IELTS-10-Ebook.pdf",
+          "locator": "Academic Reading Matching Headings strategy reference (Cambridge 10 Academic); original paragraph and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against global-heading selection rules."
+        },
+        "explanation": "The heading must reflect the post-pivot finding and its significance, not a minor detail."
+      }
+    },
+    {
+      "id": "cam1011-rw-02-02",
+      "type": "mcq",
+      "prompt": "Read the paragraph: 'When the city installed smart traffic signals along Oak Avenue, planners expected commute times to drop by 15 percent. Instead, drivers diverted from parallel side streets onto the upgraded avenue, restoring peak-hour congestion within six weeks. Similar rebound effects have been documented after highway widenings in Leeds and Toronto.' Which heading is the best match?",
+      "options": [
+        "How increased road capacity can attract extra traffic",
+        "A breakdown of software bugs in smart traffic signals",
+        "Public protests against road widening in Toronto",
+        "Why side-street residents demanded lower speed limits"
+      ],
+      "answer": "How increased road capacity can attract extra traffic",
+      "explanation": "Oak Avenue, Leeds, and Toronto are examples illustrating one general phenomenon: induced demand / rebound congestion when road efficiency improves. The other options invent details or focus narrowly on one city.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Headings (Example vs. Main Idea)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "title": "Cambridge-IELTS-11-Academic.pdf",
+          "locator": "Academic Reading Matching Headings main-idea reference (Cambridge 11 Academic); original paragraph and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against example-vs-principle distinction."
+        },
+        "explanation": "Named cities here serve as examples of a broader traffic principle."
+      }
+    },
+    {
+      "id": "cam1011-rw-02-03",
+      "type": "mcq",
+      "prompt": "You are solving a Matching Information task and need to find 'a reason why an earlier preservation technique proved impractical at scale'. Which paragraph excerpt matches this requirement?",
+      "options": [
+        "Coating each manuscript page in beeswax protected the ink from humidity, yet the four-hour drying cycle per sheet made the method far too slow for national archives holding millions of records.",
+        "National archives currently digitize roughly 12,000 fragile pages per month using overhead cold-light scanners.",
+        "Historians debated whether parchment or rag paper survived longer in unheated monastery cellars.",
+        "Several European libraries now share a common set of humidity guidelines for rare-book vaults."
+      ],
+      "answer": "Coating each manuscript page in beeswax protected the ink from humidity, yet the four-hour drying cycle per sheet made the method far too slow for national archives holding millions of records.",
+      "explanation": "The beeswax coating is an earlier preservation technique, and 'four-hour drying cycle per sheet made the method far too slow for... millions of records' directly paraphrases why it was impractical at scale.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Paragraph Information",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-d22175c8096e482e",
+          "title": "Cambridge-IELTS-10-Ebook.pdf",
+          "locator": "Academic Reading Matching Information paraphrase reference (Cambridge 10 Academic); original excerpts and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against functional paraphrase matching."
+        },
+        "explanation": "Look for cause + scale constraint ('too slow for... millions of records')."
+      }
+    },
+    {
+      "id": "cam1011-rw-02-04",
+      "type": "mcq",
+      "prompt": "Read the paragraph: 'Although the 1974 tidal barrage generated steady electricity, silt accumulated behind the gates faster than engineers had modeled. Dredging the channel twice a year consumed nearly a third of the plant's operating budget, prompting neighboring municipalities to cancel two similar proposals.' Why is 'The environmental benefits of tidal power' a weak heading for this paragraph?",
+      "options": [
+        "The paragraph focuses on unexpected maintenance costs and canceled projects rather than environmental benefits.",
+        "The paragraph is exclusively about solar power rather than tidal energy.",
+        "The paragraph never mentions electricity generation.",
+        "The heading is too specific because it names 1974."
+      ],
+      "answer": "The paragraph focuses on unexpected maintenance costs and canceled projects rather than environmental benefits.",
+      "explanation": "Even though 'tidal barrage' and 'electricity' appear, the paragraph's core topic is silt buildup, expensive dredging, and project cancellations—not environmental benefits.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Eliminating Off-Focus Headings",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "title": "Cambridge-IELTS-11-Academic.pdf",
+          "locator": "Academic Reading Matching Headings distractor-elimination reference (Cambridge 11 Academic); original paragraph and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against topic-vs-keyword matching."
+        },
+        "explanation": "Keyword overlap ('tidal') without thematic alignment is a classic heading trap."
+      }
+    },
+    {
+      "id": "cam1011-rw-02-05",
+      "type": "mcq",
+      "prompt": "A Matching Information question asks you to locate 'a reference to an accidental finding that redirected a research team's work'. Which sentence is the strongest match?",
+      "options": [
+        "While calibrating sensors for salt levels, technicians noticed unexpected fluorescent algae glowing near the intake valve, prompting the lab to launch a three-year bioluminescence study.",
+        "The research team submitted its annual budget request to the marine council three weeks ahead of schedule.",
+        "Previous studies had already cataloged forty species of shallow-water kelp along the northern bay.",
+        "To test water clarity, the technicians lowered a weighted white disc every morning at 9 a.m."
+      ],
+      "answer": "While calibrating sensors for salt levels, technicians noticed unexpected fluorescent algae glowing near the intake valve, prompting the lab to launch a three-year bioluminescence study.",
+      "explanation": "'While calibrating sensors for salt levels, technicians noticed unexpected...' expresses an accidental finding, and 'prompting the lab to launch a three-year bioluminescence study' paraphrases redirecting the team's work.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Abstract Stem Paraphrasing",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-d22175c8096e482e",
+          "title": "Cambridge-IELTS-10-Ebook.pdf",
+          "locator": "Academic Reading Matching Information reference (Cambridge 10 Academic); original sentences and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against paraphrase correspondence."
+        },
+        "explanation": "Both parts of the stem ('accidental finding' + 'redirected work') must be present in the match."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-d22175c8096e482e", "src-9c0de2efd4c7d4dc"],
+    "locators": [
+      "sourceId=src-d22175c8096e482e; sha256=0aeed1819673c6eedf6dcf77ab4e82ae097af17310b40b5ac0c64421d0f824f6; file=Cambridge-IELTS-10-Ebook.pdf; locator=Academic Reading Matching Headings and Matching Information strategy reference only.",
+      "sourceId=src-9c0de2efd4c7d4dc; sha256=2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f; file=Cambridge-IELTS-11-Academic.pdf; locator=Academic Reading Matching Headings and Matching Information strategy reference only. All excerpts, items, and explanations are 100% original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

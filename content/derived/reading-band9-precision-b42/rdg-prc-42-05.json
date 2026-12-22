@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-prc-42-05",
+  "title": "Reading Precision: Flowchart & Table Completion Across Non-Sequential Paragraphs",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Locating and extracting exact word-limit answers for flowcharts and tables when passage paragraphs present stages or categories out of order",
+  "objectives": [
+    "Anchor each flowchart box or table cell using process-stage nouns, chronological markers, or row/column headers rather than assuming paragraph order matches diagram order.",
+    "Track backward references ('Prior to this step', 'Earlier in the cycle', 'Unlike the preceding method') that place a late-paragraph detail into an early flowchart box.",
+    "Respect IELTS word-limit and grammatical-slot constraints when selecting exact words from the text."
+  ],
+  "concepts": [
+    {
+      "name": "Why flowcharts and tables break sequential order",
+      "explanation": "In academic passages, a writer may introduce the final outcome first ('Modern recycling plants sort polymers optically, a step that only works because bales have already been washed in caustic baths') or group a table's rows by theme while the passage discusses them chronologically. Never assume Box 2 is in Paragraph B after Box 1.",
+      "examples": [
+        "Text: 'Before entering the kiln, the clay slips pass through magnetic screens to trap iron filings.' -> Even if mentioned in Paragraph C, 'magnetic screens' belongs in the pre-kiln stage."
+      ]
+    },
+    {
+      "name": "Row/column cross-anchoring in tables",
+      "explanation": "Every table cell sits at the intersection of two axes (e.g., Material × Limitation, or Period × Primary Use). Scan for the row entity first, then verify the column attribute in the surrounding lines so you do not copy a value from the wrong column or a neighbouring species/period.",
+      "examples": [
+        "If Row = 'Oak' and Column = 'Main drawback', reject 'slow drying' if the passage assigns 'slow drying' to 'Beech'."
+      ]
+    },
+    {
+      "name": "Exact-word and word-limit discipline",
+      "explanation": "When a task specifies 'ONE WORD ONLY' or 'NO MORE THAN TWO WORDS', check both the grammatical role of the blank (noun, adjective + noun, passive participle) and the exact spelling in the passage. Never alter singular/plural endings unless the prompt allows it, and avoid repeating words already printed around the blank.",
+      "examples": [
+        "Prompt: 'heated in a ___' -> if the text says 'heated inside a rotary furnace', 'rotary furnace' fits 'NO MORE THAN TWO WORDS', whereas 'a rotary furnace' exceeds the word limit and repeats 'a'."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three temporal phrases ('prior to', 'having been...', 'at the outset') that signal an earlier stage described later in a text."},
+    {"type": "teach", "minutes": 6, "instruction": "Review how to map table row and column headers to passage anchors before reading for the missing word."},
+    {"type": "guided", "minutes": 6, "instruction": "Reorder a three-sentence non-sequential process description into chronological stages and identify the exact noun for Stage 1."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on non-sequential flowchart and table completion."},
+    {"type": "review", "minutes": 3, "instruction": "Check that every selected answer obeys the stated word limit and fits the blank's grammar without duplicating printed words."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-prc-42-05-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt:\n'Paragraph B: Once the fermented cacao beans have been dried on raised bamboo mats, they are bagged for export. Yet that crisp snap at the end of drying depends on an earlier step: immediately after pods are split open, the wet pulp must rest in perforated cedar boxes for five days so natural yeasts can break down the bitter sugars.'\n\nFlowchart (ONE WORD ONLY per gap):\nStage 1: Split pods -> place wet pulp in perforated [  1  ] boxes for 5 days.\nStage 2: Dry fermented beans on bamboo mats -> bag for export.\n\nWhich exact word from the passage correctly fills [ 1 ]?",
+      "options": [
+        "cedar",
+        "bamboo",
+        "perforated",
+        "fermented"
+      ],
+      "answer": "cedar",
+      "explanation": "Stage 1 corresponds to the earlier step introduced by 'depends on an earlier step': 'immediately after pods are split open, the wet pulp must rest in perforated cedar boxes'. Because 'perforated' and 'boxes' are already printed in the flowchart, 'cedar' is the exact ONE WORD ONLY answer.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Flowchart · non-sequential early stage",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Flowchart completion and chronological markers; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'perforated cedar boxes'."
+        },
+        "explanation": "Locates Stage 1 after a backward chronological cue ('depends on an earlier step')."
+      }
+    },
+    {
+      "id": "rdg-prc-42-05-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt:\n'Paragraph A: Acoustic engineers now coat auditorium ceilings with porous plaster to damp echoes. Paragraph C: Before that final plaster coat is sprayed, however, steel ceiling trusses must be wrapped in mineral wool, because bare girders conduct low-frequency rumble from the subway below.'\n\nFlowchart (NO MORE THAN TWO WORDS):\nStep 1: Wrap steel trusses in [  1  ]. -> Step 2: Spray porous plaster onto ceiling.\n\nWhich answer obeys the word limit and matches the passage?",
+      "options": [
+        "mineral wool",
+        "bare girders",
+        "porous plaster",
+        "mineral wool insulation"
+      ],
+      "answer": "mineral wool",
+      "explanation": "Paragraph C describes Step 1 ('Before that final plaster coat is sprayed... wrapped in mineral wool'). 'mineral wool' is two words and fits the blank; 'mineral wool insulation' is three words and adds a word not in the text.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Flowchart · cross-paragraph backward cue",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Process-diagram completion across non-adjacent paragraphs; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'wrapped in mineral wool' and 2-word limit."
+        },
+        "explanation": "Uses 'Before that final plaster coat' to place a Paragraph C detail before Paragraph A's step."
+      }
+    },
+    {
+      "id": "rdg-prc-42-05-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt:\n'Paragraph B: Nineteenth-century bridge builders prized cast iron for its compressive strength, yet its brittleness under sudden tension caused several viaduct collapses. Paragraph D: Wrought iron, by contrast, resisted bending far better, though blacksmiths could only produce it in relatively small batches.'\n\nTable (ONE WORD ONLY):\nMaterial: Cast iron | Advantage: compressive strength | Main drawback: [  1  ]\nMaterial: Wrought iron | Advantage: resists bending | Main drawback: small-batch output\n\nWhich exact word from the passage fills [ 1 ]?",
+      "options": [
+        "brittleness",
+        "tension",
+        "collapses",
+        "batches"
+      ],
+      "answer": "brittleness",
+      "explanation": "The row is 'Cast iron' and the column is 'Main drawback'. Paragraph B states that 'its brittleness under sudden tension caused several viaduct collapses'. 'brittleness' is the exact singular noun naming the drawback.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Table Completion · row-column axis precision",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Table completion using row/column anchors; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Cast iron drawback in Paragraph B."
+        },
+        "explanation": "Matches the Cast iron / Main drawback intersection without drifting to Wrought iron or consequences."
+      }
+    },
+    {
+      "id": "rdg-prc-42-05-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt:\n'Paragraph A: In the 1960s, deep-sea coring ships relied on steel cables that snapped under their own weight past four thousand metres. Paragraph C: Today's vessels lower synthetic aramid tethers, which remain buoyant in seawater—a leap made possible only after 1970s textile labs perfected high-modulus polymer spinning.'\n\nTable (ONE WORD ONLY):\n1960s cable: steel | Limitation: snapped under own weight\n1970s breakthrough: [  1  ] spinning | Enabled modern aramid tethers\nCurrent tether: aramid | Property: buoyant in seawater\n\nWhich exact word fills [ 1 ]?",
+      "options": [
+        "polymer",
+        "aramid",
+        "steel",
+        "textile"
+      ],
+      "answer": "polymer",
+      "explanation": "The 1970s breakthrough appears in Paragraph C: '1970s textile labs perfected high-modulus polymer spinning'. Since 'spinning' is printed after the blank, 'polymer' is the exact ONE WORD ONLY noun modifier.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Table Completion · reverse-chronology extraction",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Extracting exact words from non-chronological table references; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'high-modulus polymer spinning'."
+        },
+        "explanation": "Extracts the 1970s prerequisite embedded inside a paragraph about current vessels."
+      }
+    },
+    {
+      "id": "rdg-prc-42-05-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt:\n'Paragraph B: Museum textile curators store medieval tapestries rolled around acid-free tubes rather than folded, because creases sever brittle woollen threads. Paragraph D: Prior to rolling, however, each tapestry is vacuumed through a fine nylon mesh so loose dust does not abrade the weave during storage.'\n\nFlowchart (NO MORE THAN TWO WORDS):\nStep 1: Clean tapestry using a [  1  ]. -> Step 2: Roll around acid-free tubes (never fold).\n\nWhich answer is both accurate and within the word limit?",
+      "options": [
+        "nylon mesh",
+        "fine nylon mesh",
+        "acid-free tubes",
+        "woollen threads"
+      ],
+      "answer": "nylon mesh",
+      "explanation": "Paragraph D ('Prior to rolling') gives Step 1: 'vacuumed through a fine nylon mesh'. 'fine nylon mesh' is three words and exceeds NO MORE THAN TWO WORDS, whereas 'nylon mesh' is two words and fits 'using a [ 1 ]'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Flowchart · word-limit enforcement",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Word-limit checks and non-sequential process order; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'fine nylon mesh' and 2-word cap."
+        },
+        "explanation": "Combines backward-cue ordering with strict two-word limit enforcement."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Flowchart and table completion across non-sequential paragraphs reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Process order and word-limit rules reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

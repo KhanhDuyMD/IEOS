@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-ssc-26-01",
+  "title": "Reading: Keyword Anchoring & Synonym-Chain Scanning",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Locating target passage regions rapidly using unparaphrasable anchor words and tracking multi-step synonym chains across sentences",
+  "objectives": [
+    "Prioritize unparaphrasable anchors (proper nouns, dates, numbers, and technical terms) over generic topic nouns when scanning.",
+    "Trace synonym chains and grammatical shifts (e.g., verb to nominalized noun phrase) between question stems and passage sentences.",
+    "Avoid distractor paragraphs that repeat a surface keyword from the question without matching the core relationship."
+  ],
+  "concepts": [
+    {
+      "name": "Anchor hierarchy: hard anchors vs. soft keywords",
+      "explanation": "Not all words in an IELTS Reading question are equally useful for scanning. Hard anchors—names, places, dates, percentages, and rare technical terms—rarely paraphrase and visually stand out in a block of text. Soft keywords—common nouns like 'problem', 'method', or 'increase'—almost always appear in paraphrased form, so scanning for them verbatim wastes time or traps you in a distractor.",
+      "examples": [
+        "Question: 'Why did Dr. Sato's 2018 coral survey encounter delays?' -> Scan for 'Sato' and '2018' (hard anchors), then read carefully for paraphrases of 'encounter delays' (e.g., 'was postponed', 'halted by severe weather').",
+        "Trap: Another paragraph mentions 'coral survey' and 'delays' in 2012, but lacks the 'Sato / 2018' anchor."
+      ]
+    },
+    {
+      "name": "Tracking synonym chains and part-of-speech shifts",
+      "explanation": "IELTS Reading tests comprehension through paraphrase chains that change both vocabulary and grammar. A question verb ('prevented') may map to a passage noun ('a barrier to'), a negative adjective ('unable to'), or a cause-effect connector. Identifying the semantic core of the question before scanning lets you recognize equivalent meanings across word classes.",
+      "examples": [
+        "Question: 'reduced agricultural output' -> Passage: 'crop yields declined sharply'.",
+        "Question: 'financial incentives' -> Passage: 'tax rebates and subsidies'."
+      ]
+    },
+    {
+      "name": "Scanning with a verification window",
+      "explanation": "Once your eye lands on an anchor, stop scanning and read a two-to-three-sentence verification window: the sentence containing the anchor plus the sentences immediately before and after it. Pronouns ('this', 'such measures', 'the former') frequently link the anchor back to the actual answer.",
+      "examples": [
+        "Anchor sentence: 'The Gothenburg trial ended in 2021.' Previous sentence: 'Municipal planners funded the scheme to cut peak-hour congestion.' -> The purpose lies in the preceding sentence."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three types of hard anchors that resist paraphrasing in IELTS Academic passages."},
+    {"type": "teach", "minutes": 6, "instruction": "Study how IELTS items pair a hard anchor with a paraphrased predicate across adjacent sentences."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice predicting two possible paraphrases for a question's key verb before looking at a sample excerpt."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on anchor selection, synonym chains, and distractor avoidance."},
+    {"type": "review", "minutes": 3, "instruction": "Note which distractors relied on verbatim word matching rather than meaning equivalence."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-ssc-26-01-01",
+      "type": "mcq",
+      "prompt": "You are scanning a 900-word passage on renewable energy to answer: 'What unexpected drawback did the 2019 Orkney tidal turbine project face?' Which scanning target should you look for FIRST?",
+      "options": [
+        "2019 and Orkney",
+        "unexpected and drawback",
+        "renewable and energy",
+        "project and face"
+      ],
+      "answer": "2019 and Orkney",
+      "explanation": "'2019' (a specific year) and 'Orkney' (a capitalized proper noun) are hard anchors that will not be paraphrased and stand out visually in dense prose. Words like 'unexpected', 'drawback', and 'project' are soft keywords likely to be paraphrased.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · hard anchor selection",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Scanning and locating information skills reference only. Prompt, excerpt, and options are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key based on unparaphrasable anchor priority."
+        },
+        "explanation": "Capitalized proper nouns and numbers are the fastest, most reliable scanning anchors."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-01-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Early vertical farms struggled with high electricity bills for artificial lighting. In response, engineers in Kyoto introduced reflective wall coatings that cut power consumption by nearly a third.' Which phrase in the excerpt forms a synonym chain with 'lowered energy demand'?",
+      "options": [
+        "cut power consumption",
+        "struggled with high electricity bills",
+        "introduced reflective wall coatings",
+        "early vertical farms"
+      ],
+      "answer": "cut power consumption",
+      "explanation": "'Cut' maps to 'lowered' (verb-to-verb synonym), and 'power consumption' maps to 'energy demand' (noun-phrase paraphrase).",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · synonym-chain mapping",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Paraphrase and synonym-matching techniques reference only. Excerpt and options are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against lexical equivalence."
+        },
+        "explanation": "'Cut power consumption' directly paraphrases 'lowered energy demand'."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-01-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Paragraph A: In 1998, marine biologist Elena Ortiz noted that parrotfish populations were declining near industrial ports. Paragraph B: Follow-up acoustic surveys conducted by Ortiz in 2004 revealed that boat engine noise disrupted fish feeding patterns, though port dredging had already ceased.' Question: 'What factor did Ortiz's 2004 research identify as harmful to parrotfish?' Which detail is a distractor?",
+      "options": [
+        "port dredging",
+        "boat engine noise",
+        "disrupted feeding patterns",
+        "acoustic surveys"
+      ],
+      "answer": "port dredging",
+      "explanation": "While 'port dredging' appears in the 2004 sentence, the text states it 'had already ceased', whereas 'boat engine noise' is explicitly identified as the factor that 'disrupted fish feeding patterns'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · distractor elimination near anchor",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Distractor analysis around keyword anchors reference only. Excerpt and options are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against causal clause in excerpt."
+        },
+        "explanation": "Port dredging had already stopped; boat engine noise was the active harmful factor."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-01-04",
+      "type": "mcq",
+      "prompt": "A question asks: 'The author suggests that public skepticism toward automated diagnosis stems from a lack of transparency.' Which passage sentence best matches this through a part-of-speech shift?",
+      "options": [
+        "Patients often distrust algorithmic screening because clinics rarely explain how the software reaches its conclusions.",
+        "Automated diagnostic tools have become more transparent over the past decade, reducing public concern.",
+        "Medical staff welcomed automated diagnosis, even though patients were unfamiliar with the term.",
+        "Clinics must publish annual transparency reports before purchasing any diagnostic hardware."
+      ],
+      "answer": "Patients often distrust algorithmic screening because clinics rarely explain how the software reaches its conclusions.",
+      "explanation": "'Public skepticism' shifts to 'Patients often distrust'; 'automated diagnosis' becomes 'algorithmic screening'; 'stems from' maps to 'because'; and 'a lack of transparency' shifts to the verb clause 'rarely explain how the software reaches its conclusions'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · grammatical paraphrase chains",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Paraphrase recognition across word classes reference only. Prompt and options are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against semantic and causal equivalence."
+        },
+        "explanation": "Option A preserves the exact causal relationship while shifting noun phrases into clauses."
+      }
+    },
+    {
+      "id": "rdg-ssc-26-01-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Unlike nineteenth-century railway bridges, which relied on cast-iron arches, the 1932 Viaduct of Saint-Nazaire employed prestressed concrete girders. This innovation allowed longer spans without intermediate piers.' Why is a two-sentence verification window essential to answer 'What advantage did the 1932 design achieve?'",
+      "options": [
+        "The anchor '1932' is in the first sentence, while the advantage ('longer spans without intermediate piers') is introduced in the next sentence via 'This innovation'.",
+        "The first sentence contains a contradiction that is corrected in the third paragraph.",
+        "The word 'advantage' only appears in the passage title, not in the body text.",
+        "Cast-iron arches are also described as an innovation in the second sentence."
+      ],
+      "answer": "The anchor '1932' is in the first sentence, while the advantage ('longer spans without intermediate piers') is introduced in the next sentence via 'This innovation'.",
+      "explanation": "Scanning for '1932' lands on the first sentence, which only names the material ('prestressed concrete girders'). The actual advantage appears in the following sentence, linked by the anaphoric reference 'This innovation'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · anaphoric reference across verification window",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Scanning and reading surrounding context reference only. Excerpt and options are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key based on cross-sentence pronoun/noun-phrase cohesion."
+        },
+        "explanation": "The answer sits in the sentence after the anchor, connected by 'This innovation'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Hacker IELTS READING.pdf; locator=Scanning, keyword anchoring, and paraphrase-chain concepts used as pedagogical reference only. All explanations, excerpts, MCQs, and answer keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Scanning and synonym-recognition strategies used as pedagogical reference only. All explanations, excerpts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

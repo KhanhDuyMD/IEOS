@@ -2,8 +2,8 @@ import { randomUUID } from 'node:crypto';
 import type { PrismaClient } from '@prisma/client';
 import { ZodError } from 'zod';
 import { createProvider, type ModelProvider } from '@ielts/ai-core';
-import { speakingAssessmentSchema, writingAssessmentSchema, type SpeakingAssessment, type WritingAssessment, type WritingComparison } from '@ielts/shared';
-import { calculateOverallBand, compareWritingAssessments, detectWritingErrors, updateErrorMastery, updateEstimatedBand } from '@ielts/core';
+import { speakingAssessmentSchema, speakingFluencyMetricsSchema, writingAssessmentSchema, type SpeakingAssessment, type WritingAssessment, type WritingComparison } from '@ielts/shared';
+import { calculateOverallBand, compareWritingAssessments, detectWritingErrors, updateErrorMastery, updateEstimatedBand, type SpeakingFluencyMetrics } from '@ielts/core';
 import { config } from './config';
 import { recordAgentRun } from './agent-log';
 import { logger } from './logger';
@@ -18,6 +18,7 @@ export type SpeakingAssessmentInput = {
   prompt?: string;
   sessionId?: string;
   context?: Record<string, unknown>;
+  fluencyMetrics?: SpeakingFluencyMetrics;
 };
 
 export type SpeakingAssessmentResult = {
@@ -188,13 +189,66 @@ function speakingLogError(error: unknown): string {
   return error instanceof ZodError ? 'Speaking assessment schema validation failed' : 'Speaking assessment provider failed';
 }
 
+function resolveSpeakingFluencyMetrics(input: SpeakingAssessmentInput): SpeakingFluencyMetrics | undefined {
+  const candidate = input.fluencyMetrics ?? input.context?.fluencyMetrics;
+  if (candidate === undefined) return undefined;
+  const parsed = speakingFluencyMetricsSchema.safeParse(candidate);
+  return parsed.success ? parsed.data : undefined;
+}
+
+function formatFluencyPromptEvidence(metrics: SpeakingFluencyMetrics): string {
+  const signals = metrics.fluencySignals.length > 0 ? `\n- Signals: ${metrics.fluencySignals.join(' | ')}` : '';
+  return `\n\nMeasured acoustic fluency metrics (deterministic):\n- Words: ${metrics.wordCount}\n- Duration: ${metrics.durationSeconds}s\n- Pace: ${metrics.wordsPerMinute} WPM\n- Long pauses (>=1.2s): ${metrics.pauseCount} (longest ${metrics.longestPauseSeconds}s, pause ratio ${metrics.pauseRatio})\n- Fillers: ${metrics.fillerCount}${signals}`;
+}
+
+function appendUnique(base: readonly string[], additions: readonly string[]): string[] {
+  const result = [...base];
+  for (const item of additions) {
+    if (item && !result.includes(item)) {
+      result.push(item);
+    }
+  }
+  return result;
+}
+
+function buildFluencyTutorAdditions(metrics: SpeakingFluencyMetrics): { strengths: string[]; nextSteps: string[] } {
+  const strengths: string[] = [];
+  const nextSteps: string[] = [];
+
+  if (metrics.wordsPerMinute >= 100 && metrics.wordsPerMinute <= 175 && metrics.pauseCount < 3) {
+    strengths.push(`Measured pace is steady at ${metrics.wordsPerMinute} WPM (${metrics.pauseCount} long pauses >= 1.2s).`);
+  }
+  if (metrics.fillerCount === 0 && metrics.wordCount > 0) {
+    strengths.push('No filler words (um/uh/like/you know) detected in transcript.');
+  }
+
+  if (metrics.wordsPerMinute > 0 && metrics.wordsPerMinute < 100) {
+    nextSteps.push(`Increase speaking pace from ${metrics.wordsPerMinute} WPM toward 110-150 WPM by linking clauses smoothly.`);
+  } else if (metrics.wordsPerMinute > 175) {
+    nextSteps.push(`Moderate speaking pace from ${metrics.wordsPerMinute} WPM to keep articulation clear.`);
+  }
+
+  if (metrics.pauseCount >= 3 || metrics.pauseRatio >= 0.25) {
+    nextSteps.push(`Reduce long pauses (${metrics.pauseCount} pauses >= 1.2s, longest ${metrics.longestPauseSeconds}s) using short linking phrases.`);
+  }
+
+  if (metrics.fillerCount >= 4 || (metrics.wordCount > 0 && metrics.fillerCount / metrics.wordCount >= 0.08)) {
+    nextSteps.push(`Replace repeated fillers (${metrics.fillerCount} detected) with deliberate phrasing.`);
+  }
+
+  return { strengths, nextSteps };
+}
+
 export async function assessSpeakingTranscript(prisma: PrismaClient, input: SpeakingAssessmentInput): Promise<SpeakingAssessmentResult> {
   const provider = await providerFor(prisma);
+  const fluencyMetrics = resolveSpeakingFluencyMetrics(input);
   const context = {
     ...input.context,
     transcript: input.transcript,
     ...(input.prompt === undefined ? {} : { prompt: input.prompt }),
+    ...(fluencyMetrics === undefined ? {} : { fluencyMetrics }),
   };
+  const fluencyPromptEvidence = fluencyMetrics ? formatFluencyPromptEvidence(fluencyMetrics) : '';
   let lastError: unknown;
 
   for (let attempt = 0; attempt < 2; attempt += 1) {
@@ -206,7 +260,7 @@ export async function assessSpeakingTranscript(prisma: PrismaClient, input: Spea
         schema: speakingAssessmentSchema,
         messages: [
           { role: 'system', content: 'Give feedback on the learner transcript. Audio is unavailable: set overallBand, fluencyCoherence and pronunciation to null; do not infer pronunciation, pauses or acoustic fluency. Return only JSON with keys overallBand, fluencyCoherence, lexicalResource, grammaticalRangeAccuracy, pronunciation, confidence, strengths, priorityProblems, evidence, recommendedFocus. lexicalResource and grammaticalRangeAccuracy are provisional numbers from 0 to 9 in 0.5 steps; confidence is a number from 0 to 1; strengths, priorityProblems and recommendedFocus are arrays of short strings; evidence is an array of objects with criterion, excerpt and explanation strings. Limit each array to at most 3 items. Use only exact transcript excerpts.' },
-          { role: 'user', content: `${input.prompt ? `Prompt:\n${input.prompt}\n\n` : ''}Learner transcript:\n${input.transcript}` },
+          { role: 'user', content: `${input.prompt ? `Prompt:\n${input.prompt}\n\n` : ''}Learner transcript:\n${input.transcript}${fluencyPromptEvidence}` },
         ],
         context,
       }));
@@ -229,7 +283,14 @@ export async function assessSpeakingTranscript(prisma: PrismaClient, input: Spea
       });
       continue;
     }
-    assessment = { ...assessment, overallBand: null, fluencyCoherence: null, pronunciation: null };
+    assessment = {
+      ...assessment,
+      overallBand: null,
+      fluencyCoherence: null,
+      pronunciation: null,
+      ...(fluencyMetrics === undefined ? {} : { fluencyMetrics }),
+    };
+    const fluencyTutorAdditions = fluencyMetrics ? buildFluencyTutorAdditions(fluencyMetrics) : { strengths: [], nextSteps: [] };
     await recordAgentRun(prisma, {
       runId: randomUUID(),
       learnerId: config.learnerId,
@@ -248,11 +309,86 @@ export async function assessSpeakingTranscript(prisma: PrismaClient, input: Spea
       assessment,
       provider: { type: provider.type, model: provider.model, promptVersion: speakingPromptVersion },
       examinerEstimate: { status: 'UNGRADED', band: assessment.overallBand, confidence: assessment.confidence, evidence: assessment.evidence, provider: provider.type, model: provider.model, promptVersion: speakingPromptVersion },
-      tutorFeedback: { nextSteps: assessment.recommendedFocus, strengths: assessment.strengths },
+      tutorFeedback: {
+        nextSteps: appendUnique(assessment.recommendedFocus, fluencyTutorAdditions.nextSteps),
+        strengths: appendUnique(assessment.strengths, fluencyTutorAdditions.strengths),
+      },
     };
   }
 
   throw lastError instanceof Error ? lastError : new Error('Speaking assessment failed');
+}
+
+export async function assessMockWriting(
+  prisma: PrismaClient,
+  input: { sessionId: string; prompt: string; response: string },
+): Promise<{
+  assessment: WritingAssessment;
+  wordCount: number;
+  provider: { type: ModelProvider['type']; model: string; promptVersion: string };
+}> {
+  const provider = await providerFor(prisma);
+  const wordCount = countWords(input.response);
+  let lastError: unknown;
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    const started = Date.now();
+    try {
+      const parsed = writingAssessmentSchema.parse(await provider.structured({
+        schemaName: 'WritingAssessment',
+        schema: writingAssessmentSchema,
+        messages: [
+          {
+            role: 'system',
+            content: 'Evaluate IELTS Academic Writing responses from the Mock test. Return only JSON with keys overallBand, taskResponse, coherenceCohesion, lexicalResource, grammaticalRangeAccuracy, confidence, strengths, priorityProblems, evidence, recommendedFocus. Bands must be numbers 0..9 in 0.5 steps; confidence 0..1; evidence items have criterion, excerpt, explanation strings using exact excerpts.',
+          },
+          { role: 'user', content: `Prompt:\n${input.prompt}\n\nLearner response (${wordCount} words):\n${input.response}` },
+        ],
+        context: { prompt: input.prompt, response: input.response, wordCount },
+      }));
+      const assessment: WritingAssessment = {
+        ...parsed,
+        overallBand: calculateOverallBand([
+          parsed.taskResponse,
+          parsed.coherenceCohesion,
+          parsed.lexicalResource,
+          parsed.grammaticalRangeAccuracy,
+        ]),
+      };
+      await recordAgentRun(prisma, {
+        runId: randomUUID(),
+        learnerId: config.learnerId,
+        sessionId: input.sessionId,
+        agentRole: 'Writing Examiner',
+        provider: provider.type,
+        model: provider.model,
+        promptVersion,
+        status: attempt === 0 ? 'SUCCESS' : 'RETRIED',
+        inputSummary: `Mock Writing, ${wordCount} words`,
+        outputSummary: `Band ${assessment.overallBand.toFixed(1)}`,
+        latencyMs: Date.now() - started,
+        trace: { attempt: attempt + 1, schemaValidated: true },
+      });
+      return { assessment, wordCount, provider: { type: provider.type, model: provider.model, promptVersion } };
+    } catch (error) {
+      lastError = error;
+      await recordAgentRun(prisma, {
+        runId: randomUUID(),
+        learnerId: config.learnerId,
+        sessionId: input.sessionId,
+        agentRole: 'Writing Examiner',
+        provider: provider.type,
+        model: provider.model,
+        promptVersion,
+        status: attempt === 0 ? 'RETRIED' : 'FAILED',
+        inputSummary: `Mock Writing, ${wordCount} words`,
+        outputSummary: '',
+        latencyMs: Date.now() - started,
+        errorMessage: error instanceof ZodError ? 'Writing assessment schema validation failed' : 'Writing assessment provider failed',
+        trace: { attempt: attempt + 1, schemaValidated: false },
+      });
+    }
+  }
+  throw lastError instanceof Error ? lastError : new Error('Mock Writing assessment failed');
 }
 
 export async function completeWritingSubmission(prisma: PrismaClient, sessionId: string, response: string, draftNumber: number, expectedRevision: number) {

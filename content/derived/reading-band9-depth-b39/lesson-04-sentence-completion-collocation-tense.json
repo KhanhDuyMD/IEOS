@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-dpt-39-04",
+  "title": "Reading: Sentence-Completion Precision with Collocation and Tense Agreement",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Selecting exact-form words or phrases from a reading passage that satisfy both semantic accuracy and grammatical fit (part of speech, collocation, tense, and number)",
+  "objectives": [
+    "Check prepositions, determiners, and auxiliary verbs flanking the gap before scanning the passage for a candidate phrase.",
+    "Reject semantically plausible passage words that violate tense, singular/plural agreement, or academic collocation.",
+    "Respect word-limit constraints (e.g., NO MORE THAN TWO WORDS) without dropping essential modifiers."
+  ],
+  "concepts": [
+    {
+      "name": "Pre- and post-gap grammatical diagnostics",
+      "explanation": "In IELTS sentence completion, the words immediately before and after the blank dictate the required part of speech, verb tense, or noun number. If the prompt reads 'was _____ by', only a past participle fits; if it reads 'an _____', a singular countable noun starting with a vowel sound is required.",
+      "examples": [
+        "Prompt: 'The expedition was delayed due to a shortage of _____.' -> Needs an uncountable or plural noun ('fuel', 'provisions'), not an adjective ('scarce')."
+      ]
+    },
+    {
+      "name": "Collocation and preposition locking",
+      "explanation": "Passage sentences often use a different grammatical frame from the summary sentence. When the summary fixes a preposition ('vulnerable to', 'attributed to', 'reliant on'), the inserted word must collocate naturally with that preposition and preserve the passage's meaning.",
+      "examples": [
+        "Passage: 'Coastal aquifers face saltwater intrusion.' Summary: 'Coastal aquifers are vulnerable to _____.' -> 'saltwater intrusion' fits both meaning and collocation."
+      ]
+    },
+    {
+      "name": "Tense and voice alignment across paraphrases",
+      "explanation": "A passage written in active past tense ('engineers reinforced the spillway') may be paraphrased in passive form ('the spillway was _____'). Lifting an infinitive or present-tense verb directly creates a grammar error even when the root meaning matches.",
+      "examples": [
+        "Active passage: 'Volunteers catalogued the artifacts.' Passive gap: 'The artifacts were _____ by volunteers.' -> 'catalogued' (not 'catalogue')."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify what clues articles ('a/an/the'), auxiliaries ('has been'), and prepositions ('in/of/to') give about a sentence-completion gap."},
+    {"type": "teach", "minutes": 5, "instruction": "Review how IELTS paraphrases active verbs into passive participles or noun phrases while keeping exact words from the text."},
+    {"type": "guided", "minutes": 6, "instruction": "Eliminate grammatically mismatched candidates (wrong tense, wrong number, broken collocation) on two sample gaps."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs testing collocation, tense, and word-limit precision."},
+    {"type": "review", "minutes": 4, "instruction": "Read each completed sentence aloud mentally to verify both factual accuracy and seamless grammar."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-dpt-39-04-01",
+      "type": "mcq",
+      "prompt": "Passage: 'During the 1930s, severe dust storms stripped fertile topsoil from farms across the Great Plains, forcing thousands of families to abandon their homesteads.' Complete the sentence (NO MORE THAN TWO WORDS): 'In the 1930s, widespread erosion removed _____ from Great Plains farms.'",
+      "options": [
+        "fertile topsoil",
+        "stripped fertile",
+        "dust storms",
+        "abandoned homesteads"
+      ],
+      "answer": "fertile topsoil",
+      "explanation": "The verb 'removed' paraphrases 'stripped' and requires a direct-object noun phrase naming what was taken from the farms: 'fertile topsoil' (two words, exact match).",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence completion (noun phrase object)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Sentence completion: grammatical role and word-limit checks (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against direct-object syntax and 2-word limit."
+        },
+        "explanation": "'Fertile topsoil' is a two-word noun phrase matching the object of 'removed'."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-04-02",
+      "type": "mcq",
+      "prompt": "Passage: 'Because fungal networks transfer phosphorus between neighboring pines, botanists now regard forest soils as complex trading hubs rather than inert substrates.' Complete the sentence (ONE WORD ONLY): 'Botanists no longer view forest soils as _____.'",
+      "options": [
+        "inert",
+        "substrates",
+        "complex",
+        "trading"
+      ],
+      "answer": "inert",
+      "explanation": "The phrase 'no longer view... as _____' paraphrases 'rather than inert substrates'. With ONE WORD ONLY, 'inert' (adjective) or 'substrates' (plural noun) must be weighed—'as inert' is grammatically complete and captures the contrast with 'complex trading hubs', whereas 'as substrates' would falsely imply soils are no longer substrates at all.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence completion (adjective vs. noun semantic precision)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "One-word completion: preserving contrast meaning (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against semantic contrast and 1-word limit."
+        },
+        "explanation": "'Inert' captures what botanists no longer believe about forest soils."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-04-03",
+      "type": "mcq",
+      "prompt": "Passage: 'Before automated buoys were deployed in 2004, oceanographers relied on sporadic measurements collected by commercial cargo ships.' Complete the sentence (NO MORE THAN TWO WORDS): 'Prior to 2004, oceanographers depended on _____ from merchant vessels.'",
+      "options": [
+        "sporadic measurements",
+        "automated buoys",
+        "deployed buoys",
+        "commercial cargo"
+      ],
+      "answer": "sporadic measurements",
+      "explanation": "'Depended on' paraphrases 'relied on', and 'merchant vessels' paraphrases 'commercial cargo ships'. The gap requires the two-word noun phrase 'sporadic measurements'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence completion (prepositional collocation)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Paraphrased prepositional phrases in sentence completion (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'depended on' collocation."
+        },
+        "explanation": "'Sporadic measurements' fits the object of 'depended on' and matches the passage."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-04-04",
+      "type": "mcq",
+      "prompt": "Passage: 'Had the bridge's suspension cables been inspected with ultrasonic sensors earlier, engineers could have prevented the corrosion that forced its closure.' Complete the sentence (ONE WORD ONLY): 'Early ultrasonic testing might have _____ the damaging corrosion.'",
+      "options": [
+        "prevented",
+        "prevent",
+        "forced",
+        "inspected"
+      ],
+      "answer": "prevented",
+      "explanation": "The modal perfect 'might have _____' requires a past participle ('prevented'). 'Prevent' fails tense/aspect agreement, while 'forced' and 'inspected' reverse or distort the meaning.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence completion (modal perfect tense agreement)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Verb-form and participle agreement in gap-fill items (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'might have + past participle'."
+        },
+        "explanation": "Only the past participle 'prevented' satisfies 'might have _____' and the passage meaning."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-04-05",
+      "type": "mcq",
+      "prompt": "Passage: 'Although acoustic deterrents initially startled harbor seals away from salmon pens, the animals soon habituated to the pulses and resumed foraging.' Complete the sentence (ONE WORD ONLY): 'Over time, harbor seals became _____ to the acoustic signals.'",
+      "options": [
+        "habituated",
+        "startled",
+        "resumed",
+        "acoustic"
+      ],
+      "answer": "habituated",
+      "explanation": "The linking verb 'became' + preposition 'to' requires an adjective/participle collocating with 'to' that means 'accustomed': 'habituated' ('habituated to the pulses').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence completion (adjective + preposition collocation)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Collocation checks with 'to' in gap-fill tasks (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'became habituated to' collocation."
+        },
+        "explanation": "'Habituated' collocates with 'became ... to' and matches 'habituated to the pulses'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Sentence completion grammar & word-limit diagnostics (pedagogical reference only).",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Collocation, participle agreement, and paraphrase precision (pedagogical reference only). All passages, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

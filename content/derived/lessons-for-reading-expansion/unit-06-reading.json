@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lessons-for-reading-u06-table-flowchart-short-answer",
+  "title": "Reading Strategy: Table, Flowchart Completion & Short-Answer Questions",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Navigating tables, timelines, and flowcharts using row/column headers and sequence markers, and answering Short-Answer questions within strict word limits",
+  "objectives": [
+    "Use column headings, row labels, and chronological anchors in Table Completion tasks to locate the exact cell information in the passage.",
+    "Track process stages and sequence markers ('first', 'subsequently', 'once', 'finally') to complete Flow-Chart and Timeline tasks accurately.",
+    "Answer Short-Answer questions by identifying the question-word target (Who, When, How many, What) and copying exact passage words within the word limit."
+  ],
+  "concepts": [
+    {
+      "name": "Intersecting row and column headers in Tables",
+      "explanation": "Every blank in an IELTS table sits at the intersection of a row (e.g., a decade, drug, or region) and a column (e.g., Primary Use, Side Effect, or Regulation). Scan the passage for the row label first, then look for details matching the column header.",
+      "examples": [
+        "Row: '1968 Grenoble Games' + Column: 'Testing milestone' -> Scan for '1968' or 'Grenoble' and locate the specific anti-doping milestone introduced there."
+      ]
+    },
+    {
+      "name": "Following sequence cues in Flowcharts and Timelines",
+      "explanation": "Flowcharts represent a step-by-step process or cause-and-effect chain. The boxes follow chronological or causal order in the relevant section of the text, guided by markers such as 'initially', 'triggers', 'passes through', and 'ultimately'.",
+      "examples": [
+        "Box 1: 'Vocal cords vibrate' -> Box 2: 'Air passes through ___' -> Scan immediately after the vocal-cord sentence for the next anatomical structure."
+      ]
+    },
+    {
+      "name": "Question-word targeting in Short-Answer tasks",
+      "explanation": "Short-Answer questions follow passage order and ask for specific facts ('How long', 'Which material', 'What factor'). Identify the expected noun/number type before scanning, and never write a full sentence when a concise phrase fits the word limit.",
+      "examples": [
+        "Question: 'Which natural pigment gives flamingos their pink feathers?' -> Target: a singular noun phrase naming a pigment (e.g., 'beta-carotene')."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Look at a 2x2 table header (Year / Breakthrough) and state what kind of word or number each blank requires."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Review the strategies for Table Completion (row-column intersection), Flowchart/Timeline Completion (process cues), and Short Answers (WH-word targeting + word cap)."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Trace a three-step physiological flowchart in a short extract on human speech/laughter and check how sequence words align with each arrow."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete the five original MCQs covering table cells, timeline/flowchart sequences, and Short-Answer word-limit precision."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Verify every selected answer against the extract's exact spelling, unit, and word-count limit."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lfr-u06-01",
+      "type": "mcq",
+      "prompt": "Read the extract and complete the missing cell in the table (NO MORE THAN TWO WORDS from the extract).\n\nExtract: 'Early endurance cyclists in the 1890s sometimes took strychnine-laced tonics to stave off exhaustion during six-day velodrome races. By the 1950s, synthetic amphetamines had largely replaced botanical stimulants, prompting the International Olympic Committee to introduce mandatory urine testing at the 1968 Mexico City Games.'\n\nTable:\n- Era: 1890s | Substance/Policy: strychnine-laced tonics\n- Era: 1950s | Substance/Policy: [ GAP ]\n- Era: 1968 | Substance/Policy: mandatory urine testing\n\nWhich entry correctly fills [ GAP ]?",
+      "options": [
+        "synthetic amphetamines",
+        "botanical stimulants",
+        "velodrome races",
+        "urine testing"
+      ],
+      "answer": "synthetic amphetamines",
+      "explanation": "Intersecting the row '1950s' and column 'Substance/Policy' leads to 'By the 1950s, synthetic amphetamines had largely replaced botanical stimulants.' 'Synthetic amphetamines' is two words and fits the cell.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Table Completion",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 16 'Drugs and Sport' (book pp. 136–143; PDF pp. 138–145); Table Completion reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'1950s' + 'Substance' points directly to 'synthetic amphetamines'."
+      }
+    },
+    {
+      "id": "lfr-u06-02",
+      "type": "mcq",
+      "prompt": "Read the extract and complete Step 2 of the flowchart (NO MORE THAN TWO WORDS from the extract).\n\nExtract: 'When a joke triggers genuine laughter, the brain's limbic system first sends rapid signals to the diaphragm, causing repeated involuntary contractions. Next, bursts of air pass upward through the larynx, vibrating the vocal folds to produce rhythmic syllables while endorphins enter the bloodstream.'\n\nFlowchart:\nStep 1: Limbic system signals the diaphragm to contract.\nStep 2: Air moves upward through the [ GAP ].\nStep 3: Vocal folds vibrate and endorphins are released.\n\nWhich phrase fills [ GAP ]?",
+      "options": [
+        "larynx",
+        "bloodstream",
+        "limbic system",
+        "rhythmic syllables"
+      ],
+      "answer": "larynx",
+      "explanation": "The sequence marker 'Next' introduces Step 2: 'bursts of air pass upward through the larynx', which precedes 'vibrating the vocal folds' (Step 3).",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Flow-Chart Completion",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 17 'Communication' (book pp. 144–151; PDF pp. 146–153); Flow-Chart Completion reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Next, bursts of air pass upward through the larynx' maps cleanly to Step 2."
+      }
+    },
+    {
+      "id": "lfr-u06-03",
+      "type": "mcq",
+      "prompt": "Read the extract and answer the Short-Answer question (NO MORE THAN THREE WORDS from the extract).\n\nExtract: 'To protect fragile alpine meadows along the Milford Track, conservation rangers require all independent hikers to carry portable camp stoves rather than lighting wood fires, and cap daily trail permits at forty walkers during the peak summer season.'\n\nQuestion: 'What must independent hikers bring to avoid building wood fires?'",
+      "options": [
+        "portable camp stoves",
+        "daily trail permits",
+        "fragile alpine meadows",
+        "forty walkers"
+      ],
+      "answer": "portable camp stoves",
+      "explanation": "The question asks 'What must independent hikers bring...?' ('What' -> object/equipment). The text states 'require all independent hikers to carry portable camp stoves rather than lighting wood fires', and 'portable camp stoves' is three words.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer Questions",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 10 'Travel' (book pp. 90–97; PDF pp. 92–99); Short Answers reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Carry' paraphrases 'bring', and 'portable camp stoves' meets the three-word limit."
+      }
+    },
+    {
+      "id": "lfr-u06-04",
+      "type": "mcq",
+      "prompt": "Read the extract and complete the timeline milestone (ONE NUMBER ONLY).\n\nExtract: 'The first steam-powered passenger railway linked Liverpool and Manchester in 1830. Forty-nine years later, in 1879, Werner von Siemens demonstrated an experimental electric locomotive in Berlin, though overhead electric commuter networks did not become widespread until 1895.'\n\nTimeline:\n- 1830: First steam passenger railway opens\n- [ GAP ]: Experimental electric locomotive demonstrated in Berlin\n- 1895: Widespread overhead electric networks\n\nWhich number completes [ GAP ]?",
+      "options": [
+        "1879",
+        "1830",
+        "1895",
+        "49"
+      ],
+      "answer": "1879",
+      "explanation": "Scanning between 1830 and 1895 for 'experimental electric locomotive' and 'Berlin' gives the exact year 1879. '49' is the interval in years, not the timeline date.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Timeline / Flow-Chart Completion",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Practice 2 'Flow Chart - Timeline Completion' (book p. 80; PDF p. 82) & Unit 9 'Transport' (book pp. 82–89; PDF pp. 84–91); timeline reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "1879 is the exact milestone year for the Berlin demonstration."
+      }
+    },
+    {
+      "id": "lfr-u06-05",
+      "type": "mcq",
+      "prompt": "Read the extract and answer the Short-Answer question (NO MORE THAN TWO WORDS from the extract).\n\nExtract: 'Commercial airlines increasingly blend conventional jet kerosene with sustainable aviation fuel refined from used cooking oil or forestry waste. While lifecycle carbon emissions drop sharply, high production costs mean that blended fuel still accounts for less than one percent of global jet fuel consumption.'\n\nQuestion: 'What currently limits wider adoption of sustainable aviation fuel?'",
+      "options": [
+        "production costs",
+        "cooking oil",
+        "forestry waste",
+        "carbon emissions"
+      ],
+      "answer": "production costs",
+      "explanation": "The question asks what limits wider adoption (explaining why it accounts for <1% of consumption). The extract states 'high production costs mean that blended fuel still accounts for less than one percent...'. Within a two-word limit, 'production costs' is exact.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer Questions (causal target & word limit)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 9 'Transport' (book pp. 82–89; PDF pp. 84–91) & Unit 10 'Travel' (book p. 94; PDF p. 96); Short Answers reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'High production costs' is three words; 'production costs' satisfies the two-word cap while preserving the exact cause."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-0d070741998ecb4d"],
+    "locators": [
+      "sourceId=src-0d070741998ecb4d; sha256=384bfc38e3f844f5b666eb59f9fa4646cea8ebc1542288a91853546240bac03a; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Lessons for IELTS/IELTS Lessons for Reading.pdf; locator=Practice 2 'Flow Chart - Timeline Completion' (book p. 80; PDF p. 82), Unit 9 'Transport' (book pp. 82–89; PDF pp. 84–91), Unit 10 'Travel' (book pp. 90–97; PDF pp. 92–99), Unit 16 'Drugs and Sport' (book pp. 136–143; PDF pp. 138–145), & Unit 17 'Communication' (book pp. 144–151; PDF pp. 146–153). Table, Flowchart, Timeline, and Short-Answer strategies used as pedagogical reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

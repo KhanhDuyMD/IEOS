@@ -1,0 +1,2694 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-8-test-3",
+  "title": "IELTS Compass Academic Mock 52 (Cambridge 8 Test 3, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-1b965fbb81eecf6b",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 8/Cambridge ielts 8 self_.pdf",
+      "sha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "bytes": 5454503,
+      "catalogSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "pages": 173
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-e97b0280e86d2f13",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge8-test3/CD2-Track 1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test3\\CD2-Track 1.mp3",
+        "sha256": "c50d3299b736dff79e245a4b8dbda8bc8c5b6a4f4fb365be5b000c1199f02f5d",
+        "bytes": 7271574,
+        "member": "CD2-Track 1.mp3"
+      },
+      "2": {
+        "sourceId": "src-3a6f5ff382baa8b5",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge8-test3/CD2-Track 2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test3\\CD2-Track 2.mp3",
+        "sha256": "9932e43b42b11df1056f7265670a596702fd76e25efccd97e865751511b072e1",
+        "bytes": 5507364,
+        "member": "CD2-Track 2.mp3"
+      },
+      "3": {
+        "sourceId": "src-9f3654b1349fe611",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge8-test3/CD2-Track 3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test3\\CD2-Track 3.mp3",
+        "sha256": "65bc902fca6becf99e8268e4d965f97f64108b3b52776c0a2b615a3e6420065c",
+        "bytes": 6329064,
+        "member": "CD2-Track 3.mp3"
+      },
+      "4": {
+        "sourceId": "src-0bebf1ef9f48c849",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge8-test3/CD2-Track 4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test3\\CD2-Track 4.mp3",
+        "sha256": "557afa38dfa58e544c89d845a3ee635f05b121cd2496e0a3cbb06c5712ef4013",
+        "bytes": 7504371,
+        "member": "CD2-Track 4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-1b965fbb81eecf6b",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+    "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+    "listeningLocator": "pdf-page=155;test=3;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=156;test=3;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-e97b0280e86d2f13": {
+      "sourceId": "src-e97b0280e86d2f13",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test3\\CD2-Track 1.mp3",
+      "sha256": "c50d3299b736dff79e245a4b8dbda8bc8c5b6a4f4fb365be5b000c1199f02f5d",
+      "bytes": 7271574
+    },
+    "src-3a6f5ff382baa8b5": {
+      "sourceId": "src-3a6f5ff382baa8b5",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test3\\CD2-Track 2.mp3",
+      "sha256": "9932e43b42b11df1056f7265670a596702fd76e25efccd97e865751511b072e1",
+      "bytes": 5507364
+    },
+    "src-9f3654b1349fe611": {
+      "sourceId": "src-9f3654b1349fe611",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test3\\CD2-Track 3.mp3",
+      "sha256": "65bc902fca6becf99e8268e4d965f97f64108b3b52776c0a2b615a3e6420065c",
+      "bytes": 6329064
+    },
+    "src-0bebf1ef9f48c849": {
+      "sourceId": "src-0bebf1ef9f48c849",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge8-test3\\CD2-Track 4.mp3",
+      "sha256": "557afa38dfa58e544c89d845a3ee635f05b121cd2496e0a3cbb06c5712ef4013",
+      "bytes": 7504371
+    }
+  },
+  "passages": {
+    "pdf-pages=64-65;test=3;reading-passage=1": {
+      "sourceId": "src-1b965fbb81eecf6b",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "sha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "pages": [
+        64,
+        65
+      ],
+      "locator": "pdf-pages=64-65;test=3;reading-passage=1"
+    },
+    "pdf-pages=69-70;test=3;reading-passage=2": {
+      "sourceId": "src-1b965fbb81eecf6b",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "sha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "pages": [
+        69,
+        70
+      ],
+      "locator": "pdf-pages=69-70;test=3;reading-passage=2"
+    },
+    "pdf-pages=74-75;test=3;reading-passage=3": {
+      "sourceId": "src-1b965fbb81eecf6b",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+      "sha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+      "pages": [
+        74,
+        75
+      ],
+      "locator": "pdf-pages=74-75;test=3;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=55;test=3;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-e97b0280e86d2f13",
+      "audioSourceId": "src-e97b0280e86d2f13",
+      "audioLocator": "relativePath=cambridge8-test3/CD2-Track 1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 central",
+          "answer": "central",
+          "answerKeyText": "central",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nRented Properties — Customer's Requirements (Steven Godfrey)\nQuestion 1. Preferred location: in the ______ area of town"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 600",
+          "answer": "600",
+          "answerKeyText": "600",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nRented Properties — Customer's Requirements (Steven Godfrey)\nQuestion 2. Maximum monthly rent: £ ______"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=3",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "3 2 years / 2 year / two years / two year",
+          "answer": [
+            "2 years",
+            "2 year",
+            "two years",
+            "two year"
+          ],
+          "answerKeyText": "2 years / 2 year / two years / two year",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the form below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nRented Properties — Customer's Requirements (Steven Godfrey)\nQuestion 3. Length of let required: ______ (Starting: September 1st)"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 garage",
+          "answer": "garage",
+          "answerKeyText": "garage",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nRented Properties — Available Properties\nQuestion 4. Oakington Avenue (living/dining room, separate kitchen; £550) — Problem: no ______"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 garden",
+          "answer": "garden",
+          "answerKeyText": "garden",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nRented Properties — Available Properties\nQuestion 5. Mead Street (large living room and kitchen, bathroom and a cloakroom; £580) — Problem: the ______ is too large"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 study",
+          "answer": "study",
+          "answerKeyText": "study",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nRented Properties — Available Properties\nQuestion 6. Hamilton Road — Rooms: living room, kitchen-diner, and a ______ (£550)"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 noisy",
+          "answer": "noisy",
+          "answerKeyText": "noisy",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nRented Properties — Available Properties\nQuestion 7. Hamilton Road — Problem: too ______"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 595",
+          "answer": "595",
+          "answerKeyText": "595",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nComplete the table below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nRented Properties — Available Properties\nQuestion 8. Devon Close (living room, dining room, small kitchen; Problem: none) — Monthly rent: £ ______"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=9-10",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "9&10 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L09",
+              "L10"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=155;test=3;skill=LISTENING;questions=9-10"
+          },
+          "answerKeyText": "B, E",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=9-10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nQuestions 9 and 10\n\nChoose TWO letters, A-E. Give one letter for each of questions 9 and 10; the two letters may be entered in either order.\n\nQuestion 9 (of 9 and 10). Which TWO facilities in the district of Devon Close are open to the public at the moment?\n\nA. museum\nB. concert hall\nC. cinema\nD. sports centre\nE. swimming pool"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=9-10",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "9&10 IN EITHER ORDER: B, E",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L09",
+              "L10"
+            ],
+            "answers": [
+              "B",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=155;test=3;skill=LISTENING;questions=9-10"
+          },
+          "answerKeyText": "B, E",
+          "audioRef": "src-e97b0280e86d2f13",
+          "audioSourceId": "src-e97b0280e86d2f13",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=9-10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 3\n\nQuestions 9 and 10\n\nChoose TWO letters, A-E. Give one letter for each of questions 9 and 10; the two letters may be entered in either order.\n\nQuestion 10 (of 9 and 10). Which TWO facilities in the district of Devon Close are open to the public at the moment?\n\nA. museum\nB. concert hall\nC. cinema\nD. sports centre\nE. swimming pool"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=58;test=3;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-3a6f5ff382baa8b5",
+      "audioSourceId": "src-3a6f5ff382baa8b5",
+      "audioLocator": "relativePath=cambridge8-test3/CD2-Track 2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=11",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "11 classical music / classical concerts / classical music concerts",
+          "answer": [
+            "classical music",
+            "classical concerts",
+            "classical music concerts"
+          ],
+          "answerKeyText": "classical music / classical concerts / classical music concerts",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nTHE NATIONAL ARTS CENTRE\nQuestion 11. Well known for: ______"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=12",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "12 bookshop / bookstore",
+          "answer": [
+            "bookshop",
+            "bookstore"
+          ],
+          "answerKeyText": "bookshop / bookstore",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nTHE NATIONAL ARTS CENTRE\nQuestion 12. Complex consists of: concert rooms, theatres, cinemas, art galleries, public library, restaurants, ______"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 planned",
+          "answer": "planned",
+          "answerKeyText": "planned",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nTHE NATIONAL ARTS CENTRE\nQuestion 13. Historical background: 1960s-1970s — Centre was ______ and built"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=14",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "14 1983 / 1980s / the 1980s",
+          "answer": [
+            "1983",
+            "1980s",
+            "the 1980s"
+          ],
+          "answerKeyText": "1983 / 1980s / the 1980s",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nTHE NATIONAL ARTS CENTRE\nQuestion 14. Historical background: in ______ — opened to public"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 City Council",
+          "answer": "City Council",
+          "answerKeyText": "City Council",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nTHE NATIONAL ARTS CENTRE\nQuestion 15. Managed by: the ______"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 363",
+          "answer": "363",
+          "answerKeyText": "363",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.\n\nTHE NATIONAL ARTS CENTRE\nQuestion 16. Open: ______ days per year"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=17",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "17 Garden Hall / the Garden Hall",
+          "answer": [
+            "Garden Hall",
+            "the Garden Hall"
+          ],
+          "answerKeyText": "Garden Hall / the Garden Hall",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nThe National Arts Centre — Events\nQuestion 17. Monday and Tuesday, 7.30 p.m. — 'The Magic Flute' (opera by Mozart) — Venue: ______ (Ticket price: from £8.00)"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 Three Lives",
+          "answer": "Three Lives",
+          "answerKeyText": "Three Lives",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nThe National Arts Centre — Events\nQuestion 18. Wednesday, 8.00 p.m. — Event: '______' (Canadian film) — Venue: Cinema 2"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 4.50",
+          "answer": "4.50",
+          "answerKeyText": "4.50",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nThe National Arts Centre — Events\nQuestion 19. Wednesday, 8.00 p.m. — [Q18] (Canadian film) — Venue: Cinema 2 — Ticket price: £ ______"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 Faces of China",
+          "answer": "Faces of China",
+          "answerKeyText": "Faces of China",
+          "audioRef": "src-3a6f5ff382baa8b5",
+          "audioSourceId": "src-3a6f5ff382baa8b5",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=59;test=3;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 3\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nThe National Arts Centre — Events\nQuestion 20. Saturday and Sunday, 11 a.m. to 10 p.m. — Event: '______' (art exhibition) — Venue: Gallery 1 (Ticket price: free)"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=60;test=3;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-9f3654b1349fe611",
+      "audioSourceId": "src-9f3654b1349fe611",
+      "audioLocator": "relativePath=cambridge8-test3/CD2-Track 3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nLatin American studies\nQuestion 21. Paul decided to get work experience in South America because he wanted\n\nA. to teach English there.\nB. to improve his Spanish.\nC. to learn about Latin American life."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nLatin American studies\nQuestion 22. What project work did Paul originally intend to get involved in?\n\nA. construction\nB. agriculture\nC. tourism"
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nLatin American studies\nQuestion 23. Why did Paul change from one project to another?\n\nA. His first job was not well organised.\nB. He found doing the routine work very boring.\nC. The work was too physically demanding."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nLatin American studies\nQuestion 24. In the village community, he learnt how important it was to\n\nA. respect family life.\nB. develop trust.\nC. use money wisely."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nLatin American studies\nQuestion 25. What does Paul say about his project manager?\n\nA. He let Paul do most of the work.\nB. His plans were too ambitious.\nC. He was very supportive of Paul."
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=60;test=3;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nLatin American studies\nQuestion 26. Paul was surprised to be given\n\nA. a computer to use.\nB. so little money to live on.\nC. an extension to his contract."
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat does Paul decide about each of the following modules? Write the correct letter, A, B or C, next to questions 27-30.\nA. He will do this.\nB. He might do this.\nC. He won't do this.\n\nModule\nQuestion 27. Gender Studies in Latin America"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat does Paul decide about each of the following modules? Write the correct letter, A, B or C, next to questions 27-30.\nA. He will do this.\nB. He might do this.\nC. He won't do this.\n\nModule\nQuestion 28. Second Language Acquisition"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat does Paul decide about each of the following modules? Write the correct letter, A, B or C, next to questions 27-30.\nA. He will do this.\nB. He might do this.\nC. He won't do this.\n\nModule\nQuestion 29. Indigenous Women's Lives"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-9f3654b1349fe611",
+          "audioSourceId": "src-9f3654b1349fe611",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=61;test=3;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 3\n\nWhat does Paul decide about each of the following modules? Write the correct letter, A, B or C, next to questions 27-30.\nA. He will do this.\nB. He might do this.\nC. He won't do this.\n\nModule\nQuestion 30. Portuguese Language Studies"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=62;test=3;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-0bebf1ef9f48c849",
+      "audioSourceId": "src-0bebf1ef9f48c849",
+      "audioLocator": "relativePath=cambridge8-test3/CD2-Track 4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nChoose the correct letter, A, B or C.\n\nTrying to repeat success\nQuestion 31. Compared to introducing new business processes, attempts to copy existing processes are\n\nA. more attractive.\nB. more frequent.\nC. more straightforward."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nChoose the correct letter, A, B or C.\n\nTrying to repeat success\nQuestion 32. Most research into the repetition of success in business has\n\nA. been done outside the United States.\nB. produced consistent findings.\nC. related to only a few contexts."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nChoose the correct letter, A, B or C.\n\nTrying to repeat success\nQuestion 33. What does the speaker say about consulting experts?\n\nA. Too few managers ever do it.\nB. It can be useful in certain circumstances.\nC. Experts are sometimes unwilling to give advice."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=62;test=3;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nChoose the correct letter, A, B or C.\n\nTrying to repeat success\nQuestion 34. An expert's knowledge about a business system may be incomplete because\n\nA. some details are difficult for workers to explain.\nB. workers choose not to mention certain details.\nC. details are sometimes altered by workers."
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=35",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "35 combination / system",
+          "answer": [
+            "combination",
+            "system"
+          ],
+          "answerKeyText": "combination / system",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSetting up systems based on an existing process\nQuestion 35. Two mistakes — Manager tries to: improve on the original process; create an ideal ______ from the best parts of several processes"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 safety",
+          "answer": "safety",
+          "answerKeyText": "safety",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSetting up systems based on an existing process\nQuestion 36. Cause of problems — disadvantages were overlooked, e.g. effect of changes on ______"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=37",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "37 attitude / attitudes",
+          "answer": [
+            "attitude",
+            "attitudes"
+          ],
+          "answerKeyText": "attitude / attitudes",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSetting up systems based on an existing process\nQuestion 37. Solution — change ______"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=38",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "38 control / controls",
+          "answer": [
+            "control",
+            "controls"
+          ],
+          "answerKeyText": "control / controls",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSetting up systems based on an existing process\nQuestion 38. Solution — impose rigorous ______"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=39",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "39 factory / factories",
+          "answer": [
+            "factory",
+            "factories"
+          ],
+          "answerKeyText": "factory / factories",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSetting up systems based on an existing process\nQuestion 39. Solution — copy original very closely: physical features of the ______"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 skills",
+          "answer": "skills",
+          "answerKeyText": "skills",
+          "audioRef": "src-0bebf1ef9f48c849",
+          "audioSourceId": "src-0bebf1ef9f48c849",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=63;test=3;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=155;test=3;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nSetting up systems based on an existing process\nQuestion 40. Solution — copy original very closely: the ______ of original employees"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=64-65;test=3;skill=READING;passage=1",
+      "passageRef": "pdf-pages=64-65;test=3;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 1. The main topic discussed in the text is\n\nA. the damage caused to US golf courses and golf players by lightning strikes.\nB. the effect of lightning on power supplies in the US and in Japan.\nC. a variety of methods used in trying to control lightning strikes.\nD. a laser technique used in trying to control lightning strikes."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 2. According to the text, every year lightning\n\nA. does considerable damage to buildings during thunderstorms.\nB. kills or injures mainly golfers in the United States.\nC. kills or injures around 500 people throughout the world.\nD. damages more than 100 American power companies."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 3. Researchers at the University of Florida and at the University of New Mexico\n\nA. receive funds from the same source.\nB. are using the same techniques.\nC. are employed by commercial companies.\nD. are in opposition to each other."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 power companies",
+          "answer": "power companies",
+          "answerKeyText": "power companies",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nComplete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 4. EPRI receives financial support from ______."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 safely",
+          "answer": "safely",
+          "answerKeyText": "safely",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nComplete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 5. The advantage of the technique being developed by Diels is that it can be used ______."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 size",
+          "answer": "size",
+          "answerKeyText": "size",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nComplete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 6. The main difficulty associated with using the laser equipment is related to its ______."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nComplete the summary using the list of words, A-I, below.\n\nQuestion 7. In this method, a laser is used to create a line of ionisation by removing electrons from ______.\n\nA. cloud-zappers\nB. atoms\nC. storm clouds\nD. mirrors\nE. technique\nF. ions\nG. rockets\nH. conductors\nI. thunder"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nComplete the summary using the list of words, A-I, below.\n\nQuestion 8. This laser is then directed at ______ in order to control electrical charges,\n\nA. cloud-zappers\nB. atoms\nC. storm clouds\nD. mirrors\nE. technique\nF. ions\nG. rockets\nH. conductors\nI. thunder"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nComplete the summary using the list of words, A-I, below.\n\nQuestion 9. a method which is less dangerous than using ______.\n\nA. cloud-zappers\nB. atoms\nC. storm clouds\nD. mirrors\nE. technique\nF. ions\nG. rockets\nH. conductors\nI. thunder"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=67;test=3;skill=READING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=67;test=3;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nComplete the summary using the list of words, A-I, below.\n\nQuestion 10. As a protection for the lasers, the beams are aimed firstly at ______.\n\nA. cloud-zappers\nB. atoms\nC. storm clouds\nD. mirrors\nE. technique\nF. ions\nG. rockets\nH. conductors\nI. thunder"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nDo the following statements agree with the information given in Reading Passage 1? Write YES, NO or NOT GIVEN.\n\nQuestion 11. Power companies have given Diels enough money to develop his laser."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nDo the following statements agree with the information given in Reading Passage 1? Write YES, NO or NOT GIVEN.\n\nQuestion 12. Obtaining money to improve the lasers will depend on tests in real storms."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=68;test=3;skill=READING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=64-65;test=3;reading-passage=1",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=68;test=3;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Striking Back at Lightning With Lasers\n\nDo the following statements agree with the information given in Reading Passage 1? Write YES, NO or NOT GIVEN.\n\nQuestion 13. Weather forecasters are intensely interested in Diels's system."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=69-70;test=3;skill=READING;passage=2",
+      "passageRef": "pdf-pages=69-70;test=3;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nQuestions 14-18\n\nChoose FIVE letters, A-K. Give one letter for each of questions 14, 15, 16, 17 and 18; enter the five letters in alphabetical order.\n\nQuestion 14 (of 14-18). Which FIVE of these popular beliefs about genius and giftedness are reported by the writer of the text?\n\nA. Truly gifted people are talented in all areas.\nB. The talents of geniuses are soon exhausted.\nC. Gifted people should use their gifts.\nD. A genius appears once in every generation.\nE. Genius can be easily destroyed by discouragement.\nF. Genius is inherited.\nG. Gifted people are very hard to live with.\nH. People never appreciate true genius.\nI. Geniuses are natural leaders.\nJ. Gifted people develop their greatness through difficulties.\nK. Genius will always reveal itself."
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nQuestions 14-18\n\nChoose FIVE letters, A-K. Give one letter for each of questions 14, 15, 16, 17 and 18; enter the five letters in alphabetical order.\n\nQuestion 15 (of 14-18). Which FIVE of these popular beliefs about genius and giftedness are reported by the writer of the text?\n\nA. Truly gifted people are talented in all areas.\nB. The talents of geniuses are soon exhausted.\nC. Gifted people should use their gifts.\nD. A genius appears once in every generation.\nE. Genius can be easily destroyed by discouragement.\nF. Genius is inherited.\nG. Gifted people are very hard to live with.\nH. People never appreciate true genius.\nI. Geniuses are natural leaders.\nJ. Gifted people develop their greatness through difficulties.\nK. Genius will always reveal itself."
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nQuestions 14-18\n\nChoose FIVE letters, A-K. Give one letter for each of questions 14, 15, 16, 17 and 18; enter the five letters in alphabetical order.\n\nQuestion 16 (of 14-18). Which FIVE of these popular beliefs about genius and giftedness are reported by the writer of the text?\n\nA. Truly gifted people are talented in all areas.\nB. The talents of geniuses are soon exhausted.\nC. Gifted people should use their gifts.\nD. A genius appears once in every generation.\nE. Genius can be easily destroyed by discouragement.\nF. Genius is inherited.\nG. Gifted people are very hard to live with.\nH. People never appreciate true genius.\nI. Geniuses are natural leaders.\nJ. Gifted people develop their greatness through difficulties.\nK. Genius will always reveal itself."
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nQuestions 14-18\n\nChoose FIVE letters, A-K. Give one letter for each of questions 14, 15, 16, 17 and 18; enter the five letters in alphabetical order.\n\nQuestion 17 (of 14-18). Which FIVE of these popular beliefs about genius and giftedness are reported by the writer of the text?\n\nA. Truly gifted people are talented in all areas.\nB. The talents of geniuses are soon exhausted.\nC. Gifted people should use their gifts.\nD. A genius appears once in every generation.\nE. Genius can be easily destroyed by discouragement.\nF. Genius is inherited.\nG. Gifted people are very hard to live with.\nH. People never appreciate true genius.\nI. Geniuses are natural leaders.\nJ. Gifted people develop their greatness through difficulties.\nK. Genius will always reveal itself."
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 J",
+          "answer": "J",
+          "answerKeyText": "J",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nQuestions 14-18\n\nChoose FIVE letters, A-K. Give one letter for each of questions 14, 15, 16, 17 and 18; enter the five letters in alphabetical order.\n\nQuestion 18 (of 14-18). Which FIVE of these popular beliefs about genius and giftedness are reported by the writer of the text?\n\nA. Truly gifted people are talented in all areas.\nB. The talents of geniuses are soon exhausted.\nC. Gifted people should use their gifts.\nD. A genius appears once in every generation.\nE. Genius can be easily destroyed by discouragement.\nF. Genius is inherited.\nG. Gifted people are very hard to live with.\nH. People never appreciate true genius.\nI. Geniuses are natural leaders.\nJ. Gifted people develop their greatness through difficulties.\nK. Genius will always reveal itself."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=72;test=3;skill=READING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=72;test=3;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 19. Nineteenth-century studies of the nature of genius failed to take into account the uniqueness of the person's upbringing."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=72;test=3;skill=READING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=72;test=3;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 20. Nineteenth-century studies of genius lacked both objectivity and a proper scientific approach."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=72;test=3;skill=READING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=72;test=3;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 21. A true genius has general powers capable of excellence in any area."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=72;test=3;skill=READING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=72;test=3;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 22. The skills of ordinary individuals are in essence the same as the skills of prodigies."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=72;test=3;skill=READING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=72;test=3;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 23. The ease with which truly great ideas are accepted and taken for granted fails to lessen their significance."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=72;test=3;skill=READING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=72;test=3;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 24. Giftedness and genius deserve proper scientific research into their true nature so that all talent may be retained for the human race."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=72;test=3;skill=READING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=72;test=3;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 25. Geniuses often pay a high price to achieve greatness."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=72;test=3;skill=READING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=69-70;test=3;reading-passage=2",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=72;test=3;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — The Nature of Genius\n\nDo the following statements agree with the information given in Reading Passage 2? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 26. To be a genius is worth the high personal cost."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=74-75;test=3;skill=READING;passage=3",
+      "passageRef": "pdf-pages=74-75;test=3;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=73;test=3;skill=READING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 ix",
+          "answer": "ix",
+          "answerKeyText": "ix",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=73;test=3;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nReading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. (Example: Paragraph A = v).\n\nQuestion 27. Paragraph B\n\nList of Headings:\ni. The biological clock\nii. Why dying is beneficial\niii. The ageing process of men and women\niv. Prolonging your life\nv. Limitations of life span\nvi. Modes of development of different species\nvii. A stable life span despite improvements\nviii. Energy consumption\nix. Fundamental differences in ageing of objects and organisms\nx. Repair of genetic material"
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=73;test=3;skill=READING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 ii",
+          "answer": "ii",
+          "answerKeyText": "ii",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=73;test=3;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nReading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. (Example: Paragraph A = v).\n\nQuestion 28. Paragraph C\n\nList of Headings:\ni. The biological clock\nii. Why dying is beneficial\niii. The ageing process of men and women\niv. Prolonging your life\nv. Limitations of life span\nvi. Modes of development of different species\nvii. A stable life span despite improvements\nviii. Energy consumption\nix. Fundamental differences in ageing of objects and organisms\nx. Repair of genetic material"
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=73;test=3;skill=READING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=73;test=3;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nReading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. (Example: Paragraph A = v).\n\nQuestion 29. Paragraph D\n\nList of Headings:\ni. The biological clock\nii. Why dying is beneficial\niii. The ageing process of men and women\niv. Prolonging your life\nv. Limitations of life span\nvi. Modes of development of different species\nvii. A stable life span despite improvements\nviii. Energy consumption\nix. Fundamental differences in ageing of objects and organisms\nx. Repair of genetic material"
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=73;test=3;skill=READING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 i",
+          "answer": "i",
+          "answerKeyText": "i",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=73;test=3;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nReading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. (Example: Paragraph A = v).\n\nQuestion 30. Paragraph E\n\nList of Headings:\ni. The biological clock\nii. Why dying is beneficial\niii. The ageing process of men and women\niv. Prolonging your life\nv. Limitations of life span\nvi. Modes of development of different species\nvii. A stable life span despite improvements\nviii. Energy consumption\nix. Fundamental differences in ageing of objects and organisms\nx. Repair of genetic material"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=73;test=3;skill=READING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 viii",
+          "answer": "viii",
+          "answerKeyText": "viii",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=73;test=3;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nReading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. (Example: Paragraph A = v).\n\nQuestion 31. Paragraph F\n\nList of Headings:\ni. The biological clock\nii. Why dying is beneficial\niii. The ageing process of men and women\niv. Prolonging your life\nv. Limitations of life span\nvi. Modes of development of different species\nvii. A stable life span despite improvements\nviii. Energy consumption\nix. Fundamental differences in ageing of objects and organisms\nx. Repair of genetic material"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=73;test=3;skill=READING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "viii",
+            "ix",
+            "x"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=73;test=3;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nReading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. (Example: Paragraph A = v).\n\nQuestion 32. Paragraph G\n\nList of Headings:\ni. The biological clock\nii. Why dying is beneficial\niii. The ageing process of men and women\niv. Prolonging your life\nv. Limitations of life span\nvi. Modes of development of different species\nvii. A stable life span despite improvements\nviii. Energy consumption\nix. Fundamental differences in ageing of objects and organisms\nx. Repair of genetic material"
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=33-34",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "33&34 IN EITHER ORDER: physical chemistry, thermodynamics",
+          "answer": null,
+          "answerCandidates": [
+            "physical chemistry",
+            "thermodynamics"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R33",
+              "R34"
+            ],
+            "answers": [
+              "physical chemistry",
+              "thermodynamics"
+            ],
+            "sourceLocator": "pdf-page=156;test=3;skill=READING;questions=33-34"
+          },
+          "answerKeyText": "physical chemistry, thermodynamics",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=33-34"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nComplete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 33. Objects age in accordance with principles of ______ and of [Q34] (33 and 34 in either order)."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=33-34",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "33&34 IN EITHER ORDER: physical chemistry, thermodynamics",
+          "answer": null,
+          "answerCandidates": [
+            "physical chemistry",
+            "thermodynamics"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R33",
+              "R34"
+            ],
+            "answers": [
+              "physical chemistry",
+              "thermodynamics"
+            ],
+            "sourceLocator": "pdf-page=156;test=3;skill=READING;questions=33-34"
+          },
+          "answerKeyText": "physical chemistry, thermodynamics",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=33-34"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nComplete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 34. Objects age in accordance with principles of [Q33] and of ______ (33 and 34 in either order)."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 adapt",
+          "answer": "adapt",
+          "answerKeyText": "adapt",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nComplete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 35. Through mutations, organisms can ______ better to the environment"
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 immortality",
+          "answer": "immortality",
+          "answerKeyText": "immortality",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nComplete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 36. ______ would pose a serious problem for the theory of evolution"
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 37. The wear and tear theory applies to both artificial objects and biological systems."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 38. In principle, it is possible for a biological system to become older without ageing."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 39. Within seven years, about 90 per cent of a human body is replaced as new."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=76;test=3;skill=READING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "passageLocator": "pdf-pages=74-75;test=3;reading-passage=3",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=76;test=3;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=156;test=3;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — HOW DOES THE BIOLOGICAL CLOCK TICK?\n\nDo the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 40. Conserving energy may help to extend a human's life."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=77;test=3;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=77;test=3;skill=WRITING;task_1",
+          "title": "Writing Task 1: Cement and concrete production",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=77;test=3;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1 (Academic)\n\nYou should spend about 20 minutes on this task.\n\nThe diagrams below show the stages and equipment used in the cement-making process, and how cement is used to produce concrete for building purposes.\n- Cement Production: Limestone + Clay -> Crusher -> Powder -> Mixer -> Rotating heater (with Heat) -> Grinder -> Cement -> Bags\n- Concrete Production: Cement (15%) + Water (10%) + Sand (25%) + Gravel* (50%) -> Concrete mixer (*Gravel = small stones)\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=78;test=3;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=78;test=3;skill=WRITING;task_2",
+          "title": "Writing Task 2: Increasing petrol prices for traffic and pollution",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=78;test=3;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2 (Academic)\n\nYou should spend about 40 minutes on this task.\n\nIncreasing the price of petrol is the best way to solve growing traffic and pollution problems.\nTo what extent do you agree or disagree?\nWhat other measures do you think might be effective?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_1",
+          "title": "Speaking Part 1: Flowers",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1 — Introduction & Interview\n\nTopic: Flowers\n- Do you like to have flowers in your home? [Why/Why not?]\n- Where would you go to buy flowers? [Why?]\n- On what occasions would you give someone flowers?\n- Are flowers important in your culture? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_2",
+          "title": "Speaking Part 2: A meeting you remember",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2 — Individual Long Turn\n\nDescribe a meeting you remember going to at work, college or school.\n\nYou should say:\n- when and where the meeting was held\n- who was at the meeting\n- what the people at the meeting talked about\nand explain why you remember going to this meeting.\n\n(1 minute preparation; 1-2 minutes speaking)"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-1b965fbb81eecf6b",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+          "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+          "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_3",
+          "title": "Speaking Part 3: Going to meetings and International meetings",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-1b965fbb81eecf6b",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 8\\Cambridge ielts 8 self_.pdf",
+            "sourceSha256": "770f83c355d923b8870af71aa68220131b57651c5f6de4c09e470814fb0d6034",
+            "questionLocator": "pdf-page=79;test=3;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Two-way Discussion\n\nGoing to meetings:\n- What are the different types of meeting that people often go to?\n- Some people say that no-one likes to go to meetings — what do you think?\n- Why can it sometimes be important to go to meetings?\n\nInternational meetings:\n- Why do you think world leaders often have meetings together?\n- What possible difficulties might be involved in organising meetings between world leaders?\n- Do you think that meetings between international leaders will become more frequent in the future? Or will there be less need for world leaders to meet?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioFileHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 155-156; tables/diagrams/Speaking Part 2 verified against rendered PDF pages 56, 59, 77, 79.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

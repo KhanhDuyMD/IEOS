@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-inf-34-01",
+  "title": "Reading Band 8.5: Resolving YNNG When the Passage Offers a Neutral Observation",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Distinguishing NO from NOT GIVEN in Yes/No/Not Given items when an author records an observation without endorsing or rejecting the claim",
+  "objectives": [
+    "Separate an author's neutral reporting of a phenomenon, debate, or correlation from an evaluative stance of agreement or disagreement.",
+    "Identify when a statement smuggles in an unstated value judgment, causal verdict, or future prediction that is NOT GIVEN in a neutral passage.",
+    "Contrast true contradictions (NO: explicit rejection, opposite polarity, or incompatible scope) against mere absence of authorial commitment (NOT GIVEN)."
+  ],
+  "concepts": [
+    {
+      "name": "Neutral observation vs. authorial endorsement or rejection",
+      "explanation": "In Passage 3 arguments, writers frequently describe a trend, report a controversy, or cite competing studies using neutral verbs ('notes', 'observes', 'documents', 'remains divided'). A YNNG statement that turns a neutral observation into a verdict ('the author believes X is flawed' or 'the author welcomes X') is NOT GIVEN unless the surrounding prose supplies evaluative language.",
+      "examples": [
+        "Passage: 'Several urban historians note that pedestrianised plazas have coincided with higher boutique rents.' -> Statement: 'The writer argues that pedestrianisation is an ineffective retail policy.' -> NOT GIVEN (the writer only notes a coincidence, without judging policy effectiveness).",
+        "Passage: 'While early trials were promising, longitudinal data have yet to settle whether the intervention slows cognitive decline.' -> Statement: 'The writer concludes that the intervention fails to slow cognitive decline.' -> NO (not yet settled ≠ proven to fail)."
+      ]
+    },
+    {
+      "name": "Hedging, attribution, and missing comparison baselines",
+      "explanation": "When a passage reports what 'some commentators contend' or describes a single group without comparing it to another, statements asserting 'more than', 'the main reason', or 'the writer agrees that' often lack textual grounding. Check whether the claim belongs to the writer's own voice and whether every comparative or causal link is actually stated.",
+      "examples": [
+        "Passage: 'Critics contend that algorithmic grading obscures rubric criteria, though university administrators point to faster turnaround times.' -> Statement: 'The writer shares the critics' concern about algorithmic grading.' -> NOT GIVEN (both sides are reported neutrally without taking a side)."
+      ]
+    },
+    {
+      "name": "True NO triggers: explicit negation, reversed polarity, and premature certainty",
+      "explanation": "Choose NO only when the passage directly clashes with the statement—for example, when the writer explicitly doubts a claim, states the opposite relationship, or insists the evidence is inconclusive while the statement claims certainty.",
+      "examples": [
+        "Passage: 'There is little evidence that bilingual signage alone alters commuter mode choice.' -> Statement: 'The writer maintains that bilingual signage significantly changes how people travel.' -> NO."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "List three neutral reporting verbs (e.g., 'notes', 'documents', 'observes') and explain why they do not signal authorial agreement."
+    },
+    {
+      "type": "teach",
+      "minutes": 6,
+      "instruction": "Study the boundary between an inconclusive or neutral observation (NOT GIVEN for a verdict) and an explicit statement of uncertainty that contradicts a claim of certainty (NO)."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Read each short excerpt in the exercises, underline the reporting frame ('researchers note', 'remains unclear'), and test whether the statement adds an unstated judgment."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete all five original Band 8.5 MCQs on YNNG neutral-observation traps."
+    },
+    {
+      "type": "review",
+      "minutes": 5,
+      "instruction": "Review any missed items by checking whether you inferred an authorial opinion from mere description."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rdg-inf-34-01-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Over the past decade, municipal archives have digitised millions of parish ledgers, making demographic patterns searchable in seconds. Whether this convenience has altered the questions historians actually ask remains an open empirical question.'\n\nStatement: 'The writer believes digitising archives has fundamentally changed the research questions historians pursue.'\n\nWhat is the correct YNNG verdict?",
+      "options": [
+        "NO — the writer explicitly states it is still an open empirical question, contradicting the claim of a settled belief.",
+        "YES — making records searchable in seconds implies historians now ask different questions.",
+        "NOT GIVEN — the passage mentions municipal archives but says nothing about historians.",
+        "NO — the writer argues that digitisation has had no effect on historical research."
+      ],
+      "answer": "NO — the writer explicitly states it is still an open empirical question, contradicting the claim of a settled belief.",
+      "explanation": "The statement claims the writer 'believes' digitisation 'has fundamentally changed' research questions. The passage directly contradicts this certainty by stating that whether it has done so 'remains an open empirical question'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG neutral observation vs. premature certainty",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG strategy reference (distinguishing authorial claims from open questions). Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against explicit 'open empirical question' contradiction."
+        },
+        "explanation": "Claiming the writer holds a settled belief contradicts an explicit statement that the issue remains open."
+      }
+    },
+    {
+      "id": "rdg-inf-34-01-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'In several Nordic cities, congestion pricing was introduced alongside expanded night-bus routes. Traffic volumes in central districts declined by roughly twelve per cent within eighteen months.'\n\nStatement: 'The writer attributes the twelve per cent traffic drop primarily to the new night-bus routes.'\n\nWhat is the correct YNNG verdict?",
+      "options": [
+        "NOT GIVEN — both measures are mentioned neutrally, with no causal weighting between them.",
+        "YES — night-bus routes are presented as the main driver of lower traffic.",
+        "NO — congestion pricing alone caused the twelve per cent decline.",
+        "NO — traffic volumes actually rose after night-bus routes expanded."
+      ],
+      "answer": "NOT GIVEN — both measures are mentioned neutrally, with no causal weighting between them.",
+      "explanation": "The passage neutrally reports two concurrent policies ('alongside') and an observed traffic drop, without attributing primary causation to either measure.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG neutral co-occurrence vs. causal attribution",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "YNNG causal-inference vs. neutral-reporting reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against neutral temporal co-occurrence."
+        },
+        "explanation": "Co-occurrence in a neutral observation does not establish primary causation."
+      }
+    },
+    {
+      "id": "rdg-inf-34-01-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Museum curators increasingly pair classical sculptures with contemporary sound installations, a practice some visitors find illuminating and others dismiss as distracting.'\n\nStatement: 'The writer disapproves of combining contemporary sound installations with classical sculptures.'\n\nWhat is the correct YNNG verdict?",
+      "options": [
+        "NOT GIVEN — the writer reports contrasting visitor reactions without expressing a personal view.",
+        "NO — the writer clearly endorses sound installations as illuminating.",
+        "YES — calling the practice distracting shows the writer's disapproval.",
+        "NO — the writer states that most visitors prefer classical sculptures alone."
+      ],
+      "answer": "NOT GIVEN — the writer reports contrasting visitor reactions without expressing a personal view.",
+      "explanation": "The adjectives 'illuminating' and 'distracting' are attributed to 'some visitors' and 'others', respectively. The writer maintains a neutral, descriptive stance.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG attributed opinion vs. writer stance",
+        "difficulty": 3,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG attributed-viewpoint reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against balanced third-party attribution."
+        },
+        "explanation": "Balanced reporting of visitor reactions leaves the writer's own opinion Not Given."
+      }
+    },
+    {
+      "id": "rdg-inf-34-01-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Field recordings from 1970s acoustic surveys indicate that dawn chorus onset shifted earlier near arterial highways. However, the original researchers recorded neither ambient temperature nor artificial light levels, variables known to influence avian singing.'\n\nStatement: 'The writer concludes that traffic noise was not responsible for the earlier dawn chorus.'\n\nWhat is the correct YNNG verdict?",
+      "options": [
+        "NOT GIVEN — the writer flags missing variables as a limitation, without concluding traffic noise had no role.",
+        "NO — the writer proves that artificial light caused the entire shift.",
+        "YES — omitting temperature and light means traffic noise cannot be responsible.",
+        "NO — the writer accepts the 1970s surveys as definitive proof of traffic noise effects."
+      ],
+      "answer": "NOT GIVEN — the writer flags missing variables as a limitation, without concluding traffic noise had no role.",
+      "explanation": "Pointing out unmeasured confounders (temperature and light) explains why the data are inconclusive; it does not assert that traffic noise had zero effect.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG methodological caveat vs. negative conclusion",
+        "difficulty": 5,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "YNNG methodological limitation vs. negation reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against confounder-caveat logic."
+        },
+        "explanation": "Noting unmeasured confounders signals inconclusiveness, not a negative verdict on traffic noise."
+      }
+    },
+    {
+      "id": "rdg-inf-34-01-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Unlike conventional concrete, geopolymer binders cure at ambient temperatures using industrial slag. Early bridge trials in coastal Queensland have shown comparable compressive strength after three years of tidal exposure.'\n\nStatement: 'The writer recommends replacing conventional concrete with geopolymer binders in all marine infrastructure.'\n\nWhat is the correct YNNG verdict?",
+      "options": [
+        "NOT GIVEN — the writer reports promising three-year trial performance without making a universal policy recommendation.",
+        "YES — comparable strength in tidal exposure implies universal replacement is warranted.",
+        "NO — the writer warns that geopolymer binders fail after three years.",
+        "NO — conventional concrete is explicitly described as superior in marine settings."
+      ],
+      "answer": "NOT GIVEN — the writer reports promising three-year trial performance without making a universal policy recommendation.",
+      "explanation": "Reporting a neutral technical result ('comparable compressive strength after three years') does not equal recommending universal replacement ('in all marine infrastructure').",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG neutral empirical result vs. normative recommendation",
+        "difficulty": 5,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG descriptive-result vs. recommendation reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against descriptive vs. normative boundary."
+        },
+        "explanation": "Positive trial data in one setting do not constitute an authorial recommendation for universal adoption."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=YNNG strategy framework reference only. All excerpts, MCQs, and answer keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=YNNG neutral observation vs. authorial stance reference only. All excerpts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

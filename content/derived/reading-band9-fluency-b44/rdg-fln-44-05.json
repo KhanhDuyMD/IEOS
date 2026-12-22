@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-fln-44-05",
+  "title": "Reading Fluency: Multiple-Choice Inference Rejecting Outside Assumptions",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Drawing strictly text-anchored inferences in Passage 3 MCQs while rejecting plausible real-world assumptions unsupported by the excerpt",
+  "objectives": [
+    "Distinguish a valid text-based inference (what must follow from stated premises) from an imported real-world assumption.",
+    "Identify common distractor patterns: 'plausible in real life', 'over-generalized to all cases', and 'unstated value judgment'.",
+    "Anchor every inference choice to two specific phrases in the passage before confirming."
+  ],
+  "concepts": [
+    {
+      "name": "Text-bound necessity vs. real-world plausibility",
+      "explanation": "IELTS inference questions do not ask what is generally true in the world; they ask what the passage itself implies. Distractors often sound intelligent and realistic (e.g., 'governments lacked funding' or 'consumers preferred cheaper goods') even though the passage never mentions funding or price.",
+      "examples": [
+        "Plausible trap: Passage says 'Library borrowing of print atlases fell after 2012.' Distractor: 'People stopped buying paper maps because they were too expensive.' -> Unsupported outside assumption."
+      ]
+    },
+    {
+      "name": "Narrowly scoped implications",
+      "explanation": "A valid inference usually stays close to the text's exact scope. If a passage states that 'only workshops with certified instructors received grants', you can infer that 'uncertified workshops did not receive those grants', NOT that 'uncertified workshops closed down'.",
+      "examples": [
+        "Safe inference: 'Grant eligibility depended on instructor certification.' Unsafe leap: 'Uncertified workshops offered poor instruction.'"
+      ]
+    },
+    {
+      "name": "Implied motives and constraints",
+      "explanation": "When a writer explains why an outcome happened ('because', 'given that', 'unless'), you can infer the necessary precondition or constraint. Always check that your inference does not add an unstated motive (e.g., greed, laziness, deliberate deception).",
+      "examples": [
+        "Neutral constraint: 'Schedules slipped because customs clearance took six weeks.' -> Valid: 'Six-week customs delays affected the timeline.' Invalid: 'Officials deliberately stalled shipments.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "State the difference between a logical text-based implication and an outside real-world assumption."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice the 'Point to the Line' rule: every valid inference must rest on explicit textual premises."},
+    {"type": "guided", "minutes": 6, "instruction": "Spot and label real-world-knowledge distractors in sample Passage 3 inference items."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing strict text-anchored inference."},
+    {"type": "review", "minutes": 3, "instruction": "For each rejected option, name the exact unstated assumption (e.g., cost, motive, future outcome) it imported."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-fln-44-05-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'When the regional transit authority replaced paper day-passes with a contactless smartcard, ridership among daily commuters remained steady, but weekend trips by occasional visitors fell by 18 per cent. Station attendants noted that kiosks required a refundable deposit and a local mobile number to register a card.'\n\nWhat can be inferred about the decline in weekend visitor trips?",
+      "options": [
+        "The smartcard registration requirements may have created friction for non-regular or out-of-town riders.",
+        "Daily commuters disliked contactless smartcards and switched back to driving on weekends.",
+        "The transit authority intentionally raised weekend fares to reduce crowding on trains.",
+        "Paper day-passes were discontinued because kiosk printers broke down too frequently."
+      ],
+      "answer": "The smartcard registration requirements may have created friction for non-regular or out-of-town riders.",
+      "explanation": "Daily commuters stayed steady while occasional visitors fell 18%, and kiosks required a deposit plus a local mobile number—directly supporting friction for occasional/out-of-town visitors without inventing fare hikes or printer breakdowns.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · text-anchored inference",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Inference questions vs. outside assumptions; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'occasional visitors fell' + 'refundable deposit and a local mobile number'."
+        },
+        "explanation": "Keeps the inference strictly tied to the stated registration barriers."
+      }
+    },
+    {
+      "id": "rdg-fln-44-05-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'In eighteenth-century botanical expeditions, collectors routinely pressed specimens between sheets of rag-linen paper shipped from European mills. Because tropical humidity often bred mould inside wooden trunks during long sea voyages, surviving collections disproportionately represent species from drier coastal hills rather than dense lowland rainforests.'\n\nWhat does the excerpt imply about eighteenth-century museum herbaria?",
+      "options": [
+        "They may underrepresent lowland rainforest flora due to preservation losses during transit.",
+        "Collectors avoided entering lowland rainforests because they feared tropical diseases.",
+        "European paper mills refused to supply waterproof wrapping for overseas expeditions.",
+        "Coastal hill species were considered scientifically more valuable than rainforest plants."
+      ],
+      "answer": "They may underrepresent lowland rainforest flora due to preservation losses during transit.",
+      "explanation": "Because mould destroyed specimens in humid conditions and surviving collections 'disproportionately represent species from drier coastal hills', lowland rainforest plants are underrepresented—not because of disease or scientific value judgments.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · sampling-bias inference",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Eliminating unstated motives in inference MCQs; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'disproportionately represent species from drier coastal hills'."
+        },
+        "explanation": "Rejects real-world guesses about disease or collector preferences."
+      }
+    },
+    {
+      "id": "rdg-fln-44-05-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'When a national broadcaster began releasing full-season dramas online on premiere day rather than airing one episode weekly, completion rates among subscribers rose, yet social-media discussion around individual episodes dropped sharply. Viewers appeared to finish series privately at their own pace instead of gathering around a shared weekly schedule.'\n\nWhich inference is best supported by the excerpt?",
+      "options": [
+        "Staggered weekly releases helped sustain synchronized public conversation around individual episodes.",
+        "Subscribers found the quality of full-season dramas lower than that of weekly television shows.",
+        "Online streaming platforms earn less advertising revenue when viewers binge-watch dramas.",
+        "Viewers stopped using social media altogether after the broadcaster changed its release model."
+      ],
+      "answer": "Staggered weekly releases helped sustain synchronized public conversation around individual episodes.",
+      "explanation": "Dropping weekly airing led to a sharp drop in episode-level discussion as viewers stopped 'gathering around a shared weekly schedule', implying weekly scheduling supported synchronized conversation.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · contrastive inference",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Drawing contrastive inferences without extrapolating; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'shared weekly schedule' vs. 'social-media discussion... dropped sharply'."
+        },
+        "explanation": "Rejects unstated claims about show quality, ad revenue, or quitting social media."
+      }
+    },
+    {
+      "id": "rdg-fln-44-05-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'Under the city's heritage-grant scheme, homeowners can claim subsidies only for lime-mortar repointing carried out by accredited masons. Because accredited specialists are booked months in advance, many owners of modest terraced houses opt for quick cement repairs out of pocket, even though cement traps moisture inside historic brickwork.'\n\nWhat can be inferred from the excerpt?",
+      "options": [
+        "Waiting times for accredited masons can indirectly encourage repairs that damage historic brickwork.",
+        "Heritage-grant subsidies cover the full cost of cement repairs for terraced houses.",
+        "Homeowners are unaware that accredited masons exist in the city.",
+        "Lime-mortar repointing is banned on modest terraced houses under city rules."
+      ],
+      "answer": "Waiting times for accredited masons can indirectly encourage repairs that damage historic brickwork.",
+      "explanation": "Because accredited masons are booked months ahead, owners choose cement repairs out of pocket, and cement traps moisture inside historic brickwork—an unintended negative consequence of the bottleneck.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · unintended-consequence inference",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Inferring indirect consequences from textual premises; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'booked months in advance' + 'cement traps moisture'."
+        },
+        "explanation": "Connects the two textual premises cleanly without adding outside claims."
+      }
+    },
+    {
+      "id": "rdg-fln-44-05-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'Archaeological excavations at the Bronze Age lakeside settlement recovered hundreds of loom weights and charred flax seeds, yet almost no sheep bones. Meanwhile, faunal remains from upland camps thirty kilometres away were dominated by adult sheep kept primarily for wool rather than meat.'\n\nWhat is the most defensible inference about the regional economy?",
+      "options": [
+        "Textiles may have been produced through specialized zones, with plant fibres processed by the lake and wool sourced from upland camps.",
+        "Lakeside residents were strictly vegetarian and prohibited from eating any animal protein.",
+        "Upland camps traded wool exclusively for imported bronze weapons from distant kingdoms.",
+        "Flax could not grow anywhere near the upland camps because of extreme winter frost."
+      ],
+      "answer": "Textiles may have been produced through specialized zones, with plant fibres processed by the lake and wool sourced from upland camps.",
+      "explanation": "Loom weights + flax seeds at the lake vs. wool-bearing adult sheep at nearby upland camps supports a plausible division of textile/fibre production across ecological zones, whereas vegetarianism, bronze weapons, and frost are pure outside inventions.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · archaeological synthesis inference",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "High-band inference rejecting speculative extrapolations; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'loom weights and charred flax seeds' vs. 'adult sheep kept primarily for wool'."
+        },
+        "explanation": "Maintains a hedged, evidence-bound inference and rejects three outside assumptions."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Inference MCQ strategy and distractor-elimination reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Text-anchored inference vs. external assumptions reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

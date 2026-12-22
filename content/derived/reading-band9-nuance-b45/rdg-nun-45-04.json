@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-nun-45-04",
+  "title": "Reading Nuance: Completing Technical Summaries with Exact Grammatical Fit",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using syntax, collocation, prepositional government, and word-form transformation to select or verify exact-fit answers in IELTS Summary Completion",
+  "objectives": [
+    "Predict the required part of speech, number (singular/plural), and verb form (active/passive participle) before scanning the passage.",
+    "Spot grammatical mismatches in word-bank options that share the right semantic field but violate local syntax.",
+    "Verify that prepositions following the gap ('immune to', 'susceptible to', 'derived from') match the candidate noun or adjective."
+  ],
+  "concepts": [
+    {
+      "name": "Syntactic Slot Prediction",
+      "explanation": "Before looking at the word bank or text, inspect the words immediately before and after the blank. 'The process relies on ___' requires a noun phrase or gerund; 'remains ___ to oxidation' requires an adjective; 'was ___ by' requires a past participle.",
+      "examples": [
+        "Gap: 'This coating renders the turbine blades ___ to corrosion.' -> Needs an adjective taking 'to' (e.g., 'impervious', 'resistant')."
+      ]
+    },
+    {
+      "name": "Semantic vs. Grammatical Distractors in Word-Bank Summaries",
+      "explanation": "Word-bank summaries often include two synonyms or word-family members (e.g., 'stability' vs. 'stabilize', 'absorbent' vs. 'absorption'). Even if a word matches the passage's topic, it is wrong if it breaks subject-verb agreement, countability, or article rules ('a' vs. plural/uncountable).",
+      "examples": [
+        "Gap: 'Without a reliable ___, the sensor drifts.' -> 'calibration' (countable/singular here) fits; 'calibrating' or 'measurements' fails."
+      ]
+    },
+    {
+      "name": "Voice and Agency Alignment",
+      "explanation": "Summaries frequently invert active sentences from the passage into passive ones (or vice versa). Ensure the chosen noun or verb preserves who acts on whom.",
+      "examples": [
+        "Passage: 'Enzymes cleave the cellulose chains.'",
+        "Summary: 'Cellulose chains are ___ by enzymes.' -> 'cleaved' / 'broken down'."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify the grammatical clue provided by articles ('a/an'), prepositions ('of/by/to'), and auxiliary verbs ('is/has been')."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice eliminating word-bank distractors on grammatical grounds before checking meaning."},
+    {"type": "guided", "minutes": 6, "instruction": "Analyze how nominalization in IELTS summaries changes verbs from the passage into abstract nouns."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs testing exact grammatical and semantic fit in technical summaries."},
+    {"type": "review", "minutes": 3, "instruction": "Re-read the completed summary sentence aloud mentally to confirm natural syntax and collocation."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-nun-45-04-01",
+      "type": "mcq",
+      "prompt": "Passage: 'When supercritical carbon dioxide passes through roasted coffee beans, it selectively dissolves caffeine molecules while leaving aromatic oils intact.' Summary: 'Supercritical CO2 extracts caffeine through selective ___, preserving the beans' aromatic oils.' Which option fits both meaning and grammar?",
+      "options": [
+        "dissolution",
+        "dissolve",
+        "dissolving",
+        "soluble"
+      ],
+      "answer": "dissolution",
+      "explanation": "After the adjective 'selective', the slot requires an abstract noun ('dissolution'). 'Dissolve' is a verb, 'soluble' is an adjective, and 'selective dissolving' is non-idiomatic compared to the nominalized noun.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (Nominalization)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary Completion grammar & part-of-speech prediction reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against adjective + noun slot."
+        },
+        "explanation": "'Selective' modifies a noun, requiring 'dissolution'."
+      }
+    },
+    {
+      "id": "rdg-nun-45-04-02",
+      "type": "mcq",
+      "prompt": "Passage: 'Because perovskite solar cells degrade rapidly when exposed to ambient moisture, engineers encapsulate them in ultra-thin glass.' Summary: 'Due to their high ___ to ambient moisture, perovskite cells require ultra-thin glass encapsulation.' Which option fits?",
+      "options": [
+        "vulnerability",
+        "vulnerable",
+        "vulnerably",
+        "degrading"
+      ],
+      "answer": "vulnerability",
+      "explanation": "'Their high ___ to' requires a noun that governs the preposition 'to'. 'Vulnerability to' is an exact grammatical and semantic fit for 'degrade rapidly when exposed to'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (Prepositional Government)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Summary Completion syntax & collocation reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'high [noun] to'."
+        },
+        "explanation": "Possessive 'their' + adjective 'high' + preposition 'to' selects the noun 'vulnerability'."
+      }
+    },
+    {
+      "id": "rdg-nun-45-04-03",
+      "type": "mcq",
+      "prompt": "Passage: 'Glacial meltwater carries fine rock flour into alpine lakes, scattering shorter blue-green wavelengths and giving the water its vivid turquoise hue.' Summary: 'Alpine lakes appear turquoise because suspended rock flour ___ shorter wavelengths of light.' Which option fits?",
+      "options": [
+        "disperses",
+        "dispersion",
+        "dispersed",
+        "dispersing"
+      ],
+      "answer": "disperses",
+      "explanation": "'Suspended rock flour' is an uncountable singular subject in a present-simple causal clause ('because...'), requiring the third-person singular finite verb 'disperses' (paraphrasing 'scattering').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (Subject-Verb Agreement)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary Completion verb agreement reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against finite verb requirement."
+        },
+        "explanation": "The clause needs a finite present-simple verb agreeing with singular 'rock flour'."
+      }
+    },
+    {
+      "id": "rdg-nun-45-04-04",
+      "type": "mcq",
+      "prompt": "Passage: 'Unlike conventional concrete, which requires kiln temperatures exceeding 1,400 °C, geopolymer binders cure at ambient temperatures using industrial fly ash.' Summary: 'Geopolymer binders offer an energy-saving alternative because they do not ___ high-temperature kilns to cure.' Which option fits?",
+      "options": [
+        "necessitate",
+        "necessity",
+        "necessary",
+        "necessitating"
+      ],
+      "answer": "necessitate",
+      "explanation": "After the negative auxiliary 'do not', the sentence requires a base-form transitive verb ('necessitate' = 'require').",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (Auxiliary + Base Verb)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Summary Completion word-form elimination reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'do not + base verb'."
+        },
+        "explanation": "'Do not' requires a bare infinitive verb ('necessitate')."
+      }
+    },
+    {
+      "id": "rdg-nun-45-04-05",
+      "type": "mcq",
+      "prompt": "Passage: 'Microfluidic chips route nanoliter droplets through etched channels, enabling researchers to run thousands of biochemical assays simultaneously on a single glass slide.' Summary: 'By channeling minuscule fluid volumes, microfluidic devices permit the ___ execution of numerous assays.' Which option fits?",
+      "options": [
+        "concurrent",
+        "concurrently",
+        "concurrence",
+        "concur"
+      ],
+      "answer": "concurrent",
+      "explanation": "Between the definite article 'the' and the noun 'execution', the slot requires an adjective ('concurrent' = 'simultaneously').",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (Adjective Modifier)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary Completion adverb-to-adjective transformation reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'the [adj] execution'."
+        },
+        "explanation": "Adverb 'simultaneously' in the passage transforms into adjective 'concurrent' before the noun 'execution'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Summary Completion grammar & word-form prediction reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Summary Completion syntax & collocation reference only. All excerpts, explanations, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

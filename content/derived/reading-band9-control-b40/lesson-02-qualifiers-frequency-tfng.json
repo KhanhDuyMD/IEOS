@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-ctl-40-02",
+  "title": "Reading Band 9 Control: Resolving Subtle TFNG/YNNG Traps Involving Qualifiers and Frequency",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Detecting scope shifts between universal, majority, minority, and conditional quantifiers or frequency adverbs in True/False/Not Given and Yes/No/Not Given items",
+  "objectives": [
+    "Map exact quantifier strength ('all', 'most', 'some', 'few', 'only') between the passage and the test statement.",
+    "Distinguish explicit contradiction (FALSE/NO) from an unstated extreme or narrower subset (NOT GIVEN).",
+    "Spot subtle frequency shifts ('invariably', 'occasionally', 'historically', 'increasingly') that reverse truth value."
+  ],
+  "concepts": [
+    {
+      "name": "Upward vs. downward quantifier shifts",
+      "explanation": "If a passage states 'some' or 'most', a statement claiming 'all' or 'always' is FALSE when the passage explicitly notes exceptions or limits ('not every', 'only in coastal zones'). Conversely, if a passage says 'all' or 'never', a weaker 'some' or 'occasionally' may be TRUE (or FALSE if 'only some' implies exceptions).",
+      "examples": [
+        "Passage: 'Most migratory warblers navigate by starlight, though overcast nights force reliance on magnetic cues.'",
+        "Statement: 'All migratory warblers rely exclusively on starlight.' -> FALSE (explicitly contradicted by 'Most' and 'overcast nights')."
+      ]
+    },
+    {
+      "name": "The 'not stated as exclusive' trap (NOT GIVEN vs. FALSE)",
+      "explanation": "When a passage says 'Solar panels reduced household bills in the pilot', claiming 'Solar panels were the ONLY factor reducing bills' is usually NOT GIVEN unless the text rules out other factors (e.g., 'solely', 'nothing else'). Do not treat an added 'only' or 'always' as FALSE unless the text actually allows or mentions an alternative/exception.",
+      "examples": [
+        "Passage: 'The archive holds 12th-century tax rolls.'",
+        "Statement: 'The archive contains ONLY 12th-century documents.' -> NOT GIVEN (other periods are neither confirmed nor denied)."
+      ]
+    },
+    {
+      "name": "Temporal and conditional frequency modifiers",
+      "explanation": "Adverbs like 'initially', 'hitherto', 'rarely', and 'increasingly' bound when or how often something occurs. Dropping 'historically' to make a present-tense universal claim creates a FALSE statement if the passage shows the pattern has since changed.",
+      "examples": [
+        "Passage: 'Until 1990, the strait froze every winter; milder currents have since made full freezes exceptional.'",
+        "Statement: 'The strait freezes every winter.' -> FALSE."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Contrast 'some' -> 'all' (contradicted if exceptions exist) with 'X happened' -> 'only X happened' (often Not Given)."},
+    {"type": "teach", "minutes": 5, "instruction": "Review the four-way quantifier matrix: universal ('all/always'), majority ('most/usually'), partial ('some/occasionally'), and exclusive ('only/solely')."},
+    {"type": "guided", "minutes": 6, "instruction": "Underline every qualifier and time-boundary word in a 3-sentence excerpt before comparing it with a TFNG prompt."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs resolving qualifier and frequency traps."},
+    {"type": "review", "minutes": 3, "instruction": "Check that you never label a statement FALSE merely because an extra qualifier is unmentioned."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-ctl-40-02-01",
+      "type": "mcq",
+      "prompt": "Passage: 'While deep-sea hydrothermal vents typically host specialized tubeworms, surveys along the ultra-slow Gakkel Ridge found several active vents entirely devoid of them.' Statement: 'Specialized tubeworms are present at every active hydrothermal vent.' How should this statement be classified?",
+      "options": [
+        "FALSE — the passage explicitly cites active vents without tubeworms.",
+        "TRUE — 'typically' confirms that tubeworms are a standard feature of active vents.",
+        "NOT GIVEN — the passage does not specify whether Gakkel Ridge vents are active.",
+        "NOT GIVEN — the passage only discusses tubeworms, not other vent species."
+      ],
+      "answer": "FALSE — the passage explicitly cites active vents without tubeworms.",
+      "explanation": "The statement uses the universal quantifier 'every', which is directly contradicted by 'several active vents entirely devoid of them'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG universal vs. exception",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "TFNG qualifier mismatch ('every' vs. 'typically' + exceptions) reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'several active vents entirely devoid of them'."
+        },
+        "explanation": "Universal 'every' fails because the passage documents active vents lacking tubeworms."
+      }
+    },
+    {
+      "id": "rdg-ctl-40-02-02",
+      "type": "mcq",
+      "prompt": "Passage: 'In 18th-century Lyon, silk weavers frequently petitioned municipal magistrates for wage adjustments during years of grain inflation.' Statement: 'In 18th-century Lyon, silk weavers petitioned magistrates solely because of grain inflation.' How should this statement be classified?",
+      "options": [
+        "NOT GIVEN — the passage notes petitions during grain inflation but does not state whether other causes existed.",
+        "FALSE — 'frequently' proves that weavers petitioned for many unrelated reasons.",
+        "TRUE — grain inflation is the only cause mentioned in the sentence.",
+        "FALSE — weavers petitioned royal courts rather than municipal magistrates."
+      ],
+      "answer": "NOT GIVEN — the passage notes petitions during grain inflation but does not state whether other causes existed.",
+      "explanation": "Saying X occurred during Y does not rule out other triggers for X. Because the passage neither confirms nor denies additional motives, 'solely' makes the statement NOT GIVEN.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG 'solely' Not Given trap",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Distinguishing False from Not Given with exclusive modifiers reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against absence of exclusivity evidence."
+        },
+        "explanation": "An unstated exclusivity claim ('solely') cannot be inferred as TRUE or proven FALSE without textual evidence of other causes."
+      }
+    },
+    {
+      "id": "rdg-ctl-40-02-03",
+      "type": "mcq",
+      "prompt": "Passage: 'Historically, alpine marmots emerged from hibernation in late April, yet three decades of warmer springs have shifted emergence forward by nearly a fortnight in lower valleys.' Statement: 'Alpine marmots now consistently emerge from hibernation in late April.' How should this statement be classified?",
+      "options": [
+        "FALSE — emergence has shifted earlier by about two weeks in lower valleys.",
+        "TRUE — late April remains the historical baseline for alpine marmots.",
+        "NOT GIVEN — the passage does not mention whether marmots in higher valleys shifted.",
+        "TRUE — warmer springs only affect hibernation length, not emergence timing."
+      ],
+      "answer": "FALSE — emergence has shifted earlier by about two weeks in lower valleys.",
+      "explanation": "The statement claims they 'now consistently' emerge in late April, whereas the passage states 'Historically' and notes a forward shift of 'nearly a fortnight' in lower valleys—contradicting 'now consistently'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG temporal shift ('historically' vs. 'now')",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Time-frame qualifier traps in TFNG reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Historically' vs. 'shifted emergence forward'."
+        },
+        "explanation": "'Now consistently' contradicts the documented shift earlier in lower valleys."
+      }
+    },
+    {
+      "id": "rdg-ctl-40-02-04",
+      "type": "mcq",
+      "prompt": "Passage: 'Rarely does a single acoustic survey capture all three whale dialects in the fjord; nevertheless, the August deployment recorded each repertoire within forty-eight hours.' Statement: 'Acoustic surveys seldom detect all three whale dialects in a single deployment.' How should this statement be classified?",
+      "options": [
+        "TRUE — 'rarely' is accurately paraphrased by 'seldom', even though the August survey was an exception.",
+        "FALSE — the August deployment captured all three dialects within forty-eight hours.",
+        "NOT GIVEN — the passage does not state how many surveys were conducted before August.",
+        "FALSE — 'all three' applies only to the August deployment, not to other surveys."
+      ],
+      "answer": "TRUE — 'rarely' is accurately paraphrased by 'seldom', even though the August survey was an exception.",
+      "explanation": "Band 9 readers must not let a dramatic exception ('nevertheless, the August deployment...') distract from the general rule stated in the first clause ('Rarely does a single acoustic survey capture all three'). 'Seldom' matches 'rarely'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG general rule vs. named exception",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Paraphrased frequency adverbs ('rarely'/'seldom') reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Rarely' = 'seldom' in general frequency."
+        },
+        "explanation": "The August exception confirms rather than negates the general frequency ('Rarely' / 'seldom')."
+      }
+    },
+    {
+      "id": "rdg-ctl-40-02-05",
+      "type": "mcq",
+      "prompt": "Passage: 'At least half of the ceramic shards recovered from Trench B bear stamped potter marks, a proportion far higher than at neighboring Trench A.' Statement: 'More than half of the ceramic shards from Trench A lacked stamped potter marks.' How should this statement be classified?",
+      "options": [
+        "NOT GIVEN — knowing Trench B was 'at least half' and higher than Trench A does not establish whether Trench A was below 50%.",
+        "TRUE — if Trench B had at least half and was far higher, Trench A must have been below half.",
+        "FALSE — Trench A had the same proportion of stamped shards as Trench B.",
+        "TRUE — 'far higher' mathematically guarantees that Trench A had fewer than 50% stamped shards."
+      ],
+      "answer": "NOT GIVEN — knowing Trench B was 'at least half' and higher than Trench A does not establish whether Trench A was below 50%.",
+      "explanation": "If Trench B is 90% ('at least half') and Trench A is 60%, Trench B is far higher than Trench A, yet Trench A still has more than half stamped (fewer than half lacking). Thus the claim about Trench A's threshold is NOT GIVEN.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG proportional logic trap",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Comparative quantifier inference traps reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified by counterexample (Trench B = 90%, Trench A = 60%)."
+        },
+        "explanation": "'At least half' allows values up to 100%, so 'far higher than Trench A' does not force Trench A below 50%."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=TFNG and YNNG qualifier and frequency traps reference only. All passages and MCQs are original.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Quantifier scope and False vs. Not Given distinction reference only. All passages and MCQs are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

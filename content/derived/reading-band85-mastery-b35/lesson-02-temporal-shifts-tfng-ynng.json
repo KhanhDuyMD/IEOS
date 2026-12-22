@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-mst-35-02",
+  "title": "Reading: Resolving TFNG/YNNG Traps Involving Temporal Shifts ('Previously', 'Increasingly')",
+  "level": "IELTS Academic 8.0–8.5",
+  "practiceOnly": true,
+  "skills": [
+    "READING"
+  ],
+  "topic": "Diagnosing True/False/Not Given and Yes/No/Not Given traps caused by time-frame reversals, past-vs-present shifts, and ongoing trend adverbs",
+  "objectives": [
+    "Distinguish past practices ('previously', 'formerly', 'until recently') from current reality ('nowadays', 'increasingly', 'today') in TFNG/YNNG statements.",
+    "Recognize when a statement falsely projects a past condition into the present (FALSE/NO) versus when a future or unmentioned period makes it NOT GIVEN.",
+    "Verify whether trend adverbs such as 'increasingly' or 'gradually' match the passage's actual direction and timeframe."
+  ],
+  "concepts": [
+    {
+      "name": "Past-to-present reversal traps ('previously' vs. 'currently')",
+      "explanation": "IELTS TFNG/YNNG questions often test whether you noticed a temporal pivot. If a passage states that hospitals 'previously relied on paper charts, though digital records are now mandatory', a statement claiming 'Hospitals currently rely on paper charts' is FALSE/NO—not TRUE—because the timeframe directly contradicts the text.",
+      "examples": [
+        "Text: 'Formerly, tidal turbines corroded within months; modern composite blades now operate for over a decade.'",
+        "Statement: 'Tidal turbines still corrode within a few months.' -> FALSE (contradicted by 'now operate for over a decade')."
+      ]
+    },
+    {
+      "name": "Trend-direction adverbs ('increasingly', 'declining', 'for the first time')",
+      "explanation": "Adverbs like 'increasingly' indicate a rising trajectory over time, not merely a static fact. If the text reports a high level in one year without comparing earlier and later periods, a statement claiming the phenomenon is 'increasingly common' is NOT GIVEN unless an upward change is stated.",
+      "examples": [
+        "Text: 'In 2023, 62% of surveyed commuters used contactless transit cards.'",
+        "Statement: 'Commuters are increasingly adopting contactless transit cards.' -> NOT GIVEN (single-year snapshot gives no trend over time)."
+      ]
+    },
+    {
+      "name": "Unconfirmed future or duration claims",
+      "explanation": "When a passage describes a current shift ('urban gardens are increasingly replacing vacant lots') but says nothing about whether the trend will continue indefinitely or become universal, absolute future projections in a statement are NOT GIVEN rather than FALSE.",
+      "examples": [
+        "Text: 'Municipalities are increasingly converting disused rail corridors into cycle paths.'",
+        "Statement: 'All disused rail corridors will eventually become cycle paths.' -> NOT GIVEN (no universal or inevitable future claim is made)."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Recall the exact boundary between FALSE/NO (direct contradiction of time or direction) and NOT GIVEN (missing temporal comparison or future projection)."
+    },
+    {
+      "type": "teach",
+      "minutes": 6,
+      "instruction": "Analyze how adverbs like 'previously', 'until the 1990s', 'increasingly', and 'remain' anchor the truth value of a claim."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Map the timeline of a short passage (Past -> Turning Point -> Present) before evaluating three sample TFNG statements."
+    },
+    {
+      "type": "independent",
+      "minutes": 8,
+      "instruction": "Complete the five original TFNG/YNNG diagnostic MCQs focusing on temporal shifts and trend adverbs."
+    },
+    {
+      "type": "review",
+      "minutes": 3,
+      "instruction": "Double-check every 'NOT GIVEN' choice to ensure the passage did not implicitly rule out the timeframe with a contrast like 'no longer'."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rdg-mst-35-02-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Previously, forensic botanists could only identify pollen grains under light microscopes by manual comparison, a process that took days per sample. Today, automated image-recognition software classifies thousands of grains within minutes.' Evaluate the statement: 'Forensic botanists still spend days manually classifying each pollen sample under light microscopes.'",
+      "options": [
+        "FALSE — 'Previously' and 'Today' show that manual multi-day classification has been replaced by minute-scale automated software.",
+        "TRUE — Light microscopes remain the fastest method available to forensic botanists.",
+        "NOT GIVEN — The passage does not mention how long modern classification takes.",
+        "TRUE — Forensic botanists only use automated software for non-pollen samples."
+      ],
+      "answer": "FALSE — 'Previously' and 'Today' show that manual multi-day classification has been replaced by minute-scale automated software.",
+      "explanation": "The word 'still' in the statement asserts that the old practice continues in the present, which directly contradicts 'Previously... Today, automated image-recognition software classifies thousands of grains within minutes.'",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG past-vs-present reversal",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "True/False/Not Given temporal contradiction traps reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Previously' vs. 'Today' temporal contrast."
+        },
+        "explanation": "Detects contradiction between 'still' in the statement and the 'Previously / Today' shift."
+      }
+    },
+    {
+      "id": "rdg-mst-35-02-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'In a 2024 survey of 400 independent bookstores, 58 percent reported hosting weekly community book clubs.' Evaluate the statement: 'Independent bookstores are increasingly hosting weekly community book clubs.'",
+      "options": [
+        "NOT GIVEN — A single 2024 snapshot provides no comparison over time to show whether the practice is increasing.",
+        "TRUE — More than half of independent bookstores host book clubs, which proves growth.",
+        "FALSE — Hosting weekly book clubs is declining among independent bookstores.",
+        "TRUE — 58 percent is higher than in previous decades."
+      ],
+      "answer": "NOT GIVEN — A single 2024 snapshot provides no comparison over time to show whether the practice is increasing.",
+      "explanation": "'Increasingly' requires evidence of an upward trend across two or more time points. A single-year figure (58% in 2024) neither confirms nor contradicts a trend, making the statement NOT GIVEN.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG unstated trend ('increasingly')",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Distinguishing static statistics from trend claims in TFNG/YNNG reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against absence of multi-year comparison."
+        },
+        "explanation": "Explains why a single-year percentage cannot validate an 'increasingly' claim."
+      }
+    },
+    {
+      "id": "rdg-mst-35-02-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Until the early 2000s, acoustic engineers treated city street noise exclusively as a nuisance to be muffled. More recently, however, planners have increasingly designed urban soundscapes around pleasant natural cues—such as fountains and birdsong—to mask traffic hum.' Evaluate the writer's claim: 'Urban planners have shifted from merely blocking street noise toward actively shaping pleasant sound environments.'",
+      "options": [
+        "YES — The text contrasts the earlier focus on muffling noise with the recent trend of designing pleasant soundscapes.",
+        "NO — Planners still treat urban soundscapes exclusively as a nuisance to be muffled.",
+        "NOT GIVEN — The passage does not mention how acoustic engineers viewed noise before 2000.",
+        "NO — Fountains and birdsong are used to eliminate all traffic rather than mask it."
+      ],
+      "answer": "YES — The text contrasts the earlier focus on muffling noise with the recent trend of designing pleasant soundscapes.",
+      "explanation": "'Until the early 2000s... exclusively as a nuisance to be muffled' followed by 'More recently... increasingly designed urban soundscapes around pleasant natural cues' directly supports the shift described in the statement.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG verified temporal shift",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Yes/No/Not Given paraphrase of temporal shifts reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Until the early 2000s' -> 'More recently' shift."
+        },
+        "explanation": "Confirms YES when the statement accurately paraphrases the before-and-after shift."
+      }
+    },
+    {
+      "id": "rdg-mst-35-02-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Coastal aquaculture farms are increasingly adopting offshore submersible cages to avoid warm surface algae blooms. While early prototypes struggled with storm anchoring, current models withstand severe swells.' Evaluate the statement: 'Within the next decade, all coastal aquaculture farms will relocate to offshore submersible cages.'",
+      "options": [
+        "NOT GIVEN — The passage notes a growing adoption trend but makes no prediction about total relocation within ten years.",
+        "TRUE — 'Increasingly adopting' implies every coastal farm will relocate soon.",
+        "FALSE — Current submersible cages cannot survive severe ocean swells.",
+        "FALSE — Algae blooms prevent any offshore aquaculture expansion."
+      ],
+      "answer": "NOT GIVEN — The passage notes a growing adoption trend but makes no prediction about total relocation within ten years.",
+      "explanation": "An ongoing trend ('increasingly adopting') does not entail an absolute future deadline ('Within the next decade, all...'). Because the text neither confirms nor denies a 10-year universal timeline, it is NOT GIVEN.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG future extrapolation trap",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Avoiding extrapolation from present trends to future absolutes reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against absence of future timeline or universal quantifier."
+        },
+        "explanation": "Separates an observed present trend from an unstated universal future prediction."
+      }
+    },
+    {
+      "id": "rdg-mst-35-02-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Whereas Victorian museum curators routinely rearranged fossil skeletons to look more dramatic, contemporary paleontologists increasingly preserve specimens in the exact posture in which they were excavated.' Evaluate the statement: 'Modern paleontologists are less inclined than Victorian curators to alter a fossil's original excavation posture.'",
+      "options": [
+        "TRUE — 'Increasingly preserve specimens in the exact posture' contrasts with Victorian curators who 'routinely rearranged' skeletons.",
+        "FALSE — Contemporary paleontologists rearrange fossils more dramatically than Victorian curators.",
+        "NOT GIVEN — The passage does not compare modern and Victorian fossil display practices.",
+        "FALSE — Victorian curators always left fossils in their original excavation posture."
+      ],
+      "answer": "TRUE — 'Increasingly preserve specimens in the exact posture' contrasts with Victorian curators who 'routinely rearranged' skeletons.",
+      "explanation": "The comparative structure ('less inclined than') accurately reflects the temporal contrast between 'Victorian museum curators routinely rearranged' and 'contemporary paleontologists increasingly preserve specimens in the exact posture'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · TFNG historical comparison paraphrase",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Temporal contrast with 'Whereas' and comparative paraphrases reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Whereas Victorian... contemporary paleontologists' contrast."
+        },
+        "explanation": "Maps comparative phrasing ('less inclined than') onto a historical-vs-modern shift."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": [
+      "src-ffbe0be9779e3bfc",
+      "src-624fd01c786c4f12"
+    ],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=TFNG/YNNG temporal-shift and contradiction-vs-unmentioned traps reference only. All reading excerpts, MCQs, and answer keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Trend adverbs ('increasingly') and timeframe verification in TFNG/YNNG reference only. All reading excerpts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

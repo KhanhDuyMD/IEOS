@@ -1,0 +1,230 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "hacker-reading-u02-tfng",
+  "title": "Reading Strategy: True / False / Not Given Verification",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Checking factual agreement, direct contradiction, and unstated claims in True/False/Not Given",
+  "objectives": [
+    "Break each statement into its core subject, verb/predicate, and qualifying scope before scanning the passage.",
+    "Distinguish FALSE (the passage directly contradicts or rules out the claim) from NOT GIVEN (the passage omits or leaves the specific claim unconfirmed).",
+    "Detect modifier, comparison, and time-frame shifts that turn a plausible statement into FALSE or NOT GIVEN."
+  ],
+  "concepts": [
+    {
+      "name": "Match meaning, not just shared nouns",
+      "explanation": "A statement is TRUE only when the passage confirms the entire claim—including its comparison, cause, or qualifier—usually through paraphrase. Seeing the same topic words does not make a statement TRUE.",
+      "examples": ["Passage: 'The bridge carried pedestrian traffic in 1920.' Statement: 'In 1920, people could walk across the bridge.' -> TRUE."]
+    },
+    {
+      "name": "FALSE means explicit contradiction",
+      "explanation": "Choose FALSE only when the passage states something incompatible with the statement (for example, 'solely' vs. 'also', 'increased' vs. 'declined', or 'before' vs. 'after'). Never choose FALSE just because a detail seems unlikely.",
+      "examples": ["Passage: 'Sales fell slightly in May.' Statement: 'Sales rose sharply in May.' -> FALSE."]
+    },
+    {
+      "name": "NOT GIVEN means missing or unverified",
+      "explanation": "When the passage discusses the same subject but neither confirms nor contradicts the specific comparison, reason, or subgroup in the statement, the answer is NOT GIVEN. Avoid using outside background knowledge to fill gaps.",
+      "examples": ["Passage: 'Solar panels were installed on ten schools.' Statement: 'Solar panels lowered the schools' electricity bills by half.' -> NOT GIVEN."]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Define TRUE (agrees), FALSE (contradicts), and NOT GIVEN (no evidence) without relying on outside knowledge."},
+    {"type": "teach", "minutes": 7, "instruction": "Practice splitting statements into anchor + checkable claim, paying close attention to comparatives, absolutes, and causal links."},
+    {"type": "guided", "minutes": 6, "instruction": "Evaluate two short extracts to see how a missing comparison yields NOT GIVEN whereas a reversed modifier yields FALSE."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original True/False/Not Given MCQs."},
+    {"type": "review", "minutes": 4, "instruction": "Point to the exact clause that proves TRUE or FALSE, or confirm that no clause addresses the claim for NOT GIVEN."}
+  ],
+  "exercises": [
+    {
+      "id": "hr-u02-01",
+      "type": "mcq",
+      "prompt": "True/False/Not Given\n\nExtract: 'Ceramic water filters developed by local potters in 2018 removed 98 percent of suspended sediment in laboratory tests, though field trials showed households still boiled water before drinking.'\n\nStatement: 'In laboratory testing, the ceramic filters eliminated almost all suspended sediment.'",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "NOT GIVEN",
+        "YES"
+      ],
+      "answer": "TRUE",
+      "explanation": "'Removed 98 percent of suspended sediment' agrees with 'eliminated almost all suspended sediment' in laboratory testing. Note that YES is not a valid label for a True/False/Not Given task.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True/False/Not Given (paraphrased agreement)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 02 'T/F/NG (True/False/Not Given)' (PDF pp. 41–62 / book pp. 62–85); paraphrase-agreement check reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "98 percent in laboratory tests directly supports 'almost all' under laboratory testing."
+      }
+    },
+    {
+      "id": "hr-u02-02",
+      "type": "mcq",
+      "prompt": "True/False/Not Given\n\nExtract: 'During the 1930s, regional rail lines carried both freight timber and seasonal passengers, even though timber accounted for over three-quarters of total revenue.'\n\nStatement: 'During the 1930s, regional rail lines transported only freight timber.'",
+      "options": [
+        "FALSE",
+        "NOT GIVEN",
+        "TRUE",
+        "NO"
+      ],
+      "answer": "FALSE",
+      "explanation": "The extract explicitly states that the rail lines carried 'both freight timber and seasonal passengers,' which directly contradicts 'only freight timber.'",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True/False/Not Given (absolute qualifier contradiction)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 02 'T/F/NG (True/False/Not Given)' (PDF pp. 41–62 / book pp. 62–85); extreme/exclusive modifier trap reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Only freight timber' is contradicted by 'both freight timber and seasonal passengers'."
+      }
+    },
+    {
+      "id": "hr-u02-03",
+      "type": "mcq",
+      "prompt": "True/False/Not Given\n\nExtract: 'Urban beekeeping clubs expanded rapidly after 2015, and several hotels installed rooftop hives to supply honey for their breakfast menus.'\n\nStatement: 'Rooftop hotel hives produced higher-quality honey than rural apiaries.'",
+      "options": [
+        "NOT GIVEN",
+        "FALSE",
+        "TRUE",
+        "NO"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The extract mentions that hotels installed rooftop hives for breakfast menus, but it makes no comparison of honey quality between rooftop hives and rural apiaries.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True/False/Not Given (unstated comparison)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 02 'T/F/NG (True/False/Not Given)' (PDF pp. 41–62 / book pp. 62–85); missing-comparison NOT GIVEN pattern reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "No quality comparison with rural apiaries appears in the extract."
+      }
+    },
+    {
+      "id": "hr-u02-04",
+      "type": "mcq",
+      "prompt": "True/False/Not Given\n\nExtract: 'Although museum attendance dipped in January following ticket-price adjustments, annual visitor numbers ended the year four percent higher than the previous year.'\n\nStatement: 'The museum attracted fewer visitors over the full year than it had the year before.'",
+      "options": [
+        "FALSE",
+        "NOT GIVEN",
+        "TRUE",
+        "NO"
+      ],
+      "answer": "FALSE",
+      "explanation": "Attendance dipped in January, but annual visitor numbers finished 'four percent higher than the previous year,' which directly contradicts 'fewer visitors over the full year.'",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True/False/Not Given (short-term vs. full-year scope)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 02 'T/F/NG (True/False/Not Given)' (PDF pp. 41–62 / book pp. 62–85); timeframe and concession-clause check reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "Four percent higher annual attendance contradicts 'fewer visitors over the full year'."
+      }
+    },
+    {
+      "id": "hr-u02-05",
+      "type": "mcq",
+      "prompt": "True/False/Not Given\n\nExtract: 'Botanists cataloged 42 wild orchid species along the limestone ridge, noting that six of those species bloomed only after autumn fires cleared competing shrubs.'\n\nStatement: 'The botanists recommended setting controlled autumn fires every year to protect the orchids.'",
+      "options": [
+        "NOT GIVEN",
+        "FALSE",
+        "TRUE",
+        "YES"
+      ],
+      "answer": "NOT GIVEN",
+      "explanation": "The extract reports an observation about six orchid species blooming after autumn fires, but it does not mention any recommendation by the botanists regarding controlled burning.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True/False/Not Given (observation vs. unstated recommendation)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 02 'T/F/NG (True/False/Not Given)' (PDF pp. 41–62 / book pp. 62–85); distinguishing reported fact from unstated recommendation reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "Observing a natural fire effect does not state whether botanists recommended annual controlled fires."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Chapter 02 'T/F/NG (True/False/Not Given)' (PDF pp. 41–62 / book pp. 62–85). Statement decomposition, contradiction vs. omission distinction, and qualifier-trap checks used as pedagogical reference only; all extracts, statements, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

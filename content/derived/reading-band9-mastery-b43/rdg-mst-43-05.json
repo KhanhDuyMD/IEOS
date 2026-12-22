@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-mst-43-05",
+  "title": "Reading Mastery: Multiple-Choice Questions Targeting Implied Limits of Studies",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Answering Passage 2 and 3 MCQs that probe methodological caveats, unmeasured confounders, sample constraints, and restricted generalizability in research summaries",
+  "objectives": [
+    "Spot subtle limitation cues ('among healthy volunteers', 'over a single growing season', 'self-reported diaries', 'cannot rule out') even when a study's headline finding sounds positive.",
+    "Distinguish a narrow methodological limitation (e.g., short follow-up) from a total rejection of the study's data.",
+    "Reject MCQ distractors that invent flaws not mentioned or implied in the passage (e.g., accusing researchers of dishonesty when only sample size is limited)."
+  ],
+  "concepts": [
+    {
+      "name": "Implicit limits inside study descriptions",
+      "explanation": "IELTS passages rarely announce 'This study had three flaws.' Instead, limits are embedded in how the sample, duration, setting, or measurement tool is described: 'recruited exclusively from urban clinics', 'tracked for six weeks', 'relied on retrospective questionnaires', or 'lacked an untreated control group'.",
+      "examples": [
+        "Text: 'The trial followed 42 university rowers for fourteen days.' -> Implied limit: short duration and a narrow, athletic sample that may not represent older or sedentary adults."
+      ]
+    },
+    {
+      "name": "Correlation, confounders, and reverse causality",
+      "explanation": "When a passage notes that researchers 'did not control for household income' or 'could not determine whether stress preceded insomnia or followed it', high-band MCQs test whether you recognize the specific causal or confounding gap.",
+      "examples": [
+        "Text: 'Observational records link daily green-tea intake with lower blood pressure, though tea drinkers in the cohort also walked more and smoked less.' -> Limit: lifestyle confounders prevent isolating tea's effect."
+      ]
+    },
+    {
+      "name": "Calibrating the severity of the critique",
+      "explanation": "Distractors often exaggerate a caveat into total dismissal ('proves the study is worthless') or misidentify which aspect of the method is weak. Match the exact scope of the limitation stated.",
+      "examples": [
+        "If a study used a reliable sensor but only in summer, the implied limit is seasonal generalizability, not sensor inaccuracy."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List four common methodological limits in academic studies (sample, duration, measurement, confounding)."},
+    {"type": "teach", "minutes": 6, "instruction": "Scan a short research summary and underline every phrase specifying who, how long, how measured, and what was left uncontrolled."},
+    {"type": "guided", "minutes": 6, "instruction": "Match each underlined constraint to a concise statement of what the study cannot conclude."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs targeting implied limits of studies."},
+    {"type": "review", "minutes": 3, "instruction": "Check that each selected answer names the exact boundary implied by the text without overstating it."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-mst-43-05-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'A 2021 ergonomics trial reported that standing desks reduced afternoon lower-back stiffness by eighteen percent among twenty-six software engineers monitored over three weeks. Participants knew they were testing new company furniture and completed daily comfort ratings at the end of each shift.'\n\nWhat limitation of the trial is implied by the passage?",
+      "options": [
+        "The small, short-term trial relied on subjective ratings from workers aware of the intervention.",
+        "The engineers refused to use the standing desks during the afternoon shifts.",
+        "Lower-back stiffness increased by eighteen percent after three weeks.",
+        "The researchers falsified the comfort ratings to please the furniture supplier."
+      ],
+      "answer": "The small, short-term trial relied on subjective ratings from workers aware of the intervention.",
+      "explanation": "Three concrete constraints are embedded: 26 participants (small sample), 3 weeks (short-term), 'knew they were testing' (lack of blinding/expectation bias), and 'comfort ratings' (subjective self-report).",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 MCQ · sample, duration, and self-report limits",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Inference and study-evaluation MCQs; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against trial design details."
+        },
+        "explanation": "Identifies the specific methodological constraints embedded in the study description."
+      }
+    },
+    {
+      "id": "rdg-mst-43-05-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'Agronomists comparing organic and conventional apple orchards across Normandy found higher earthworm density in the organic plots. However, the organic orchards in the survey were predominantly small family holdings bordered by hedgerows, whereas most conventional orchards were larger, treeless monocultures.'\n\nWhy must readers be cautious about attributing the higher earthworm density solely to organic farming?",
+      "options": [
+        "Orchard size and surrounding hedgerows differed systematically between the two groups.",
+        "Earthworms cannot survive near hedgerows in Normandy.",
+        "The researchers failed to count earthworms in the conventional orchards.",
+        "Conventional orchards in Normandy are legally required to remain small family holdings."
+      ],
+      "answer": "Orchard size and surrounding hedgerows differed systematically between the two groups.",
+      "explanation": "Because organic plots also had hedgerows and smaller sizes, habitat structure and scale act as confounding variables that cannot be separated from farming method.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 MCQ · confounding variables",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Evaluating research evidence and limitations in MCQs; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against confounding habitat differences."
+        },
+        "explanation": "Pinpoints the unseparated confounders (hedgerows and plot size)."
+      }
+    },
+    {
+      "id": "rdg-mst-43-05-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'To estimate how medieval villagers heated their homes, archaeologists measured soot deposits on pottery shards recovered from a single riverside midden in Kent. The team concluded that peat remained the dominant household fuel across southern England until 1400.'\n\nWhat weakness is implied in the researchers' conclusion?",
+      "options": [
+        "They generalized from one local waste site to an entire region.",
+        "They used pottery shards instead of written tax records from 1400.",
+        "Soot deposits on pottery cannot be caused by burning peat.",
+        "Archaeologists excavated the wrong century of the Kent midden."
+      ],
+      "answer": "They generalized from one local waste site to an entire region.",
+      "explanation": "Evidence came from 'a single riverside midden in Kent', yet the conclusion claims peat dominated 'across southern England'—an overgeneralization from one site.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 MCQ · overgeneralization from single site",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Identifying scope leaps in academic conclusions; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'single riverside midden in Kent' vs. 'across southern England'."
+        },
+        "explanation": "Detects geographic overgeneralization from a single archaeological sample."
+      }
+    },
+    {
+      "id": "rdg-mst-43-05-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'A cross-sectional survey of 1,400 office employees found that those who checked work messages after 9 p.m. reported higher next-day fatigue. As the authors note in their discussion, however, employees already struggling with heavy, unfinished workloads may simply be more likely both to work late and to feel exhausted.'\n\nWhat methodological limit do the authors acknowledge?",
+      "options": [
+        "A third factor—workload—could drive both late messaging and fatigue, leaving causation unclear.",
+        "A sample of 1,400 office employees is too small to calculate fatigue averages.",
+        "Checking work messages after 9 p.m. actually improves sleep quality for most workers.",
+        "The survey excluded anyone who used mobile phones outside office hours."
+      ],
+      "answer": "A third factor—workload—could drive both late messaging and fatigue, leaving causation unclear.",
+      "explanation": "The cross-sectional design cannot establish whether late messaging causes fatigue or whether heavy workload causes both.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 MCQ · cross-sectional causality limit",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Cause-and-effect limits in research MCQs; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'heavy, unfinished workloads'."
+        },
+        "explanation": "Captures the causal ambiguity acknowledged by the study's authors."
+      }
+    },
+    {
+      "id": "rdg-mst-43-05-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n'Laboratory tests on sealed glass columns confirmed that a newly engineered porous clay absorbs dissolved nitrates twice as fast as standard biochar under controlled pH 7.0 conditions. Before municipal water plants adopt the material, engineers caution that natural river water carries competing minerals and fluctuating acidity that were absent from the benchtop trials.'\n\nWhat is the main limit of the benchtop trials according to the engineers?",
+      "options": [
+        "Controlled laboratory conditions omitted chemical variations present in real river water.",
+        "Standard biochar outperformed the porous clay at pH 7.0.",
+        "Glass columns dissolved nitrates faster than the clay itself.",
+        "Municipal water plants lack the equipment to measure water acidity."
+      ],
+      "answer": "Controlled laboratory conditions omitted chemical variations present in real river water.",
+      "explanation": "The engineers warn that 'competing minerals and fluctuating acidity' in natural river water were missing from the pH 7.0 benchtop tests, limiting real-world transferability.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 MCQ · ecological validity / lab-to-field gap",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Lab-to-field limitations in scientific passages; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'absent from the benchtop trials'."
+        },
+        "explanation": "Identifies the lab-to-field chemical validity gap."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=MCQ study-limitation and inference strategy reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Evaluating research evidence and implied constraints reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

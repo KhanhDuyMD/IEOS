@@ -94,6 +94,48 @@ export type AgentRunConsole = {
   };
 };
 
+export type RemediationSource = 'MOCK' | 'PRACTICE' | 'RECENT';
+
+export type RemediationRequest = {
+  source?: RemediationSource;
+  sessionId?: string;
+  skill?: Skill;
+  maxLessons?: number;
+};
+
+export type RemediationRecommendedLesson = {
+  id: string;
+  title: string;
+  skill: Skill;
+  reason: string;
+  exerciseCount: number;
+};
+
+export type RemediationWeakSignal = {
+  skill: Skill;
+  source: 'ATTEMPT' | 'ERROR_PATTERN';
+  label: string;
+  keywords: string[];
+  count: number;
+};
+
+export type RemediationPlanResult = {
+  diagnosis: string;
+  actionSteps: string[];
+  recommendedLessons: RemediationRecommendedLesson[];
+  weakSignals: RemediationWeakSignal[];
+  provider: {
+    type: string;
+    model: string;
+    mode: 'PROVIDER' | 'DETERMINISTIC_FALLBACK';
+  };
+};
+
+export type AgentRunsSummary = {
+  aggregates: AgentRunConsole['aggregates'];
+  recentRuns: AgentRunConsole['runs'];
+};
+
 export type MockAnalyticsSection = 'LISTENING' | 'READING';
 export type MockAnalyticsCounts = {
   correct: number;
@@ -339,4 +381,6 @@ export type AppState = {
   startWriting: () => Promise<{ id: string }>;
   submitWriting: (sessionId: string, response: string, draftNumber: number, expectedRevision?: number) => Promise<PracticeResult>;
   sendTutorMessage: (skill: Skill, messages: TutorMessage[]) => Promise<TutorReply>;
+  requestRemediationPlan: (input?: RemediationRequest) => Promise<RemediationPlanResult>;
+  fetchAgentRunsSummary: () => Promise<AgentRunsSummary>;
 };

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-syn-42-05",
+  "title": "Listening Band 9 Synthesis: Filtering Near-Miss Distractors in Matching & MCQ Tasks",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Filtering near-miss distractors in matching & MCQ tasks",
+  "objectives": [
+    "Eliminate lexical-echo traps where a distractor repeats exact words from the recording in the wrong logical relationship.",
+    "Detect scope mismatches (e.g., 'all visitors' vs. 'annual pass holders', 'main cause' vs. 'minor factor') in high-difficulty MCQs.",
+    "Match shared category lists accurately by tracking negation, past-tense cancellation, and conditional exceptions."
+  ],
+  "concepts": [
+    {
+      "name": "Lexical-echo vs. semantic-paraphrase traps",
+      "explanation": "IELTS matching and MCQ distractors routinely lift verbatim nouns or adjectives from the audio ('free shuttle', 'weekend workshop', 'budget cut') while inverting the verb or negating the claim. The true answer almost always paraphrases the speaker's meaning rather than echoing exact words.",
+      "examples": [
+        "Audio: 'Although students expected a budget cut, funding actually rose—our real bottleneck was lab space.' -> Correct MCQ option: 'inadequate laboratory capacity' (not 'reduced funding')."
+      ]
+    },
+    {
+      "name": "Quantifier and subgroup scope shifts",
+      "explanation": "A near-miss option often widens or narrows the speaker's claim ('most' vs. 'all', 'mandatory' vs. 'optional', 'staff' vs. 'guests'). Check every quantifier and target group before locking in an option.",
+      "examples": [
+        "'Audio guides are complimentary for school groups, though individual visitors pay £4.' -> Option 'free for all visitors' is a scope trap."
+      ]
+    },
+    {
+      "name": "Temporal and status flips in matching tasks",
+      "explanation": "In matching lists (e.g., matching museum galleries or course modules to features), speakers often mention a feature that was planned and dropped, or moved to a different item. Track 'was originally slated for', 'instead', and 'unlike'.",
+      "examples": [
+        "'Module B was going to include a field trip, yet insurance issues forced us to move the field trip to Module D.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain why hearing an exact word from an MCQ option in the audio should make you extra cautious."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice spotting quantifier traps ('only', 'most', 'except') and negated lexical echoes."},
+    {"type": "guided", "minutes": 6, "instruction": "Work through a matching-list snippet where features are swapped between three items mid-sentence."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing near-miss distractor filtering in matching and MCQ tasks."},
+    {"type": "review", "minutes": 3, "instruction": "Verify that your chosen option matches the speaker's exact scope, polarity, and timeframe."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-syn-42-05-01",
+      "type": "mcq",
+      "prompt": "Audio snippet: 'Many assume our urban beekeeping project struggled because of city air pollution or high hive costs. Actually, honey yields stayed healthy and local sponsors covered the hives; what nearly derailed us was residents' fear of stings during roof inspections.' What was the main obstacle to the project?",
+      "options": [
+        "Concerns among nearby residents about being stung",
+        "High upfront costs of purchasing beehives",
+        "Poor honey yields caused by city air pollution",
+        "Lack of local sponsorship for roof inspections"
+      ],
+      "answer": "Concerns among nearby residents about being stung",
+      "explanation": "Air pollution and hive costs are explicitly dismissed ('honey yields stayed healthy and local sponsors covered the hives'); residents' fear of stings is the actual obstacle.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening MCQ · lexical-echo distractor filtering",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 05 Multiple Choice; lexical-echo vs. paraphrase distractor filtering reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against dismissed distractors and paraphrased obstacle."
+        },
+        "explanation": "The three echo distractors (costs, pollution, sponsorship) are all contradicted by the speaker."
+      }
+    },
+    {
+      "id": "lis-syn-42-05-02",
+      "type": "mcq",
+      "prompt": "Audio snippet: 'For the Maritime Museum tour: the Compass Gallery includes a live navigator talk on weekends; the Shipwreck Vault was supposed to have an interactive sonar display, though that's been shifted to the Harbour Wing while the Vault undergoes rewiring.' Which feature belongs to the Harbour Wing right now?",
+      "options": [
+        "The interactive sonar display",
+        "The live navigator talk",
+        "The Compass Gallery exhibit",
+        "Electrical rewiring demonstrations"
+      ],
+      "answer": "The interactive sonar display",
+      "explanation": "The interactive sonar display was originally planned for the Shipwreck Vault but was shifted to the Harbour Wing during rewiring.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Matching · reassigned feature tracking",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 5 (Culture); Section 2/3 matching task feature-reassignment reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against shifted sonar display."
+        },
+        "explanation": "The sonar display moved from the Shipwreck Vault to the Harbour Wing."
+      }
+    },
+    {
+      "id": "lis-syn-42-05-03",
+      "type": "mcq",
+      "prompt": "Audio snippet: 'Every first-year engineering student receives a free safety kit, whereas lab coats are subsidized only for scholarship holders—everyone else buys theirs at the union shop. Oh, and protective goggles are loaned free of charge to all lab users.' Which statement is completely accurate?",
+      "options": [
+        "All lab users can borrow protective goggles without paying",
+        "All first-year engineering students receive free lab coats",
+        "Only scholarship holders receive a free safety kit",
+        "Protective goggles must be purchased at the union shop"
+      ],
+      "answer": "All lab users can borrow protective goggles without paying",
+      "explanation": "Safety kits are free for first-years, lab coats are subsidized only for scholarship holders, and protective goggles are loaned free of charge to all lab users.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening MCQ · quantifier and subgroup scope filtering",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 05 Multiple Choice; quantifier and subgroup scope traps reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against subgroup entitlements."
+        },
+        "explanation": "Only the goggles statement matches both the item and its exact user scope ('all lab users', 'loaned free')."
+      }
+    },
+    {
+      "id": "lis-syn-42-05-04",
+      "type": "mcq",
+      "prompt": "Audio snippet: 'Interviewer: Did the new ferry timetable boost commuter numbers? Director: Peak-hour crossings held steady, and tourist day-trips actually dipped slightly because of June's storms. Where we saw a genuine surge—up 35%—was late-evening freight vans avoiding motorway tolls.' What increased by 35% under the new timetable?",
+      "options": [
+        "Late-evening commercial vans using the ferry",
+        "Peak-hour passenger commuter crossings",
+        "June tourist day-trips across the bay",
+        "Motorway toll-booth traffic during storms"
+      ],
+      "answer": "Late-evening commercial vans using the ferry",
+      "explanation": "Peak commuters held steady and tourists dipped; the 35% surge was in late-evening freight vans (paraphrased as 'commercial vans').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening MCQ · category contrast and paraphrase",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 1 (On the move); Section 3/4 category contrast distractor reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'late-evening freight vans' -> 'commercial vans'."
+        },
+        "explanation": "Freight vans are paraphrased as commercial vans; commuters and tourists did not surge."
+      }
+    },
+    {
+      "id": "lis-syn-42-05-05",
+      "type": "mcq",
+      "prompt": "Audio snippet: 'Let's match the three internship placements: Apex Design used to offer paid overtime, though their new contract replaces that with a flexible four-day week; Beacon Media offers no flexitime at all, focusing instead on an overseas conference stipend; Crest Labs dropped its conference stipend last quarter to fund paid overtime.' Which company currently offers a flexible four-day week?",
+      "options": [
+        "Apex Design",
+        "Beacon Media",
+        "Crest Labs",
+        "Both Apex Design and Crest Labs"
+      ],
+      "answer": "Apex Design",
+      "explanation": "Apex Design replaced paid overtime with a flexible four-day week. Beacon offers an overseas conference stipend (no flexitime), and Crest Labs offers paid overtime.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Matching · multi-item temporal status flip",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 06 Matching; multi-entity status-change distractor reference only. Snippet and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against current contract terms for Apex Design."
+        },
+        "explanation": "Apex Design's new contract provides the flexible four-day week."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=COACHING FLY19/Collins Listening  for IELTS + CD/Listening For IELTS (Collins).pdf; locator=Units 1 & 5 (Near-miss distractor filtering in matching and MCQ tasks). Pedagogical reference only; all snippets, options, and answer keys are original.",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=Chapters 05–06 Multiple Choice & Matching (Lexical echoes and scope traps). Pedagogical reference only; all snippets, options, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

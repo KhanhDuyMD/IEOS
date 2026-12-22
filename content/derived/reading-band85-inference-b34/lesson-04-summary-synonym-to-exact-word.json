@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-inf-34-04",
+  "title": "Reading Band 8.5: Summary Completion with Synonym-to-Exact-Word Mapping",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Mapping paraphrased summary frames back to exact passage wording while enforcing grammatical fit, word-limit constraints, and collocation accuracy",
+  "objectives": [
+    "Predict the exact part of speech, number (singular/plural), and semantic role required by a summary gap before scanning the passage.",
+    "Trace multi-word paraphrases from the summary sentence to the corresponding source clause without altering meaning or dropping prepositions.",
+    "Reject near-synonym traps that violate the word limit, duplicate words already printed around the gap, or mismatch the summary's passive/active syntax."
+  ],
+  "concepts": [
+    {
+      "name": "Syntactic and collocational pre-typing of the gap",
+      "explanation": "Before looking at the passage, read the summary sentence around the blank to lock in grammar: an article ('a/an/the') predicts a noun phrase; 'by ___' after a passive verb predicts an agent or mechanism; 'to ___' after a verb often predicts an infinitive or noun object. Any candidate from the passage that fails this grammar check is invalid.",
+      "examples": [
+        "Summary: 'Early clockmakers overcame gear friction by applying ___.' -> Requires an uncountable noun or plural noun (e.g., 'whale oil' or 'graphite'), not an adjective or finite verb."
+      ]
+    },
+    {
+      "name": "Anchor-synonym triangulation",
+      "explanation": "Summary completion rarely repeats passage verbs verbatim. Instead, it compresses or paraphrases them ('curtailed' -> 'reduced', 'unintended side-effect' -> 'by-product'). Locate two anchor concepts flanking the gap in the summary, find their synonyms in the passage, and extract the exact word(s) sitting between them.",
+      "examples": [
+        "Summary: 'The treaty initially aimed to curb ___.' | Passage: 'Signatories first sought to restrain maritime piracy.' -> 'curb' maps to 'restrain', so the exact noun phrase is 'maritime piracy' (2 words)."
+      ]
+    },
+    {
+      "name": "Boundary-word duplication and word-limit discipline",
+      "explanation": "Under 'NO MORE THAN TWO WORDS', check whether a preposition, article, or modifier is already printed immediately before or after the blank. Copying an already-printed word ('the' or 'of') or exceeding the word cap turns a right answer into an invalid one.",
+      "examples": [
+        "Summary: 'Salt deposits formed a protective ___ over the seeds.' | Passage: 'a dense salt crust shielded the seeds.' -> Answer is 'crust' (not 'a crust' or 'protective crust', because 'a protective' is already in the summary)."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "State why checking the word immediately before and after a summary gap prevents duplicate-word errors."
+    },
+    {
+      "type": "teach",
+      "minutes": 6,
+      "instruction": "Practice mapping summary paraphrases ('curtailed', 'triggered', 'reliant on') to exact passage words while respecting ONE WORD ONLY or TWO WORDS limits."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Test candidate extractions inside the summary sentence to verify singular/plural agreement, voice, and collocation."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete the five original Band 8.5 MCQs on synonym-to-exact-word summary completion."
+    },
+    {
+      "type": "review",
+      "minutes": 5,
+      "instruction": "Review any missed item by checking whether the error came from synonym mismatch, grammar, or boundary-word overlap."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rdg-inf-34-04-01",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'Before synthetic dyes arrived in the 1850s, Lyon silk weavers relied on crushed cochineal insects to achieve crimson shades, though prolonged sunlight rapidly bleached the pigment.'\n\nSummary (ONE WORD ONLY): 'Prior to the mid-nineteenth century, silk dyers in Lyon obtained red hues from insects, even though ___ quickly faded the colour.'\n\nWhich exact word from the passage correctly fills the blank?",
+      "options": [
+        "sunlight",
+        "bleached",
+        "pigment",
+        "cochineal"
+      ],
+      "answer": "sunlight",
+      "explanation": "'Quickly faded the colour' paraphrases 'rapidly bleached the pigment'. The subject performing that action in the passage is 'sunlight' (noun, 1 word), fitting 'even though ___ quickly faded'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion (1-word subject mapping)",
+        "difficulty": 3,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary Completion (synonym mapping and 1-word limit) reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'bleached the pigment' -> 'faded the colour' paraphrase."
+        },
+        "explanation": "'Sunlight' is the exact 1-word noun acting as the subject of 'quickly faded'."
+      }
+    },
+    {
+      "id": "rdg-inf-34-04-02",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'When tidal marshes are drained for pasture, oxygen penetrates previously waterlogged peat, accelerating microbial decay that releases stored carbon into the atmosphere.'\n\nSummary (NO MORE THAN TWO WORDS): 'Converting marshes into grazing land exposes peat to oxygen, which speeds up ___ and emits trapped carbon.'\n\nWhich exact phrase from the passage correctly fills the blank?",
+      "options": [
+        "microbial decay",
+        "waterlogged peat",
+        "accelerating microbial decay",
+        "tidal marshes"
+      ],
+      "answer": "microbial decay",
+      "explanation": "'Speeds up' paraphrases 'accelerating'. Since 'speeds up' is already the verb, the blank requires its two-word noun-phrase object: 'microbial decay'. ('accelerating microbial decay' exceeds two words and duplicates 'speeds up').",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion (2-word object & boundary check)",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Summary completion (paraphrase + word-limit boundary) reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'accelerating' -> 'speeds up' mapping."
+        },
+        "explanation": "'Microbial decay' fits the 2-word cap and avoids repeating the verb 'accelerating'."
+      }
+    },
+    {
+      "id": "rdg-inf-34-04-03",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'Rather than banning street vendors outright, Bogota's planners designated pedestrian kiosks near transit hubs, a compromise that curbed sidewalk congestion without eroding informal household incomes.'\n\nSummary (ONE WORD ONLY): 'Instead of prohibiting street trading, officials reduced pavement crowding by allocating kiosks, thereby protecting ___ for informal workers.'\n\nWhich exact word from the passage correctly fills the blank?",
+      "options": [
+        "incomes",
+        "congestion",
+        "kiosks",
+        "planners"
+      ],
+      "answer": "incomes",
+      "explanation": "'Protecting ___ for informal workers' paraphrases 'without eroding informal household incomes'. The exact 1-word noun from the passage that fits 'protecting ___' is 'incomes'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion (passive/active paraphrase)",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary Completion (paraphrased negation 'without eroding' -> 'protecting') reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'without eroding ... incomes' -> 'protecting incomes'."
+        },
+        "explanation": "'Without eroding' maps to 'protecting', pointing directly to the plural noun 'incomes'."
+      }
+    },
+    {
+      "id": "rdg-inf-34-04-04",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'Although acoustic panels dampened mid-frequency chatter inside the open-plan newsroom, low-frequency hum from rooftop chillers persisted until rubber isolation mounts were bolted beneath each unit.'\n\nSummary (NO MORE THAN TWO WORDS): 'Acoustic panels failed to eliminate chiller noise; the problem ceased only after technicians fitted ___ under the rooftop equipment.'\n\nWhich exact phrase from the passage correctly fills the blank?",
+      "options": [
+        "isolation mounts",
+        "rubber isolation mounts",
+        "acoustic panels",
+        "rooftop chillers"
+      ],
+      "answer": "isolation mounts",
+      "explanation": "Under a 'NO MORE THAN TWO WORDS' limit, 'rubber isolation mounts' (3 words) is invalid. 'Isolation mounts' (2 words) is the exact head noun phrase from the passage that fits 'fitted ___ under the rooftop equipment'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion (3-word trap vs. 2-word head noun)",
+        "difficulty": 5,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Summary completion word-limit pruning reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 2-word limit and 'bolted beneath' -> 'fitted under'."
+        },
+        "explanation": "Dropping the pre-modifier 'rubber' preserves the core noun phrase within the 2-word limit."
+      }
+    },
+    {
+      "id": "rdg-inf-34-04-05",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'Medieval scribes did not merely copy treatises passively; marginal glosses reveal that they routinely challenged classical authorities whenever local botanical observations contradicted ancient texts.'\n\nSummary (ONE WORD ONLY): 'Notes in manuscript margins show that medieval copyists questioned ___ if regional plant evidence clashed with old writings.'\n\nWhich exact word from the passage correctly fills the blank?",
+      "options": [
+        "authorities",
+        "observations",
+        "glosses",
+        "treatises"
+      ],
+      "answer": "authorities",
+      "explanation": "'Questioned ___' paraphrases 'challenged classical authorities'. With a ONE WORD ONLY limit, the head noun 'authorities' is the exact match ('treatises' refers to what they copied, whereas they challenged 'authorities').",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion (head-noun precision)",
+        "difficulty": 5,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary Completion (1-word head-noun selection) reference. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'challenged classical authorities' -> 'questioned authorities'."
+        },
+        "explanation": "'Challenged' maps to 'questioned', selecting the 1-word head noun 'authorities'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Summary Completion strategy reference only. All excerpts, MCQs, and answer keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Summary Completion synonym-to-exact-word mapping reference only. All excerpts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

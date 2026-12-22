@@ -51,8 +51,21 @@ const mockTestSetOptions = [
   { value: 'cambridge-17-test-2', label: 'Mock 5 · Cambridge 17 Test 2', group: 'Cambridge IELTS 17' },
   { value: 'cambridge-17-test-3', label: 'Mock 7 · Cambridge 17 Test 3', group: 'Cambridge IELTS 17' },
   { value: 'cambridge-17-test-4', label: 'Mock 9 · Cambridge 17 Test 4', group: 'Cambridge IELTS 17' },
+  { value: 'cambridge-15-test-1', label: 'Mock 58 · Cambridge 15 Test 1', group: 'Cambridge IELTS 15' },
+  { value: 'cambridge-15-test-2', label: 'Mock 59 · Cambridge 15 Test 2', group: 'Cambridge IELTS 15' },
+  { value: 'cambridge-15-test-3', label: 'Mock 60 · Cambridge 15 Test 3', group: 'Cambridge IELTS 15' },
+  { value: 'cambridge-15-test-4', label: 'Mock 61 · Cambridge 15 Test 4', group: 'Cambridge IELTS 15' },
   { value: 'cambridge-14-test-1', label: 'Mock 17 · Cambridge 14 Test 1', group: 'Cambridge IELTS 14' },
+  { value: 'cambridge-14-test-2', label: 'Mock 36 · Cambridge 14 Test 2', group: 'Cambridge IELTS 14' },
+  { value: 'cambridge-14-test-3', label: 'Mock 37 · Cambridge 14 Test 3', group: 'Cambridge IELTS 14' },
+  { value: 'cambridge-14-test-4', label: 'Mock 38 · Cambridge 14 Test 4', group: 'Cambridge IELTS 14' },
   { value: 'cambridge-13-test-1', label: 'Mock 21 · Cambridge 13 Test 1', group: 'Cambridge IELTS 13' },
+  { value: 'cambridge-13-test-2', label: 'Mock 48 · Cambridge 13 Test 2', group: 'Cambridge IELTS 13' },
+  { value: 'cambridge-13-test-3', label: 'Mock 49 · Cambridge 13 Test 3', group: 'Cambridge IELTS 13' },
+  { value: 'cambridge-13-test-4', label: 'Mock 50 · Cambridge 13 Test 4', group: 'Cambridge IELTS 13' },
+  { value: 'cambridge-12-test-5', label: 'Mock 39 · Cambridge 12 Test 5', group: 'Cambridge IELTS 12' },
+  { value: 'cambridge-12-test-6', label: 'Mock 40 · Cambridge 12 Test 6', group: 'Cambridge IELTS 12' },
+  { value: 'cambridge-12-test-7', label: 'Mock 41 · Cambridge 12 Test 7', group: 'Cambridge IELTS 12' },
   { value: 'cambridge-12-test-8', label: 'Mock 3 · Cambridge 12 Test 8', group: 'Cambridge IELTS 12' },
   { value: 'ieos-composite-academic-mock-1', label: 'Mock 1 · Cambridge 11 Test 1', group: 'Cambridge IELTS 11' },
   { value: 'cambridge-11-test-2', label: 'Mock 12 · Cambridge 11 Test 2', group: 'Cambridge IELTS 11' },
@@ -62,12 +75,39 @@ const mockTestSetOptions = [
   { value: 'cambridge-10-test-2', label: 'Mock 8 · Cambridge 10 Test 2', group: 'Cambridge IELTS 10' },
   { value: 'cambridge-10-test-3', label: 'Mock 10 · Cambridge 10 Test 3', group: 'Cambridge IELTS 10' },
   { value: 'cambridge-10-test-4', label: 'Mock 11 · Cambridge 10 Test 4', group: 'Cambridge IELTS 10' },
+  { value: 'cambridge-9-test-1', label: 'Mock 54 · Cambridge 9 Test 1', group: 'Cambridge IELTS 9' },
+  { value: 'cambridge-9-test-2', label: 'Mock 55 · Cambridge 9 Test 2', group: 'Cambridge IELTS 9' },
+  { value: 'cambridge-9-test-3', label: 'Mock 56 · Cambridge 9 Test 3', group: 'Cambridge IELTS 9' },
+  { value: 'cambridge-9-test-4', label: 'Mock 57 · Cambridge 9 Test 4', group: 'Cambridge IELTS 9' },
   { value: 'cambridge-8-test-1', label: 'Mock 22 · Cambridge 8 Test 1', group: 'Cambridge IELTS 8' },
+  { value: 'cambridge-8-test-2', label: 'Mock 51 · Cambridge 8 Test 2', group: 'Cambridge IELTS 8' },
+  { value: 'cambridge-8-test-3', label: 'Mock 52 · Cambridge 8 Test 3', group: 'Cambridge IELTS 8' },
+  { value: 'cambridge-8-test-4', label: 'Mock 53 · Cambridge 8 Test 4', group: 'Cambridge IELTS 8' },
   { value: 'cambridge-7-test-1', label: 'Mock 19 · Cambridge 7 Test 1', group: 'Cambridge IELTS 7' },
+  { value: 'cambridge-7-test-2', label: 'Mock 42 · Cambridge 7 Test 2', group: 'Cambridge IELTS 7' },
+  { value: 'cambridge-7-test-3', label: 'Mock 43 · Cambridge 7 Test 3', group: 'Cambridge IELTS 7' },
+  { value: 'cambridge-7-test-4', label: 'Mock 44 · Cambridge 7 Test 4', group: 'Cambridge IELTS 7' },
+  { value: 'cambridge-6-test-1', label: 'Mock 62 · Cambridge 6 Test 1', group: 'Cambridge IELTS 6' },
+  { value: 'cambridge-6-test-2', label: 'Mock 63 · Cambridge 6 Test 2', group: 'Cambridge IELTS 6' },
+  { value: 'cambridge-6-test-3', label: 'Mock 64 · Cambridge 6 Test 3', group: 'Cambridge IELTS 6' },
+  { value: 'cambridge-6-test-4', label: 'Mock 65 · Cambridge 6 Test 4', group: 'Cambridge IELTS 6' },
   { value: 'cambridge-5-test-1', label: 'Mock 18 · Cambridge 5 Test 1', group: 'Cambridge IELTS 5' },
+  { value: 'cambridge-5-test-2', label: 'Mock 45 · Cambridge 5 Test 2', group: 'Cambridge IELTS 5' },
+  { value: 'cambridge-5-test-3', label: 'Mock 46 · Cambridge 5 Test 3', group: 'Cambridge IELTS 5' },
+  { value: 'cambridge-5-test-4', label: 'Mock 47 · Cambridge 5 Test 4', group: 'Cambridge IELTS 5' },
   { value: 'cambridge-3-test-1', label: 'Mock 14 · Cambridge 3 Test 1', group: 'Cambridge IELTS 3' },
+  { value: 'cambridge-3-test-2', label: 'Mock 30 · Cambridge 3 Test 2', group: 'Cambridge IELTS 3' },
+  { value: 'cambridge-3-test-3', label: 'Mock 31 · Cambridge 3 Test 3', group: 'Cambridge IELTS 3' },
+  { value: 'cambridge-3-test-4', label: 'Mock 32 · Cambridge 3 Test 4', group: 'Cambridge IELTS 3' },
   { value: 'cambridge-2-test-1', label: 'Mock 20 · Cambridge 2 Test 1', group: 'Cambridge IELTS 2' },
+  { value: 'cambridge-2-test-2', label: 'Mock 33 · Cambridge 2 Test 2', group: 'Cambridge IELTS 2' },
+  { value: 'cambridge-2-test-3', label: 'Mock 34 · Cambridge 2 Test 3', group: 'Cambridge IELTS 2' },
+  { value: 'cambridge-2-test-4', label: 'Mock 35 · Cambridge 2 Test 4', group: 'Cambridge IELTS 2' },
   { value: 'cambridge-1-test-1', label: 'Mock 23 · Cambridge 1 Test 1', group: 'Cambridge IELTS 1' },
+  { value: 'achieve-ielts-test-1', label: 'Mock 66 · Achieve IELTS Test 1', group: 'Achieve IELTS Practice Tests' },
+  { value: 'achieve-ielts-test-2', label: 'Mock 67 · Achieve IELTS Test 2', group: 'Achieve IELTS Practice Tests' },
+  { value: 'achieve-ielts-test-3', label: 'Mock 68 · Achieve IELTS Test 3', group: 'Achieve IELTS Practice Tests' },
+  { value: 'achieve-ielts-test-4', label: 'Mock 69 · Achieve IELTS Test 4', group: 'Achieve IELTS Practice Tests' },
 ] as const;
 
 const mockTestSetGroups = Array.from(new Set(mockTestSetOptions.map((option) => option.group))).map((group) => ({
@@ -304,17 +344,18 @@ function MockResultPanel({
         <span className="tag tag-green">{expired ? 'HẾT GIỜ' : 'SUBMITTED'}</span>
       </div>
       <p className="muted">
-        {expired ? 'Chấm phần đã lưu lúc' : 'Nộp lúc'} {new Date(result.submittedAt).toLocaleString('vi-VN')}. Writing chưa chấm; Speaking dựa trên transcript, chưa chấm phát âm hay band tổng.
+        {expired ? 'Chấm phần đã lưu lúc' : 'Nộp lúc'} {new Date(result.submittedAt).toLocaleString('vi-VN')}. {result.sections.WRITING.status === 'ASSESSED' ? 'Writing đã được ước lượng theo rubric; ' : 'Writing chưa chấm; '}Speaking dựa trên transcript, chưa chấm phát âm hay band tổng.
       </p>
       <div className="mock-sections">
         {mockSkills.map((skill) => {
           const section = result.sections[skill];
           const scored = (skill === 'LISTENING' || skill === 'READING') && section.status === 'SCORED';
           const assessed = section.status === 'ASSESSED';
+          const writingBand = assessed && 'writingAssessment' in section ? section.writingAssessment.overallBand.toFixed(1) : null;
           return (
             <article className="mock-section" key={skill}>
               <strong>{skillLabel[skill]}</strong>
-              <span className="mono">{scored ? `${section.correct} đúng · ${section.incorrect} sai` : assessed ? 'Phản hồi transcript' : 'UNGRADED'}</span>
+              <span className="mono">{scored ? `${section.correct} đúng · ${section.incorrect} sai` : writingBand ? `Band ${writingBand} (ước lượng)` : assessed ? 'Phản hồi transcript' : 'UNGRADED'}</span>
               <small>
                 Đã trả lời {section.answered} · Chưa trả lời {section.unanswered} · Không hợp lệ {section.invalid}
               </small>
@@ -325,12 +366,20 @@ function MockResultPanel({
       <div className="mock-feedback-grid">
         <div className="mock-assessment-detail">
           <strong>Examiner estimate</strong>
-          {result.sections.SPEAKING.status === 'ASSESSED' ? (
+          {result.sections.WRITING.status === 'ASSESSED' && 'writingAssessment' in result.sections.WRITING && (
+            <>
+              <span>Writing · Band {result.sections.WRITING.writingAssessment.overallBand.toFixed(1)} (ước lượng AI)</span>
+              <small>
+                TR {result.sections.WRITING.writingAssessment.taskResponse.toFixed(1)} · CC {result.sections.WRITING.writingAssessment.coherenceCohesion.toFixed(1)} · LR {result.sections.WRITING.writingAssessment.lexicalResource.toFixed(1)} · GRA {result.sections.WRITING.writingAssessment.grammaticalRangeAccuracy.toFixed(1)}
+              </small>
+            </>
+          )}
+          {result.sections.SPEAKING.status === 'ASSESSED' && 'assessment' in result.sections.SPEAKING ? (
             <>
               <span>Speaking · phản hồi transcript, chưa có band tổng</span>
               <small>Lexical {result.sections.SPEAKING.assessment.lexicalResource.toFixed(1)} · Grammar {result.sections.SPEAKING.assessment.grammaticalRangeAccuracy.toFixed(1)} · Phát âm và lưu loát âm thanh chưa được chấm</small>
             </>
-          ) : <span>UNGRADED — chưa có output Examiner hợp lệ.</span>}
+          ) : result.sections.WRITING.status !== 'ASSESSED' ? <span>UNGRADED — chưa có output Examiner hợp lệ.</span> : null}
         </div>
         <div className="mock-assessment-detail">
           <strong id="mock-tutor-feedback">Tutor feedback</strong>

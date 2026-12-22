@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-dpt-39-05",
+  "title": "Reading: Multiple-Choice Inference Anchored Strictly to Textual Evidence",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Drawing warranted logical inferences from implicit premises in IELTS Passage 3 without importing outside knowledge or over-extrapolating",
+  "objectives": [
+    "Trace every valid inference back to two or more explicit textual premises rather than real-world intuition.",
+    "Reject 'plausible outside-world' distractors that sound true in general life but lack textual backing.",
+    "Identify writer attitude and unstated implications from evaluative adjectives, concessions, and rhetorical questions."
+  ],
+  "concepts": [
+    {
+      "name": "Text-anchored deduction vs. outside-world plausibility",
+      "explanation": "In IELTS Reading, an inference must be logically entailed by what the text actually says. Distractors often state reasonable real-world facts (e.g., 'governments should fund more research') that the passage never implies.",
+      "examples": [
+        "Passage: 'The archive's 1,200 wax cylinders remain unplayed because no surviving stylus matches their groove width without risking permanent damage.' -> Warranted inference: 'Playing the cylinders with existing styluses could destroy the recordings.'"
+      ]
+    },
+    {
+      "name": "Inferring writer attitude from evaluative lexis",
+      "explanation": "Authors rarely announce 'I am skeptical'. Instead, they signal stance through framing words: 'supposedly', 'at considerable expense', 'merely shifts the bottleneck', or 'a rare bright spot'.",
+      "examples": [
+        "'The scheme's flagship app, hailed as a revolution, merely digitized paper forms without shortening approval times.' -> The writer views the app's impact as overstated."
+      ]
+    },
+    {
+      "name": "Eliminating extreme or reversed inferences",
+      "explanation": "Even when an inference question asks 'What does the writer imply?', answers containing 'completely', 'never', or 'solely' are almost always unsupported unless the passage itself uses equivalent absolutes.",
+      "examples": [
+        "Passage: 'Telemetry collars reveal that wolves avoid busy logging roads mainly during daylight.' -> Invalid inference: 'Wolves never cross logging roads.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "State the difference between a warranted textual inference and an outside-knowledge assumption."},
+    {"type": "teach", "minutes": 5, "instruction": "Practice highlighting the two explicit clauses that combine to support a Band 9 inference."},
+    {"type": "guided", "minutes": 6, "instruction": "Spot evaluative adjectives and framing verbs ('merely', 'supposedly', 'ironically') that signal authorial stance."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs testing strict evidence-anchored inference."},
+    {"type": "review", "minutes": 4, "instruction": "Verify that each selected option can be justified solely from words inside the excerpt."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-dpt-39-05-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Although the museum's new climate-control system keeps gallery humidity within one percent of target, its backup diesel generators sit in a basement vault that flooded twice during autumn storms.' What can be inferred from the excerpt?",
+      "options": [
+        "The system's reliability during severe weather may be compromised by the location of its backup power.",
+        "The museum's curators opposed installing any climate-control equipment.",
+        "Gallery humidity fluctuated wildly throughout every autumn storm.",
+        "Diesel generators are prohibited in historic museum basements."
+      ],
+      "answer": "The system's reliability during severe weather may be compromised by the location of its backup power.",
+      "explanation": "Combining 'Although... keeps gallery humidity within one percent' with 'backup diesel generators sit in a basement vault that flooded twice' directly implies vulnerability in backup power during storms.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ inference (combining two premises)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "MCQ inference: linking concessive clauses to implications (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against basement-flooding vulnerability."
+        },
+        "explanation": "Flood-prone placement of backup generators threatens reliability during storms."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-05-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'City officials celebrated a 15 percent drop in downtown waste-bin volume after removing half the bins, overlooking the fact that sanitation crews simultaneously logged a sharp rise in illegal dumping along alleyways.' What is the writer's attitude toward the officials' celebration?",
+      "options": [
+        "Skeptical, because the reported drop appears to reflect displaced litter rather than reduced waste.",
+        "Supportive, because removing half the bins lowered municipal sanitation costs.",
+        "Neutral, because alley dumping is unrelated to downtown waste-bin availability.",
+        "Optimistic, because illegal dumping is expected to decline once residents adjust."
+      ],
+      "answer": "Skeptical, because the reported drop appears to reflect displaced litter rather than reduced waste.",
+      "explanation": "The verb 'overlooking' plus 'sharp rise in illegal dumping' signals that the writer views the 15 percent bin-volume drop as misleading.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ inference (writer attitude)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Identifying writer attitude via framing verbs (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'overlooking' framing."
+        },
+        "explanation": "'Overlooking' criticizes the officials for ignoring displaced dumping."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-05-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Every surviving manuscript of the treatise copies the same scribal error in Chapter Four—an inverted date that appears in no contemporary chronicle.' What does this detail imply about the surviving manuscripts?",
+      "options": [
+        "They likely descend from a single common ancestor that already contained the error.",
+        "The original author intentionally falsified the date in Chapter Four.",
+        "Contemporary chronicles copied their historical dates from Chapter Four of the treatise.",
+        "Medieval scribes corrected earlier errors whenever they recopied the treatise."
+      ],
+      "answer": "They likely descend from a single common ancestor that already contained the error.",
+      "explanation": "If every surviving copy reproduces the exact same idiosyncratic error absent from contemporary chronicles, the text-anchored inference is shared descent from a flawed exemplar.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ inference (logical deduction)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Passage 3 logical inference from textual clues (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against shared-error stemmatic logic."
+        },
+        "explanation": "A shared scribal error across all copies points to a common ancestor manuscript."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-05-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Acoustic monitoring in the reserve detected nocturnal chainsaw activity on twelve nights, yet ranger patrol logs recorded zero incidents because shifts ended at 6 p.m.' What can be inferred from the excerpt?",
+      "options": [
+        "Existing patrol schedules left the reserve unmonitored during the hours when illegal logging occurred.",
+        "Ranger crews intentionally ignored acoustic alerts during their daytime shifts.",
+        "Acoustic monitors malfunctioned whenever rangers were on duty.",
+        "Illegal logging in the reserve stopped completely after 6 p.m."
+      ],
+      "answer": "Existing patrol schedules left the reserve unmonitored during the hours when illegal logging occurred.",
+      "explanation": "'Nocturnal chainsaw activity' paired with 'shifts ended at 6 p.m.' explains why zero incidents were logged: patrols were not operating at night.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ inference (cause of discrepancy)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Explaining textual discrepancies via implicit links (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'nocturnal' vs. 'ended at 6 p.m.'."
+        },
+        "explanation": "Daytime-only shifts missed nocturnal chainsaw activity."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-05-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'While AI-assisted radiology tools flagged 94 percent of fractures in trials, clinicians overrode a third of correct alerts when the software offered no visual heatmap explaining its decision.' What does the excerpt imply about clinical adoption?",
+      "options": [
+        "Diagnostic accuracy alone is insufficient for adoption if clinicians cannot interpret how an alert was generated.",
+        "Clinicians prefer manual fracture screening because AI tools miss most fractures.",
+        "Visual heatmaps reduce the fracture-detection accuracy of radiology software.",
+        "Radiologists will replace all diagnostic software within a third of hospitals."
+      ],
+      "answer": "Diagnostic accuracy alone is insufficient for adoption if clinicians cannot interpret how an alert was generated.",
+      "explanation": "High detection (94 percent) still led to clinicians overriding a third of correct alerts specifically 'when the software offered no visual heatmap explaining its decision', showing explainability affects trust.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ inference (generalizing from trial behavior)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Passage 3 evidence-based inference without over-extrapolation (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against override-without-heatmap clause."
+        },
+        "explanation": "Clinicians overrode accurate alerts when interpretability (heatmaps) was absent."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=MCQ inference and evidence-anchoring strategies (pedagogical reference only).",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Authorial attitude and implicit deduction in Passage 3 (pedagogical reference only). All passages, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cam1719-lr-exp-05",
+  "title": "Reading Strategy: Paragraph Gist, Matching Headings, and Information Location",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Separating paragraph-wide main ideas from supporting examples and locating paraphrased claims in IELTS Reading Matching Headings and Matching Information tasks",
+  "objectives": [
+    "Distinguish a paragraph's overarching purpose (Matching Headings) from an isolated detail or example inside it.",
+    "Track mid-paragraph pivot words ('nevertheless', 'in practice', 'a more fundamental issue') that reveal the true topic sentence.",
+    "Use concept-level scanning (cause, limitation, historical parallel, objection) for Matching Information ('Which paragraph contains...') questions."
+  ],
+  "concepts": [
+    {
+      "name": "Overarching gist vs. seductive detail in Matching Headings",
+      "explanation": "IELTS distractor headings often copy a striking noun from one sentence in the paragraph (for instance, 'A surprising archaeological discovery') when the paragraph as a whole is about funding challenges. Always ask: 'What is the whole paragraph doing?'",
+      "examples": [
+        "Paragraph mentions Roman coins in sentence 2 as a brief example, while sentences 1, 3, and 4 explain how soil acidity destroys artifacts -> Heading: 'Environmental threats to preservation', not 'Roman currency'."
+      ]
+    },
+    {
+      "name": "Topic sentences after a concession",
+      "explanation": "In academic passages, the first sentence often states a familiar background view, while the second or third sentence introduces the paragraph's actual focus with 'Yet', 'However', or 'What researchers actually observed'.",
+      "examples": [
+        "'Tourists often assume the island's stone walls are medieval. Recent mortar dating, however, shows they were built in the 1840s to shelter sheep.'"
+      ]
+    },
+    {
+      "name": "Functional labels in Matching Information",
+      "explanation": "'Which paragraph contains the following information?' items test specific details using functional nouns such as 'an explanation of how...', 'a reason why a method failed', or 'a comparison between two regions'. Scan for the function, not identical keywords.",
+      "examples": [
+        "Prompt: 'a reason why an earlier conservation plan was abandoned' -> Scan for failure/cancellation verbs ('halted', 'shelved', 'proved unworkable')."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain the core difference between Matching Headings (paragraph gist) and Matching Information (specific detail location)."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice identifying pivot sentences that shift a paragraph from background context to its main point."},
+    {"type": "guided", "minutes": 6, "instruction": "Reject distractor headings that only summarize a single supporting example."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs covering paragraph headings, mid-paragraph pivots, and functional information matching."},
+    {"type": "review", "minutes": 3, "instruction": "Check that each chosen heading covers the entire paragraph rather than one clause."}
+  ],
+  "exercises": [
+    {
+      "id": "cam1719-lr-05-01",
+      "type": "mcq",
+      "prompt": "Read the paragraph: 'When municipal planners first proposed subterranean freight tunnels, engineering journals praised the concept as a cure-all for surface congestion. In reality, groundwater seepage forced crews to reinforce every junction with costly steel liners, while strict fire-ventilation codes doubled station excavation widths. Within four years, rising debt led the city council to shelve the project indefinitely.' Which heading best fits the entire paragraph?",
+      "options": [
+        "Practical obstacles that halted an ambitious transport scheme",
+        "How fire-ventilation codes improved commuter safety",
+        "Media enthusiasm for underground freight delivery",
+        "A comparison of steel liners and concrete tunnel walls"
+      ],
+      "answer": "Practical obstacles that halted an ambitious transport scheme",
+      "explanation": "Media praise is only the opening background. The body of the paragraph details groundwater seepage, ventilation codes, and rising debt that caused the council to shelve the project.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Headings (whole-paragraph gist)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-c93cd57925f29f65",
+          "title": "Cambridge 18.pdf",
+          "locator": "Reading Passage 2 Matching Headings gist-vs-detail pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against paragraph arc from proposal to cancellation."
+        },
+        "explanation": "The paragraph's main arc is how technical and financial obstacles stopped the tunnel project."
+      }
+    },
+    {
+      "id": "cam1719-lr-05-02",
+      "type": "mcq",
+      "prompt": "Read the paragraph: 'For centuries, mapmakers drew the northern coastline as an unbroken cliff face. Yet when hydrographers used airborne laser bathymetry in 2021, they uncovered a network of submerged tidal channels that had been hidden beneath winter sea ice. These channels now explain why regional currents shift so abruptly each spring.' What is the main purpose of this paragraph?",
+      "options": [
+        "To show how modern surveying revealed a previously hidden geographical feature",
+        "To criticize nineteenth-century mapmakers for careless fieldwork",
+        "To describe how winter sea ice damages coastal cliffs",
+        "To argue that airborne lasers are unreliable over frozen water"
+      ],
+      "answer": "To show how modern surveying revealed a previously hidden geographical feature",
+      "explanation": "The pivot 'Yet when hydrographers used airborne laser bathymetry...' introduces the discovery of hidden tidal channels and their significance.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · mid-paragraph pivot & purpose",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-c93cd57925f29f65",
+          "title": "Cambridge 18.pdf",
+          "locator": "Reading Passage 2 contrast-pivot heading pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Yet when... they uncovered...'."
+        },
+        "explanation": "The paragraph contrasts old assumptions with a new laser-survey discovery."
+      }
+    },
+    {
+      "id": "cam1719-lr-05-03",
+      "type": "mcq",
+      "prompt": "You are solving a Matching Information question: 'Find the paragraph that mentions an unexpected commercial benefit of a waste byproduct.' Which excerpt matches this requirement?",
+      "options": [
+        "Extract B: 'Brewers initially paid haulage firms to dump spent barley grain, until local bakeries began buying the dried mash to boost fiber in artisan loaves.'",
+        "Extract A: 'Craft breweries have expanded rapidly in port cities, creating hundreds of seasonal hospitality jobs.'",
+        "Extract C: 'Strict water-treatment rules require breweries to filter wash-down effluent before discharging it.'",
+        "Extract D: 'Researchers tested six yeast strains to see which fermented fastest at low temperatures.'"
+      ],
+      "answer": "Extract B: 'Brewers initially paid haulage firms to dump spent barley grain, until local bakeries began buying the dried mash to boost fiber in artisan loaves.'",
+      "explanation": "'Spent barley grain' is a waste byproduct, and bakeries buying it turns a disposal cost into an unexpected commercial benefit.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Information functional paraphrase",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-c93cd57925f29f65",
+          "title": "Cambridge 18.pdf",
+          "locator": "Reading Matching Information functional-paraphrase pattern reference only; excerpts and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'spent barley grain' + 'began buying'."
+        },
+        "explanation": "Extract B describes a waste product ('spent barley grain') gaining commercial value ('bakeries began buying')."
+      }
+    },
+    {
+      "id": "cam1719-lr-05-04",
+      "type": "mcq",
+      "prompt": "Read the paragraph: 'Critics of vertical farming often point to the electricity bills for LED grow lights. What is less widely noted, however, is that closed-loop hydroponic towers use up to 90 percent less water than open-field lettuce plots and eliminate agricultural runoff altogether. For arid coastal cities, that water saving outweighs higher power costs.' Which heading best summarizes this paragraph?",
+      "options": [
+        "Resource advantages that offset a commonly cited drawback",
+        "Why LED grow lights consume more power than household appliances",
+        "The decline of open-field lettuce farming in coastal regions",
+        "Methods for reducing electricity tariffs in urban warehouses"
+      ],
+      "answer": "Resource advantages that offset a commonly cited drawback",
+      "explanation": "Sentence 1 notes the common criticism (electricity bills), while sentences 2–3 present the counterbalancing water and runoff advantages.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Headings (claim + counterbalance)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-c93cd57925f29f65",
+          "title": "Cambridge 18.pdf",
+          "locator": "Reading Passage 2 balanced-argument heading pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'outweighs higher power costs'."
+        },
+        "explanation": "The paragraph weighs a drawback (electricity) against a decisive advantage (water savings)."
+      }
+    },
+    {
+      "id": "cam1719-lr-05-05",
+      "type": "mcq",
+      "prompt": "You are solving a Matching Information question: 'Find the paragraph that explains a methodological flaw in an earlier study.' Which excerpt matches this requirement?",
+      "options": [
+        "Extract C: 'The 2012 survey concluded that commuters disliked cycling, but it only polled residents living more than 15 kilometers from the nearest bike lane.'",
+        "Extract A: 'Between 2015 and 2020, the city added 40 kilometers of separated cycle tracks along major bus corridors.'",
+        "Extract B: 'Commuters interviewed at train stations said secure bike lockers mattered more to them than helmet subsidies.'",
+        "Extract D: 'Transport economists predict that e-bike rebates will double winter ridership within three years.'"
+      ],
+      "answer": "Extract C: 'The 2012 survey concluded that commuters disliked cycling, but it only polled residents living more than 15 kilometers from the nearest bike lane.'",
+      "explanation": "Polling only residents far from bike lanes is a biased sampling flaw that undermines the 2012 survey's conclusion.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Information (methodological flaw)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-c93cd57925f29f65",
+          "title": "Cambridge 18.pdf",
+          "locator": "Reading Passage 3 methodological-flaw location pattern reference only; excerpts and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against sampling bias in 2012 survey."
+        },
+        "explanation": "Extract C identifies a sampling flaw ('only polled residents living more than 15 kilometers from the nearest bike lane')."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-c93cd57925f29f65"],
+    "locators": [
+      "sourceId=src-c93cd57925f29f65; sha256=976cd548dc31b9c602c5857ad1ac9e3de5fff25fdd92c159536f70bd80fe07d9; file=Cambridge 18.pdf; locator=Reading Matching Headings and Matching Information strategies used as pedagogical reference only. All excerpts, concepts, MCQs, and explanations are 100% original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-inf-28-06",
+  "title": "Reading: Cross-Checking Answers Against Passage Chronology",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using sequential question-order anchors to bound search windows while catching flashbacks, retrospective summaries, and NOT GIVEN traps",
+  "objectives": [
+    "Identify which IELTS Reading task types strictly follow passage order (TFNG, MCQ, Short-Answer, Sentence Completion) versus those that do not (Matching Headings, Matching Information, Matching Features).",
+    "Use confirmed answers before and after a difficult item to bracket its exact search window and avoid wasting time re-reading the whole passage.",
+    "Distinguish narrative chronology (the order events happened in history) from textual order (the order sentences appear in the passage) when flashbacks occur."
+  ],
+  "concepts": [
+    {
+      "name": "Question-order bracketing for sequential tasks",
+      "explanation": "In IELTS Reading, True/False/Not Given, Yes/No/Not Given, Multiple Choice, Short-Answer, and Sentence Completion questions follow textual order. If Question 15 is located in Paragraph B and Question 17 is in Paragraph D, Question 16 MUST lie between those two points (in B, C, or early D)—or be NOT GIVEN if no evidence appears in that window.",
+      "examples": [
+        "If Q21 is at the start of Paragraph C and Q23 is in Paragraph E, you only need to scan late Paragraph C and Paragraph D for Q22."
+      ]
+    },
+    {
+      "name": "Textual order vs. historical chronology (flashbacks)",
+      "explanation": "Passages often open with a modern breakthrough (Paragraph A) and then flash back to 19th-century precursors (Paragraph B) before returning to 2020s trials (Paragraph C). Sequential IELTS questions follow TEXTUAL order (A -> B -> C), not historical date order. Meanwhile, within a single Summary Completion box, items usually cluster in one or two paragraphs, though occasional sentences inside that summary can reorder details.",
+      "examples": [
+        "Para A: 2023 satellite launch. Para B: 1978 radar concept. -> Q1 asks about 2023; Q2 asks about 1978. Do not skip Para A thinking 1978 must come first."
+      ]
+    },
+    {
+      "name": "Validating NOT GIVEN via bounded windows",
+      "explanation": "The hardest part of NOT GIVEN is knowing when to stop searching. Bracketing solves this: once you have anchored the question before and the question after, you can read the narrow slice between them carefully. If the target claim is absent from that slice, you can mark NOT GIVEN with confidence instead of scanning the entire passage twice.",
+      "examples": [
+        "Q4 is in Para B line 3; Q6 is in Para C line 2. You read Para B lines 4–end and Para C line 1 thoroughly. No mention of funding source -> Q5 ('The project was funded by private donors') is NOT GIVEN."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall which IELTS Reading question types follow passage order and which ones jump around."},
+    {"type": "teach", "minutes": 6, "instruction": "Learn how to bracket an unanswered sequential question between two confirmed anchor answers."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice separating textual order (paragraph sequence) from historical date order when a passage uses a flashback."},
+    {"type": "independent", "minutes": 9, "instruction": "Complete the five original MCQs testing search-window bracketing, flashback traps, and NOT GIVEN verification."},
+    {"type": "review", "minutes": 3, "instruction": "Check that you never hunt outside a confirmed bracket for a sequential question type."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-inf-28-06-01",
+      "type": "mcq",
+      "prompt": "Questions 14–18 are True/False/Not Given. You have already verified that Q14 is answered in Paragraph B (sentence 2) and Q16 is answered in Paragraph D (sentence 1). Where should you look for Q15?",
+      "options": [
+        "Between Paragraph B sentence 3 and Paragraph D sentence 1",
+        "Anywhere in Paragraphs A through F, because TFNG questions are unordered",
+        "Only in Paragraph A, before Q14",
+        "Only in Paragraph E or F, after Q16"
+      ],
+      "answer": "Between Paragraph B sentence 3 and Paragraph D sentence 1",
+      "explanation": "True/False/Not Given follows textual order. Therefore, Q15 must appear after Q14 and before Q16.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Chronology & Order (TFNG bracketing)",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 01–02 (TFNG sequential order and bracketing); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against TFNG ordering rules."
+        },
+        "explanation": "Sequential TFNG items are bounded between the preceding and following anchors."
+      }
+    },
+    {
+      "id": "rdg-inf-28-06-02",
+      "type": "mcq",
+      "prompt": "Paragraph A describes a 2022 deep-sea robot dive. Paragraph B flashes back to a 1960 bathyscaphe descent. Paragraph C returns to 2024 sonar mapping. Question 27 (MCQ) asks about the 2022 dive, and Question 28 asks about the 1960 descent. Why does this not violate IELTS question ordering?",
+      "options": [
+        "IELTS sequential questions follow textual order (Paragraph A then B), even when the passage flashes back in historical time.",
+        "Multiple-choice questions are always arranged from newest date to oldest date.",
+        "Paragraph B is actually an editorial footnote rather than part of the main passage.",
+        "Question 28 must have been misnumbered because 1960 is earlier than 2022."
+      ],
+      "answer": "IELTS sequential questions follow textual order (Paragraph A then B), even when the passage flashes back in historical time.",
+      "explanation": "Question order tracks where information sits in the passage (textual order), not the chronological order of historical dates.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Chronology & Order (flashback vs. textual order)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 3 (Tracking textual sequence vs. historical timeline); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against textual-order principle."
+        },
+        "explanation": "Paragraph A precedes Paragraph B in text order regardless of the 2022 vs. 1960 dates."
+      }
+    },
+    {
+      "id": "rdg-inf-28-06-03",
+      "type": "mcq",
+      "prompt": "You are completing Questions 1–5 (Matching Information: 'Which paragraph contains...') and Questions 6–10 (Sentence Completion). You finish Questions 6–10 first and find Q6 in Paragraph B and Q10 in Paragraph E. Should you assume Question 1 of Matching Information must be in Paragraph A?",
+      "options": [
+        "No—Matching Information is non-sequential, so Question 1 can be in any paragraph from A to F.",
+        "Yes—Question 1 of any task type always appears in Paragraph A.",
+        "Yes—because Questions 1–5 come before 6–10, they must all be in Paragraph A.",
+        "No—Matching Information always runs in reverse order from Paragraph F to A."
+      ],
+      "answer": "No—Matching Information is non-sequential, so Question 1 can be in any paragraph from A to F.",
+      "explanation": "Each question set has its own ordering rule. Matching Information never follows passage order, even when placed before a sequential task.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Chronology & Order (unordered vs. ordered task sets)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 07–08 (Distinguishing ordered vs. unordered question sets); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against task-order rules."
+        },
+        "explanation": "Matching Information is unordered and independent of adjacent task sets."
+      }
+    },
+    {
+      "id": "rdg-inf-28-06-04",
+      "type": "mcq",
+      "prompt": "In a TFNG set, Q32 is confirmed in Paragraph C sentence 1, and Q34 is confirmed in Paragraph C sentence 4. Q33 states: 'The museum director resigned over the budget dispute.' Sentences 2 and 3 of Paragraph C only discuss gallery lighting and ticket prices, with no mention of the director or any resignation. What is the safest conclusion for Q33?",
+      "options": [
+        "NOT GIVEN, because the bounded window between Q32 and Q34 contains no evidence for the claim.",
+        "FALSE, because ticket prices imply the museum had no budget dispute.",
+        "Keep scanning Paragraph F in case Q33 was placed out of order.",
+        "TRUE, because resignations are a common implied consequence of lighting upgrades."
+      ],
+      "answer": "NOT GIVEN, because the bounded window between Q32 and Q34 contains no evidence for the claim.",
+      "explanation": "When the narrow window between two confirmed sequential anchors (Q32 and Q34) has been checked line-by-line and contains zero mention of the target claim, NOT GIVEN is verified.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Chronology & Order (NOT GIVEN bracket check)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 6 (Confirming NOT GIVEN using surrounding answers); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against bounded-window NOT GIVEN verification."
+        },
+        "explanation": "Bracketing eliminates the need to re-scan the entire passage before choosing NOT GIVEN."
+      }
+    },
+    {
+      "id": "rdg-inf-28-06-05",
+      "type": "mcq",
+      "prompt": "Suppose you are checking your Sentence Completion answers (Q19–22) against a passage that traces a bridge's construction: Para A (1880 design), Para B (1884 foundation), Para C (1889 opening), Para D (1920 renovation). Your draft answers place Q19 in Para A, Q20 in Para D, Q21 in Para B, and Q22 in Para C. What should this chronology check immediately alert you to?",
+      "options": [
+        "Q20 (placed in Para D) is out of sequence and likely latched onto a later-date distractor.",
+        "Q21 and Q22 must be swapped because Para C comes before Para B.",
+        "Sentence Completion never follows passage order, so the sequence is fine.",
+        "Para D must be the introduction because it has the most recent date."
+      ],
+      "answer": "Q20 (placed in Para D) is out of sequence and likely latched onto a later-date distractor.",
+      "explanation": "Sentence Completion follows passage order. Having Q19 in Para A, Q20 in Para D, and Q21 in Para B breaks sequence—a strong signal to re-check Q20 inside the Para A–B window.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Chronology & Order (error-detection audit)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 08 (Sentence Completion: post-task sequence audit); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against sequential audit logic."
+        },
+        "explanation": "An out-of-order anchor (Para D between Para A and Para B) flags a likely distractor match."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Ch. 01–02, 07–08 (Question Order & Sequential Bracketing). Methodological principles used as pedagogical reference only. All explanations, scenarios, MCQs, and answer keys are original; no source exercises were copied.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Units 3, 6 (Passage Chronology & NOT GIVEN Verification). Methodological principles used as pedagogical reference only. All explanations, scenarios, MCQs, and answer keys are original; no source exercises were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

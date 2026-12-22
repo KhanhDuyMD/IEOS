@@ -1,0 +1,2531 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-5-test-2",
+  "title": "IELTS Compass Academic Mock 45 (Cambridge 5 Test 2, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-9e7f060b38f77196",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 5/Cambridge Practice Tests for IELTS 5.pdf",
+      "sha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "bytes": 13800808,
+      "catalogSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "pages": 178
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-e0a9c8b46e35ed85",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge5-test2/Test2-section1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test2\\Test2-section1.mp3",
+        "sha256": "e0a9c8b46e35ed85659038f16a527e577576050b3f8f63929cbc40477dd71e63",
+        "bytes": 2005934,
+        "member": "Test2-section1.mp3"
+      },
+      "2": {
+        "sourceId": "src-7bb639233f1b25f8",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge5-test2/Test2-section2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test2\\Test2-section2.mp3",
+        "sha256": "7bb639233f1b25f8d11b3059392090c49c413f345c997eeaf8aad5d0d5b0b8e8",
+        "bytes": 1745956,
+        "member": "Test2-section2.mp3"
+      },
+      "3": {
+        "sourceId": "src-5abee4df0190a81b",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge5-test2/Test2-section3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test2\\Test2-section3.mp3",
+        "sha256": "5abee4df0190a81b4c569240a1e310c4f87743d279e9fd5aca67e5163d9550d2",
+        "bytes": 1599272,
+        "member": "Test2-section3.mp3"
+      },
+      "4": {
+        "sourceId": "src-c68eb3a971f9efe0",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge5-test2/Test2-section4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test2\\Test2-section4.mp3",
+        "sha256": "c68eb3a971f9efe061b9dbe7a1a20a409b4bedff5d8e05da71e041245746dc35",
+        "bytes": 1986482,
+        "member": "Test2-section4.mp3"
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-9e7f060b38f77196",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+    "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+    "listeningLocator": "pdf-page=155;test=2;skill=LISTENING;questions=1-40",
+    "readingLocator": "pdf-page=156;test=2;skill=READING;questions=1-40"
+  },
+  "audio": {
+    "src-e0a9c8b46e35ed85": {
+      "sourceId": "src-e0a9c8b46e35ed85",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test2\\Test2-section1.mp3",
+      "sha256": "e0a9c8b46e35ed85659038f16a527e577576050b3f8f63929cbc40477dd71e63",
+      "bytes": 2005934
+    },
+    "src-7bb639233f1b25f8": {
+      "sourceId": "src-7bb639233f1b25f8",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test2\\Test2-section2.mp3",
+      "sha256": "7bb639233f1b25f8d11b3059392090c49c413f345c997eeaf8aad5d0d5b0b8e8",
+      "bytes": 1745956
+    },
+    "src-5abee4df0190a81b": {
+      "sourceId": "src-5abee4df0190a81b",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test2\\Test2-section3.mp3",
+      "sha256": "5abee4df0190a81b4c569240a1e310c4f87743d279e9fd5aca67e5163d9550d2",
+      "bytes": 1599272
+    },
+    "src-c68eb3a971f9efe0": {
+      "sourceId": "src-c68eb3a971f9efe0",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge5-test2\\Test2-section4.mp3",
+      "sha256": "c68eb3a971f9efe061b9dbe7a1a20a409b4bedff5d8e05da71e041245746dc35",
+      "bytes": 1986482
+    }
+  },
+  "passages": {
+    "pdf-pages=39-40;test=2;reading-passage=1": {
+      "sourceId": "src-9e7f060b38f77196",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+      "sha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "pages": [
+        39,
+        40
+      ],
+      "locator": "pdf-pages=39-40;test=2;reading-passage=1"
+    },
+    "pdf-pages=44-45;test=2;reading-passage=2": {
+      "sourceId": "src-9e7f060b38f77196",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+      "sha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "pages": [
+        44,
+        45
+      ],
+      "locator": "pdf-pages=44-45;test=2;reading-passage=2"
+    },
+    "pdf-pages=49-50;test=2;reading-passage=3": {
+      "sourceId": "src-9e7f060b38f77196",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+      "sha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+      "pages": [
+        49,
+        50
+      ],
+      "locator": "pdf-pages=49-50;test=2;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=33;test=2;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-e0a9c8b46e35ed85",
+      "audioSourceId": "src-e0a9c8b46e35ed85",
+      "audioLocator": "file=Test2-section1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=1",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "1 passport photos / photos / passport photographs / photographs",
+          "answer": [
+            "passport photos",
+            "photos",
+            "passport photographs",
+            "photographs"
+          ],
+          "answerKeyText": "passport photos / photos / passport photographs / photographs",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 1. LIBRARY INFORMATION — For registration, must take: two [1] ______ and"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=2",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "2 a bank statement / bank statement",
+          "answer": [
+            "a bank statement",
+            "bank statement"
+          ],
+          "answerKeyText": "a bank statement / bank statement",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 2. LIBRARY INFORMATION — For registration, must take: two forms of I.D. e.g. driving licence, [2] ______"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=3",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "3 125 / 125 per year",
+          "answer": [
+            "125",
+            "125 per year"
+          ],
+          "answerKeyText": "125 / 125 per year",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 3. LIBRARY INFORMATION — Cost to join per year (without current student card): £ [3] ______"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 8",
+          "answer": "8",
+          "answerKeyText": "8",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 4. LIBRARY INFORMATION — Number of items allowed: (members of public) [4] ______ (Loan times: four weeks)"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 1.50",
+          "answer": "1.50",
+          "answerKeyText": "1.50",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 5. LIBRARY INFORMATION — Fines start at £ [5] ______"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 48",
+          "answer": "48",
+          "answerKeyText": "48",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 6. LIBRARY INFORMATION — Computers can be booked up to [6] ______ hours in advance"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=7",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "7 local papers / local newspapers",
+          "answer": [
+            "local papers",
+            "local newspapers"
+          ],
+          "answerKeyText": "local papers / local newspapers",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 7. LIBRARY INFORMATION — Library holds most national papers, all [7] ______, and magazines"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=8",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "8 a card / card / cards",
+          "answer": [
+            "a card",
+            "card",
+            "cards"
+          ],
+          "answerKeyText": "a card / card / cards",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 8. LIBRARY INFORMATION — Need [8] ______ to use photocopier"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 Grantingham",
+          "answer": "Grantingham",
+          "answerKeyText": "Grantingham",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 9. LIBRARY INFORMATION — Creative Writing class: tutor is John [9] ______"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 Friday",
+          "answer": "Friday",
+          "answerKeyText": "Friday",
+          "audioRef": "src-e0a9c8b46e35ed85",
+          "audioSourceId": "src-e0a9c8b46e35ed85",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Part 1 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 10. LIBRARY INFORMATION — Creative Writing class: held on [10] ______ evenings"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=34;test=2;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-7bb639233f1b25f8",
+      "audioSourceId": "src-7bb639233f1b25f8",
+      "audioLocator": "file=Test2-section2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nBICYCLES FOR THE WORLD\nQuestion 11. In 1993 Dan Pearman went to Ecuador\n\nA. as a tourist guide.\nB. as part of his studies.\nC. as a voluntary worker."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nBICYCLES FOR THE WORLD\nQuestion 12. Dan’s neighbour was successful in business because he\n\nA. employed carpenters from the area.\nB. was the most skilled craftsman in the town.\nC. found it easy to reach customers."
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nBICYCLES FOR THE WORLD\nQuestion 13. Dan says the charity relies on\n\nA. getting enough bicycles to send regularly.\nB. finding new areas which need the bicycles.\nC. charging for the bicycles it sends abroad."
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nBICYCLES FOR THE WORLD\nQuestion 14. What does Dan say about the town of Rivas?\n\nA. It has received the greatest number of bikes.\nB. It has almost as many bikes as Amsterdam.\nC. Its economy has been totally transformed."
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nBICYCLES FOR THE WORLD\nQuestion 15. What problem did the charity face in August 2000?\n\nA. It couldn’t meet its overheads.\nB. It had to delay sending the bikes.\nC. It was criticised in the British media."
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=16",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "16 £75,000 / 75,000 / 75000 / £75000",
+          "answer": [
+            "£75,000",
+            "75,000",
+            "75000",
+            "£75000"
+          ],
+          "answerKeyText": "£75,000 / 75,000 / 75000 / £75000",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nAnswer the questions below. Write NO MORE THAN ONE WORD OR A NUMBER for each answer.\n\nQuestion 16. How much money did the charity receive when it won an award?"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 computers",
+          "answer": "computers",
+          "answerKeyText": "computers",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nAnswer the questions below. Write NO MORE THAN ONE WORD OR A NUMBER for each answer.\n\nQuestion 17. What is the charity currently hoping to buy?"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nQuestions 18–20\n\nChoose THREE letters, A–G. Write the three letters in alphabetical order across Questions 18–20.\n\nQuestion 18 (of 18–20). Which THREE things can the general public do to help the charity Pedal Power?\n\nA. organise a bicycle collection\nB. repair the donated bikes\nC. donate their unwanted tools\nD. do voluntary work in its office\nE. hold an event to raise money\nF. identify areas that need bikes\nG. write to the government"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nQuestions 18–20\n\nChoose THREE letters, A–G. Write the three letters in alphabetical order across Questions 18–20.\n\nQuestion 19 (of 18–20). Which THREE things can the general public do to help the charity Pedal Power?\n\nA. organise a bicycle collection\nB. repair the donated bikes\nC. donate their unwanted tools\nD. do voluntary work in its office\nE. hold an event to raise money\nF. identify areas that need bikes\nG. write to the government"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-7bb639233f1b25f8",
+          "audioSourceId": "src-7bb639233f1b25f8",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Part 2 — Test 2\n\nQuestions 18–20\n\nChoose THREE letters, A–G. Write the three letters in alphabetical order across Questions 18–20.\n\nQuestion 20 (of 18–20). Which THREE things can the general public do to help the charity Pedal Power?\n\nA. organise a bicycle collection\nB. repair the donated bikes\nC. donate their unwanted tools\nD. do voluntary work in its office\nE. hold an event to raise money\nF. identify areas that need bikes\nG. write to the government"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=36;test=2;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-5abee4df0190a81b",
+      "audioSourceId": "src-5abee4df0190a81b",
+      "audioLocator": "file=Test2-section3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=21",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "21 home / student's home / student’s home",
+          "answer": [
+            "home",
+            "student's home",
+            "student’s home"
+          ],
+          "answerKeyText": "home / student's home / student’s home",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 21. ‘Student Life’ video project — Cristina — Enjoyed: using the camera; going to a British [21] ______"
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=22",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "22 have dinner / dinner / come to dinner / go to dinner",
+          "answer": [
+            "have dinner",
+            "dinner",
+            "come to dinner",
+            "go to dinner"
+          ],
+          "answerKeyText": "have dinner / dinner / come to dinner / go to dinner",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 22. ‘Student Life’ video project — Ibrahim — Enjoyed: contact with students doing other courses (has asked some to [22] ______ with him)"
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 technical",
+          "answer": "technical",
+          "answerKeyText": "technical",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 23. ‘Student Life’ video project — Cristina — Most useful language practice: listening to instructions; learning [23] ______ vocabulary"
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 slang",
+          "answer": "slang",
+          "answerKeyText": "slang",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 24. ‘Student Life’ video project — Ibrahim — Most useful language practice: listening to British students’ language because of normal speed and large amount of [24] ______"
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=25",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "25 cooperating / cooperation / co-operating / co-operation",
+          "answer": [
+            "cooperating",
+            "cooperation",
+            "co-operating",
+            "co-operation"
+          ],
+          "answerKeyText": "cooperating / cooperation / co-operating / co-operation",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 25. ‘Student Life’ video project — Cristina — General usefulness: operating video camera; working with other people — learning about [25] ______"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 persuading",
+          "answer": "persuading",
+          "answerKeyText": "persuading",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 26. ‘Student Life’ video project — Cristina — General usefulness: working with other people — compromising; [26] ______ people who have different views"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 editing",
+          "answer": "editing",
+          "answerKeyText": "editing",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 27. ‘Student Life’ video project — Ibrahim — General usefulness: the importance of [27] ______"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 complete",
+          "answer": "complete",
+          "answerKeyText": "complete",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 28. ‘Student Life’ video project — Cristina — Things to do differently in future: decide when to [28] ______ each stage at the beginning"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 experiment",
+          "answer": "experiment",
+          "answerKeyText": "experiment",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 29. ‘Student Life’ video project — Cristina — Things to do differently in future: make more effort to [29] ______ with the camera"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 long",
+          "answer": "long",
+          "answerKeyText": "long",
+          "audioRef": "src-5abee4df0190a81b",
+          "audioSourceId": "src-5abee4df0190a81b",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Part 3 — Test 2\n\nComplete the table below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 30. ‘Student Life’ video project — Ibrahim — Things to do differently in future: don’t make the film too [30] ______"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=37;test=2;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-c68eb3a971f9efe0",
+      "audioSourceId": "src-c68eb3a971f9efe0",
+      "audioLocator": "file=Test2-section4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 58",
+          "answer": "58",
+          "answerKeyText": "58",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 31. ANTARCTICA — Geography: more than [31] ______ times as big as the UK"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 desert",
+          "answer": "desert",
+          "answerKeyText": "desert",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 32. ANTARCTICA — Geography: most of the area is classified as [32] ______"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 science",
+          "answer": "science",
+          "answerKeyText": "science",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 33. ANTARCTICA — Research Stations: [33] ______ is integrated with technical support"
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=34",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "34 hospital / small hospital",
+          "answer": [
+            "hospital",
+            "small hospital"
+          ],
+          "answerKeyText": "hospital / small hospital",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 34. ANTARCTICA — Research Stations: stations contain accommodation, work areas, a kitchen, a [34] ______ and a gym"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 ship",
+          "answer": "ship",
+          "answerKeyText": "ship",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 35. ANTARCTICA — Research Stations: supplies were brought to Zero One station by sledge from a [35] ______ at the edge of the ice 15 km away"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 platforms",
+          "answer": "platforms",
+          "answerKeyText": "platforms",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 36. ANTARCTICA — Research Stations: problem of snow build-ups solved by building stations on [36] ______ with adjustable legs"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=37",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "37 3,500 / 3500",
+          "answer": [
+            "3,500",
+            "3500"
+          ],
+          "answerKeyText": "3,500 / 3500",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=37;test=2;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 37. ANTARCTICA — Food and Diet: average daily requirement for an adult in Antarctica is approximately [37] ______ kilocalories"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=38",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "38 currents / ocean currents",
+          "answer": [
+            "currents",
+            "ocean currents"
+          ],
+          "answerKeyText": "currents / ocean currents",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 38. ANTARCTICA — Research: measuring changes in the ice-cap (because of effects on sea levels and [38] ______)"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=39",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "39 pollution / the pollution",
+          "answer": [
+            "pollution",
+            "the pollution"
+          ],
+          "answerKeyText": "pollution / the pollution",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 39. ANTARCTICA — Research: analysing air from bubbles in ice to measure [39] ______ caused by human activity"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 young",
+          "answer": "young",
+          "answerKeyText": "young",
+          "audioRef": "src-c68eb3a971f9efe0",
+          "audioSourceId": "src-c68eb3a971f9efe0",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=38;test=2;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=155;test=2;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Part 4 — Test 2\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nQuestion 40. ANTARCTICA — Work Opportunities: Many openings for [40] ______ people including research assistants and administrative and technical positions"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=39-40;test=2;skill=READING;passage=1",
+      "passageRef": "pdf-pages=39-40;test=2;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=41;test=2;skill=READING;question=1",
+          "number": 1,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 candlewax",
+          "answer": "candlewax",
+          "answerKeyText": "candlewax",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=41;test=2;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nComplete the summary. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–3 on your answer sheet.\n\nSome plastics behave in a similar way to [1] ______, in that they melt under heat and can be moulded into new forms. Bakelite was unique because it was the first material to be both entirely [2] ______ in origin, and thermosetting.\nThere were several reasons for the research into plastics in the nineteenth century, among them the great advances that had been made in the field of [3] ______ and the search for alternatives to natural resources like ivory.\n\nQuestion 1. Write the answer for gap [1]."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=41;test=2;skill=READING;question=2",
+          "number": 2,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 synthetic",
+          "answer": "synthetic",
+          "answerKeyText": "synthetic",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=41;test=2;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nComplete the summary. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–3 on your answer sheet.\n\nSome plastics behave in a similar way to [1] ______, in that they melt under heat and can be moulded into new forms. Bakelite was unique because it was the first material to be both entirely [2] ______ in origin, and thermosetting.\nThere were several reasons for the research into plastics in the nineteenth century, among them the great advances that had been made in the field of [3] ______ and the search for alternatives to natural resources like ivory.\n\nQuestion 2. Write the answer for gap [2]."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=41;test=2;skill=READING;question=3",
+          "number": 3,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 chemistry",
+          "answer": "chemistry",
+          "answerKeyText": "chemistry",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=41;test=2;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nComplete the summary. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–3 on your answer sheet.\n\nSome plastics behave in a similar way to [1] ______, in that they melt under heat and can be moulded into new forms. Bakelite was unique because it was the first material to be both entirely [2] ______ in origin, and thermosetting.\nThere were several reasons for the research into plastics in the nineteenth century, among them the great advances that had been made in the field of [3] ______ and the search for alternatives to natural resources like ivory.\n\nQuestion 3. Write the answer for gap [3]."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=42;test=2;skill=READING;question=4",
+          "number": 4,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 Novalak",
+          "answer": "Novalak",
+          "answerKeyText": "Novalak",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=42;test=2;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nComplete the flow-chart. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 4–8 on your answer sheet.\n\nQuestion 4. The Production of Bakelite: phenol + formaldehyde -> combine under vacuum -> stage one resin, called [4] ______ -> cool until hardened -> break up and grind into powder"
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=42;test=2;skill=READING;question=5",
+          "number": 5,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 fillers",
+          "answer": "fillers",
+          "answerKeyText": "fillers",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=42;test=2;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nComplete the flow-chart. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 4–8 on your answer sheet.\n\nQuestion 5. The Production of Bakelite: add [5] ______ (e.g. cotton, asbestos), catalysts, and hexa (from ammonia + formaldehyde) -> stage two resin"
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=42;test=2;skill=READING;question=6",
+          "number": 6,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 hexa",
+          "answer": "hexa",
+          "answerKeyText": "hexa",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=42;test=2;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nComplete the flow-chart. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 4–8 on your answer sheet.\n\nQuestion 6. The Production of Bakelite: ammonia + formaldehyde -> [6] ______ -> added to stage one powder with fillers and catalysts -> stage two resin"
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=42;test=2;skill=READING;question=7",
+          "number": 7,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 raw",
+          "answer": "raw",
+          "answerKeyText": "raw",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=42;test=2;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nComplete the flow-chart. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 4–8 on your answer sheet.\n\nQuestion 7. The Production of Bakelite: stage two resin -> cool until hardened -> break up and grind into powder -> [7] ______ Bakelite"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=42;test=2;skill=READING;question=8",
+          "number": 8,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 pressure",
+          "answer": "pressure",
+          "answerKeyText": "pressure",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=42;test=2;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nComplete the flow-chart. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 4–8 on your answer sheet.\n\nQuestion 8. The Production of Bakelite: [7] Bakelite -> heat -> pour into mould -> apply intense heat and [8] ______ -> cool until hardened"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=9",
+          "number": 9,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=9-10",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "9&10 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R09",
+              "R10"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=156;test=2;skill=READING;questions=9-10"
+          },
+          "answerKeyText": "B, C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=9-10"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nQuestions 9 and 10\n\nChoose TWO letters, A–E. Write your answers in boxes 9 and 10 on your answer sheet. NB Your answers may be given in either order.\n\nQuestion 9 (of 9 and 10). Which TWO of the following factors influencing the design of Bakelite objects are mentioned in the text?\n\nA. the function which the object would serve\nB. the ease with which the resin could fill the mould\nC. the facility with which the object could be removed from the mould\nD. the limitations of the materials used to manufacture the mould\nE. the fashionable styles of the period"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=10",
+          "number": 10,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=9-10",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "9&10 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R09",
+              "R10"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=156;test=2;skill=READING;questions=9-10"
+          },
+          "answerKeyText": "B, C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=9-10"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nQuestions 9 and 10\n\nChoose TWO letters, A–E. Write your answers in boxes 9 and 10 on your answer sheet. NB Your answers may be given in either order.\n\nQuestion 10 (of 9 and 10). Which TWO of the following factors influencing the design of Bakelite objects are mentioned in the text?\n\nA. the function which the object would serve\nB. the ease with which the resin could fill the mould\nC. the facility with which the object could be removed from the mould\nD. the limitations of the materials used to manufacture the mould\nE. the fashionable styles of the period"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=11",
+          "number": 11,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 11. Modern-day plastic preparation is based on the same principles as that patented in 1907."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=12",
+          "number": 12,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 12. Bakelite was immediately welcomed as a practical and versatile material."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=13",
+          "number": 13,
+          "passageLocator": "pdf-pages=39-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — The birth of modern plastics\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 13. Bakelite was only available in a limited range of colours."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=44-45;test=2;skill=READING;passage=2",
+      "passageRef": "pdf-pages=44-45;test=2;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=14",
+          "number": 14,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 14. Arthur Koestler considered laughter biologically important in several ways."
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=15",
+          "number": 15,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 15. Plato believed humour to be a sign of above-average intelligence."
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=16",
+          "number": 16,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 16. Kant believed that a successful joke involves the controlled release of nervous energy."
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=17",
+          "number": 17,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 17. Current thinking on humour has largely ignored Aristotle’s view on the subject."
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=18",
+          "number": 18,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 18. Graeme Ritchie’s work links jokes to artificial intelligence."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=19",
+          "number": 19,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 19. Most comedians use personal situations as a source of humour."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=46;test=2;skill=READING;question=20",
+          "number": 20,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=46;test=2;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 20. Chimpanzees make particular noises when they are playing."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=21",
+          "number": 21,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 problem solving",
+          "answer": "problem solving",
+          "answerKeyText": "problem solving",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nThe diagram below shows the areas of the brain activated by jokes. Label the diagram. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 21. Right prefrontal cortex lights up — area of brain linked to [21] ______"
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=22",
+          "number": 22,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 temporal lobes",
+          "answer": "temporal lobes",
+          "answerKeyText": "temporal lobes",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nThe diagram below shows the areas of the brain activated by jokes. Label the diagram. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 22. [22] ______ become active too"
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=23",
+          "number": 23,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 evaluating information",
+          "answer": "evaluating information",
+          "answerKeyText": "evaluating information",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nThe diagram below shows the areas of the brain activated by jokes. Label the diagram. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 23. Orbital prefrontal cortex is activated — involved with [23] ______"
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=24",
+          "number": 24,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nComplete each sentence with the correct ending, A–G, below. Write the correct letter, A–G, in boxes 24–27 on your answer sheet.\n\nQuestion 24. One of the brain’s most difficult tasks is to\n\nA. react to their own thoughts.\nB. helped create language in humans.\nC. respond instantly to whatever is happening.\nD. may provide valuable information about the operation of the brain.\nE. cope with difficult situations.\nF. relate to a person’s subjective views.\nG. led our ancestors to smile and then laugh."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=25",
+          "number": 25,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nComplete each sentence with the correct ending, A–G, below. Write the correct letter, A–G, in boxes 24–27 on your answer sheet.\n\nQuestion 25. Because of the language they have developed, humans\n\nA. react to their own thoughts.\nB. helped create language in humans.\nC. respond instantly to whatever is happening.\nD. may provide valuable information about the operation of the brain.\nE. cope with difficult situations.\nF. relate to a person’s subjective views.\nG. led our ancestors to smile and then laugh."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=26",
+          "number": 26,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nComplete each sentence with the correct ending, A–G, below. Write the correct letter, A–G, in boxes 24–27 on your answer sheet.\n\nQuestion 26. Individual responses to humour\n\nA. react to their own thoughts.\nB. helped create language in humans.\nC. respond instantly to whatever is happening.\nD. may provide valuable information about the operation of the brain.\nE. cope with difficult situations.\nF. relate to a person’s subjective views.\nG. led our ancestors to smile and then laugh."
+        },
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=27",
+          "number": 27,
+          "passageLocator": "pdf-pages=44-45;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 2 — Laughter / Research on humour\n\nComplete each sentence with the correct ending, A–G, below. Write the correct letter, A–G, in boxes 24–27 on your answer sheet.\n\nQuestion 27. Peter Derks believes that humour\n\nA. react to their own thoughts.\nB. helped create language in humans.\nC. respond instantly to whatever is happening.\nD. may provide valuable information about the operation of the brain.\nE. cope with difficult situations.\nF. relate to a person’s subjective views.\nG. led our ancestors to smile and then laugh."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=49-50;test=2;skill=READING;passage=3",
+      "passageRef": "pdf-pages=49-50;test=2;reading-passage=3",
+      "questions": [
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=28",
+          "number": 28,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 Latin",
+          "answer": "Latin",
+          "answerKeyText": "Latin",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 28–34 on your answer sheet.\n\nIn Europe, modern science emerged at the same time as the nation state. At first, the scientific language of choice remained [28] ______. It allowed scientists to communicate with other socially privileged thinkers while protecting their work from unwanted exploitation. Sometimes the desire to protect ideas seems to have been stronger than the desire to communicate them, particularly in the case of mathematicians and [29] ______. In Britain, moreover, scientists worried that English had neither the [30] ______ nor the [31] ______ to express their ideas. This situation only changed after 1660 when scientists associated with the [32] ______ set about developing English. An early scientific journal fostered a new kind of writing based on short descriptions of specific experiments. Although English was then overtaken by [33] ______, it developed again in the 19th century as a direct result of the [34] ______.\n\nQuestion 28. Write the answer for gap [28]."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=29",
+          "number": 29,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 doctors",
+          "answer": "doctors",
+          "answerKeyText": "doctors",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 28–34 on your answer sheet.\n\nIn Europe, modern science emerged at the same time as the nation state. At first, the scientific language of choice remained [28] ______. It allowed scientists to communicate with other socially privileged thinkers while protecting their work from unwanted exploitation. Sometimes the desire to protect ideas seems to have been stronger than the desire to communicate them, particularly in the case of mathematicians and [29] ______. In Britain, moreover, scientists worried that English had neither the [30] ______ nor the [31] ______ to express their ideas. This situation only changed after 1660 when scientists associated with the [32] ______ set about developing English. An early scientific journal fostered a new kind of writing based on short descriptions of specific experiments. Although English was then overtaken by [33] ______, it developed again in the 19th century as a direct result of the [34] ______.\n\nQuestion 29. Write the answer for gap [29]."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=30",
+          "number": 30,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=30-31",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "30&31 IN EITHER ORDER: technical vocabulary, grammatical resources",
+          "answer": null,
+          "answerCandidates": [
+            "technical vocabulary",
+            "grammatical resources"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R30",
+              "R31"
+            ],
+            "answers": [
+              "technical vocabulary",
+              "grammatical resources"
+            ],
+            "sourceLocator": "pdf-page=156;test=2;skill=READING;questions=30-31"
+          },
+          "answerKeyText": "technical vocabulary, grammatical resources",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=30-31"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 28–34 on your answer sheet.\n\nIn Europe, modern science emerged at the same time as the nation state. At first, the scientific language of choice remained [28] ______. It allowed scientists to communicate with other socially privileged thinkers while protecting their work from unwanted exploitation. Sometimes the desire to protect ideas seems to have been stronger than the desire to communicate them, particularly in the case of mathematicians and [29] ______. In Britain, moreover, scientists worried that English had neither the [30] ______ nor the [31] ______ to express their ideas. This situation only changed after 1660 when scientists associated with the [32] ______ set about developing English. An early scientific journal fostered a new kind of writing based on short descriptions of specific experiments. Although English was then overtaken by [33] ______, it developed again in the 19th century as a direct result of the [34] ______.\n\nQuestion 30. Write the answer for gap [30]. (Questions 30 and 31 may be answered in either order.)"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=31",
+          "number": 31,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=30-31",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "30&31 IN EITHER ORDER: technical vocabulary, grammatical resources",
+          "answer": null,
+          "answerCandidates": [
+            "technical vocabulary",
+            "grammatical resources"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "R30",
+              "R31"
+            ],
+            "answers": [
+              "technical vocabulary",
+              "grammatical resources"
+            ],
+            "sourceLocator": "pdf-page=156;test=2;skill=READING;questions=30-31"
+          },
+          "answerKeyText": "technical vocabulary, grammatical resources",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=30-31"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 28–34 on your answer sheet.\n\nIn Europe, modern science emerged at the same time as the nation state. At first, the scientific language of choice remained [28] ______. It allowed scientists to communicate with other socially privileged thinkers while protecting their work from unwanted exploitation. Sometimes the desire to protect ideas seems to have been stronger than the desire to communicate them, particularly in the case of mathematicians and [29] ______. In Britain, moreover, scientists worried that English had neither the [30] ______ nor the [31] ______ to express their ideas. This situation only changed after 1660 when scientists associated with the [32] ______ set about developing English. An early scientific journal fostered a new kind of writing based on short descriptions of specific experiments. Although English was then overtaken by [33] ______, it developed again in the 19th century as a direct result of the [34] ______.\n\nQuestion 31. Write the answer for gap [31]. (Questions 30 and 31 may be answered in either order.)"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=32",
+          "number": 32,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 Royal Society",
+          "answer": "Royal Society",
+          "answerKeyText": "Royal Society",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 28–34 on your answer sheet.\n\nIn Europe, modern science emerged at the same time as the nation state. At first, the scientific language of choice remained [28] ______. It allowed scientists to communicate with other socially privileged thinkers while protecting their work from unwanted exploitation. Sometimes the desire to protect ideas seems to have been stronger than the desire to communicate them, particularly in the case of mathematicians and [29] ______. In Britain, moreover, scientists worried that English had neither the [30] ______ nor the [31] ______ to express their ideas. This situation only changed after 1660 when scientists associated with the [32] ______ set about developing English. An early scientific journal fostered a new kind of writing based on short descriptions of specific experiments. Although English was then overtaken by [33] ______, it developed again in the 19th century as a direct result of the [34] ______.\n\nQuestion 32. Write the answer for gap [32]."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=33",
+          "number": 33,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 German",
+          "answer": "German",
+          "answerKeyText": "German",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 28–34 on your answer sheet.\n\nIn Europe, modern science emerged at the same time as the nation state. At first, the scientific language of choice remained [28] ______. It allowed scientists to communicate with other socially privileged thinkers while protecting their work from unwanted exploitation. Sometimes the desire to protect ideas seems to have been stronger than the desire to communicate them, particularly in the case of mathematicians and [29] ______. In Britain, moreover, scientists worried that English had neither the [30] ______ nor the [31] ______ to express their ideas. This situation only changed after 1660 when scientists associated with the [32] ______ set about developing English. An early scientific journal fostered a new kind of writing based on short descriptions of specific experiments. Although English was then overtaken by [33] ______, it developed again in the 19th century as a direct result of the [34] ______.\n\nQuestion 33. Write the answer for gap [33]."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=34",
+          "number": 34,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 industrial revolution",
+          "answer": "industrial revolution",
+          "answerKeyText": "industrial revolution",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the summary. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 28–34 on your answer sheet.\n\nIn Europe, modern science emerged at the same time as the nation state. At first, the scientific language of choice remained [28] ______. It allowed scientists to communicate with other socially privileged thinkers while protecting their work from unwanted exploitation. Sometimes the desire to protect ideas seems to have been stronger than the desire to communicate them, particularly in the case of mathematicians and [29] ______. In Britain, moreover, scientists worried that English had neither the [30] ______ nor the [31] ______ to express their ideas. This situation only changed after 1660 when scientists associated with the [32] ______ set about developing English. An early scientific journal fostered a new kind of writing based on short descriptions of specific experiments. Although English was then overtaken by [33] ______, it developed again in the 19th century as a direct result of the [34] ______.\n\nQuestion 34. Write the answer for gap [34]."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=35",
+          "number": 35,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 35. There was strong competition between scientists in Renaissance Europe."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=36",
+          "number": 36,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 36. The most important scientific development of the Renaissance period was the discovery of magnetism."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=51;test=2;skill=READING;question=37",
+          "number": 37,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=51;test=2;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nDo the following statements agree with the information given in the Reading Passage?\nTRUE if the statement agrees with the information\nFALSE if the statement contradicts the information\nNOT GIVEN if there is no information on this.\n\nQuestion 37. In 17th-century Britain, leading thinkers combined their interest in science with an interest in how to express ideas."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=38",
+          "number": 38,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 popular",
+          "answer": "popular",
+          "answerKeyText": "popular",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the table. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 38–40 on your answer sheet.\n\nQuestion 38. Science written in the first half of the 17th century — Language used: English — Type of science: [38] ______"
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=39",
+          "number": 39,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=39",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "39 Principia / the Principia / Newton's Principia / Newton’s Principia / mathematical treatise",
+          "answer": [
+            "Principia",
+            "the Principia",
+            "Newton's Principia",
+            "Newton’s Principia",
+            "mathematical treatise"
+          ],
+          "answerKeyText": "Principia / the Principia / Newton's Principia / Newton’s Principia / mathematical treatise",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the table. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 38–40 on your answer sheet.\n\nQuestion 39. Science written in the first half of the 17th century — Language used: Latin — Examples: [39] ______"
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=52;test=2;skill=READING;question=40",
+          "number": 40,
+          "passageLocator": "pdf-pages=49-50;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=40",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "40 local / more local / local audience",
+          "answer": [
+            "local",
+            "more local",
+            "local audience"
+          ],
+          "answerKeyText": "local / more local / local audience",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=52;test=2;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=156;test=2;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Birth of Scientific English\n\nComplete the table. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 38–40 on your answer sheet.\n\nQuestion 40. Science written in the first half of the 17th century — Language used: English — Target audience: [40] ______, but socially wider"
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=53;test=2;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=53;test=2;skill=WRITING;task_1",
+          "title": "Bar charts: reasons for study and employer support by age group.",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=53;test=2;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "Writing Task 1\n\nYou should spend about 20 minutes on this task.\n\nThe charts below show the main reasons for study among students of different age groups and the amount of support they received from employers.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nChart 1: Reasons for study according to age of student (under 26, 26–29, 30–39, 40–49, over 49) — For career vs For interest.\nChart 2: Employer support, by age group (Time off and help with fees) across the same five age groups.\n\nSee the original charts in the local source PDF on page 53."
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=54;test=2;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=54;test=2;skill=WRITING;task_2",
+          "title": "Essay: working or travelling for a year between high school and university.",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=54;test=2;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "Writing Task 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn some countries young people are encouraged to work or travel for a year between finishing high school and starting university studies.\n\nDiscuss the advantages and disadvantages for young people who decide to do this.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_1",
+          "title": "Topic: Colour.",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "Speaking Part 1\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nTopic: Colour\n\n- What's your favourite colour? [Why?]\n- Do you like the same colours now as you did when you were younger? [Why/Why not?]\n- What can you learn about a person from the colours they like?\n- Do any colours have a special meaning in your culture?"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_2",
+          "title": "Cue card: a song or piece of music you like.",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Speaking Part 2\n\nDescribe a song or a piece of music you like.\n\nYou should say:\n- what the song or music is\n- what kind of song or music it is\n- where you first heard it\n\nand explain why you like it.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you’re going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-9e7f060b38f77196",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+          "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+          "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_3",
+          "title": "Discussion: music and young people; music and society.",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-9e7f060b38f77196",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 5\\Cambridge Practice Tests for IELTS 5.pdf",
+            "sourceSha256": "7df6a474e84e69a622dd48fc009e69dd7fd711a64b713671bdf492311f5f58cc",
+            "questionLocator": "pdf-page=55;test=2;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Speaking Part 3 — Discussion topics\n\nMusic and young people\n- What kinds of music are popular with young people in your culture?\n- What do you think influences a young person's taste in music?\n- How has technology affected the kinds of music popular with young people?\n\nMusic and society\n- Tell me about any traditional music in your culture.\n- How important is it for a culture to have musical traditions?\n- Why do you think countries have national anthems or songs?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioArchiveAndMemberHashes": "PASS",
+      "catalogIntegration": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Answer keys verified visually against rendered PDF pages 155-156; prompts verified against OCR and rendered PDF pages 33, 36, 42, 47, 52, 53.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

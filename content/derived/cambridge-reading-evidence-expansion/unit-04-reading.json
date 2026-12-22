@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cambridge-reading-ev-u04-summary-word-bank",
+  "title": "Reading Evidence: Passage 3 Summary Completion with Word Bank (Syntax + Meaning Filter)",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Combining grammatical slot prediction, semantic polarity, and synonym matching in Passage 3 word-bank summary completion",
+  "objectives": [
+    "Narrow a 7–10 word bank (A–G/H/I/J) to 2–3 candidates per gap using part-of-speech, countability, and collocation constraints before scanning.",
+    "Distinguish positive/negative polarity and cause-effect direction inside the summary sentence so antonym distractors are eliminated.",
+    "Map the summary's anchor nouns (researchers, dates, place names) to the exact Passage 3 section and verify meaning via paraphrase rather than surface word overlap."
+  ],
+  "concepts": [
+    {
+      "name": "Two-stage filter: Grammar first, Meaning second",
+      "explanation": "In word-bank summary completion (lists A–H or A–J), the box mixes nouns, adjectives, and verbs. Checking what precedes and follows the blank ('a particularly ___ task', 'reduces ___', 'a ___ effect on') immediately eliminates incompatible parts of speech.",
+      "examples": [
+        "Gap: 'designed to generate a different kind of [noun]' -> Adjectives like 'amusing' or 'relaxing' are ruled out grammatically; only uncountable/singular nouns like 'emotion' fit."
+      ]
+    },
+    {
+      "name": "Polarity and collocation check",
+      "explanation": "Word banks deliberately include antonyms or near-neighbours (e.g., 'anxiety' vs. 'enjoyment', 'stimulating' vs. 'boring'). Reading the full summary clause checks whether the verb requires a problem ('reduces anxiety') or a benefit ('enhances confidence').",
+      "examples": [
+        "Clause: 'reduces ___ and helps build social connections' -> Requires a negative state (such as 'stress' or 'tension'), not a positive one."
+      ]
+    },
+    {
+      "name": "Paraphrase verification against the passage",
+      "explanation": "The word in the bank is almost always a synonym or superordinate term for the passage's wording, not an exact copy. Confirm that the passage idea matches the bank word's meaning—not just a stray word from the same paragraph.",
+      "examples": [
+        "Passage: 'tedious data-entry drills' -> Summary: 'a particularly [monotonous] task' (paraphrased in the bank as 'boring' or 'repetitive')."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Read the summary title and anchor names (researcher, institution, era) to locate the exact Passage 3 zone, then label each gap's required part of speech."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Tag every word in the bank by part of speech (N / Adj / V-ing / V-ed) and polarity (+/-) to shrink each gap's candidate pool to 2–3 options."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Match a three-gap summary against a short Passage 3 extract and an eight-word bank, explaining both grammar fit and passage paraphrase."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete five original MCQs testing syntactic slot filtering, polarity/antonym traps, synonym mapping, and collocation accuracy."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Re-read the completed summary as a coherent paragraph to confirm grammar, tone, and factual alignment with the extract."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "cam-ev-u04-01",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 extract and choose the word from the bank that best fits Gap 1.\n\nExtract: 'At Uppsala University, cognitive psychologists divided ninety volunteers into three groups and showed each group a short film intended to elicit a distinct affective state—calm, amusement, or mild irritation. Afterwards, every volunteer attempted an unsolvable geometric puzzle.'\n\nSummary: In an Uppsala experiment, groups watched clips crafted to provoke a specific type of [Gap 1].\n\nWord Bank: A. laughter  B. irritating  C. emotion  D. geometric  E. calming  F. frustration",
+      "options": [
+        "C. emotion",
+        "B. irritating",
+        "E. calming",
+        "A. laughter"
+      ],
+      "answer": "C. emotion",
+      "explanation": "Grammatically, 'a specific type of ___' requires a singular or uncountable noun, eliminating adjectives B and E. Semantically, 'emotion' is the superordinate paraphrase of 'affective state' covering calm, amusement, and irritation, whereas A ('laughter') only covers amusement.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 Summary Word Bank (superordinate noun + syntax)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-596d9f9d7c2df675",
+          "title": "Cambridge IELTS 15.pdf",
+          "locator": "Test 2 Reading Passage 3, Q32–36 (PDF p. 49); 'list of words, A-H' grammatical slot and superordinate noun matching reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract and word bank."
+        },
+        "explanation": "'Emotion' satisfies both the noun slot and the umbrella meaning of 'affective state'."
+      }
+    },
+    {
+      "id": "cam-ev-u04-02",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 extract and choose the word from the bank that best fits Gap 2.\n\nExtract: 'In a follow-up trial, engineers replaced the geometric puzzle with a monotonous ledger-auditing drill requiring participants to cross-check four-digit invoices for forty minutes. Volunteers who had viewed the comedy clip caught more discrepancies and stayed engaged longer.'\n\nSummary: A second experiment requiring participants to complete an unusually [Gap 2] task yielded comparable persistence gains.\n\nWord Bank: A. amusing  B. tedium  C. boring  D. discrepancy  E. profitable  F. brief",
+      "options": [
+        "C. boring",
+        "B. tedium",
+        "A. amusing",
+        "F. brief"
+      ],
+      "answer": "C. boring",
+      "explanation": "'An unusually ___ task' requires an adjective modifying 'task', eliminating nouns B ('tedium') and D ('discrepancy'). 'Monotonous ledger-auditing drill' paraphrases 'boring' (C), whereas 'amusing' (A) describes the comedy clip, not the task.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 Summary Word Bank (adjective slot + target noun check)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-596d9f9d7c2df675",
+          "title": "Cambridge IELTS 15.pdf",
+          "locator": "Test 2 Reading Passage 3, Q34 (PDF p. 49); distinguishing task-modifier adjectives from video-modifier adjectives reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract and word bank."
+        },
+        "explanation": "Grammar eliminates nouns, and passage evidence ('monotonous') confirms 'boring'."
+      }
+    },
+    {
+      "id": "cam-ev-u04-03",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 extract and choose the word from the bank that best fits Gap 3.\n\nExtract: 'Historians note that medieval guilds restricted apprentice numbers not merely to protect wages, but to ensure master artisans had sufficient time to supervise complex stone-carving techniques. When city councils temporarily lifted these caps during reconstruction booms, shoddy masonry multiplied.'\n\nSummary: Lifting guild limits during rapid building periods led to a decline in [Gap 3] across urban construction.\n\nWord Bank: A. wages  B. quality  C. apprentices  D. quantity  E. supervised  F. rapid",
+      "options": [
+        "B. quality",
+        "D. quantity",
+        "A. wages",
+        "E. supervised"
+      ],
+      "answer": "B. quality",
+      "explanation": "'A decline in ___' needs a noun, ruling out E ('supervised'). 'Shoddy masonry multiplied' means workmanship worsened—a decline in 'quality' (B), not 'quantity' (D) or 'wages' (A).",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 Summary Word Bank (polarity & antonym pair)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Test 1 Reading Passage 3, Q37–40 (PDF p. 28) & Test 2 Passage 3, Q31–35 (PDF p. 51); polarity-checked word-bank selection reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract and word bank."
+        },
+        "explanation": "'Shoddy masonry' maps directly to lower quality."
+      }
+    },
+    {
+      "id": "cam-ev-u04-04",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 extract and choose the word from the bank that best fits Gap 4.\n\nExtract: 'Marine acousticians expected harbour seals to abandon shipping lanes permanently once container traffic doubled. Instead, hydrophone logs revealed that seals shifted their vocalisations to higher frequencies and continued foraging near the channel.'\n\nSummary: Contrary to expectations, seals did not leave busy lanes; rather, they [Gap 4] their calls to avoid vessel noise.\n\nWord Bank: A. abandoned  B. adapted  C. doubled  D. silenced  E. adaptation  F. permanent",
+      "options": [
+        "B. adapted",
+        "E. adaptation",
+        "D. silenced",
+        "A. abandoned"
+      ],
+      "answer": "B. adapted",
+      "explanation": "'They ___ their calls' requires a past-tense transitive verb, ruling out noun E ('adaptation') and adjective F ('permanent'). 'Shifted their vocalisations to higher frequencies' means they 'adapted' (B) their calls rather than silencing (D) or abandoning (A) them.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 Summary Word Bank (verb tense + meaning)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-596d9f9d7c2df675",
+          "title": "Cambridge IELTS 15.pdf",
+          "locator": "Test 3 Reading Passage 3, Q27–31 (PDF p. 71); verb-form syntax filtering in A–I word banks reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract and word bank."
+        },
+        "explanation": "Only 'adapted' is a past-tense verb matching 'shifted... to higher frequencies'."
+      }
+    },
+    {
+      "id": "cam-ev-u04-05",
+      "type": "mcq",
+      "prompt": "In a Passage 3 word-bank summary, a gap reads: 'The findings suggest that micro-breaks not only ease mental [Gap] but also exert a [Gap] influence on afternoon accuracy.' Which pair of word classes MUST fill the two gaps in order?",
+      "options": [
+        "Noun (negative state) followed by Adjective (modifying 'influence').",
+        "Adjective followed by Adverb.",
+        "Past-tense Verb followed by Plural Noun.",
+        "Plural Noun followed by Verb."
+      ],
+      "answer": "Noun (negative state) followed by Adjective (modifying 'influence').",
+      "explanation": "'Ease mental ___' takes a noun naming a negative condition that can be eased (e.g., 'fatigue'), while 'a ___ influence' requires an adjective between the article 'a' and the noun 'influence'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Passage 3 Summary Word Bank (dual-slot syntactic prediction)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-596d9f9d7c2df675",
+          "title": "Cambridge IELTS 15.pdf",
+          "locator": "Test 2 Reading Passage 3, Q35–36 (PDF p. 49) & Test 4 Passage 3, Q27–31 (PDF p. 92); syntactic slot prediction before scanning reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against English syntax and IELTS summary-completion patterns."
+        },
+        "explanation": "Pre-tagging each blank by word class and polarity halves word-bank search time."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-596d9f9d7c2df675", "src-ed7b11bac7f3ad33"],
+    "locators": [
+      "sourceId=src-596d9f9d7c2df675; sha256=a24469a4319bdff90088859b82850e2f986a88e2e3b13e6547db117a20783298; file=CAMBRIDGE IELTS/CAMBRIDGE 15/Cambridge IELTS 15.pdf; locator=Test 2 Passage 3 Q32–36 (PDF p. 49), Test 3 Passage 3 Q27–31 (PDF p. 71), Test 4 Passage 3 Q27–31 (PDF p. 92).",
+      "sourceId=src-ed7b11bac7f3ad33; sha256=4faa373aea992df56af91adf3744073cff6aa7124cf0c20a7ce9920d8ca00105; file=CAMBRIDGE IELTS/CAMBRIDGE 16/Cam 16.pdf; locator=Test 1 Passage 3 Q37–40 (PDF p. 28), Test 2 Passage 3 Q31–35 (PDF p. 51). Used as pedagogical strategy reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

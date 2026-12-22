@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-dsc-32-03",
+  "title": "Reading: Solving Classification & Categorization Matching Questions",
+  "level": "IELTS Academic 7.5–8.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using a two-pass entity-attribute matrix to solve IELTS Reading classification and matching-features tasks without falling for cross-category bleed",
+  "objectives": [
+    "Build a rapid entity-by-attribute scan before answering Matching Features / Classification items.",
+    "Distinguish attributes belonging to a shared background context from attributes unique to one named researcher, era, or method.",
+    "Resolve 'Both / Neither' and repeated-option classification traps when two categories share superficial keywords."
+  ],
+  "concepts": [
+    {
+      "name": "The Entity-First Scan (Avoid Statement-by-Statement Re-Reading)",
+      "explanation": "Classification questions are unordered relative to the passage. Reading the passage once per statement wastes minutes. Instead, scan the passage first to box every named category (e.g., Researcher A, B, C or Period X, Y, Z), then map each statement against the boxed zones.",
+      "examples": [
+        "If categories are A (19th-century canals), B (early railways), C (modern freight), underline all occurrences of A, B, C first—including pronoun continuations like 'the network' or 'its builders'."
+      ]
+    },
+    {
+      "name": "Cross-Category Bleed and Contrastive Attribution",
+      "explanation": "Passages often mention Category A inside Category B's paragraph to draw a contrast ('Unlike A, which relied on..., B introduced...'). Scanning only for the name A can trick you into assigning B's feature to A.",
+      "examples": [
+        "'Whereas Dr. Patel attributed the bone fractures to ritual burial, Dr. Kim argued they resulted from post-depositional soil pressure.' (Soil pressure belongs to Kim, even though Patel appears first in the sentence.)"
+      ]
+    },
+    {
+      "name": "Shared vs. Exclusive Attributes ('Both' Traps)",
+      "explanation": "When a classification set includes 'Both A and B' or 'Neither', check whether an action is explicitly predicated of both subjects or only one. A shared setting does not mean a shared finding.",
+      "examples": [
+        "'Both teams sampled Lake Baikal sediment, yet only the Zurich group detected microplastic fibres.' (Sampling = Both; detecting fibres = Zurich only.)"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall why Matching Features questions do not follow paragraph order and why entity-boxing saves time."},
+    {"type": "teach", "minutes": 6, "instruction": "Learn to spot contrastive attribution ('Unlike A, B...', 'While A..., B...') so features are not assigned to the wrong entity."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice separating shared methodology from divergent conclusions in a two-researcher passage."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original classification MCQs with zero cross-category bleed."},
+    {"type": "review", "minutes": 3, "instruction": "Double-check any item where two entities appeared in the same sentence."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-dsc-32-03-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Unlike early hydrologists, who treated river meanders as random erosion accidents, geomorphologist Elena Novak demonstrated that bend curvature follows predictable energy-dissipation laws. Meanwhile, her colleague Thomas Reid focused on how riparian vegetation slows bank collapse without altering overall bend geometry.' Which researcher linked river curves to energy-dissipation principles?",
+      "options": [
+        "Elena Novak",
+        "Early hydrologists",
+        "Thomas Reid",
+        "Both Elena Novak and Thomas Reid"
+      ],
+      "answer": "Elena Novak",
+      "explanation": "The 'Unlike' clause contrasts early hydrologists (who saw meanders as random) with Elena Novak (who linked curvature to energy-dissipation laws). Reid studied bank vegetation.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · classification with contrastive 'Unlike' clause",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching Features / Classification strategy reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against Novak's clause."
+        },
+        "explanation": "Early hydrologists are the foil; Novak is the subject of the energy-dissipation finding."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-03-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'During the 1920s, municipal libraries introduced mobile book-vans to reach rural hamlets. By the 1960s, regional authorities replaced many vans with prefabricated branch buildings, though both eras relied heavily on volunteer librarians to catalogue donated volumes.' Which feature applies to BOTH the 1920s and the 1960s?",
+      "options": [
+        "Dependence on unpaid staff to organize donated books",
+        "Use of mobile book-vans in rural hamlets",
+        "Construction of prefabricated branch buildings",
+        "Replacement of volunteer cataloguers with automated systems"
+      ],
+      "answer": "Dependence on unpaid staff to organize donated books",
+      "explanation": "'Both eras relied heavily on volunteer librarians to catalogue donated volumes' directly paraphrases dependence on unpaid staff to organize donated books.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · shared-era classification",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Classification of historical periods and shared attributes reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against explicit 'both eras' clause."
+        },
+        "explanation": "Vans belong to the 1920s and prefabricated branches to the 1960s; volunteer cataloguing is shared."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-03-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Three desalination methods dominate coastal engineering: thermal distillation (Method A), reverse osmosis (Method B), and electrodialysis (Method C). While Method A consumes the most heat energy, it tolerates muddy seawater that would rapidly foul the membranes of Method B. Method C, by contrast, is economical only for low-salinity brackish water rather than open ocean brine.' Which method is unsuitable for full-strength ocean water?",
+      "options": [
+        "Method C (electrodialysis)",
+        "Method A (thermal distillation)",
+        "Method B (reverse osmosis)",
+        "Both Method A and Method B"
+      ],
+      "answer": "Method C (electrodialysis)",
+      "explanation": "Method C is economical 'only for low-salinity brackish water rather than open ocean brine', making it unsuitable for full-strength ocean water.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · multi-category technical matching",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Technical classification and contrast-marker tracking reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against Method C salinity constraint."
+        },
+        "explanation": "Method B fouls in muddy water, not because of salinity; Method C is restricted to low-salinity water."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-03-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'In evaluating ancient Roman concrete, chemist Marco Bellini argued that quicklime hot-mixing created self-healing calcium clasts. Historian Claire Danton accepted Bellini's chemical mechanism but contended that imperial supply shortages, not deliberate durability engineering, dictated the use of unslaked lime.' On which point do Bellini and Danton disagree?",
+      "options": [
+        "The reason Roman builders used quicklime in their concrete",
+        "Whether hot-mixing produced calcium clasts",
+        "Whether Roman concrete exhibits self-healing properties",
+        "Whether chemical reactions occurred inside the concrete"
+      ],
+      "answer": "The reason Roman builders used quicklime in their concrete",
+      "explanation": "Danton 'accepted Bellini's chemical mechanism' (how it worked) but 'contended that imperial supply shortages, not deliberate durability engineering, dictated the use of unslaked lime' (why they used it).",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · distinguishing mechanism agreement from motive disagreement",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Comparing researchers' agreements and disagreements reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'accepted... but contended...' contrast."
+        },
+        "explanation": "They agree on chemistry, but disagree on historical motivation."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-03-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Acoustic ecologists categorize urban noise interventions into source controls, pathway barriers, and receiver adaptations. Double-glazed windows fall into the third category, whereas porous asphalt—often mistaken by residents for a roadside barrier—actually belongs to source controls because it dampens tyre-road friction at the point of origin.' How should porous asphalt be classified?",
+      "options": [
+        "As a source control",
+        "As a pathway barrier",
+        "As a receiver adaptation",
+        "As both a pathway barrier and a receiver adaptation"
+      ],
+      "answer": "As a source control",
+      "explanation": "Residents' misconception ('often mistaken... for a roadside barrier') is a classic distractor. The text explicitly states porous asphalt 'actually belongs to source controls'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · resisting misconception distractors in classification",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Eliminating misconception distractors in classification questions reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'actually belongs to source controls'."
+        },
+        "explanation": "Always verify the author's explicit classification rather than a cited public misconception."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Matching Features and Classification question workflows used as pedagogical reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Categorizing researchers, eras, and mechanisms used as pedagogical reference only. All excerpts, concepts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

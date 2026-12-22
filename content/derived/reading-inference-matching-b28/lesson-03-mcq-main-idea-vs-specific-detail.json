@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-inf-28-03",
+  "title": "Reading: Multiple-Choice Main-Idea vs. Specific-Detail Questions",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Matching question scope to answer scope so you avoid true-but-too-narrow distractors on main-idea MCQs and over-generalized distractors on detail MCQs",
+  "objectives": [
+    "Identify from the question stem whether an MCQ tests global/paragraph main idea, writer purpose, or a localized specific detail.",
+    "Reject 'true-but-too-narrow' options on main-idea/title questions and 'true-but-wrong-reason' options on detail questions.",
+    "Detect extreme quantifiers ('always', 'exclusively', 'all') that turn a hedged passage claim into a false distractor."
+  ],
+  "concepts": [
+    {
+      "name": "Question-stem diagnosis: global vs. local scope",
+      "explanation": "IELTS Reading MCQs fall into two distinct scopes. Main-idea/purpose stems ('What is the writer's main point in Paragraph 3?', 'Which title best summarizes the passage?') require an option that covers the central claim across the target unit. Specific-detail stems ('According to the second paragraph, why did the expedition turn back?') require an option that accurately paraphrases one localized fact or causal link.",
+      "examples": [
+        "Global stem: 'What is the main purpose of the fourth paragraph?' -> Must cover the paragraph's overarching argument.",
+        "Local stem: 'What does the writer say about the 1924 excavation?' -> Targets only the sentences about the 1924 dig."
+      ]
+    },
+    {
+      "name": "The 'true-but-too-narrow' trap on main-idea MCQs",
+      "explanation": "Test writers love including an option that accurately paraphrases one supporting example from the paragraph. Because the statement is factually true in the text, hurried readers pick it. For a main-idea question, an option that only captures a single example or minor detail is wrong.",
+      "examples": [
+        "If Paragraph 2 argues that bioluminescence serves three distinct survival functions (predation, defense, and mate attraction) and Option A only says 'Some deep-sea fish use light to lure prey', Option A is true but too narrow."
+      ]
+    },
+    {
+      "name": "Qualifier distortion on specific-detail MCQs",
+      "explanation": "On specific-detail MCQs, distractors often borrow exact vocabulary from the target sentence while subtly changing the quantifier, modal verb, or causal direction—turning 'some researchers suspect' into 'scientists have proved', or 'contributed to' into 'was the sole cause of'.",
+      "examples": [
+        "Text: 'Rising temperatures may partly explain the shift in migration timing.' -> Trap: 'Climate warming is the primary confirmed cause of earlier migration.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall why a factually true statement from the passage can still be the wrong answer on a main-idea MCQ."},
+    {"type": "teach", "minutes": 6, "instruction": "Classify MCQ stems into global/purpose questions vs. localized specific-detail questions."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice checking options for scope (too narrow vs. too broad) and qualifier accuracy (hedged vs. absolute)."},
+    {"type": "independent", "minutes": 9, "instruction": "Complete the five original MCQs testing main-idea vs. specific-detail discrimination."},
+    {"type": "review", "minutes": 3, "instruction": "Double-check that your chosen option matches both the truth of the text and the exact scope of the question stem."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-inf-28-03-01",
+      "type": "mcq",
+      "prompt": "Paragraph 3 explains that urban tree canopies lower street temperatures through shade, cool air via transpiration, and filter fine particulate matter, though planners must select drought-tolerant species. Question: 'What is the main point of Paragraph 3?' Which option avoids the too-narrow trap?",
+      "options": [
+        "Urban trees deliver multiple environmental benefits, provided species are chosen carefully.",
+        "Tree transpiration cools city streets more effectively than concrete shading.",
+        "Planners should avoid planting any water-intensive trees in historic squares.",
+        "Fine particulate matter is the leading cause of urban respiratory illness."
+      ],
+      "answer": "Urban trees deliver multiple environmental benefits, provided species are chosen carefully.",
+      "explanation": "The correct option synthesizes the three benefits ('multiple environmental benefits') and the closing caveat ('provided species are chosen carefully'). The other options either narrow to one mechanism or invent unsupported claims.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ (main-idea scope)",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 5 (Multiple-choice: main idea vs. supporting detail); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against paragraph synthesis."
+        },
+        "explanation": "Only Option A covers the full scope of benefits plus the species-selection condition."
+      }
+    },
+    {
+      "id": "rdg-inf-28-03-02",
+      "type": "mcq",
+      "prompt": "Text: 'Although early linguists assumed sign languages were simplified gestures, field studies since the 1960s have demonstrated that they possess complex, rule-governed grammars.' Question: 'What does the writer say about sign languages?' Which option is accurate without distorting the text?",
+      "options": [
+        "Research since the 1960s has shown they are structurally sophisticated linguistic systems.",
+        "They are universally understood across different countries because they rely on gestures.",
+        "Linguists in the 1960s invented grammatical rules to standardize them.",
+        "They are simpler to learn than spoken languages according to early studies."
+      ],
+      "answer": "Research since the 1960s has shown they are structurally sophisticated linguistic systems.",
+      "explanation": "'Structurally sophisticated linguistic systems' accurately paraphrases 'complex, rule-governed grammars', whereas the distractors either state the refuted early assumption or invent claims.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ (specific-detail paraphrase)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 03 (Multiple Choice: rejecting refuted assumptions); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against exact paraphrase."
+        },
+        "explanation": "The passage contrasts an outdated assumption with post-1960s evidence of grammatical complexity."
+      }
+    },
+    {
+      "id": "rdg-inf-28-03-03",
+      "type": "mcq",
+      "prompt": "Text: 'In a 2021 trial, adding biochar to sandy soil raised barley yields by up to 18%, though results varied widely across clay-rich plots.' Question: 'According to the text, what was true of the 2021 biochar trial?'",
+      "options": [
+        "Its positive yield effect was inconsistent across different soil types.",
+        "It proved that biochar increases barley harvests by 18% on all farmland.",
+        "Clay-rich plots produced higher total harvests than sandy plots.",
+        "Farmers abandoned sandy soil after the 2021 trial concluded."
+      ],
+      "answer": "Its positive yield effect was inconsistent across different soil types.",
+      "explanation": "'Up to 18%' in sandy soil paired with 'varied widely across clay-rich plots' means the yield effect was inconsistent across soil types. Option B commits a quantifier distortion ('all farmland').",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ (quantifier distortion)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 03 (Multiple Choice: hedging and scope qualifiers); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against hedged trial results."
+        },
+        "explanation": "The text limits the 18% gain to 'up to 18%' in sandy soil and notes wide variation in clay soil."
+      }
+    },
+    {
+      "id": "rdg-inf-28-03-04",
+      "type": "mcq",
+      "prompt": "A passage ends with three paragraphs: Paragraph 5 reviews smartphone bans in French schools, Paragraph 6 examines Swedish digital-textbook rollbacks, and Paragraph 7 concludes that classroom technology works best when paired with explicit teacher guidance. Which is the best title for the whole passage?",
+      "options": [
+        "Rethinking classroom technology: lessons from recent policy shifts",
+        "Why France banned smartphones in secondary schools",
+        "The financial cost of replacing paper textbooks in Sweden",
+        "A technical manual for classroom Wi-Fi installation"
+      ],
+      "answer": "Rethinking classroom technology: lessons from recent policy shifts",
+      "explanation": "A whole-passage title must encompass all major sections (France, Sweden, and the pedagogical conclusion). Options B and C are true-but-too-narrow because each covers only one paragraph.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ (passage-level title)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 5 (Choosing the best title for a passage); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against global-title scope."
+        },
+        "explanation": "Only Option A covers both national policy cases and the overarching conclusion."
+      }
+    },
+    {
+      "id": "rdg-inf-28-03-05",
+      "type": "mcq",
+      "prompt": "Text: 'Museum curators initially hesitated to display the bronze vessel, not because of its fragile patina, but because its provenance papers lacked an export stamp.' Question: 'Why were curators reluctant to exhibit the vessel?'",
+      "options": [
+        "Its documentation did not include official export authorization.",
+        "Its surface patina was too delicate for bright gallery lighting.",
+        "They doubted the bronze dated back to the stated century.",
+        "Gallery visitors had complained about similar unprovenanced artifacts."
+      ],
+      "answer": "Its documentation did not include official export authorization.",
+      "explanation": "The 'not because of X, but because of Y' structure explicitly rules out the fragile patina (Option B) and identifies missing export authorization ('provenance papers lacked an export stamp') as the true reason.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · MCQ (negated-cause distractor)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 03 (Multiple Choice: 'not X, but Y' causal distractors); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against negated-cause syntax."
+        },
+        "explanation": "'Not because of its fragile patina' eliminates Option B; missing export stamp matches Option A."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Ch. 03 (Multiple Choice). Methodological principles used as pedagogical reference only. All explanations, scenarios, MCQs, and answer keys are original; no source exercises were copied.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Unit 5 (Multiple Choice). Methodological principles used as pedagogical reference only. All explanations, scenarios, MCQs, and answer keys are original; no source exercises were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

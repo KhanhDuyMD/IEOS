@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cambridge-reading-ev-u02-choose-two-letters",
+  "title": "Reading Evidence: Choosing Two Letters (PAIR_IN_EITHER_ORDER Triage)",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Isolating two valid claims among five options (A–E) by filtering scope, timeframe, and partial-truth distractors",
+  "objectives": [
+    "Apply a three-way triage (Confirmed / Ruled Out / Unmentioned) to five options A–E in 'Choose TWO letters' tasks.",
+    "Spot timeframe, subject-scope, and degree traps where an option cites real passage words but attaches them to the wrong era or group.",
+    "Understand 'PAIR_IN_EITHER_ORDER' scoring: both letters earn one mark each regardless of box order, so securing both requires verifying every distractor."
+  ],
+  "concepts": [
+    {
+      "name": "Question stem constraints (Topic + Time + Aspect)",
+      "explanation": "Every 'Choose TWO letters, A–E' prompt narrows the target—for example, 'about the 1999 scheme' vs. 'about the city today', or 'benefits for commuters' vs. 'reasons for opposition'. An option that is factually true elsewhere in the passage is still wrong if it violates the stem's time or subject constraint.",
+      "examples": [
+        "Stem: 'Which TWO statements are made about the 2010 harbour tunnel?' -> A true fact about the 1960 bridge is a scope distractor."
+      ]
+    },
+    {
+      "name": "Five-option elimination triage",
+      "explanation": "Rather than picking the first two options that look familiar, locate the relevant passage zone and test all five options (A–E) against it. Typically three options fail due to contradiction (e.g., 'all' vs. 'some'), reversed causality, or absence.",
+      "examples": [
+        "Option: 'Most residents want to ban delivery vans completely.' vs. Text: 'A vocal minority petitioned for weekend curfews.' -> Contradicts both 'most' and 'completely'."
+      ]
+    },
+    {
+      "name": "PAIR_IN_EITHER_ORDER answer handling",
+      "explanation": "On the answer sheet, two consecutive question numbers (e.g., Q19 and Q20) share one pair of letters (e.g., B and D in either order). Guessing blindly on one leaves both vulnerable if you misread the stem; verifying all three false options guarantees both marks.",
+      "examples": [
+        "If A, C, and E are explicitly contradicted or absent in the target section, B and D are confirmed with high confidence."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Box the exact subject and timeframe in the question stem (e.g., 'initial trial', 'today', 'two disadvantages') before reading options A–E."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Locate the single passage zone (usually 1–2 paragraphs) that corresponds to the stem, and scan options A–E for extreme quantifiers ('all', 'only', 'impossible') and reversed cause-effect."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Label each of five options as Confirmed, Contradicted, or Off-Scope against a short Passage 2 extract."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete five original MCQs practicing PAIR_IN_EITHER_ORDER selection, timeframe filtering, quantifier traps, and dual-pair discrimination."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Confirm why each rejected option fails—either contradicting the text or falling outside the stem's constraint."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "cam-ev-u02-01",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct PAIR of letters (in either order) for the question.\n\nExtract: 'In 2008, the port city of Bergen launched a subsidized electric-ferry pilot linking three outer islands. Regional shipyard unions initially lobbied against the contract, fearing automated docking gear would cut crew numbers. Even so, the scheme gained momentum after commuters backed cleaner harbour air, and it ran smoothly until a private battery supplier declared bankruptcy in 2011 and halted deliveries.'\n\nQuestion: Which TWO statements are made about the 2008 ferry pilot?\nA. It was originally resisted by a labour organisation.\nB. It aimed to carry more passengers than Oslo's tram network.\nC. It collapsed when an external partner went out of business.\nD. It forced every island resident to sell their private boats.\nE. It attracted funding from international shipping conglomerates.",
+      "options": [
+        "A and C",
+        "A and E",
+        "B and C",
+        "C and D"
+      ],
+      "answer": "A and C",
+      "explanation": "A matches 'Regional shipyard unions initially lobbied against the contract'; C matches 'until a private battery supplier declared bankruptcy in 2011 and halted deliveries'. B (Oslo's tram network), D (forced to sell private boats), and E (international conglomerates) are unmentioned.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Choosing Two Letters (PAIR_IN_EITHER_ORDER)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-296a1b362e8cbbaa",
+          "title": "Cambridge 14 PDF.pdf",
+          "locator": "Test 1 Reading Passage 2, Q19–20 (PDF p. 14); 'Choose TWO letters, A-E' opposition and partner-withdrawal distractor structure reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "Only A and C paraphrase events stated in the extract."
+      }
+    },
+    {
+      "id": "cam-ev-u02-02",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the TWO valid statements about the library's CURRENT policy (not its past).\n\nExtract: 'Until 2019, the Central Civic Library barred laptops from its main reading room, and a small group of archival purists still lobbies for a total screen ban. Today, however, the hall is known across the region for its quiet, device-friendly study bays, and surveys show that students who arrive by regional rail rely heavily on its free high-speed terminals.'\n\nWhich TWO statements apply to the library TODAY?\nA. Most visitors want all electronic devices banned from the hall.\nB. There is little chance the library will ever reopen its basement.\nC. It has a reputation as a welcoming place for laptop users.\nD. Commuters using public trains benefit from its computer facilities.\nE. Laptops remain prohibited inside the main reading room.",
+      "options": [
+        "C and D",
+        "A and C",
+        "D and E",
+        "B and D"
+      ],
+      "answer": "C and D",
+      "explanation": "C matches 'known across the region for its quiet, device-friendly study bays'; D matches 'students who arrive by regional rail rely heavily on its free high-speed terminals'. A exaggerates 'a small group' into 'most visitors'; E describes the pre-2019 past; B is unmentioned.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Choosing Two Letters (timeframe & quantifier filter)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-296a1b362e8cbbaa",
+          "title": "Cambridge 14 PDF.pdf",
+          "locator": "Test 1 Reading Passage 2, Q21–22 (PDF p. 15); 'today' timeframe filter and 'majority vs. minority' distractor reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "E is a past-policy trap and A is a minority-to-majority trap, leaving C and D."
+      }
+    },
+    {
+      "id": "cam-ev-u02-03",
+      "type": "mcq",
+      "prompt": "Read the extract and select the TWO causes of declining monarch butterfly counts mentioned by the author.\n\nExtract: 'Entomologists tracking winter roosts report a sharp drop in migratory butterflies over the last decade. While cold snaps occasionally thin late-autumn flocks, researchers point primarily to the clearing of roadside milkweed for herbicide-treated monocultures and to fragmented forest canopies that expose overwintering clusters to freezing rain.'\n\nWhich TWO factors does the passage identify as primary causes of the decline?\nA. A shortage of breeding host plants along migration routes.\nB. Competition from newly introduced tropical moths.\nC. Loss of protective tree cover at winter resting sites.\nD. Excessive tagging by university field volunteers.\nE. Rising ocean temperatures along the Pacific coast.",
+      "options": [
+        "A and C",
+        "A and B",
+        "C and D",
+        "B and E"
+      ],
+      "answer": "A and C",
+      "explanation": "'Clearing of roadside milkweed' paraphrases 'shortage of breeding host plants' (A), and 'fragmented forest canopies that expose overwintering clusters' paraphrases 'loss of protective tree cover at winter resting sites' (C).",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Choosing Two Letters (causal paraphrase)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-596d9f9d7c2df675",
+          "title": "Cambridge IELTS 15.pdf",
+          "locator": "Test 1 Reading Passage 2, Q23–26 (PDF p. 25); identifying two paired causes/features in A–E format reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "A and C directly paraphrase the two primary causes cited by researchers."
+      }
+    },
+    {
+      "id": "cam-ev-u02-04",
+      "type": "mcq",
+      "prompt": "Read the extract and diagnose why Option B is a distractor.\n\nExtract: 'The city's 1995 canal-dredging project reduced spring flooding by half, yet unexpected silt buildup forced engineers to redesign the lock gates three years later.'\n\nQuestion: Which TWO outcomes are reported for the 1995 canal-dredging project?\nA. Seasonal flood damage became substantially less severe.\nB. Engineers had already redesigned the lock gates before 1995.\nC. Accumulation of sediment required structural changes later on.",
+      "options": [
+        "Option B reverses the timeline: the lock gates were redesigned three years AFTER 1995, not before.",
+        "Option B is actually correct because 'three years later' means before 1995.",
+        "Option B is false only because the canal had no lock gates.",
+        "Option B fails because 'engineers' is plural instead of singular."
+      ],
+      "answer": "Option B reverses the timeline: the lock gates were redesigned three years AFTER 1995, not before.",
+      "explanation": "A classic A–E distractor reuses authentic nouns ('engineers', 'redesigned', 'lock gates') while reversing chronological order ('already... before 1995' vs. 'three years later').",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Choosing Two Letters (chronology-reversal trap)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Test 1 Reading Passage 2, Q25–26 (PDF p. 24); timeline-reversal distractor analysis reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract."
+        },
+        "explanation": "'Three years later' places the redesign in 1998, contradicting 'before 1995'."
+      }
+    },
+    {
+      "id": "cam-ev-u02-05",
+      "type": "mcq",
+      "prompt": "When a Passage 2 section has TWO consecutive 'Choose TWO letters, A–E' sets (e.g., Q23–24 on advantages and Q25–26 on limitations), what is the safest triage routine?",
+      "options": [
+        "Read the stem constraint for Q23–24 first, locate its paragraph zone, eliminate three options, and then repeat separately for Q25–26.",
+        "Pick four letters you recognize from anywhere in the passage and split them evenly between Q23–24 and Q25–26.",
+        "Always choose A and B for the first pair and D and E for the second pair.",
+        "Skip checking the three remaining options once one option looks vaguely familiar."
+      ],
+      "answer": "Read the stem constraint for Q23–24 first, locate its paragraph zone, eliminate three options, and then repeat separately for Q25–26.",
+      "explanation": "Paired A–E sets often test contrasting aspects (such as advantages vs. limitations, or past vs. present). Treating each set's stem constraint independently prevents mixing an advantage into a limitation question.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Choosing Two Letters (dual-pair triage)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Test 3 Reading Passage 2, Q23–26 (PDF p. 69); consecutive A–E pair separation strategy reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS dual-pair A–E task structure."
+        },
+        "explanation": "Each A–E pair has its own scope constraint and must be triaged separately."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-296a1b362e8cbbaa", "src-596d9f9d7c2df675", "src-ed7b11bac7f3ad33"],
+    "locators": [
+      "sourceId=src-296a1b362e8cbbaa; sha256=af18169e87db1ba4e69324b1d0c63ffb0e00d24d35d2a463889274444546609c; file=CAMBRIDGE IELTS/CAMBRIDGE 14/Cambridge 14 PDF.pdf; locator=Test 1 Passage 2 Q19–22 (PDF pp. 14–15), Test 4 Passage 2 Q23–26 (PDF p. 81).",
+      "sourceId=src-596d9f9d7c2df675; sha256=a24469a4319bdff90088859b82850e2f986a88e2e3b13e6547db117a20783298; file=CAMBRIDGE IELTS/CAMBRIDGE 15/Cambridge IELTS 15.pdf; locator=Test 1 Passage 2 Q23–26 (PDF p. 25).",
+      "sourceId=src-ed7b11bac7f3ad33; sha256=4faa373aea992df56af91adf3744073cff6aa7124cf0c20a7ce9920d8ca00105; file=CAMBRIDGE IELTS/CAMBRIDGE 16/Cam 16.pdf; locator=Test 1 Passage 2 Q25–26 (PDF p. 24), Test 3 Passage 2 Q23–26 (PDF p. 69). Used as pedagogical strategy reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

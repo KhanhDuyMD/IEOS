@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-fln-44-01",
+  "title": "Reading Fluency: Distinguishing Tentative Correlation from Causal Claims in Passage 3",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Separating statistical association, co-occurrence, and hedged hypotheses from definitive cause-and-effect statements in Passage 3 research summaries",
+  "objectives": [
+    "Recognize verbs and phrases of association ('coincided with', 'tracked alongside', 'was linked to') that do not establish direct causation.",
+    "Spot Passage 3 caveats about confounding variables, reverse causality, and small sample sizes that block causal conclusions.",
+    "Reject MCQ and YNNG distractors that upgrade a tentative correlation into a proven mechanism."
+  ],
+  "concepts": [
+    {
+      "name": "Associational language vs. causal verbs",
+      "explanation": "Academic authors carefully distinguish correlation from causation. Phrases such as 'tended to rise alongside', 'mirrored patterns in', or 'showed a modest association with' describe co-variation. By contrast, 'triggered', 'drove', 'produced', or 'accounts for' assert a causal mechanism. IELTS distractors frequently swap an associational verb for a causal one.",
+      "examples": [
+        "Correlation only: 'Neighborhood tree canopy cover correlated with lower summer hospital admissions, though household income also varied sharply across districts.'",
+        "False causal distractor: 'Planting urban trees directly reduces summer hospital admissions regardless of residents' income.'"
+      ]
+    },
+    {
+      "name": "Confounders and reverse-causality warnings",
+      "explanation": "Passage 3 texts often follow an intriguing finding with a methodological qualification: an unmeasured third factor (confounder) may explain both trends, or the direction of influence may run in reverse. Any question item that ignores that qualification misrepresents the passage.",
+      "examples": [
+        "Reverse-causality check: 'While regular museum visitors scored higher on cognitive flexibility tests, baseline curiosity may prompt both habits rather than museum attendance sharpening cognition.'"
+      ]
+    },
+    {
+      "name": "Tentative hypotheses vs. established mechanisms",
+      "explanation": "Researchers use epistemic hedges ('raises the possibility that', 'may partly reflect', 'is consistent with') to float a candidate explanation without endorsing it as settled fact. Treat hedged mechanisms as unverified hypotheses.",
+      "examples": [
+        "Hedged hypothesis: 'The isotopic shift is consistent with seasonal migration, yet local dietary change cannot be ruled out.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three verbs that signal correlation only and three verbs that assert direct causation."},
+    {"type": "teach", "minutes": 6, "instruction": "Examine how Passage 3 paragraphs introduce a striking correlation and then qualify it with confounding factors or reverse causality."},
+    {"type": "guided", "minutes": 6, "instruction": "Underline the hedging markers and methodological caveats in a sample research paragraph before reading the answer choices."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing correlation-versus-causation distinctions."},
+    {"type": "review", "minutes": 3, "instruction": "For every rejected option, identify the exact causal leap or omitted confounder that made it invalid."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-fln-44-01-01",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 excerpt:\n'Across twelve coastal municipalities, districts that adopted permeable pavements recorded fewer basement flood claims over the subsequent decade. Yet municipal records show that the same districts simultaneously upgraded storm-drain pumping stations and restricted new hillside construction. Consequently, attributing the drop in flood claims to pavement design alone remains premature.'\n\nWhat does the passage author conclude about permeable pavements?",
+      "options": [
+        "Their independent effect on reducing flood claims cannot yet be isolated from concurrent infrastructure and zoning changes.",
+        "They were the primary cause of the ten-year decline in basement flood claims across coastal municipalities.",
+        "They failed to reduce surface runoff because storm-drain pumping stations handled the excess water instead.",
+        "They are less cost-effective than restricting new hillside construction in flood-prone districts."
+      ],
+      "answer": "Their independent effect on reducing flood claims cannot yet be isolated from concurrent infrastructure and zoning changes.",
+      "explanation": "The passage notes two simultaneous interventions (upgraded pumping stations and hillside restrictions) and concludes that attributing the decline to pavements alone is 'premature'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · confounding interventions",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Passage 3 correlation vs. causation distractors; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'attributing... to pavement design alone remains premature'."
+        },
+        "explanation": "Isolates the confounding-variable caveat without claiming pavements failed or comparing cost-effectiveness."
+      }
+    },
+    {
+      "id": "rdg-fln-44-01-02",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 excerpt:\n'Longitudinal surveys of remote software engineers reveal a clear positive association between flexible scheduling and self-reported job satisfaction. Critics caution, however, that senior specialists with greater bargaining power are far more likely to negotiate flexible hours in the first place, leaving open whether schedule autonomy itself boosts morale or merely reflects existing workplace privilege.'\n\nWhy do critics question a straightforward causal link between flexible scheduling and job satisfaction?",
+      "options": [
+        "Employees who already enjoy higher status and privilege may be the ones securing flexible schedules.",
+        "Remote software engineers consistently report lower morale than office-based engineers with fixed hours.",
+        "Self-reported job satisfaction surveys are legally inadmissible when assessing workplace policies.",
+        "Senior specialists tend to work longer hours when given control over their daily timetables."
+      ],
+      "answer": "Employees who already enjoy higher status and privilege may be the ones securing flexible schedules.",
+      "explanation": "The critics raise a selection/confounding concern: senior specialists with bargaining power are more likely to obtain flexible hours, so higher morale may reflect existing privilege rather than scheduling itself.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · selection bias and confounders",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Evaluating research evidence and alternative explanations in academic texts; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'merely reflects existing workplace privilege'."
+        },
+        "explanation": "Captures the selection/confounding critique accurately."
+      }
+    },
+    {
+      "id": "rdg-fln-44-01-03",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 excerpt:\n'In an archival study of nineteenth-century port cities, spikes in grain prices frequently coincided with outbreaks of maritime labor unrest. Rather than proving that hunger directly drove dockworkers to strike, historian Nadia Okafor notes that shipping booms simultaneously inflated food costs and tightened labor supply, giving crews rare leverage to demand higher wages.'\n\nAccording to Nadia Okafor, what is the most plausible relationship between grain prices and labor unrest?",
+      "options": [
+        "Both were spurred by a shared economic driver—shipping booms—that also strengthened workers' bargaining position.",
+        "Rising grain prices forced dockworkers to strike solely because they could no longer afford basic rations.",
+        "Maritime labor unrest caused grain prices to rise by delaying food imports at nineteenth-century ports.",
+        "Grain prices and dockworker strikes fluctuated randomly without any connection to port economic cycles."
+      ],
+      "answer": "Both were spurred by a shared economic driver—shipping booms—that also strengthened workers' bargaining position.",
+      "explanation": "Okafor rejects direct hunger-driven causation and points to a common third factor: shipping booms inflated food costs while tightening labor supply and increasing worker leverage.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · third-variable explanation",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Distinguishing common-cause explanations from direct causation; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'shipping booms simultaneously inflated food costs and tightened labor supply'."
+        },
+        "explanation": "Identifies the shared third variable (shipping booms) explaining the co-occurrence."
+      }
+    },
+    {
+      "id": "rdg-fln-44-01-04",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 excerpt:\n'Acoustic recordings from three alpine valleys indicate that songbird dawn choruses begin up to twelve minutes earlier near illuminated ski resorts than in dark wilderness tracts. While artificial light is a plausible trigger, the researchers emphasize that resorts also experience earlier snowmelt and heavier morning traffic, leaving the exact mechanism unresolved.'\n\nStatement: The researchers have established that artificial lighting causes alpine songbirds to sing earlier.\n\nWhich verdict is accurate?",
+      "options": [
+        "NO — they treat artificial light as a plausible candidate rather than a confirmed cause, noting two competing factors.",
+        "YES — the twelve-minute shift near illuminated ski resorts proves artificial light triggers earlier singing.",
+        "NOT GIVEN — the passage never mentions whether artificial light could affect dawn choruses.",
+        "NO — the researchers conclude that morning traffic noise is the sole reason birds sing earlier."
+      ],
+      "answer": "NO — they treat artificial light as a plausible candidate rather than a confirmed cause, noting two competing factors.",
+      "explanation": "Saying 'have established... causes' contradicts 'plausible trigger' and 'leaving the exact mechanism unresolved', especially since earlier snowmelt and morning traffic are also present.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "YNNG · tentative hypothesis vs. established cause",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "YNNG statements upgrading hedged claims to proven facts; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'plausible trigger' and 'leaving the exact mechanism unresolved'."
+        },
+        "explanation": "Upgrading a tentative candidate to an established cause warrants NO."
+      }
+    },
+    {
+      "id": "rdg-fln-44-01-05",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 excerpt:\n'Patients who kept handwritten symptom diaries reported slightly lower anxiety at six-month follow-ups than non-diarists. Yet dropout rates were twice as high among participants with severe insomnia, suggesting that calmer, better-rested patients may simply have been more inclined to sustain the habit over half a year.'\n\nWhich inference best reflects the methodological caution in this excerpt?",
+      "options": [
+        "Lower anxiety among diarists may be an artifact of differential dropout rather than a therapeutic effect of writing.",
+        "Handwritten symptom diaries worsen severe insomnia when patients use them for more than six months.",
+        "Non-diarists would have experienced lower anxiety if they had been given digital tracking apps instead.",
+        "The six-month study proves that keeping a written diary reduces anxiety for all patient groups."
+      ],
+      "answer": "Lower anxiety among diarists may be an artifact of differential dropout rather than a therapeutic effect of writing.",
+      "explanation": "Higher dropout among severe insomnia patients means the remaining diarists were disproportionately calmer and better-rested, pointing to survivorship/attrition bias rather than proven therapeutic causation.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · attrition bias and reverse causation",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "High-band inference on study limitations and reverse causality; pedagogical reference only. Original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'dropout rates were twice as high' and 'more inclined to sustain the habit'."
+        },
+        "explanation": "Recognizes attrition bias without inventing unsupported claims about digital apps or worsened insomnia."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Passage 3 correlation vs. causation and research-caveat strategy reference only. All excerpts, items, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Evaluating tentative hypotheses and confounders reference only. All excerpts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

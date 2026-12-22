@@ -35,6 +35,25 @@ export type WritingAssessment = z.infer<typeof writingAssessmentSchema>;
 
 const speakingBandSchema = z.number().min(0).max(9).refine((value) => Number.isInteger(value * 2), 'Band must use 0.5 increments');
 
+export const speakingSegmentSchema = z.object({
+  start: z.number(),
+  end: z.number(),
+  text: z.string(),
+});
+export type SpeakingSegmentSchema = z.infer<typeof speakingSegmentSchema>;
+
+export const speakingFluencyMetricsSchema = z.object({
+  wordCount: z.number().int().nonnegative(),
+  durationSeconds: z.number().nonnegative(),
+  wordsPerMinute: z.number().nonnegative(),
+  pauseCount: z.number().int().nonnegative(),
+  longestPauseSeconds: z.number().nonnegative(),
+  pauseRatio: z.number().min(0).max(1),
+  fillerCount: z.number().int().nonnegative(),
+  fluencySignals: z.array(z.string()),
+});
+export type SpeakingFluencyMetricsSchema = z.infer<typeof speakingFluencyMetricsSchema>;
+
 export const speakingAssessmentSchema = z.object({
   overallBand: speakingBandSchema.nullable(),
   fluencyCoherence: speakingBandSchema.nullable(),
@@ -52,6 +71,7 @@ export const speakingAssessmentSchema = z.object({
     }),
   ).max(5),
   recommendedFocus: z.array(z.string()).max(3),
+  fluencyMetrics: speakingFluencyMetricsSchema.optional(),
 });
 export type SpeakingAssessment = z.infer<typeof speakingAssessmentSchema>;
 
@@ -107,6 +127,9 @@ export const sttTranscriptSchema = z.object({
   text: z.string().max(20000),
   language: z.string().max(20),
   duration: z.number().nonnegative().nullable(),
+  durationSeconds: z.number().nonnegative().optional(),
+  segments: z.array(speakingSegmentSchema).optional(),
+  fluencyMetrics: speakingFluencyMetricsSchema.optional(),
 });
 export type SttTranscript = z.infer<typeof sttTranscriptSchema>;
 
@@ -230,6 +253,7 @@ export const mockResponseItemSchema = z.object({
   transcript: z.string().max(20000).optional(),
   recordingRef: z.string().trim().min(1).max(1000).optional(),
   part: mockPartSchema.optional(),
+  fluencyMetrics: speakingFluencyMetricsSchema.optional(),
 });
 export type MockResponseItem = z.infer<typeof mockResponseItemSchema>;
 
@@ -310,7 +334,20 @@ const mockAssessedSectionResultSchema = z.object({
   assessment: speakingAssessmentSchema,
 }).refine((value) => value.answered + value.unanswered + value.invalid === value.total, 'Mock section counts must add up to total.');
 
-export const mockSectionResultSchema = z.union([mockScoredSectionResultSchema, mockUngradedSectionResultSchema, mockAssessedSectionResultSchema]);
+const mockWritingAssessedSectionResultSchema = z.object({
+  ...mockSectionCountsShape,
+  status: z.literal('ASSESSED'),
+  correct: z.null(),
+  incorrect: z.null(),
+  writingAssessment: writingAssessmentSchema,
+}).refine((value) => value.answered + value.unanswered + value.invalid === value.total, 'Mock section counts must add up to total.');
+
+export const mockSectionResultSchema = z.union([
+  mockScoredSectionResultSchema,
+  mockUngradedSectionResultSchema,
+  mockAssessedSectionResultSchema,
+  mockWritingAssessedSectionResultSchema,
+]);
 export type MockSectionResult = z.infer<typeof mockSectionResultSchema>;
 
 const mockResultSectionsSchema = z.object({
@@ -333,6 +370,7 @@ export const mockResultSchema = z.object({
     correct: z.number().int().nonnegative(),
     incorrect: z.number().int().nonnegative(),
   }),
+  tutorFeedback: z.string().optional(),
 });
 export type MockResult = z.infer<typeof mockResultSchema>;
 

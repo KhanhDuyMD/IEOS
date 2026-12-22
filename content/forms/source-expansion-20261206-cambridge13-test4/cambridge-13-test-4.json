@@ -1,0 +1,2657 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-13-test-4",
+  "title": "IELTS Compass Academic Mock 50 (Cambridge 13 Test 4, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-4636840dbbc021d4",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 13/13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "bytes": 22152599,
+      "catalogSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": 140
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-4d46fe760b71e59e",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test4/IELTS13-Tests1-4CD2Track_05.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test4\\IELTS13-Tests1-4CD2Track_05.mp3",
+        "sha256": "8a4320494cf19ca0fb9f722201b5704b489d736599036c72f146f2f093467130",
+        "bytes": 5594997
+      },
+      "2": {
+        "sourceId": "src-91e0d2fd8249ac44",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test4/IELTS13-Tests1-4CD2Track_06.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test4\\IELTS13-Tests1-4CD2Track_06.mp3",
+        "sha256": "5b0ba23b72906f066226bf15937c1dd4bbc81a5e87adb20fa9d85e6fca3b1509",
+        "bytes": 4945835
+      },
+      "3": {
+        "sourceId": "src-138356b704c8a8fd",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test4/IELTS13-Tests1-4CD2Track_07.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test4\\IELTS13-Tests1-4CD2Track_07.mp3",
+        "sha256": "7a36d694986eeeaa181acf123723e41e8061c0f4caf5a73fcf484810a1dff296",
+        "bytes": 5403441
+      },
+      "4": {
+        "sourceId": "src-36b5103308c7d27a",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test4/IELTS13-Tests1-4CD2Track_08.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test4\\IELTS13-Tests1-4CD2Track_08.mp3",
+        "sha256": "23761cfcc2ee2e622c2a6d7a70ca836a8fab55460ddfc6bf83e9a09c0345f1be",
+        "bytes": 5733969
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-4636840dbbc021d4",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+    "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+    "listeningLocator": "pdf-page=122;test=4;skill=LISTENING",
+    "readingLocator": "pdf-page=123;test=4;skill=READING"
+  },
+  "audio": {
+    "src-4d46fe760b71e59e": {
+      "sourceId": "src-4d46fe760b71e59e",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test4\\IELTS13-Tests1-4CD2Track_05.mp3",
+      "sha256": "8a4320494cf19ca0fb9f722201b5704b489d736599036c72f146f2f093467130",
+      "bytes": 5594997
+    },
+    "src-91e0d2fd8249ac44": {
+      "sourceId": "src-91e0d2fd8249ac44",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test4\\IELTS13-Tests1-4CD2Track_06.mp3",
+      "sha256": "5b0ba23b72906f066226bf15937c1dd4bbc81a5e87adb20fa9d85e6fca3b1509",
+      "bytes": 4945835
+    },
+    "src-138356b704c8a8fd": {
+      "sourceId": "src-138356b704c8a8fd",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test4\\IELTS13-Tests1-4CD2Track_07.mp3",
+      "sha256": "7a36d694986eeeaa181acf123723e41e8061c0f4caf5a73fcf484810a1dff296",
+      "bytes": 5403441
+    },
+    "src-36b5103308c7d27a": {
+      "sourceId": "src-36b5103308c7d27a",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test4\\IELTS13-Tests1-4CD2Track_08.mp3",
+      "sha256": "23761cfcc2ee2e622c2a6d7a70ca836a8fab55460ddfc6bf83e9a09c0345f1be",
+      "bytes": 5733969
+    }
+  },
+  "passages": {
+    "pdf-pages=81-83;test=4;reading-passage=1": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        81,
+        82,
+        83
+      ],
+      "locator": "pdf-pages=81-83;test=4;reading-passage=1"
+    },
+    "pdf-pages=84-87;test=4;reading-passage=2": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        84,
+        85,
+        86,
+        87
+      ],
+      "locator": "pdf-pages=84-87;test=4;reading-passage=2"
+    },
+    "pdf-pages=88-92;test=4;reading-passage=3": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "locator": "pdf-pages=88-92;test=4;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=75;test=4;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-4d46fe760b71e59e",
+      "audioSourceId": "src-4d46fe760b71e59e",
+      "audioLocator": "file=IELTS13-Tests1-4CD2Track_05.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 Finance",
+          "answer": "Finance",
+          "answerKeyText": "Finance",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 1. Alex’s Training | About the applicant: At first, Alex did his training in the ______ department."
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=2",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "2 Maths / Math / Mathematics",
+          "answer": [
+            "Maths",
+            "Math",
+            "Mathematics"
+          ],
+          "answerKeyText": "Maths / Math / Mathematics",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 2. Alex’s Training | About the applicant: Alex didn’t have a qualification from school in ______."
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 business",
+          "answer": "business",
+          "answerKeyText": "business",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 3. Alex’s Training | About the applicant: Alex thinks he should have done the diploma in ______ skills."
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=4",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "4 17 / seventeen",
+          "answer": [
+            "17",
+            "seventeen"
+          ],
+          "answerKeyText": "17 / seventeen",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 4. Alex’s Training | About the applicant: Age of other trainees: the youngest was ______."
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=5",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "5 holiday / holidays / vacation / vacations",
+          "answer": [
+            "holiday",
+            "holidays",
+            "vacation",
+            "vacations"
+          ],
+          "answerKeyText": "holiday / holidays / vacation / vacations",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 5. Alex’s Training | Benefits of doing training at JPNW: Trainees receive the same amount of ______ as permanent staff."
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 college",
+          "answer": "college",
+          "answerKeyText": "college",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 6. Alex’s Training | Benefits of doing training at JPNW: Trainees go to ______ one day per month."
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 location",
+          "answer": "location",
+          "answerKeyText": "location",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 7. Alex’s Training | Benefits of doing training at JPNW: The company is in a convenient ______."
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 jeans",
+          "answer": "jeans",
+          "answerKeyText": "jeans",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 8. Alex’s Training | Advice for interview: Don’t wear ______."
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 late",
+          "answer": "late",
+          "answerKeyText": "late",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 9. Alex’s Training | Advice for interview: Don’t be ______."
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 smile",
+          "answer": "smile",
+          "answerKeyText": "smile",
+          "audioRef": "src-4d46fe760b71e59e",
+          "audioSourceId": "src-4d46fe760b71e59e",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=75;test=4;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 4\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nAlex’s Training\nQuestion 10. Alex’s Training | Advice for interview: Make sure you ______."
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=76;test=4;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-91e0d2fd8249ac44",
+      "audioSourceId": "src-91e0d2fd8249ac44",
+      "audioLocator": "file=IELTS13-Tests1-4CD2Track_06.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nThe Snow Centre\nQuestion 11. Annie recommends that when cross-country skiing, the visitors should\nA. get away from the regular trails.\nB. stop to enjoy views of the scenery.\nC. go at a slow speed at the beginning."
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nThe Snow Centre\nQuestion 12. What does Annie tell the group about this afternoon’s dog-sled trip?\nA. Those who want to can take part in a race.\nB. Anyone has the chance to drive a team of dogs.\nC. One group member will be chosen to lead the trail."
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nThe Snow Centre\nQuestion 13. What does Annie say about the team relay event?\nA. All participants receive a medal.\nB. The course is 4 km long.\nC. Each team is led by a teacher."
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nThe Snow Centre\nQuestion 14. On the snow-shoe trip, the visitors will\nA. visit an old gold mine.\nB. learn about unusual flowers.\nC. climb to the top of a mountain."
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nThe Snow Centre\nQuestion 15. The cost of accommodation in the mountain hut includes\nA. a supply of drinking water.\nB. transport of visitors’ luggage.\nC. cooked meals."
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=76;test=4;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nChoose the correct letter, A, B or C.\n\nThe Snow Centre\nQuestion 16. If there is a storm while the visitors are in the hut, they should\nA. contact the bus driver.\nB. wait until the weather improves.\nC. use the emergency locator beacon."
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat information does Annie give about skiing on each of the following mountain trails? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.\n\nInformation\nA. It has a good place to stop and rest.\nB. It is suitable for all abilities.\nC. It involves crossing a river.\nD. It demands a lot of skill.\nE. It may be closed in bad weather.\nF. It has some very narrow sections.\n\nQuestion 17. Mountain trail: Highland Trail"
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat information does Annie give about skiing on each of the following mountain trails? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.\n\nInformation\nA. It has a good place to stop and rest.\nB. It is suitable for all abilities.\nC. It involves crossing a river.\nD. It demands a lot of skill.\nE. It may be closed in bad weather.\nF. It has some very narrow sections.\n\nQuestion 18. Mountain trail: Pine Trail"
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=19"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat information does Annie give about skiing on each of the following mountain trails? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.\n\nInformation\nA. It has a good place to stop and rest.\nB. It is suitable for all abilities.\nC. It involves crossing a river.\nD. It demands a lot of skill.\nE. It may be closed in bad weather.\nF. It has some very narrow sections.\n\nQuestion 19. Mountain trail: Stony Trail"
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "audioRef": "src-91e0d2fd8249ac44",
+          "audioSourceId": "src-91e0d2fd8249ac44",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=77;test=4;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 4\n\nWhat information does Annie give about skiing on each of the following mountain trails? Choose FOUR answers from the box and write the correct letter, A–F, next to Questions 17–20.\n\nInformation\nA. It has a good place to stop and rest.\nB. It is suitable for all abilities.\nC. It involves crossing a river.\nD. It demands a lot of skill.\nE. It may be closed in bad weather.\nF. It has some very narrow sections.\n\nQuestion 20. Mountain trail: Loser’s Trail"
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=78;test=4;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-138356b704c8a8fd",
+      "audioSourceId": "src-138356b704c8a8fd",
+      "audioLocator": "file=IELTS13-Tests1-4CD2Track_07.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nLabels giving nutritional information on food packaging\nQuestion 21. What was Jack’s attitude to nutritional food labels before this project?\nA. He didn’t read everything on them.\nB. He didn’t think they were important.\nC. He thought they were too complicated."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nLabels giving nutritional information on food packaging\nQuestion 22. Alice says that before doing this project,\nA. she was unaware of what certain foods contained.\nB. she was too lazy to read food labels.\nC. she was only interested in the number of calories."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nLabels giving nutritional information on food packaging\nQuestion 23. When discussing supermarket brands of pizza, Jack agrees with Alice that\nA. the list of ingredients is shocking.\nB. he will hesitate before buying pizza again.\nC. the nutritional label is misleading."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nLabels giving nutritional information on food packaging\nQuestion 24. Jack prefers the daily value system to other labelling systems because it is\nA. more accessible.\nB. more logical.\nC. more comprehensive."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nLabels giving nutritional information on food packaging\nQuestion 25. What surprised both students about one flavour of crisps?\nA. The percentage of artificial additives given was incorrect.\nB. The products did not contain any meat.\nC. The labels did not list all the ingredients."
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=78;test=4;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose the correct letter, A, B or C.\n\nLabels giving nutritional information on food packaging\nQuestion 26. What do the students think about research into the impact of nutritional food labelling?\nA. It did not produce clear results.\nB. It focused on the wrong people.\nC. It made unrealistic recommendations."
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=27-28",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "27&28 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L27",
+              "L28"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=122;test=4;skill=LISTENING;questions=27-28"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=27-28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose TWO letters, A–E.\n\nTraffic-light labelling\nWhich TWO things surprised the students about the traffic-light system for nutritional labels?\nA. its widespread use\nB. the fact that it is voluntary for supermarkets\nC. how little research was done before its introduction\nD. its unpopularity with food manufacturers\nE. the way that certain colours are used\n\nQuestion 27 (First selection of Questions 27–28; either order accepted)."
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=27-28",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "27&28 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L27",
+              "L28"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=122;test=4;skill=LISTENING;questions=27-28"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=27-28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose TWO letters, A–E.\n\nTraffic-light labelling\nWhich TWO things surprised the students about the traffic-light system for nutritional labels?\nA. its widespread use\nB. the fact that it is voluntary for supermarkets\nC. how little research was done before its introduction\nD. its unpopularity with food manufacturers\nE. the way that certain colours are used\n\nQuestion 28 (Second selection of Questions 27–28; either order accepted)."
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=29-30",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "29&30 IN EITHER ORDER: D, E",
+          "answer": null,
+          "answerCandidates": [
+            "D",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L29",
+              "L30"
+            ],
+            "answers": [
+              "D",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=122;test=4;skill=LISTENING;questions=29-30"
+          },
+          "answerKeyText": "D, E",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=29-30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose TWO letters, A–E.\n\nTraffic-light labelling\nWhich TWO things are true about the participants in the study on the traffic-light system?\nA. They had low literacy levels.\nB. They were regular consumers of packaged food.\nC. They were selected randomly.\nD. They were from all socio-economic groups.\nE. They were interviewed face-to-face.\n\nQuestion 29 (First selection of Questions 29–30; either order accepted)."
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=29-30",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "29&30 IN EITHER ORDER: D, E",
+          "answer": null,
+          "answerCandidates": [
+            "D",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L29",
+              "L30"
+            ],
+            "answers": [
+              "D",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=122;test=4;skill=LISTENING;questions=29-30"
+          },
+          "answerKeyText": "D, E",
+          "audioRef": "src-138356b704c8a8fd",
+          "audioSourceId": "src-138356b704c8a8fd",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=79;test=4;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=29-30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 4\n\nChoose TWO letters, A–E.\n\nTraffic-light labelling\nWhich TWO things are true about the participants in the study on the traffic-light system?\nA. They had low literacy levels.\nB. They were regular consumers of packaged food.\nC. They were selected randomly.\nD. They were from all socio-economic groups.\nE. They were interviewed face-to-face.\n\nQuestion 30 (Second selection of Questions 29–30; either order accepted)."
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=80;test=4;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-36b5103308c7d27a",
+      "audioSourceId": "src-36b5103308c7d27a",
+      "audioLocator": "file=IELTS13-Tests1-4CD2Track_08.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 destruction",
+          "answer": "destruction",
+          "answerKeyText": "destruction",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 31. Coffee in the Arab world | 1623: In Constantinople, the ruler ordered the ______ of every coffee house."
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=32",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "32 universities / university",
+          "answer": [
+            "universities",
+            "university"
+          ],
+          "answerKeyText": "universities / university",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 32. Coffee arrives in Europe (17th century) | Coffee shops were compared to ______."
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 political",
+          "answer": "political",
+          "answerKeyText": "political",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 33. Coffee arrives in Europe (17th century) | They played an important part in social and ______ changes."
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=34",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "34 port / ports",
+          "answer": [
+            "port",
+            "ports"
+          ],
+          "answerKeyText": "port / ports",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 34. Coffee and European colonisation | Types of coffee were often named according to the ______ they came from."
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=35",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "35 slaves / slavery",
+          "answer": [
+            "slaves",
+            "slavery"
+          ],
+          "answerKeyText": "slaves / slavery",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 35. Coffee and European colonisation | In Brazil and the Caribbean, most cultivation depended on ______."
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 taxation",
+          "answer": "taxation",
+          "answerKeyText": "taxation",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 36. Coffee and European colonisation | In Java, coffee was used as a form of ______."
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 sugar",
+          "answer": "sugar",
+          "answerKeyText": "sugar",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 37. Coffee and European colonisation | Coffee became almost as important as ______."
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 tea",
+          "answer": "tea",
+          "answerKeyText": "tea",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 38. Coffee and European colonisation | The move towards the consumption of ______ in Britain did not also take place in the USA."
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 transportation",
+          "answer": "transportation",
+          "answerKeyText": "transportation",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 39. Coffee in the 19th century | Prices dropped because of improvements in ______."
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 night",
+          "answer": "night",
+          "answerKeyText": "night",
+          "audioRef": "src-36b5103308c7d27a",
+          "audioSourceId": "src-36b5103308c7d27a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=80;test=4;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=122;test=4;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 4\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe history of coffee\nQuestion 40. Coffee in the 19th century | Industrial workers found coffee helped them to work at ______."
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=81-83;test=4;skill=READING;passage=1",
+      "passageRef": "pdf-pages=81-83;test=4;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=1",
+          "number": 1,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 1. Clippers were originally intended to be used as passenger ships."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=2",
+          "number": 2,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 2. Cutty Sark was given the name of a character in a poem."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=3",
+          "number": 3,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 3. The contract between John Willis and Scott & Linton favoured Willis."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=4",
+          "number": 4,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 4. John Willis wanted Cutty Sark to be the fastest tea clipper travelling between the UK and China."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=5",
+          "number": 5,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 5. Despite storm damage, Cutty Sark beat Thermopylae back to London."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=6",
+          "number": 6,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 6. The opening of the Suez Canal meant that steam ships could travel between Britain and China faster than clippers."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=7",
+          "number": 7,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 7. Steam ships sometimes used the ocean route to travel between London and China."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=8",
+          "number": 8,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 8. Captain Woodget put Cutty Sark at risk of hitting an iceberg."
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=9",
+          "number": 9,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 wool",
+          "answer": "wool",
+          "answerKeyText": "wool",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nComplete the sentences below. Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 9. After 1880, Cutty Sark carried ______ as its main cargo during its most successful time."
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=10",
+          "number": 10,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 navigator",
+          "answer": "navigator",
+          "answerKeyText": "navigator",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nComplete the sentences below. Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 10. As a captain and a ______, Woodget was very skilled."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=11",
+          "number": 11,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 gale",
+          "answer": "gale",
+          "answerKeyText": "gale",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nComplete the sentences below. Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 11. Ferreira went to Falmouth to repair damage that a ______ had caused."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=12",
+          "number": 12,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 training",
+          "answer": "training",
+          "answerKeyText": "training",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nComplete the sentences below. Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 12. Between 1923 and 1954, Cutty Sark was used for ______."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=83;test=4;skill=READING;question=13",
+          "number": 13,
+          "passageLocator": "pdf-pages=81-83;test=4;reading-passage=1",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 fire",
+          "answer": "fire",
+          "answerKeyText": "fire",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=83;test=4;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Cutty Sark: the fastest sailing ship of all time\n\nComplete the sentences below. Choose ONE WORD ONLY from the passage for each answer.\n\nQuestion 13. Cutty Sark has twice been damaged by ______ in the 21st century."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=84-87;test=4;skill=READING;passage=2",
+      "passageRef": "pdf-pages=84-87;test=4;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=86;test=4;skill=READING;question=14",
+          "number": 14,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 minerals",
+          "answer": "minerals",
+          "answerKeyText": "minerals",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=86;test=4;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nComplete the summary below. Write ONE WORD ONLY from the passage for each answer.\n\nWhy soil degradation could be a disaster for humans\nQuestion 14. Why soil degradation could be a disaster for humans | Healthy soil contains a large variety of bacteria and other microorganisms, as well as plant remains and ______."
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=86;test=4;skill=READING;question=15",
+          "number": 15,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 carbon",
+          "answer": "carbon",
+          "answerKeyText": "carbon",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=86;test=4;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nComplete the summary below. Write ONE WORD ONLY from the passage for each answer.\n\nWhy soil degradation could be a disaster for humans\nQuestion 15. Why soil degradation could be a disaster for humans | It provides us with food and also with antibiotics, and its function in storing ______ has a significant effect on the climate."
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=86;test=4;skill=READING;question=16",
+          "number": 16,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 water",
+          "answer": "water",
+          "answerKeyText": "water",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=86;test=4;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nComplete the summary below. Write ONE WORD ONLY from the passage for each answer.\n\nWhy soil degradation could be a disaster for humans\nQuestion 16. Why soil degradation could be a disaster for humans | In addition, it prevents damage to property and infrastructure because it holds ______."
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=86;test=4;skill=READING;question=17",
+          "number": 17,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 agriculture",
+          "answer": "agriculture",
+          "answerKeyText": "agriculture",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=86;test=4;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nComplete the summary below. Write ONE WORD ONLY from the passage for each answer.\n\nWhy soil degradation could be a disaster for humans\nQuestion 17. Why soil degradation could be a disaster for humans | The main factor contributing to soil degradation is the ______ carried out by humans."
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=86;test=4;skill=READING;question=18",
+          "number": 18,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=86;test=4;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nComplete each sentence with the correct ending, A–F, below.\n\nSentence endings\nA. may improve the number and quality of plants growing there.\nB. may contain data from up to nine countries.\nC. may not be put back into the soil.\nD. may help governments to be more aware of soil-related issues.\nE. may cause damage to different aspects of the environment.\nF. may be better for use at a global level.\n\nQuestion 18. Nutrients contained in the unused parts of harvested crops"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=86;test=4;skill=READING;question=19",
+          "number": 19,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=86;test=4;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nComplete each sentence with the correct ending, A–F, below.\n\nSentence endings\nA. may improve the number and quality of plants growing there.\nB. may contain data from up to nine countries.\nC. may not be put back into the soil.\nD. may help governments to be more aware of soil-related issues.\nE. may cause damage to different aspects of the environment.\nF. may be better for use at a global level.\n\nQuestion 19. Synthetic fertilisers produced with the Haber-Bosch process"
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=86;test=4;skill=READING;question=20",
+          "number": 20,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=86;test=4;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nComplete each sentence with the correct ending, A–F, below.\n\nSentence endings\nA. may improve the number and quality of plants growing there.\nB. may contain data from up to nine countries.\nC. may not be put back into the soil.\nD. may help governments to be more aware of soil-related issues.\nE. may cause damage to different aspects of the environment.\nF. may be better for use at a global level.\n\nQuestion 20. Addition of a mixture developed by Pius Floris to the soil"
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=86;test=4;skill=READING;question=21",
+          "number": 21,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=86;test=4;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nComplete each sentence with the correct ending, A–F, below.\n\nSentence endings\nA. may improve the number and quality of plants growing there.\nB. may contain data from up to nine countries.\nC. may not be put back into the soil.\nD. may help governments to be more aware of soil-related issues.\nE. may cause damage to different aspects of the environment.\nF. may be better for use at a global level.\n\nQuestion 21. The idea of zero net soil degradation"
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=22",
+          "number": 22,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nReading Passage 2 has seven paragraphs, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 22–26 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 22. a reference to one person’s motivation for a soil-improvement project"
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=23",
+          "number": 23,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nReading Passage 2 has seven paragraphs, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 22–26 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 23. an explanation of how soil stayed healthy before the development of farming"
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=24",
+          "number": 24,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nReading Passage 2 has seven paragraphs, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 22–26 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 24. examples of different ways of collecting information on soil degradation"
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=25",
+          "number": 25,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nReading Passage 2 has seven paragraphs, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 22–26 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 25. a suggestion for a way of keeping some types of soil safe in the near future"
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=87;test=4;skill=READING;question=26",
+          "number": 26,
+          "passageLocator": "pdf-pages=84-87;test=4;reading-passage=2",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=87;test=4;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Saving the Soil\n\nReading Passage 2 has seven paragraphs, A–G. Which section contains the following information? Write the correct letter, A–G, in boxes 22–26 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 26. a reason why it is difficult to provide an overview of soil degradation"
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=88-92;test=4;skill=READING;passage=3",
+      "passageRef": "pdf-pages=88-92;test=4;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=27",
+          "number": 27,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nChoose the correct letter, A, B, C or D.\n\nThe Happiness Industry\nQuestion 27. What is the reviewer’s attitude to advocates of positive psychology?\nA. They are wrong to reject the ideas of Bentham.\nB. They are over-influenced by their study of Bentham’s theories.\nC. They have a fresh new approach to ideas on human happiness.\nD. They are ignorant about the ideas they should be considering."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=28",
+          "number": 28,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nChoose the correct letter, A, B, C or D.\n\nThe Happiness Industry\nQuestion 28. The reviewer refers to the Greek philosopher Aristotle in order to suggest that happiness\nA. may not be just pleasure and the absence of pain.\nB. should not be the main goal of humans.\nC. is not something that should be fought for.\nD. is not just an abstract concept."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=90;test=4;skill=READING;question=29",
+          "number": 29,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=90;test=4;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nChoose the correct letter, A, B, C or D.\n\nThe Happiness Industry\nQuestion 29. According to Davies, Bentham’s suggestion for linking the price of goods to happiness was significant because\nA. it was the first successful way of assessing happiness.\nB. it established a connection between work and psychology.\nC. it was the first successful example of psychological research.\nD. it involved consideration of the rights of consumers."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=30",
+          "number": 30,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nComplete the summary using the list of words A–G below.\n\nWord list\nA. measurement\nB. security\nC. implementation\nD. profits\nE. observation\nF. communication\nG. preservation\n\nQuestion 30. Jeremy Bentham | In the 1790s he suggested a type of technology to improve ______ for different government departments."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=31",
+          "number": 31,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nComplete the summary using the list of words A–G below.\n\nWord list\nA. measurement\nB. security\nC. implementation\nD. profits\nE. observation\nF. communication\nG. preservation\n\nQuestion 31. Jeremy Bentham | He developed a new way of printing banknotes to increase ______"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=32",
+          "number": 32,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nComplete the summary using the list of words A–G below.\n\nWord list\nA. measurement\nB. security\nC. implementation\nD. profits\nE. observation\nF. communication\nG. preservation\n\nQuestion 32. Jeremy Bentham | and also designed a method for the ______ of food."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=33",
+          "number": 33,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nComplete the summary using the list of words A–G below.\n\nWord list\nA. measurement\nB. security\nC. implementation\nD. profits\nE. observation\nF. communication\nG. preservation\n\nQuestion 33. Jeremy Bentham | He also drew up plans for a prison which allowed the ______ of prisoners at all times, and believed the same design could be used for other institutions as well."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=91;test=4;skill=READING;question=34",
+          "number": 34,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=91;test=4;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nComplete the summary using the list of words A–G below.\n\nWord list\nA. measurement\nB. security\nC. implementation\nD. profits\nE. observation\nF. communication\nG. preservation\n\nQuestion 34. Jeremy Bentham | When researching happiness, he investigated possibilities for its ______ and suggested some methods of doing this."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=35",
+          "number": 35,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 35. One strength of The Happiness Industry is its discussion of the relationship between psychology and economics."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=36",
+          "number": 36,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 36. It is more difficult to measure some emotions than others."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=37",
+          "number": 37,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 37. Watson’s ideas on behaviourism were supported by research on humans he carried out before 1915."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=38",
+          "number": 38,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 38. Watson’s ideas have been most influential on governments outside America."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=39",
+          "number": 39,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 39. The need for happiness is linked to industrialisation."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=92;test=4;skill=READING;question=40",
+          "number": 40,
+          "passageLocator": "pdf-pages=88-92;test=4;reading-passage=3",
+          "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=92;test=4;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=123;test=4;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — The Happiness Industry: How the Government and Big Business Sold Us Well-Being\n\nDo the following statements agree with the claims of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.\n\nQuestion 40. A main aim of government should be to increase the happiness of the population."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=93;test=4;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=93;test=4;skill=WRITING;task_1",
+          "title": "Writing Task 1 — University sports centre (present and future plans)",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=93;test=4;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "You should spend about 20 minutes on this task.\n\nThe plans below show the layout of a university’s sports centre now, and how it will look after redevelopment.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\n(Plans on PDF page 93: Present layout shows Reception at south entrance, 25m Pool in the centre with Changing room to the west, Seating to the east, Gym to the north, and Outdoor courts on both the west and east sides. Future plans keep Reception, 25m Pool, Seating, and the western Changing room, expand the Gym eastwards, replace the west Outdoor courts with a Leisure pool plus a new Changing room and Sports shop at the southwest, and replace the east Outdoor courts with a Sports hall, two Dance studios on the east, and a Café and Changing room at the southeast.)"
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=94;test=4;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=94;test=4;skill=WRITING;task_2",
+          "title": "Writing Task 2 — World hunger despite agricultural advances",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=94;test=4;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn spite of the advances made in agriculture, many people around the world still go hungry.\n\nWhy is this the case?\nWhat can be done about this problem?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_1",
+          "title": "Speaking Part 1 — Animals",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "The examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nEXAMPLE — Animals\n- Are there many animals or birds where you live? [Why/Why not?]\n- How often do you watch programmes or read articles about wild animals? [Why?]\n- Have you ever been to a zoo or a wildlife park? [Why/Why not?]\n- Would you like to have a job working with animals? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_2",
+          "title": "Speaking Part 2 — A helpful website",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Describe a website you use that helps you a lot in your work or studies.\n\nYou should say:\n- what the website is about\n- how often you use the website\n- what information the website gives you\nand explain how your work or studies would change if this website didn’t exist.\n\n(1 minute preparation, 1–2 minutes talk.)"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_3",
+          "title": "Speaking Part 3 — The internet; Social media websites",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=95;test=4;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Discussion topics:\n\nThe internet\n- Why do some people find the internet addictive?\n- What would the world be like without the internet?\n- Do you think that the way people use the internet may change in the future?\n\nSocial media websites\n- What are the ways that social media can be used for positive purposes?\n- Why do some individuals post highly negative comments about other people on social media?\n- Do you think that companies’ main form of advertising will be via social media in the future?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioHashes": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Transcribed from and visually verified against PDF pages 122-123; prompts verified against PDF OCR and rendered pages.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-dsc-32-05",
+  "title": "Reading: Cause vs. Prerequisite vs. Correlation in Scientific Studies",
+  "level": "IELTS Academic 7.5–8.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Differentiating direct causal mechanisms, necessary preconditions, and statistical associations in IELTS Academic science passages",
+  "objectives": [
+    "Recognize lexical signals of correlation ('coincides with', 'tracks alongside', 'is associated with') versus direct causation ('triggers', 'induces', 'drives').",
+    "Identify necessary prerequisites ('only when', 'cannot occur without', 'is a precondition for') and avoid mistaking them for sufficient causes.",
+    "Detect reverse-causation and confounding-variable warnings in scientific discussion paragraphs."
+  ],
+  "concepts": [
+    {
+      "name": "Correlation Is Not Causation",
+      "explanation": "Academic passages frequently report an observed link ('higher screen time correlates with shorter sleep') and then warn that a third factor or reverse direction may explain it. Exam distractors routinely rewrite 'is associated with' as 'causes'.",
+      "examples": [
+        "'Towns with more bike lanes report lower obesity rates, though wealthier neighbourhoods—whose residents already exercise more—are more likely to fund bike infrastructure.' (Wealth/lifestyle confounds the link.)"
+      ]
+    },
+    {
+      "name": "Prerequisite (Necessary Condition) vs. Sufficient Cause",
+      "explanation": "A prerequisite ('A is required for B' or 'B cannot occur without A') means A must be present, not that A alone guarantees B. Turning 'requires A' into 'A automatically produces B' is a classic Band 8 logical error.",
+      "examples": [
+        "'Seed germination in this alpine pine requires exposure to winter frost, yet seeds also need spring meltwater to sprout.' (Frost is necessary, not sufficient.)"
+      ]
+    },
+    {
+      "name": "Reverse Causation and Bidirectional Feedback",
+      "explanation": "When a study is observational, researchers often note that B could be causing A rather than A causing B, or that both reinforce each other. Look for phrases like 'conversely', 'the direction of influence', or 'self-reinforcing'.",
+      "examples": [
+        "'Rather than declining trust causing civic withdrawal, falling participation in local clubs may itself erode interpersonal trust.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three verbs that express correlation without proving causation."},
+    {"type": "teach", "minutes": 6, "instruction": "Contrast necessary prerequisites ('requires', 'depends on') with sufficient triggers ('inevitably produces')."},
+    {"type": "guided", "minutes": 6, "instruction": "Trace a confounding-variable critique in a short epidemiology or ecology excerpt."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing cause, prerequisite, and correlation distinctions."},
+    {"type": "review", "minutes": 3, "instruction": "Check that no chosen answer upgrades an observational association into a proven causal claim."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-dsc-32-05-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Across 40 coastal wetlands, elevated nitrogen runoff closely tracked outbreaks of toxic algal blooms. However, controlled tank experiments showed that nitrogen alone triggered blooms only when water temperatures exceeded 22 °C and tidal flushing was minimal.' What role does nitrogen runoff play according to the tank experiments?",
+      "options": [
+        "It contributes to blooms only in combination with warm water and low flushing.",
+        "It is the sole and sufficient cause of toxic algal blooms.",
+        "It prevents blooms when tidal flushing is minimal.",
+        "It has no relationship whatsoever to algal growth."
+      ],
+      "answer": "It contributes to blooms only in combination with warm water and low flushing.",
+      "explanation": "'Nitrogen alone triggered blooms only when...' shows that nitrogen is not sufficient by itself; temperature and minimal flushing are also required.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · necessary vs. sufficient condition",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Scientific cause-and-condition analysis in Passage 2/3 reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'only when' conditional constraint."
+        },
+        "explanation": "Field tracking showed correlation; tank experiments established multi-factor prerequisites."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-05-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Observational surveys consistently find that musicians outperform non-musicians on auditory working-memory tests. Yet longitudinal data remain scarce, leaving open the possibility that children with stronger baseline auditory memory are simply more likely to persist with instrument lessons.' What methodological caution does the writer raise?",
+      "options": [
+        "Pre-existing memory differences may drive musical persistence rather than lessons improving memory.",
+        "Musicians perform worse than non-musicians when tested longitudinally.",
+        "Auditory working-memory tests are invalid for children learning instruments.",
+        "Instrument lessons permanently damage baseline auditory memory."
+      ],
+      "answer": "Pre-existing memory differences may drive musical persistence rather than lessons improving memory.",
+      "explanation": "This is a classic reverse-causation / self-selection caution: stronger baseline memory might lead children to stick with music, rather than music causing stronger memory.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · reverse causation / self-selection bias",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Evaluating observational vs. causal claims in scientific passages reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'leaving open the possibility' reverse-causation clause."
+        },
+        "explanation": "Observational correlation cannot rule out selection effects."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-05-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'For superconducting magnets to operate without electrical resistance, their niobium-titanium coils must be cooled below 9.2 kelvin. Cooling alone, however, cannot sustain superconductivity if the applied magnetic field exceeds the material's critical threshold.' Which statement is accurate based on the excerpt?",
+      "options": [
+        "Cooling below 9.2 kelvin is a necessary prerequisite, but not a guarantee, of zero-resistance operation.",
+        "Cooling below 9.2 kelvin guarantees superconductivity regardless of magnetic field strength.",
+        "A strong magnetic field is required to lower the coil temperature below 9.2 kelvin.",
+        "Niobium-titanium coils lose all resistance at room temperature if the magnetic field is weak."
+      ],
+      "answer": "Cooling below 9.2 kelvin is a necessary prerequisite, but not a guarantee, of zero-resistance operation.",
+      "explanation": "'Must be cooled' makes temperature a necessary prerequisite, while 'Cooling alone, however, cannot sustain...' proves it is not a sufficient guarantee.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · prerequisite vs. guarantee",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Conditional logic in technical/physics passages reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'must be cooled' + 'Cooling alone... cannot sustain'."
+        },
+        "explanation": "Necessary conditions must be satisfied, yet other thresholds can still break the effect."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-05-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Hospital records revealed a positive correlation between bedside tablet use and shorter inpatient stays. Before crediting the tablets, analysts noted that the devices were piloted exclusively on elective-surgery wards, where patients are healthier and discharged sooner than emergency admissions.' Why do analysts hesitate to credit the tablets?",
+      "options": [
+        "Ward selection (elective vs. emergency) is a confounding factor that independently explains shorter stays.",
+        "Patients on elective-surgery wards refused to use the bedside tablets.",
+        "Emergency admissions had shorter stays than elective-surgery patients.",
+        "Bedside tablets actually prolonged recovery times on emergency wards."
+      ],
+      "answer": "Ward selection (elective vs. emergency) is a confounding factor that independently explains shorter stays.",
+      "explanation": "Because tablets were only piloted on healthier elective-surgery wards, patient health/ward type confounds the observed correlation.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · confounding variable identification",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Identifying confounding variables in study critiques reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against elective-ward confounding explanation."
+        },
+        "explanation": "A non-random pilot group creates a confounding variable."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-05-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'In boreal forests, deeper snowpack insulates soil microbes, allowing winter decomposition to continue; this microbial activity releases nitrogen that boosts spring spruce growth, which in turn traps even more snow the following winter.' What kind of relationship does the excerpt describe?",
+      "options": [
+        "A self-reinforcing causal feedback loop linking snowpack, microbes, and tree growth",
+        "A spurious correlation caused by an unmeasured atmospheric variable",
+        "A one-way causal chain in which spruce trees prevent snow accumulation",
+        "A laboratory artifact that disappears in natural boreal forests"
+      ],
+      "answer": "A self-reinforcing causal feedback loop linking snowpack, microbes, and tree growth",
+      "explanation": "Snow insulates microbes -> nitrogen boosts spruce growth -> spruce traps more snow ('in turn'). Each step causally reinforces the next in a cycle.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · causal feedback loop",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Process and feedback-loop comprehension in ecology passages reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'in turn traps even more snow' cycle."
+        },
+        "explanation": "'Which in turn' closes the causal loop back to snowpack."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Causal, conditional, and process analysis in scientific passages used as pedagogical reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Distinguishing correlation, confounding, and causation used as pedagogical reference only. All excerpts, concepts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

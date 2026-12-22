@@ -1,6 +1,20 @@
 import { expect, test } from 'playwright/test';
 
 test.describe('IEOS E2E smoke suite', () => {
+  test.beforeAll(async ({ request }) => {
+    const providerRes = await request.put('/api/v1/settings/provider', {
+      data: {
+        name: 'E2E Mock Provider',
+        providerType: 'MOCK',
+        strongModel: 'mock-ielts-examiner',
+        fastModel: 'mock-ielts-examiner',
+        baseUrl: null,
+        apiKey: null,
+      },
+    });
+    expect(providerRes.ok()).toBe(true);
+  });
+
   test('dashboard loads and lesson checkpoint progress persists across reload', async ({ page }) => {
     await page.goto('/');
     await expect(page.getByRole('navigation')).toBeVisible();
@@ -186,5 +200,87 @@ test.describe('IEOS E2E smoke suite', () => {
     await expect(coachButton).toBeVisible();
     await coachButton.click();
     await expect(page.locator('.mock-mistake-coach').first()).toBeVisible();
+  });
+
+  test('practice mistake coach explains an incorrect objective answer', async ({ page }) => {
+    await page.goto('/practice');
+    await page.locator('.skill-choice-grid button', { hasText: 'Reading' }).click();
+    await expect(page.getByRole('heading', { name: /Luyện Reading/i })).toBeVisible();
+
+    const startExerciseButton = page.getByRole('button', { name: 'Đã học, bắt đầu bài tập' });
+    const textInput = page.locator('textarea[aria-label*="Reading exercise response"]');
+    const radios = page.locator('fieldset.skill-demo-options input[type="radio"]');
+    const firstAnswerInput = textInput.or(radios.first()).first();
+    await expect(firstAnswerInput).toBeVisible();
+    await expect(async () => {
+      if (await startExerciseButton.isVisible()) {
+        await startExerciseButton.click();
+      }
+      await expect(firstAnswerInput).toBeEnabled();
+    }).toPass({ timeout: 10_000 });
+
+    const coachButton = page.getByRole('button', { name: 'Hỏi gia sư giải thích lỗi sai' });
+    for (let attempt = 0; attempt < 4; attempt += 1) {
+      if (await textInput.count()) {
+        await textInput.fill('intentionally_wrong_answer_e2e');
+      } else {
+        const count = await radios.count();
+        expect(count).toBeGreaterThan(0);
+        await radios.nth(attempt % count).check();
+      }
+      await page.getByRole('button', { name: 'Nộp bài' }).click();
+      await expect(page.locator('.skill-demo-result')).toBeVisible();
+      if (await coachButton.isVisible()) break;
+    }
+
+    await expect(coachButton).toBeVisible();
+    await coachButton.click();
+    await expect(page.locator('[aria-label="Giải thích lỗi sai"]')).toBeVisible();
+  });
+
+  test('speaking band upgrader upgrades transcript and saves vocabulary card to SRS', async ({ page, request }) => {
+    const clipsRes = await request.get('/api/v1/shadowing/clips');
+    expect(clipsRes.ok()).toBe(true);
+    const clipsBody = (await clipsRes.json()) as { items: Array<{ id: string; captions: Array<{ id: string }> }> };
+    let clipId = clipsBody.items[0]?.id;
+    let captionId = clipsBody.items[0]?.captions[0]?.id;
+    if (!clipId || !captionId) {
+      const created = await request.post('/api/v1/shadowing/clips', {
+        data: {
+          title: 'E2E Shadowing Sample',
+          youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+          captions: [{ startMs: 0, endMs: 5000, text: 'I enjoy reading books in my free time because it helps me relax.' }],
+        },
+      });
+      expect(created.ok()).toBe(true);
+      const createdBody = (await created.json()) as { id: string; captions: Array<{ id: string }> };
+      clipId = createdBody.id;
+      captionId = createdBody.captions[0]!.id;
+    }
+    const attemptRes = await request.post(`/api/v1/shadowing/clips/${clipId}/attempts?captionId=${encodeURIComponent(captionId)}&transcribe=false`, {
+      headers: { 'content-type': 'audio/webm' },
+      data: Buffer.from('e2e-webm-audio-placeholder'),
+    });
+    expect(attemptRes.ok()).toBe(true);
+
+    await page.goto('/progress');
+    const transcriptBox = page.locator('textarea[aria-label^="Transcript "]').first();
+    await expect(transcriptBox).toBeVisible();
+    await transcriptBox.fill('I like reading books in free time because it is good and relaxing.');
+    const saveTranscriptPromise = page.waitForResponse(
+      (res) => res.url().includes('/api/v1/speaking/evidence/') && res.url().endsWith('/revise') && res.request().method() === 'POST',
+    );
+    await page.getByRole('button', { name: 'Lưu transcript' }).first().click();
+    expect((await saveTranscriptPromise).ok()).toBe(true);
+
+    const upgradeButton = page.getByRole('button', { name: 'Nâng cấp câu trả lời (+1.0 Band)' }).first();
+    await expect(upgradeButton).toBeEnabled();
+    await upgradeButton.click();
+
+    await expect(page.getByText(/Phiên bản nâng cấp/i).first()).toBeVisible();
+    const saveVocabButton = page.getByRole('button', { name: 'Lưu vào Vocabulary' }).first();
+    await expect(saveVocabButton).toBeVisible();
+    await saveVocabButton.click();
+    await expect(page.getByText(/Đã lưu .* vào Vocabulary SRS\./)).toBeVisible();
   });
 });

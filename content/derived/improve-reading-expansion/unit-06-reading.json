@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "improve-reading-u06-matching-mcq",
+  "title": "Reading Strategy: Matching Causes/Effects, Names & Multiple Choice",
+  "level": "IELTS Academic 6.0–7.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Analysing cause-and-effect links, matching researchers to their claims, and eliminating paraphrased Multiple Choice distractors",
+  "objectives": [
+    "Trace explicit and implicit cause-effect relationships ('stemmed from', 'triggered', 'led to', 'as a consequence') without reversing direction.",
+    "Scan for all occurrences of a researcher's or institution's name—including pronouns in the following sentence—before matching claims.",
+    "Analyse Multiple Choice stems to target the exact question focus and reject distractors that swap cause/effect or overstate scope."
+  ],
+  "concepts": [
+    {
+      "name": "Directionality in cause-and-effect matching",
+      "explanation": "When matching causes to effects (or sentence beginnings to endings), pay close attention to causal verbs and prepositions: 'A resulted in B' means A is the cause and B is the effect, whereas 'A stemmed from B' reverses the direction.",
+      "examples": [
+        "'Higher soil salinity resulted from reduced river flow.' -> Cause: reduced river flow; Effect: higher soil salinity."
+      ]
+    },
+    {
+      "name": "Full-mention scanning for Matching Names",
+      "explanation": "A researcher or expert may be mentioned in two different paragraphs. Scan the entire passage to underline every occurrence of each name, read the attributed verb ('argues', 'doubts', 'demonstrates'), and check whether a pronoun ('she', 'his team') continues the claim.",
+      "examples": [
+        "Dr. Okafor appears in Paragraph B (describes method) and Paragraph E (warns of sample bias) -> Match the warning to Okafor, not just the first mention."
+      ]
+    },
+    {
+      "name": "Question-stem analysis for Multiple Choice",
+      "explanation": "Before comparing options A–D, classify what the stem asks for: a reason, a comparison, a limitation, or the writer's purpose. A true statement from the passage is still wrong if it does not answer the stem's specific focus.",
+      "examples": [
+        "Stem: 'Why did the observatory relocate?' -> Reject an option that correctly states what the observatory discovered after moving."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Identify the cause and the effect in three short sentences using different causal connectors ('prompted by', 'gave rise to', 'owed much to')."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Review the 3-part method: map cause/effect direction, collect all mentions of each named researcher, and match MCQ stems before evaluating options."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Read a short passage quoting two researchers and match a claim to the right person while spotting a third-person decoy."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete the five original MCQs covering cause-effect direction, matching names, sentence-ending logic, and MCQ distractor elimination."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Double-check that no cause and effect were swapped and no attributed claim belongs to a different named researcher."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ir-u06-01",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct letter, A, B, C, or D.\n\nExtract: 'When coastal towns replaced concrete breakwaters with oyster-reef barriers, marine ecologists expected fish populations to rebound first. In practice, wave-energy measurements dropped by nearly half within two winters, which in turn allowed seagrass meadows—previously uprooted by winter storms—to re-establish along the sheltered mudflats.'\n\nAccording to the extract, what directly enabled seagrass meadows to re-establish?",
+      "options": [
+        "Reduced wave force behind the oyster-reef barriers",
+        "A sudden increase in local fish populations",
+        "The construction of taller concrete breakwaters",
+        "Warmer winter temperatures along the mudflats"
+      ],
+      "answer": "Reduced wave force behind the oyster-reef barriers",
+      "explanation": "The causal chain is: oyster-reef barriers -> wave-energy dropped by nearly half -> 'which in turn allowed seagrass meadows... to re-establish'. Fish populations were expected to rebound first, not the cause of seagrass recovery.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Cause and effect chain",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 7 'Arts and sciences' (PDF/book pp. 54–61) & Unit 9 'Health' (pp. 70–77); analysing cause-effect questions and Multiple Choice reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'which in turn allowed' links the drop in wave energy directly to seagrass recovery."
+      }
+    },
+    {
+      "id": "ir-u06-02",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct letter, A, B, C, or D.\n\nExtract: 'Three linguists examined why regional proverbs survive in bilingual cities. Dr. Sato attributed persistence to grandparent childcare, noting that elders use idioms during daily routines. Prof. Lindqvist, however, argued that youth comedy sketches on social media do more to keep older expressions fashionable. Meanwhile, Dr. Morales cautioned that survey participants often overreport how frequently they use traditional sayings.'\n\nWhich researcher warns that self-reported data on proverb use may be exaggerated?",
+      "options": [
+        "Dr. Morales",
+        "Dr. Sato",
+        "Prof. Lindqvist",
+        "Both Dr. Sato and Prof. Lindqvist"
+      ],
+      "answer": "Dr. Morales",
+      "explanation": "Dr. Morales 'cautioned that survey participants often overreport how frequently they use traditional sayings', which paraphrases warning that self-reported data may be exaggerated.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Names to claims",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 6 'Culture' (PDF/book pp. 46–53); Matching Names strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'cautioned that survey participants often overreport' maps directly to Dr. Morales."
+      }
+    },
+    {
+      "id": "ir-u06-03",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the best ending to complete the sentence, A, B, C, or D.\n\nExtract: 'Early lithium-ion battery packs used in cold-climate buses lost nearly a third of their driving range during sub-zero mornings. Rather than enlarging the battery—which would have added excessive weight—engineers routed waste heat from the cabin climate system around the battery casing.'\n\nSentence beginning: 'Engineers decided against installing larger battery packs because...'",
+      "options": [
+        "doing so would have made the vehicles too heavy.",
+        "sub-zero temperatures did not affect driving range.",
+        "waste heat from the cabin damaged the battery casing.",
+        "larger batteries were illegal on urban bus routes."
+      ],
+      "answer": "doing so would have made the vehicles too heavy.",
+      "explanation": "The parenthetical aside '—which would have added excessive weight—' explains why enlarging the battery was rejected.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching sentence endings (cause/reason)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 3 'Machines, cycles, and processes' (PDF/book pp. 22–29) & Unit 6 'Culture' (pp. 46–53); matching phrases and sentence endings reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'made the vehicles too heavy' paraphrases 'added excessive weight'."
+      }
+    },
+    {
+      "id": "ir-u06-04",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct letter, A, B, C, or D.\n\nExtract: 'A longitudinal study of 400 hospital nurses found that switching from 12-hour shifts to 8-hour shifts reduced medication charting errors by 22%. Paradoxically, overall overtime hours rose slightly during the transition quarter because scheduling software initially struggled to fill midnight handover gaps.'\n\nWhat unexpected problem occurred during the shift-length transition?",
+      "options": [
+        "Total overtime increased modestly due to scheduling difficulties at midnight handovers.",
+        "Medication charting errors rose by 22% during the first three months.",
+        "Nurses refused to use any scheduling software after the trial ended.",
+        "Hospital wards were forced to return immediately to 12-hour shifts."
+      ],
+      "answer": "Total overtime increased modestly due to scheduling difficulties at midnight handovers.",
+      "explanation": "'Paradoxically, overall overtime hours rose slightly... because scheduling software initially struggled to fill midnight handover gaps' is paraphrased accurately in Option A.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Multiple Choice (unexpected outcome & cause)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 9 'Health' (PDF/book pp. 70–77); Multiple Choice distractor elimination reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "Option A accurately captures both the modest rise in overtime and its software-scheduling cause."
+      }
+    },
+    {
+      "id": "ir-u06-05",
+      "type": "mcq",
+      "prompt": "In a Matching Names task, you spot 'Dr. Patel' in Paragraph B and match her to Statement 1 immediately. Later, you notice Statement 4 also matches a quote from Dr. Patel in Paragraph F, and the instructions say 'NB You may use any letter more than once.' What is the safest strategy for Matching Names?",
+      "options": [
+        "Scan the entire passage for every mention of each listed name before finalizing any match, since researchers may appear in multiple paragraphs.",
+        "Stop scanning for a researcher's name as soon as you find their first mention in the passage.",
+        "Assume that each researcher can only ever be matched to one statement, regardless of the NB note.",
+        "Match names purely by the order they appear in the question list."
+      ],
+      "answer": "Scan the entire passage for every mention of each listed name before finalizing any match, since researchers may appear in multiple paragraphs.",
+      "explanation": "Researchers are often cited in more than one paragraph, and when 'NB You may use any letter more than once' appears, checking every mention prevents missing later claims.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Names (full-passage verification)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 6 'Culture' (PDF/book pp. 46–53); Matching Names full-passage scan strategy reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Matching Names rules."
+        },
+        "explanation": "Checking all mentions across the passage avoids premature single-mention errors."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Unit 6 'Culture' (pp. 46–53), Unit 7 'Arts and sciences' (pp. 54–61), & Unit 9 'Health' (pp. 70–77). Cause/effect matching, Matching Names, and Multiple Choice strategies used as pedagogical reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

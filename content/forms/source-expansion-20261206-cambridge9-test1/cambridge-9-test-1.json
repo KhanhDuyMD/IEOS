@@ -1,0 +1,2551 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-9-test-1",
+  "title": "IELTS Compass Academic Mock 54 (Cambridge 9 Test 1, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-d3daf02bdc87859f",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 9/Cambridge IELTS 9.pdf",
+      "sha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+      "bytes": 24819269,
+      "catalogSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+      "pages": 165
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-be3c590bb1241d35",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge9-test1/Test1,Part1.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge9-test1\\Test1,Part1.mp3",
+        "sha256": "e09ef4fbbca9e162161308662514271c70c831eb6155278da736d646fe6345d1",
+        "bytes": 9192114
+      },
+      "2": {
+        "sourceId": "src-e2e2d02aa1522090",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge9-test1/Test1,Part2.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge9-test1\\Test1,Part2.mp3",
+        "sha256": "69b8d7f84d2d8b4c97320c0801c7c0e50d593587150d86361c874ef3287e6de6",
+        "bytes": 6808662
+      },
+      "3": {
+        "sourceId": "src-a184d75c9572b6ba",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge9-test1/Test1,Part3.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge9-test1\\Test1,Part3.mp3",
+        "sha256": "d693f495c56d640cd43979aec83b9a5e60422da82d8258c62c3cdc01f673933d",
+        "bytes": 9249534
+      },
+      "4": {
+        "sourceId": "src-c4f5670bbd6cfcd6",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge9-test1/Test1,Part4.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge9-test1\\Test1,Part4.mp3",
+        "sha256": "53f7ec6a3a520e469c10bb0201fa1a53690d21397772a3b8c402f3aadd580a35",
+        "bytes": 7942446
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-d3daf02bdc87859f",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+    "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+    "listeningLocator": "pdf-page=144;test=1;skill=LISTENING",
+    "readingLocator": "pdf-page=145;test=1;skill=READING"
+  },
+  "audio": {
+    "src-be3c590bb1241d35": {
+      "sourceId": "src-be3c590bb1241d35",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge9-test1\\Test1,Part1.mp3",
+      "sha256": "e09ef4fbbca9e162161308662514271c70c831eb6155278da736d646fe6345d1",
+      "bytes": 9192114
+    },
+    "src-e2e2d02aa1522090": {
+      "sourceId": "src-e2e2d02aa1522090",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge9-test1\\Test1,Part2.mp3",
+      "sha256": "69b8d7f84d2d8b4c97320c0801c7c0e50d593587150d86361c874ef3287e6de6",
+      "bytes": 6808662
+    },
+    "src-a184d75c9572b6ba": {
+      "sourceId": "src-a184d75c9572b6ba",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge9-test1\\Test1,Part3.mp3",
+      "sha256": "d693f495c56d640cd43979aec83b9a5e60422da82d8258c62c3cdc01f673933d",
+      "bytes": 9249534
+    },
+    "src-c4f5670bbd6cfcd6": {
+      "sourceId": "src-c4f5670bbd6cfcd6",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge9-test1\\Test1,Part4.mp3",
+      "sha256": "53f7ec6a3a520e469c10bb0201fa1a53690d21397772a3b8c402f3aadd580a35",
+      "bytes": 7942446
+    }
+  },
+  "passages": {
+    "pdf-pages=9-10;test=1;reading-passage=1": {
+      "sourceId": "src-d3daf02bdc87859f",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+      "sha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+      "pages": [
+        9,
+        10
+      ],
+      "locator": "pdf-pages=9-10;test=1;reading-passage=1"
+    },
+    "pdf-pages=14-15;test=1;reading-passage=2": {
+      "sourceId": "src-d3daf02bdc87859f",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+      "sha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+      "pages": [
+        14,
+        15
+      ],
+      "locator": "pdf-pages=14-15;test=1;reading-passage=2"
+    },
+    "pdf-pages=17-18;test=1;reading-passage=3": {
+      "sourceId": "src-d3daf02bdc87859f",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+      "sha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+      "pages": [
+        17,
+        18
+      ],
+      "locator": "pdf-pages=17-18;test=1;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=2;test=1;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-be3c590bb1241d35",
+      "audioSourceId": "src-be3c590bb1241d35",
+      "audioLocator": "relativePath=cambridge9-test1/Test1,Part1.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=1",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "1 answering the phone / answering phone / answer the phone / answer phone",
+          "answer": [
+            "answering the phone",
+            "answering phone",
+            "answer the phone",
+            "answer phone"
+          ],
+          "answerKeyText": "answering the phone / answering phone / answer the phone / answer phone",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 1. JOB ENQUIRY (Example: Work at a restaurant) — Type of work: ______"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 Hillsdunne Road",
+          "answer": "Hillsdunne Road",
+          "answerKeyText": "Hillsdunne Road",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 2. JOB ENQUIRY (Number of hours per week: 12 hours; Would need work permit) — Work in the: ______ branch"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 library",
+          "answer": "library",
+          "answerKeyText": "library",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 3. JOB ENQUIRY — Nearest bus stop: next to ______"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 4.45",
+          "answer": "4.45",
+          "answerKeyText": "4.45",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 4. JOB ENQUIRY — Pay: £ ______ an hour"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 national holidays",
+          "answer": "national holidays",
+          "answerKeyText": "national holidays",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 5. JOB ENQUIRY — Extra benefits: a free dinner; extra pay when you work on ______"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=6",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "6 after 11 o'clock / after 11",
+          "answer": [
+            "after 11 o'clock",
+            "after 11"
+          ],
+          "answerKeyText": "after 11 o'clock / after 11",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 6. JOB ENQUIRY — Extra benefits: transport home when you work ______"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 clear voice",
+          "answer": "clear voice",
+          "answerKeyText": "clear voice",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 7. JOB ENQUIRY — Qualities required: ______"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 think quickly",
+          "answer": "think quickly",
+          "answerKeyText": "think quickly",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 8. JOB ENQUIRY — Qualities required: ability to ______"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 22 October",
+          "answer": "22 October",
+          "answerKeyText": "22 October",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 9. JOB ENQUIRY — Interview arranged for: Thursday ______ at 6 p.m."
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 Manuja",
+          "answer": "Manuja",
+          "answerKeyText": "Manuja",
+          "audioRef": "src-be3c590bb1241d35",
+          "audioSourceId": "src-be3c590bb1241d35",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=2;test=1;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 1\n\nComplete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.\n\nJob Enquiry\nQuestion 10. JOB ENQUIRY — Bring the names of two referees; Ask for: Samira ______"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=3;test=1;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-e2e2d02aa1522090",
+      "audioSourceId": "src-e2e2d02aa1522090",
+      "audioLocator": "relativePath=cambridge9-test1/Test1,Part2.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 branch",
+          "answer": "branch",
+          "answerKeyText": "branch",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSports Goods Shop\nQuestion 11. A new ______ of an international sports goods company"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 west",
+          "answer": "west",
+          "answerKeyText": "west",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSports Goods Shop\nQuestion 12. located in the shopping centre to the ______ of Bradcaster"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 clothing",
+          "answer": "clothing",
+          "answerKeyText": "clothing",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSports Goods Shop\nQuestion 13. has sports ______ and equipment on floors 1–3"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 10",
+          "answer": "10",
+          "answerKeyText": "10",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSports Goods Shop\nQuestion 14. can get you any item within ______ days"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 running",
+          "answer": "running",
+          "answerKeyText": "running",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSports Goods Shop\nQuestion 15. shop specialises in equipment for ______"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 bags",
+          "answer": "bags",
+          "answerKeyText": "bags",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=3;test=1;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSports Goods Shop\nQuestion 16. has a special section which just sells ______"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=17"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose the correct letter, A, B or C.\n\nSports Goods Shop\nQuestion 17. A champion athlete will be in the shop\nA. on Saturday morning only.\nB. all day Saturday.\nC. for the whole weekend."
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nChoose the correct letter, A, B or C.\n\nSports Goods Shop\nQuestion 18. The first person to answer 20 quiz questions correctly will win\nA. gym membership.\nB. a video.\nC. a calendar."
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: A, E",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "A",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=144;test=1;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "A, E",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nQuestions 19 and 20\n\nChoose TWO letters, A–E.\n\nFitness Test\nWhich TWO pieces of information does the speaker give about the fitness test?\nA. You need to reserve a place.\nB. It is free to account holders.\nC. You get advice on how to improve your health.\nD. It takes place in a special clinic.\nE. It is cheaper this month.\n\nQuestion 19 (First selection of Questions 19–20; either order accepted)."
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: A, E",
+          "answer": null,
+          "answerCandidates": [
+            "A",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "A",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=144;test=1;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "A, E",
+          "audioRef": "src-e2e2d02aa1522090",
+          "audioSourceId": "src-e2e2d02aa1522090",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=4;test=1;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 1\n\nQuestions 19 and 20\n\nChoose TWO letters, A–E.\n\nFitness Test\nWhich TWO pieces of information does the speaker give about the fitness test?\nA. You need to reserve a place.\nB. It is free to account holders.\nC. You get advice on how to improve your health.\nD. It takes place in a special clinic.\nE. It is cheaper this month.\n\nQuestion 20 (Second selection of Questions 19–20; either order accepted)."
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=5;test=1;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-a184d75c9572b6ba",
+      "audioSourceId": "src-a184d75c9572b6ba",
+      "audioLocator": "relativePath=cambridge9-test1/Test1,Part3.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 21. One reason why Spiros felt happy about his marketing presentation was that\nA. he was not nervous.\nB. his style was good.\nC. the presentation was the best in his group."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 22. What surprised Hiroko about the other students' presentations?\nA. Their presentations were not interesting.\nB. They found their presentations stressful.\nC. They didn't look at the audience enough."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 23. After she gave her presentation, Hiroko felt\nA. delighted.\nB. dissatisfied.\nC. embarrassed."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 24. How does Spiros feel about his performance in tutorials?\nA. not very happy\nB. really pleased\nC. fairly confident"
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 25. Why can the other students participate so easily in discussions?\nA. They are polite to each other.\nB. They agree to take turns in speaking.\nC. They know each other well."
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 26. Why is Hiroko feeling more positive about tutorials now?\nA. She finds the other students' opinions more interesting.\nB. She is making more of a contribution.\nC. The tutor includes her in the discussion."
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=5;test=1;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 27. To help her understand lectures, Hiroko\nA. consulted reference materials.\nB. had extra tutorials with her lecturers.\nC. borrowed lecture notes from other students."
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=6;test=1;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=6;test=1;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 28. What does Spiros think of his reading skills?\nA. He reads faster than he used to.\nB. It still takes him a long time to read.\nC. He tends to struggle with new vocabulary."
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=6;test=1;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=6;test=1;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 29. What is Hiroko's subject area?\nA. environmental studies\nB. health education\nC. engineering"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=6;test=1;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-a184d75c9572b6ba",
+          "audioSourceId": "src-a184d75c9572b6ba",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=6;test=1;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 1\n\nChoose the correct letter, A, B or C.\n\nCourse Feedback\nQuestion 30. Hiroko thinks that in the reading classes the students should\nA. learn more vocabulary.\nB. read more in their own subject areas.\nC. develop better reading strategies."
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=7;test=1;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-c4f5670bbd6cfcd6",
+      "audioSourceId": "src-c4f5670bbd6cfcd6",
+      "audioLocator": "relativePath=cambridge9-test1/Test1,Part4.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=31",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "31 tide / tides",
+          "answer": [
+            "tide",
+            "tides"
+          ],
+          "answerKeyText": "tide / tides",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 31. Common in areas where the ______ can change quickly"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=32",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "32 hearing / ear / ears",
+          "answer": [
+            "hearing",
+            "ear",
+            "ears"
+          ],
+          "answerKeyText": "hearing / ear / ears",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 32. Parasites: e.g. some parasites can affect marine animals' ______, which they depend on for navigation"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=33",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "33 plants, animals / animals, plants / plants and animals / animals and plants / plants or animals / animals or plants / plants / animals / animals / plants / plants, fish / fish, plants / plants and fish / fish and plants / plants or fish / fish or plants / plants / fish / fish / plants / plants, fishes / fishes, plants / plants and fishes / fishes and plants / plants or fishes / fishes or plants / plants / fishes / fishes / plants",
+          "answer": [
+            "plants, animals",
+            "animals, plants",
+            "plants and animals",
+            "animals and plants",
+            "plants or animals",
+            "animals or plants",
+            "plants / animals",
+            "animals / plants",
+            "plants, fish",
+            "fish, plants",
+            "plants and fish",
+            "fish and plants",
+            "plants or fish",
+            "fish or plants",
+            "plants / fish",
+            "fish / plants",
+            "plants, fishes",
+            "fishes, plants",
+            "plants and fishes",
+            "fishes and plants",
+            "plants or fishes",
+            "fishes or plants",
+            "plants / fishes",
+            "fishes / plants"
+          ],
+          "answerKeyText": "plants, animals / animals, plants / plants and animals / animals and plants / plants or animals / animals or plants / plants / animals / animals / plants / plants, fish / fish, plants / plants and fish / fish and plants / plants or fish / fish or plants / plants / fish / fish / plants / plants, fishes / fishes, plants / plants and fishes / fishes and plants / plants or fishes / fishes or plants / plants / fishes / fishes / plants",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 33. Toxins: Poisons from ______ or ______ are commonly consumed by whales (enter both words separated by 'and', e.g. 'X and Y'); e.g. Cape Cod (1988) — whales were killed by saxitoxin"
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 feeding",
+          "answer": "feeding",
+          "answerKeyText": "feeding",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 34. Accidental Strandings: Animals may follow prey ashore, e.g. Thurston (1995) — Unlikely because the majority of animals were not ______ when they stranded"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=35",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "35 noise / noises",
+          "answer": [
+            "noise",
+            "noises"
+          ],
+          "answerKeyText": "noise / noises",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 35. Human Activity: ______ from military tests are linked to some recent strandings"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 healthy",
+          "answer": "healthy",
+          "answerKeyText": "healthy",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 36. Human Activity: The Bahamas (2000) stranding was unusual because the whales were all ______"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 group",
+          "answer": "group",
+          "answerKeyText": "group",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=7;test=1;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 37. Human Activity: The Bahamas (2000) stranding was unusual because the whales were not in a ______"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=8;test=1;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 social",
+          "answer": "social",
+          "answerKeyText": "social",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=8;test=1;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 38. Group Behaviour: More strandings in the most ______ species of whales"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=8;test=1;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 leader",
+          "answer": "leader",
+          "answerKeyText": "leader",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=8;test=1;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 39. Group Behaviour: 1994 dolphin stranding — only the ______ was ill"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=8;test=1;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=40",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "40 network / networks",
+          "answer": [
+            "network",
+            "networks"
+          ],
+          "answerKeyText": "network / networks",
+          "audioRef": "src-c4f5670bbd6cfcd6",
+          "audioSourceId": "src-c4f5670bbd6cfcd6",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=8;test=1;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=144;test=1;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 1\n\nComplete the notes below. Write NO MORE THAN TWO WORDS for each answer.\n\nMass Strandings of Whales and Dolphins\nQuestion 40. Further Reading: Marine Mammals Ashore (Connor) — gives information about stranding ______"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=9-10;test=1;skill=READING;passage=1",
+      "passageRef": "pdf-pages=9-10;test=1;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=1",
+          "number": 1,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nDo the following statements agree with the information given in Reading Passage 1?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 1. Michael Faraday was the first person to recognise Perkin's ability as a student of chemistry."
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=2",
+          "number": 2,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nDo the following statements agree with the information given in Reading Passage 1?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 2. Michael Faraday suggested Perkin should enrol in the Royal College of Chemistry."
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=3",
+          "number": 3,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nDo the following statements agree with the information given in Reading Passage 1?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 3. Perkin employed August Wilhelm Hofmann as his assistant."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=4",
+          "number": 4,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nDo the following statements agree with the information given in Reading Passage 1?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 4. Perkin was still young when he made the discovery that made him rich and famous."
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=5",
+          "number": 5,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nDo the following statements agree with the information given in Reading Passage 1?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 5. The trees from which quinine is derived grow only in South America."
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=6",
+          "number": 6,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nDo the following statements agree with the information given in Reading Passage 1?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 6. Perkin hoped to manufacture a drug from a coal tar waste product."
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=11;test=1;skill=READING;question=7",
+          "number": 7,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=11;test=1;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nDo the following statements agree with the information given in Reading Passage 1?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 7. Perkin was inspired by the discoveries of the famous scientist Louis Pasteur."
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=12;test=1;skill=READING;question=8",
+          "number": 8,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=8",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "8 the rich / only rich / rich",
+          "answer": [
+            "the rich",
+            "only rich",
+            "rich"
+          ],
+          "answerKeyText": "the rich / only rich / rich",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=12;test=1;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 8. Before Perkin's discovery, with what group in society was the colour purple associated?"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=12;test=1;skill=READING;question=9",
+          "number": 9,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=9",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "9 commercial possibilities / commercial",
+          "answer": [
+            "commercial possibilities",
+            "commercial"
+          ],
+          "answerKeyText": "commercial possibilities / commercial",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=12;test=1;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 9. What potential did Perkin immediately understand that his new dye had?"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=12;test=1;skill=READING;question=10",
+          "number": 10,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=10",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "10 mauve was / mauve is / mauve",
+          "answer": [
+            "mauve was",
+            "mauve is",
+            "mauve"
+          ],
+          "answerKeyText": "mauve was / mauve is / mauve",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=12;test=1;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 10. What was the name finally used to refer to the first colour Perkin invented?"
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=12;test=1;skill=READING;question=11",
+          "number": 11,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=11",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "11 Robert Pullar / Pullar",
+          "answer": [
+            "Robert Pullar",
+            "Pullar"
+          ],
+          "answerKeyText": "Robert Pullar / Pullar",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=12;test=1;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 11. What was the name of the person Perkin consulted before setting up his own dye works?"
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=12;test=1;skill=READING;question=12",
+          "number": 12,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=12",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "12 in France / France",
+          "answer": [
+            "in France",
+            "France"
+          ],
+          "answerKeyText": "in France / France",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=12;test=1;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 12. In what country did Perkin's newly invented colour first become fashionable?"
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=12;test=1;skill=READING;question=13",
+          "number": 13,
+          "passageLocator": "pdf-pages=9-10;test=1;reading-passage=1",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=13",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "13 malaria is / malaria",
+          "answer": [
+            "malaria is",
+            "malaria"
+          ],
+          "answerKeyText": "malaria is / malaria",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=12;test=1;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — William Henry Perkin\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 13. According to the passage, which disease is now being targeted by researchers using synthetic dyes?"
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=14-15;test=1;skill=READING;passage=2",
+      "passageRef": "pdf-pages=14-15;test=1;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=13;test=1;skill=READING;question=14",
+          "number": 14,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 iv",
+          "answer": "iv",
+          "answerKeyText": "iv",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=13;test=1;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nReading Passage 2 has five paragraphs, A–E. Choose the correct heading for paragraphs B–E from the list of headings below (i–vii). (Example: Paragraph A = v)\n\ni. Seeking the transmission of radio signals from planets\nii. Appropriate responses to signals from other civilisations\niii. Vast distances to Earth's closest neighbours\niv. Assumptions underlying the search for extra-terrestrial intelligence\nv. Reasons for the search for extra-terrestrial intelligence\nvi. Knowledge of extra-terrestrial life forms\nvii. Likelihood of life on other planets\n\nQuestion 14. Paragraph B"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=13;test=1;skill=READING;question=15",
+          "number": 15,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 vii",
+          "answer": "vii",
+          "answerKeyText": "vii",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=13;test=1;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nReading Passage 2 has five paragraphs, A–E. Choose the correct heading for paragraphs B–E from the list of headings below (i–vii). (Example: Paragraph A = v)\n\ni. Seeking the transmission of radio signals from planets\nii. Appropriate responses to signals from other civilisations\niii. Vast distances to Earth's closest neighbours\niv. Assumptions underlying the search for extra-terrestrial intelligence\nv. Reasons for the search for extra-terrestrial intelligence\nvi. Knowledge of extra-terrestrial life forms\nvii. Likelihood of life on other planets\n\nQuestion 15. Paragraph C"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=13;test=1;skill=READING;question=16",
+          "number": 16,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 i",
+          "answer": "i",
+          "answerKeyText": "i",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=13;test=1;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nReading Passage 2 has five paragraphs, A–E. Choose the correct heading for paragraphs B–E from the list of headings below (i–vii). (Example: Paragraph A = v)\n\ni. Seeking the transmission of radio signals from planets\nii. Appropriate responses to signals from other civilisations\niii. Vast distances to Earth's closest neighbours\niv. Assumptions underlying the search for extra-terrestrial intelligence\nv. Reasons for the search for extra-terrestrial intelligence\nvi. Knowledge of extra-terrestrial life forms\nvii. Likelihood of life on other planets\n\nQuestion 16. Paragraph D"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=13;test=1;skill=READING;question=17",
+          "number": 17,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 ii",
+          "answer": "ii",
+          "answerKeyText": "ii",
+          "options": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=13;test=1;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nReading Passage 2 has five paragraphs, A–E. Choose the correct heading for paragraphs B–E from the list of headings below (i–vii). (Example: Paragraph A = v)\n\ni. Seeking the transmission of radio signals from planets\nii. Appropriate responses to signals from other civilisations\niii. Vast distances to Earth's closest neighbours\niv. Assumptions underlying the search for extra-terrestrial intelligence\nv. Reasons for the search for extra-terrestrial intelligence\nvi. Knowledge of extra-terrestrial life forms\nvii. Likelihood of life on other planets\n\nQuestion 17. Paragraph E"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=18",
+          "number": 18,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 several billion years",
+          "answer": "several billion years",
+          "answerKeyText": "several billion years",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nAnswer the questions below. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 18. What is the life expectancy of Earth?"
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=19",
+          "number": 19,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=19",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "19 radio waves / radio signals / radio",
+          "answer": [
+            "radio waves",
+            "radio signals",
+            "radio"
+          ],
+          "answerKeyText": "radio waves / radio signals / radio",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nAnswer the questions below. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 19. What kind of signals from other intelligent civilisations are SETI scientists searching for?"
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=20",
+          "number": 20,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=20",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "20 1000 stars / 1000",
+          "answer": [
+            "1000 stars",
+            "1000"
+          ],
+          "answerKeyText": "1000 stars / 1000",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nAnswer the questions below. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 20. How many stars are the world's most powerful radio telescopes searching?"
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=21",
+          "number": 21,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 YES",
+          "answer": "YES",
+          "answerKeyText": "YES",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nDo the following statements agree with the views of the writer in Reading Passage 2?\nWrite YES, NO, or NOT GIVEN.\n\nQuestion 21. Alien civilisations may be able to help the human race to overcome serious problems."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=22",
+          "number": 22,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nDo the following statements agree with the views of the writer in Reading Passage 2?\nWrite YES, NO, or NOT GIVEN.\n\nQuestion 22. SETI scientists are trying to find a life form that resembles humans in many ways."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=23",
+          "number": 23,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nDo the following statements agree with the views of the writer in Reading Passage 2?\nWrite YES, NO, or NOT GIVEN.\n\nQuestion 23. The Americans and Australians have co-operated on joint research projects."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=24",
+          "number": 24,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nDo the following statements agree with the views of the writer in Reading Passage 2?\nWrite YES, NO, or NOT GIVEN.\n\nQuestion 24. So far SETI scientists have picked up radio signals from several stars."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=25",
+          "number": 25,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nDo the following statements agree with the views of the writer in Reading Passage 2?\nWrite YES, NO, or NOT GIVEN.\n\nQuestion 25. The NASA project attracted criticism from some members of Congress."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=16;test=1;skill=READING;question=26",
+          "number": 26,
+          "passageLocator": "pdf-pages=14-15;test=1;reading-passage=2",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 NO",
+          "answer": "NO",
+          "answerKeyText": "NO",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=16;test=1;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Is there anybody out there? (SETI)\n\nDo the following statements agree with the views of the writer in Reading Passage 2?\nWrite YES, NO, or NOT GIVEN.\n\nQuestion 26. If a signal from outer space is received, it will be important to respond promptly."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=17-18;test=1;skill=READING;passage=3",
+      "passageRef": "pdf-pages=17-18;test=1;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=27",
+          "number": 27,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 plants",
+          "answer": "plants",
+          "answerKeyText": "plants",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 27. What had to transfer from sea to land before any animals could migrate?"
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=28",
+          "number": 28,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=28",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "28 breathing, reproduction / reproduction, breathing / breathing and reproduction / reproduction and breathing / breathing or reproduction / reproduction or breathing / breathing / reproduction / reproduction / breathing",
+          "answer": [
+            "breathing, reproduction",
+            "reproduction, breathing",
+            "breathing and reproduction",
+            "reproduction and breathing",
+            "breathing or reproduction",
+            "reproduction or breathing",
+            "breathing / reproduction",
+            "reproduction / breathing"
+          ],
+          "answerKeyText": "breathing, reproduction / reproduction, breathing / breathing and reproduction / reproduction and breathing / breathing or reproduction / reproduction or breathing / breathing / reproduction / reproduction / breathing",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 28. Which TWO processes are mentioned as those in which animals had to make big changes as they moved onto land? (Enter both words separated by 'and', e.g. 'X and Y')"
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=29",
+          "number": 29,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 gills",
+          "answer": "gills",
+          "answerKeyText": "gills",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 29. Which physical feature, possessed by their ancestors, do whales lack?"
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=30",
+          "number": 30,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 dolphins",
+          "answer": "dolphins",
+          "answerKeyText": "dolphins",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nAnswer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nQuestion 30. Which animals might ichthyosaurs have resembled?"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=31",
+          "number": 31,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nDo the following statements agree with the information given in Reading Passage 3?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 31. Turtles were among the first group of animals to migrate back to the sea."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=32",
+          "number": 32,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nDo the following statements agree with the information given in Reading Passage 3?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 32. It is always difficult to determine where an animal lived when its fossilised remains are incomplete."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=19;test=1;skill=READING;question=33",
+          "number": 33,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=19;test=1;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nDo the following statements agree with the information given in Reading Passage 3?\nWrite TRUE, FALSE, or NOT GIVEN.\n\nQuestion 33. The habitat of ichthyosaurs can be determined by the appearance of their fossilised remains."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=34",
+          "number": 34,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 3 measurements",
+          "answer": "3 measurements",
+          "answerKeyText": "3 measurements",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nComplete the flow-chart below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 34. Method of determining where the ancestors of turtles and tortoises come from — Step 1: 71 species of living turtles and tortoises were examined and a total of ______ were taken from the bones of their forelimbs."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=35",
+          "number": 35,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=35",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "35 triangular graph / graph",
+          "answer": [
+            "triangular graph",
+            "graph"
+          ],
+          "answerKeyText": "triangular graph / graph",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nComplete the flow-chart below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 35. Step 2: The data was recorded on a ______ (necessary for comparing the information)."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=36",
+          "number": 36,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 cluster",
+          "answer": "cluster",
+          "answerKeyText": "cluster",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nComplete the flow-chart below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 36. Step 2 Outcome: Land tortoises were represented by a dense ______ of points towards the top. Sea turtles were grouped together in the bottom part."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=37",
+          "number": 37,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 amphibious",
+          "answer": "amphibious",
+          "answerKeyText": "amphibious",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nComplete the flow-chart below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 37. Step 3: The same data was collected from some living ______ species and added to the other results."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=38",
+          "number": 38,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 half way",
+          "answer": "half way",
+          "answerKeyText": "half way",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nComplete the flow-chart below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 38. Step 3 Outcome: The points for these species turned out to be positioned about ______ up the triangle between the land tortoises and the sea turtles."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=20;test=1;skill=READING;question=39",
+          "number": 39,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 dry-land tortoises",
+          "answer": "dry-land tortoises",
+          "answerKeyText": "dry-land tortoises",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=20;test=1;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nComplete the flow-chart below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.\n\nQuestion 39. Step 4: Bones of P. quenstedti and P. talampayensis were examined in a similar way and the results added. Outcome: The position of the points indicated that both these ancient creatures were ______."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=21;test=1;skill=READING;question=40",
+          "number": 40,
+          "passageLocator": "pdf-pages=17-18;test=1;reading-passage=3",
+          "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=21;test=1;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=145;test=1;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — The history of the tortoise\n\nChoose the correct letter, A, B, C or D.\n\nQuestion 40\nQuestion 40. According to the writer, the most significant thing about tortoises is that\nA. they are able to adapt to life in extremely dry environments.\nB. their original life form was a kind of primeval bacteria.\nC. they have so much in common with sea turtles.\nD. they have made the transition from sea to land more than once."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=22;test=1;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=22;test=1;skill=WRITING;task_1",
+          "title": "Island Tourist Facilities Maps (Before and After)",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=22;test=1;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "WRITING TASK 1\n\nYou should spend about 20 minutes on this task.\n\nThe two maps below show an island, before and after the construction of some tourist facilities.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\n[Source maps on PDF page 22 (book page 30): 'Before' shows an undeveloped island (~250m long, 100m scale bar) with a small beach on the west end and scattered palm trees; 'After' adds a pier on the south coast with sailboats, a Reception building, Restaurant to the north, two clusters of Accommodation huts connected by footpaths, a vehicle track between pier, reception, and restaurant, and a designated swimming area off the western beach.]"
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=23;test=1;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=23;test=1;skill=WRITING;task_2",
+          "title": "Learning a Foreign Language at Primary School",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=23;test=1;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "WRITING TASK 2\n\nYou should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome experts believe that it is better for children to begin learning a foreign language at primary school rather than secondary school.\n\nDo the advantages of this outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_1",
+          "title": "Games",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "SPEAKING PART 1 — Games\n\nThe examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n- What games are popular in your country? [Why?]\n- Do you play any games? [Why/Why not?]\n- How do people learn to play games in your country?\n- Do you think it's important for people to play games? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_2",
+          "title": "An open-air or street market",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "SPEAKING PART 2\n\nDescribe an open-air or street market which you enjoyed visiting.\n\nYou should say:\n- where the market is\n- what the market sells\n- how big the market is\nand explain why you enjoyed visiting this market.\n\nYou will have to talk about the topic for one to two minutes. You have one minute to think about what you are going to say. You can make some notes to help you if you wish."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-d3daf02bdc87859f",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+          "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+          "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_3",
+          "title": "Shopping at markets & Shopping in general",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-d3daf02bdc87859f",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 9\\Cambridge IELTS 9.pdf",
+            "sourceSha256": "19173374d8039b94788ffc0df36a84dd164ca6b26e1f40aa271ff12f074d1f41",
+            "questionLocator": "pdf-page=24;test=1;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "SPEAKING PART 3 — Discussion topics\n\nShopping at markets:\n- Do people in your country enjoy going to open-air markets that sell things like food or clothes or old objects? Which type of market is more popular? Why?\n- Do you think markets are more suitable places for selling certain types of things? Which ones? Why do you think this is?\n- Do you think young people feel the same about shopping at markets as older people? Why is that?\n\nShopping in general:\n- What do you think are the advantages of buying things from shops rather than markets?\n- How does advertising influence what people choose to buy? Is this true for everyone?\n- Do you think that any recent changes in the way people live have affected general shopping habits? Why is this?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioHashes": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Transcribed from and visually verified against rendered PDF pages 144-145; prompts verified against PDF OCR and rendered pages.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

@@ -66,6 +66,29 @@ describe('Lesson roadmap', () => {
       bandTier: 'TARGET',
       questionTypes: ['TASK_2', 'MCQ'],
     });
+
+    expect(classifyLessonMetadata({
+      id: 'grm-syn-42-04',
+      title: 'Grammar: Quantifier-Headed Relative Clauses in Academic Synthesis',
+      skill: 'GRAMMAR',
+      sourceTitle: 'grammar-band9-synthesis-b42',
+      bodyMarkdown: 'Target level: IELTS Academic 7.5–9.0.',
+      objectives: ['Construct non-defining relative clauses with quantifiers'],
+      exercises: [{ exerciseType: 'mcq', promptMarkdown: 'Select the accurate sentence.' }],
+    })).toEqual({
+      bandTier: 'TARGET',
+      questionTypes: ['GRAMMAR_CORE', 'MCQ'],
+    });
+
+    expect(classifyLessonMetadata({
+      id: 'derived-academic-collocation',
+      title: 'Vocabulary: Precision Degree Modifiers',
+      skill: 'VOCABULARY',
+      bodyMarkdown: 'Designed for IELTS Academic 8.5–9.0 candidates.',
+    })).toEqual({
+      bandTier: 'TARGET',
+      questionTypes: ['VOCAB_CORE'],
+    });
   });
 
   it('populates bandTier and questionTypes in listLibraryLessons and getAnyLesson', async () => {

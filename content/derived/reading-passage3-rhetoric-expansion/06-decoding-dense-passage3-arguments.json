@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-p3-exp-06",
+  "title": "Passage 3: Decoding Dense Scientific & Abstract Arguments",
+  "level": "IELTS Academic 7.0–8.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Unpacking long, multi-clause academic sentences in IELTS Reading Passage 3—handling nominalizations, parenthetical interruptions, inverted conditionals, and abstract cause-effect chains",
+  "objectives": [
+    "Strip away parenthetical dashes, appositives, and participial modifiers to locate the core subject–verb–object spine of a dense Passage 3 sentence.",
+    "Unpack abstract nominalizations ('the attenuation of', 'this divergence in', 'such overdetermination') into concrete agents and actions.",
+    "Track multi-step causal chains ('A triggers B, which in turn dampens C') without reversing cause and effect under time pressure."
+  ],
+  "concepts": [
+    {
+      "name": "Finding the grammatical spine inside interrupted sentences",
+      "explanation": "Passage 3 sentences often separate the subject from its main verb with 15–25 words of relative clauses, em-dashes, or participial phrases. Mentally bracketing the interruption reveals who does what to whom.",
+      "examples": [
+        "'The assumption [that early hominins—lacking specialized stone blades—could not process tough tubers] has been overturned by microwear analysis.' -> Core spine: 'The assumption has been overturned.'"
+      ]
+    },
+    {
+      "name": "Unpacking nominalizations and abstract anaphora",
+      "explanation": "Academic prose packs whole clauses into noun phrases ('the reluctance of regulators to mandate...') and summarizes prior sentences with 'this asymmetry', 'such feedback', or 'the phenomenon'. Always resolve what 'this + noun' points back to.",
+      "examples": [
+        "'Coolant leaks corrode the heat exchanger, reducing thermal transfer; this degradation forces frequent shutdowns.' -> 'this degradation' = corrosion + reduced thermal transfer."
+      ]
+    },
+    {
+      "name": "Directionality in multi-step causal chains",
+      "explanation": "When a sentence states 'A inhibits B, thereby allowing C to proliferate', B is suppressed so C rises. IELTS distractors frequently flip the direction ('A inhibits C' or 'C suppresses B').",
+      "examples": [
+        "'Predator removal releases herbivore populations from grazing checks, accelerating kelp loss.' -> Fewer predators -> more herbivores -> less kelp."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify what grammatical elements commonly separate a subject from its main verb in Passage 3 prose."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice bracketing parenthetical interruptions and translating abstract nominalizations into plain 'who does what' clauses."},
+    {"type": "guided", "minutes": 6, "instruction": "Diagram a three-step causal chain ('A -> B -> C') from a dense biology or economics sentence."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original Passage 3 MCQs testing sentence-spine parsing, nominalization decoding, and causal direction."},
+    {"type": "review", "minutes": 3, "instruction": "Verify each answer by pointing to the exact main verb or causal arrow in the excerpt."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-p3-06-01",
+      "type": "mcq",
+      "prompt": "Read the sentence:\n\"The long-standing hypothesis—popularized by mid-century nutritionists who extrapolated directly from short-term rodent feeding trials—that dietary cholesterol alone dictates human serum cholesterol levels has largely been abandoned in favor of a model emphasizing saturated-fat intake and genetic clearance.\"\n\nAccording to this sentence, what has largely been abandoned?",
+      "options": [
+        "The idea that dietary cholesterol by itself determines human blood cholesterol levels",
+        "All mid-century research involving rodent feeding trials",
+        "The model emphasizing saturated-fat intake and genetic clearance",
+        "The practice of measuring human serum cholesterol levels"
+      ],
+      "answer": "The idea that dietary cholesterol by itself determines human blood cholesterol levels",
+      "explanation": "Bracketing the em-dash interruption ('—popularized by... trials—') leaves the core spine: 'The long-standing hypothesis... that dietary cholesterol alone dictates human serum cholesterol levels has largely been abandoned.'",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · parsing em-dash interruptions",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Complex sentence-spine and parenthetical clause parsing reference only. Sentence and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'The long-standing hypothesis... that dietary cholesterol alone dictates... has largely been abandoned'."
+        },
+        "explanation": "The em-dash clause modifies 'hypothesis'; the that-clause defines what was abandoned."
+      }
+    },
+    {
+      "id": "rdg-p3-06-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"High-altitude glaciers act as seasonal water towers, storing winter snowpack and releasing meltwater during dry summers. As atmospheric warming shifts precipitation from snow to rain, however, the resulting loss of frozen storage—combined with earlier spring runoff—deprives downstream irrigators of late-summer flow even when total annual rainfall remains unchanged.\"\n\nWhy can downstream irrigators face late-summer water shortages even if annual precipitation stays the same?",
+      "options": [
+        "Water arrives earlier as rain and spring runoff instead of being held as snow until late summer.",
+        "Total annual rainfall decreases sharply whenever snow turns into rain.",
+        "High-altitude glaciers absorb more summer water than they release during winter.",
+        "Irrigators use more water in winter when atmospheric warming occurs."
+      ],
+      "answer": "Water arrives earlier as rain and spring runoff instead of being held as snow until late summer.",
+      "explanation": "The causal chain is: warmer air -> snow becomes rain -> loss of frozen storage + earlier spring runoff -> less water left for late-summer flow, despite unchanged annual totals.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · causal timing shift",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Passage 3 multi-step causal inference reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'shifts precipitation from snow to rain... loss of frozen storage... earlier spring runoff'."
+        },
+        "explanation": "The shortage is caused by a change in timing and storage state, not total annual volume."
+      }
+    },
+    {
+      "id": "rdg-p3-06-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"In predator-prey systems, the removal of top carnivores often triggers a trophic cascade: unchecked by predation, mid-sized herbivores multiply rapidly and overgraze riverbank saplings, thereby destabilizing stream banks and reducing shade for cold-water fish.\"\n\nAccording to the excerpt, what directly causes riverbank destabilization?",
+      "options": [
+        "Excessive grazing of young riverbank trees by growing herbivore populations",
+        "An increase in top carnivores hunting along the riverbanks",
+        "A rise in cold-water fish populations shading the saplings",
+        "A decline in mid-sized herbivores after sapling loss"
+      ],
+      "answer": "Excessive grazing of young riverbank trees by growing herbivore populations",
+      "explanation": "Tracing the chain: carnivore removal -> herbivores multiply -> overgraze riverbank saplings -> destabilizes stream banks.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · ecological causal chain",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Cause-and-effect chain tracking in scientific prose reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'mid-sized herbivores multiply rapidly and overgraze riverbank saplings, thereby destabilizing stream banks'."
+        },
+        "explanation": "Overgrazing of saplings is the immediate link before stream-bank destabilization."
+      }
+    },
+    {
+      "id": "rdg-p3-06-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"What distinguishes expertise from mere repetition is not the sheer accumulation of hours, but the persistence of deliberate error correction; absent structured feedback, routine performance plateaus rapidly, regardless of how conscientious the practitioner may be.\"\n\nWhich statement best paraphrases the sentence?",
+      "options": [
+        "Without organized feedback to fix mistakes, extra practice hours alone soon stop improving skill.",
+        "Conscientious practitioners rarely need structured feedback once they accumulate enough hours.",
+        "Mere repetition is more important than error correction for reaching expert performance.",
+        "Routine performance improves steadily as long as the practitioner works conscientiously."
+      ],
+      "answer": "Without organized feedback to fix mistakes, extra practice hours alone soon stop improving skill.",
+      "explanation": "'Absent structured feedback' is an inverted/reduced conditional meaning 'without structured feedback'; 'plateaus rapidly' means improvement soon levels off, even for conscientious people.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · decoding 'absent X' and abstract nouns",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Passage 3 high-band paraphrase and formal conditional decoding reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'absent structured feedback, routine performance plateaus rapidly'."
+        },
+        "explanation": "'Absent structured feedback' = without organized feedback; 'plateaus rapidly' = stops improving."
+      }
+    },
+    {
+      "id": "rdg-p3-06-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt:\n\"Paradoxically, the very standardization that makes container shipping remarkably cheap also amplifies systemic fragility: because vessels, cranes, and port software are tightly optimized around uniform forty-foot boxes, a localized bottleneck at a single transshipment hub can ripple across global supply chains within days.\"\n\nWhat does the writer mean by 'this paradox' (that standardization 'amplifies systemic fragility')?",
+      "options": [
+        "The uniform design that lowers everyday shipping costs also makes global supply chains vulnerable to single-point disruptions.",
+        "Standardized forty-foot containers are physically weaker than custom-sized shipping crates.",
+        "Port software is too expensive for most transshipment hubs to optimize.",
+        "Localized bottlenecks occur only when ports refuse to adopt uniform container sizes."
+      ],
+      "answer": "The uniform design that lowers everyday shipping costs also makes global supply chains vulnerable to single-point disruptions.",
+      "explanation": "The colon introduces the explanation of the paradox: tight optimization around uniform 40-foot boxes drives efficiency ('remarkably cheap') while creating tight coupling so one hub's bottleneck spreads globally.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Passage 3 · unpacking colon explanations of abstract paradoxes",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Abstract nominalization and colon-elaboration decoding reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'tightly optimized around uniform forty-foot boxes, a localized bottleneck... can ripple across global supply chains'."
+        },
+        "explanation": "'Systemic fragility' refers to cascading disruption across tightly coupled ports, not physical box weakness."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; title=Hacker IELTS READING.pdf; pedagogical reference for Passage 3 dense syntax and causal-chain decoding.",
+      "sourceId=src-624fd01c786c4f12; title=Improve-Your-IELTS-Reading-Skills.pdf; pedagogical reference for nominalizations, interruptions, and abstract paraphrases. All passages, questions, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cam16-unit04-reading-summary-completion",
+  "title": "Reading Strategy: Summary Completion (Word Bank and Exact Lift)",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using grammar, collocation, and semantic paraphrasing to solve word-bank and exact-lift Summary Completion tasks",
+  "objectives": [
+    "Predict the part of speech (noun, verb, adjective, adverb) and number/agreement required by each summary blank before reading options.",
+    "Distinguish Word-Bank Summary Completion (synonym matching from A–G/A–J) from Passage-Word Summary Completion (exact verbatim lifting within word limits).",
+    "Verify that the completed summary sentence preserves the logical cause, contrast, or sequence of the passage."
+  ],
+  "concepts": [
+    {
+      "name": "Word-Bank Summaries use synonyms, not exact passage words",
+      "explanation": "When a task gives a box of words labeled A–H or A–J, the correct letter is usually a synonym or paraphrase of the passage's wording (e.g., passage 'scarce' -> box 'limited'), not an identical word."
+    },
+    {
+      "name": "Grammar filters cut the word bank in half",
+      "explanation": "Check articles ('a/an'), prepositions ('in', 'by'), and verb endings around the blank. If the blank follows 'a sharp', you need a singular countable or uncountable noun—immediately eliminating verbs, adjectives, and plural-only words."
+    },
+    {
+      "name": "Exact-Lift Summaries obey strict word limits",
+      "explanation": "When no word box is given ('NO MORE THAN TWO WORDS / ONE WORD ONLY'), copy the exact word(s) from the passage without changing plural '-s' or inventing synonyms."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify the two variants of Summary Completion: Word-Bank (letters A–J) vs. Exact-Lift (NO MORE THAN X WORDS)."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice predicting part of speech and collocation from the words immediately before and after each blank."},
+    {"type": "guided", "minutes": 6, "instruction": "Solve a 2-blank summary extract: one using grammar + synonym matching from a word bank, one using exact-lift word limits."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs on word-bank filtering, exact-lift rules, and semantic coherence."},
+    {"type": "review", "minutes": 4, "instruction": "Re-read every completed summary sentence aloud mentally to verify both grammar and passage meaning."}
+  ],
+  "exercises": [
+    {
+      "id": "c16-u04-01",
+      "type": "mcq",
+      "prompt": "Word-Bank Summary Completion: Passage extract: 'Because early porcelain kilns could not sustain uniform heat, nearly a third of each batch cracked during firing.' Summary: 'Early kilns struggled to maintain ___ temperatures, causing frequent damage.' Word bank: A. steady, B. fragile, C. expand, D. decorative. Which letter fits?",
+      "options": [
+        "A (steady)",
+        "B (fragile)",
+        "C (expand)",
+        "D (decorative)"
+      ],
+      "answer": "A (steady)",
+      "explanation": "The blank precedes the noun 'temperatures' (requiring an adjective) and paraphrases 'uniform heat', which matches 'steady' (A).",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Passage 2/3 · Summary Completion with Word Bank",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 1 Passage 3 (p. 28) & Test 2 Passage 2 (p. 46); word-bank synonym + grammar strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against adjective slot and 'uniform' -> 'steady' paraphrase."
+        },
+        "explanation": "'Fragile' describes the porcelain rather than the temperature; 'expand' is a verb; 'decorative' is unstated."
+      }
+    },
+    {
+      "id": "c16-u04-02",
+      "type": "mcq",
+      "prompt": "Exact-Lift Summary Completion (ONE WORD ONLY from the passage): Passage extract: 'Seed banks store dried specimens in sealed foil pouches to block moisture.' Summary: 'To keep out ___, seed banks pack dried samples inside airtight foil.' Which word must you write?",
+      "options": [
+        "moisture",
+        "dampness",
+        "pouches",
+        "block moisture"
+      ],
+      "answer": "moisture",
+      "explanation": "Under ONE WORD ONLY from the passage, you must lift the exact noun 'moisture' rather than substituting a synonym like 'dampness' or exceeding one word.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Passage 1/2 · Summary Completion (ONE WORD ONLY)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 3 Reading Passage 1 (p. 65) & Passage 2 (p. 68); exact-lift ONE WORD ONLY rule reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against ONE WORD ONLY and verbatim lifting."
+        },
+        "explanation": "'Dampness' is not in the passage, and 'block moisture' is two words."
+      }
+    },
+    {
+      "id": "c16-u04-03",
+      "type": "mcq",
+      "prompt": "Grammar Pre-Filter: Summary sentence: 'The committee delayed its decision until independent engineers had ___ the bridge's cable tension.' Without even reading the passage yet, which grammatical form MUST fill the blank?",
+      "options": [
+        "A past participle verb (e.g., 'inspected', 'measured', 'verified')",
+        "A plural noun (e.g., 'measurements', 'cables')",
+        "An adjective (e.g., 'independent', 'heavy')",
+        "An adverb ending in -ly (e.g., 'carefully')"
+      ],
+      "answer": "A past participle verb (e.g., 'inspected', 'measured', 'verified')",
+      "explanation": "The auxiliary 'had ___ the bridge's cable tension' requires a transitive past participle verb.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (grammatical slot prediction)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 2 Passage 3 (p. 51) & Test 4 Passage 2 (p. 90); grammatical slot-filtering reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against English past-perfect transitive syntax."
+        },
+        "explanation": "Identifying the past participle slot immediately rules out nouns, adjectives, and adverbs in a word bank."
+      }
+    },
+    {
+      "id": "c16-u04-04",
+      "type": "mcq",
+      "prompt": "Word-Bank Summary Completion: Passage extract: 'Although automated buoys transmit wave data every hour, their battery packs still require manual replacement twice a year.' Summary: 'Despite regular automated transmissions, the buoys' power units still need periodic ___.' Word bank: A. servicing, B. removal, C. invention, D. forecasting. Which letter fits?",
+      "options": [
+        "A (servicing)",
+        "B (removal)",
+        "C (invention)",
+        "D (forecasting)"
+      ],
+      "answer": "A (servicing)",
+      "explanation": "Manual battery replacement twice a year is routine maintenance, paraphrased accurately by 'periodic servicing' (A); 'removal' implies permanently taking them away.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (meaning precision over near-synonyms)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 2 Reading Passage 3 (p. 51) & Test 4 Passage 2 (p. 90); semantic-precision word-bank matching reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'manual replacement' -> 'servicing' equivalence."
+        },
+        "explanation": "Only 'servicing' captures ongoing maintenance without distorting the outcome."
+      }
+    },
+    {
+      "id": "c16-u04-05",
+      "type": "mcq",
+      "prompt": "Exact-Lift Completion (NO MORE THAN TWO WORDS): Passage extract: 'Architects reinforced the dome with lightweight timber ribs rather than steel.' Summary: 'Instead of steel, the dome was strengthened using ___.' Which answer is best?",
+      "options": [
+        "timber ribs",
+        "lightweight timber ribs",
+        "wood beams",
+        "with timber ribs"
+      ],
+      "answer": "timber ribs",
+      "explanation": "'lightweight timber ribs' is 3 words (exceeding the 2-word limit), 'wood beams' is not in the passage, and 'with' repeats 'using', so 'timber ribs' is the exact 2-word answer.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (NO MORE THAN TWO WORDS limit)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 3 Reading Passage 3 Sentence Completion (p. 73) & Test 1 Note Completion (p. 24); word-limit trimming reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against NO MORE THAN TWO WORDS and grammatical fit after 'using'."
+        },
+        "explanation": "Dropping the optional modifier 'lightweight' keeps the core noun phrase within two exact passage words."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ed7b11bac7f3ad33"],
+    "locators": [
+      "sourceId=src-ed7b11bac7f3ad33; sha256=4faa373aea992df56af91adf3744073cff6aa7124cf0c20a7ce9920d8ca00105; file=CAMBRIDGE IELTS/CAMBRIDGE 16/Cam 16.pdf; locator=Tests 1-4 Reading Passages (pp. 20, 24, 28, 42, 46, 51, 65, 68, 73, 90). Word-bank and exact-lift Summary Completion formats used as pedagogical reference only. All lesson text, extracts, options, and answer keys are original; no source passages or questions were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

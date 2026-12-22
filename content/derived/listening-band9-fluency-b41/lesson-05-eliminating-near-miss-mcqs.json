@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-fln-41-05",
+  "title": "Listening Multiple Choice: Eliminating Paraphrased Near-Miss Options",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Diagnosing and eliminating Band 8–9 MCQ traps including degree mismatches, reversed causality, and partial-truth near-misses",
+  "objectives": [
+    "Spot subtle quantifier and frequency mismatches ('all' vs. 'some', 'occasionally' vs. 'routinely') in paraphrased MCQ options.",
+    "Reject near-miss options that combine two accurate audio details into a false causal link.",
+    "Verify that the selected option matches the speaker's exact scope rather than echoing isolated keywords."
+  ],
+  "concepts": [
+    {
+      "name": "Degree and quantifier distortion",
+      "explanation": "High-band MCQ distractors paraphrase the audio accurately except for one quantifier or intensity word (e.g., turning 'a modest dip' into 'a sharp collapse', or 'a few volunteers' into 'most participants').",
+      "examples": [
+        "Audio: 'Attendance dipped slightly in February.' -> Trap: 'A steep drop in visitor numbers.' -> Valid: 'A minor seasonal decline.'"
+      ]
+    },
+    {
+      "name": "True facts, false link (chimera options)",
+      "explanation": "A near-miss option may mention two real concepts from the recording—such as 'budget cuts' and 'evening classes'—but falsely claim one caused the other when the speaker kept them separate.",
+      "examples": [
+        "Audio: 'We trimmed the print budget, and separately, low winter demand led us to pause evening classes.' -> Trap: 'Budget cuts forced evening classes to close.'"
+      ]
+    },
+    {
+      "name": "Actor/scope reversal",
+      "explanation": "When two groups are discussed (e.g., undergraduates vs. postgraduates, or residents vs. commuters), distractors often swap which group experienced the outcome.",
+      "examples": [
+        "Audio: 'Commuters welcomed the express lane, whereas local shopkeepers worried about lost parking.' -> Trap: 'Local shopkeepers praised the express lane.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify three ways an MCQ option can sound faithful to the audio while still being wrong."},
+    {"type": "teach", "minutes": 6, "instruction": "Analyze how quantifier shifts and reversed cause-effect links create Band 8–9 near-miss distractors."},
+    {"type": "guided", "minutes": 6, "instruction": "Compare four paraphrased options against a short audio excerpt and cross out the exact word that disqualifies each trap."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs practicing elimination of paraphrased near-misses."},
+    {"type": "review", "minutes": 3, "instruction": "Check that your chosen answer preserves the speaker's actor, degree, and causal direction."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-fln-41-05-01",
+      "type": "mcq",
+      "prompt": "Audio: 'After the library extended Sunday hours, weekend borrowing rose modestly—by roughly 6%—though most of that uptick came from postgraduate researchers rather than first-year students.' Which option accurately reflects the audio?",
+      "options": [
+        "Weekend loans increased slightly, driven mainly by postgraduates",
+        "Sunday borrowing surged dramatically among first-year undergraduates",
+        "Postgraduate researchers opposed the extended Sunday library hours",
+        "Overall borrowing rose by 6% exclusively on weekday evenings"
+      ],
+      "answer": "Weekend loans increased slightly, driven mainly by postgraduates",
+      "explanation": "'rose modestly' matches 'increased slightly', and 'most of that uptick came from postgraduate researchers' matches 'driven mainly by postgraduates'. The other options distort degree, actor, or time.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Multiple Choice · quantifier and actor precision",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 28–43 (Chapter 01 Multiple Choice); degree-distortion distractor elimination reference only. Script and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'rose modestly' and 'most... postgraduate'."
+        },
+        "explanation": "'Surged dramatically' overstates 6%, and 'first-year' reverses the main borrower group."
+      }
+    },
+    {
+      "id": "lis-fln-41-05-02",
+      "type": "mcq",
+      "prompt": "Audio: 'The ferry service suspended its midnight crossing because winter fog made harbor navigation unsafe; independently, the dockside café closed early for kitchen renovations.' Why was the midnight ferry suspended?",
+      "options": [
+        "Poor winter visibility created navigational hazards in the harbor",
+        "Kitchen renovations at the dockside café reduced passenger demand",
+        "Harbor staff were reassigned to assist with the café's closure",
+        "Winter fog forced the dockside café to cancel its kitchen renovations"
+      ],
+      "answer": "Poor winter visibility created navigational hazards in the harbor",
+      "explanation": "The speaker explicitly separates the two events with 'independently'. Linking the café renovation to the ferry suspension is a chimera near-miss.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Multiple Choice · rejecting chimera causal links",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "PDF pp. 48–55 (Unit 6: Multiple choice); false-causality distractor reference only. Script and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'because winter fog made harbor navigation unsafe'."
+        },
+        "explanation": "Winter fog caused the suspension; the café closure was independent."
+      }
+    },
+    {
+      "id": "lis-fln-41-05-03",
+      "type": "mcq",
+      "prompt": "Audio: 'Although the new composting bins eliminated odor complaints within weeks, several residents still objected to their bright orange lids.' Which statement is true?",
+      "options": [
+        "Residents accepted the odor control but disliked the bins' color",
+        "Bright orange lids caused new odor complaints across the street",
+        "All residents rejected the composting bins due to persistent smells",
+        "Odor complaints took several months to decline after installation"
+      ],
+      "answer": "Residents accepted the odor control but disliked the bins' color",
+      "explanation": "'Eliminated odor complaints within weeks' rules out persistent smells and slow decline; the remaining objection was strictly the bright orange lids.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Multiple Choice · separating concession from complaint",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 28–43 (Chapter 01 Multiple Choice); although-clause contrast reference only. Script and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'eliminated odor complaints' vs. 'objected to... bright orange lids'."
+        },
+        "explanation": "Odors were solved quickly; the only stated objection was visual (orange lids)."
+      }
+    },
+    {
+      "id": "lis-fln-41-05-04",
+      "type": "mcq",
+      "prompt": "Audio: 'The software automatically flags duplicate invoices; however, it cannot verify whether a supplier's tax ID is current—staff still have to check that manually.' What is the software unable to do?",
+      "options": [
+        "Confirm that a vendor's tax registration number is up to date",
+        "Detect whether the same invoice has been submitted twice",
+        "Allow staff members to review supplier records manually",
+        "Flag invoices that contain any numerical formatting errors"
+      ],
+      "answer": "Confirm that a vendor's tax registration number is up to date",
+      "explanation": "'Cannot verify whether a supplier's tax ID is current' paraphrases 'confirm that a vendor's tax registration number is up to date'. Duplicate detection is what it CAN do.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Multiple Choice · capability vs. limitation polarity",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "PDF pp. 48–55 (Unit 6: Multiple choice); positive-negative polarity trap reference only. Script and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'cannot verify whether a supplier's tax ID is current'."
+        },
+        "explanation": "Duplicate flagging is automatic; tax ID currency check is the missing capability."
+      }
+    },
+    {
+      "id": "lis-fln-41-05-05",
+      "type": "mcq",
+      "prompt": "Audio: 'In our pilot, bilingual labels boosted recycling accuracy in apartment lobbies, yet the same posters had negligible impact inside office kitchens where bins were already color-coded.' Which conclusion is supported?",
+      "options": [
+        "Bilingual signage helped in lobbies but added little in color-coded office kitchens",
+        "Bilingual labels reduced recycling accuracy in both apartments and offices",
+        "Color-coded bins proved ineffective in apartment lobbies during the pilot",
+        "Office kitchens achieved high accuracy only after removing color-coded bins"
+      ],
+      "answer": "Bilingual signage helped in lobbies but added little in color-coded office kitchens",
+      "explanation": "'Boosted recycling accuracy in apartment lobbies' + 'negligible impact inside office kitchens where bins were already color-coded' matches the first option without reversing locations.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Multiple Choice · context-bound effect comparison",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "PDF pp. 28–43 (Chapter 01 Multiple Choice); context-specific outcome comparison reference only. Script and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against lobby vs. office kitchen contrast."
+        },
+        "explanation": "Positive effect occurred in lobbies; negligible effect occurred in already color-coded office kitchens."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=COACHING FLY19/Collins Listening  for IELTS + CD/Listening For IELTS (Collins).pdf; locator=PDF pp. 48–55 (Unit 6: Multiple choice). Pedagogical reference only.",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=PDF pp. 28–43 (Chapter 01 Multiple Choice). Pedagogical reference only. All scripts, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

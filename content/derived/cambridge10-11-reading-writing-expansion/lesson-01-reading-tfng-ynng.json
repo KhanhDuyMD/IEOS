@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cam1011-rw-exp-01",
+  "title": "Reading: Distinguishing False/No from Not Given",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Separating direct textual contradiction (FALSE/NO) from unstated comparisons, missing causes, and scope gaps (NOT GIVEN) in Academic Reading",
+  "objectives": [
+    "Identify the exact qualifying words (quantifiers, modals, comparatives, and time markers) that turn a plausible statement into FALSE or NOT GIVEN.",
+    "Distinguish between a direct contradiction of a passage claim and a plausible real-world inference that the passage never states.",
+    "Verify whether a Yes/No/Not Given item tests an objective fact or the writer's own evaluative stance."
+  ],
+  "concepts": [
+    {
+      "name": "Contradiction vs. Absence of Evidence",
+      "explanation": "A statement is FALSE (or NO) only when the passage asserts the opposite or rules out the claim explicitly. If the passage mentions the same topic, person, or timeframe without confirming or denying the specific relationship in the statement, the answer is NOT GIVEN—even if the statement sounds likely in real life.",
+      "examples": [
+        "Passage: 'Early acoustic tiles reduced echo in lecture halls, though their installation cost remained high.' Statement: 'Early acoustic tiles were inexpensive to install.' -> FALSE (direct contradiction of 'cost remained high').",
+        "Passage: 'Early acoustic tiles reduced echo in lecture halls.' Statement: 'Early acoustic tiles were more effective than modern fiberglass panels.' -> NOT GIVEN (no comparison with modern panels is stated)."
+      ]
+    },
+    {
+      "name": "Qualifiers, Extremes, and Scope Shifts",
+      "explanation": "IELTS Reading items frequently alter a statement's scope using absolute modifiers ('all', 'only', 'never', 'solely') or causal links ('because', 'led to'). When a passage uses hedged language ('some', 'often', 'contributed to'), an absolute statement directly contradicts the hedged claim (FALSE/NO).",
+      "examples": [
+        "Passage: 'Urban heat islands result from dark roofing, dense traffic, and limited tree cover.' Statement: 'Dense traffic is the sole cause of urban heat islands.' -> FALSE ('sole' contradicts multiple listed causes).",
+        "Passage: 'Several coastal towns built sea walls after 1998.' Statement: 'Every town along the coast constructed a sea wall after 1998.' -> FALSE ('several' vs. 'every')."
+      ]
+    },
+    {
+      "name": "Writer Attitude vs. Reported Views (Yes/No/Not Given)",
+      "explanation": "In Yes/No/Not Given tasks, check whose opinion is being tested. If a passage reports what critics or earlier researchers believed and then contrasts it with the writer's view, a statement reflecting the writer's claim must match the writer's stance rather than the cited critics.",
+      "examples": [
+        "Passage: 'While some economists argue that congestion pricing hurts small shops, city-wide retail data shows no lasting drop in revenue.' Statement: 'The writer believes congestion pricing permanently damages small retailers.' -> NO (the writer cites data to counter that claim)."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three words in a Reading statement (such as 'only', 'more than', or 'caused by') that should immediately trigger a close qualifier check."},
+    {"type": "teach", "minutes": 6, "instruction": "Study the difference between a direct contradiction (FALSE/NO) and an unstated comparison or missing cause (NOT GIVEN)."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice locating the exact sentence in a short excerpt before deciding whether the passage opposes the claim or simply omits it."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing True/False/Not Given and Yes/No/Not Given reasoning."},
+    {"type": "review", "minutes": 3, "instruction": "For every item you marked FALSE or NO, underline the exact word or phrase in the text that proves the opposite."}
+  ],
+  "exercises": [
+    {
+      "id": "cam1011-rw-01-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'During the 1920s, municipal libraries began lending framed art prints to residents, a service that proved popular among working families.' Statement: 'In the 1920s, municipal libraries charged residents a higher fee to borrow art prints than to borrow books.' Which verdict is correct?",
+      "options": [
+        "NOT GIVEN — the excerpt mentions popularity among working families but says nothing about borrowing fees.",
+        "FALSE — because the service was popular with working families, it must have been free.",
+        "TRUE — framed art prints are more expensive to maintain than books.",
+        "FALSE — libraries only lent books, not art prints, during the 1920s."
+      ],
+      "answer": "NOT GIVEN — the excerpt mentions popularity among working families but says nothing about borrowing fees.",
+      "explanation": "The passage confirms that framed art prints were lent and popular, but it provides no information on whether fees were charged or how they compared with book fees. Inferring 'free' from 'popular among working families' is outside-text speculation.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · True / False / Not Given",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-d22175c8096e482e",
+          "title": "Cambridge-IELTS-10-Ebook.pdf",
+          "locator": "Academic Reading TFNG strategy reference (Cambridge 10 Academic); original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against TFNG evidence rules."
+        },
+        "explanation": "Unstated fee comparisons cannot be marked TRUE or FALSE; they are NOT GIVEN."
+      }
+    },
+    {
+      "id": "cam1011-rw-01-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Seed banks store samples at sub-zero temperatures to slow cellular decay, although recalcitrant species such as avocado and mango cannot survive standard freezing.' Statement: 'All plant species can be preserved using standard sub-zero seed-bank storage.' Which verdict is correct?",
+      "options": [
+        "FALSE — the excerpt explicitly notes that recalcitrant species like avocado and mango cannot survive standard freezing.",
+        "NOT GIVEN — the excerpt does not list every plant species on Earth.",
+        "TRUE — seed banks slow cellular decay for plant samples.",
+        "NOT GIVEN — avocado and mango are fruits rather than plants."
+      ],
+      "answer": "FALSE — the excerpt explicitly notes that recalcitrant species like avocado and mango cannot survive standard freezing.",
+      "explanation": "The absolute quantifier 'All plant species' is directly contradicted by the passage's explicit exception ('recalcitrant species such as avocado and mango cannot survive standard freezing').",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Quantifier Contradiction (TFNG)",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "title": "Cambridge-IELTS-11-Academic.pdf",
+          "locator": "Academic Reading TFNG qualifier-shift reference (Cambridge 11 Academic); original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against universal-quantifier contradiction rules."
+        },
+        "explanation": "An explicit exception in the passage falsifies an 'all' claim."
+      }
+    },
+    {
+      "id": "cam1011-rw-01-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Archaeologists once attributed the abandonment of the valley settlements solely to prolonged drought; however, recent soil cores point to both declining rainfall and the exhaustion of copper-smelting timber.' Statement: 'Recent soil-core evidence suggests that prolonged drought was the only reason the valley settlements were abandoned.' Which verdict is correct?",
+      "options": [
+        "FALSE — the recent evidence points to two combined factors rather than drought alone.",
+        "TRUE — prolonged drought is mentioned as a cause of abandonment.",
+        "NOT GIVEN — soil cores cannot measure timber use directly.",
+        "NOT GIVEN — the excerpt does not say when the settlements were founded."
+      ],
+      "answer": "FALSE — the recent evidence points to two combined factors rather than drought alone.",
+      "explanation": "The passage contrasts the older single-cause view ('solely to prolonged drought') with recent evidence showing two factors ('both declining rainfall and the exhaustion of copper-smelting timber'). Thus 'the only reason' directly contradicts the recent evidence.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Single-Cause vs. Multi-Cause (TFNG)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-d22175c8096e482e",
+          "title": "Cambridge-IELTS-10-Ebook.pdf",
+          "locator": "Academic Reading TFNG causal-scope reference (Cambridge 10 Academic); original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against contrast-pivot and causal-scope logic."
+        },
+        "explanation": "Listing two causes contradicts a statement claiming 'the only reason'."
+      }
+    },
+    {
+      "id": "cam1011-rw-01-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Proponents of four-day school weeks claim that longer weekends cut bus fuel expenses, yet district audits show that heating buildings on extra evening clubs often erases those savings.' Statement: 'The writer agrees that four-day school weeks reliably reduce overall district operating costs.' Which verdict is correct?",
+      "options": [
+        "NO — the writer cites district audits showing that extra heating costs often cancel out the fuel savings.",
+        "YES — proponents state that bus fuel expenses are lower.",
+        "NOT GIVEN — the excerpt does not specify the exact price of diesel fuel.",
+        "YES — longer weekends always lower school electricity bills."
+      ],
+      "answer": "NO — the writer cites district audits showing that extra heating costs often cancel out the fuel savings.",
+      "explanation": "In Yes/No/Not Given, the statement asks about the writer's claim. By introducing 'yet district audits show... often erases those savings', the writer counters the proponents' cost-saving claim, making the answer NO.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Yes / No / Not Given (Writer Stance)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-9c0de2efd4c7d4dc",
+          "title": "Cambridge-IELTS-11-Academic.pdf",
+          "locator": "Academic Reading YNNG writer-stance reference (Cambridge 11 Academic); original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against YNNG attribution rules."
+        },
+        "explanation": "The writer uses audit evidence to refute the proponents' savings claim."
+      }
+    },
+    {
+      "id": "cam1011-rw-01-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Unlike early mechanical calculators, which required manual cranking for each digit, Babbage's planned Analytical Engine was designed to follow sequences of punched cards automatically.' Statement: 'Babbage's Analytical Engine was faster at arithmetic than all electronic computers built in the 1940s.' Which verdict is correct?",
+      "options": [
+        "NOT GIVEN — the excerpt compares the Analytical Engine with early mechanical calculators, not 1940s electronic computers.",
+        "FALSE — mechanical devices are always slower than electronic computers.",
+        "TRUE — automatic punched-card sequences operate at high speed.",
+        "FALSE — the Analytical Engine required manual cranking for each digit."
+      ],
+      "answer": "NOT GIVEN — the excerpt compares the Analytical Engine with early mechanical calculators, not 1940s electronic computers.",
+      "explanation": "Even if a reader knows historically that 1940s electronic computers were faster, the excerpt never mentions 1940s electronic computers. IELTS Reading requires judging strictly against the passage.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Outside Knowledge vs. Textual Evidence (TFNG)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-d22175c8096e482e",
+          "title": "Cambridge-IELTS-10-Ebook.pdf",
+          "locator": "Academic Reading TFNG unstated-comparison reference (Cambridge 10 Academic); original excerpt and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived lesson and exercises, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against text-only evidence constraint."
+        },
+        "explanation": "Comparisons with entities absent from the text must be marked NOT GIVEN."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-d22175c8096e482e", "src-9c0de2efd4c7d4dc"],
+    "locators": [
+      "sourceId=src-d22175c8096e482e; sha256=0aeed1819673c6eedf6dcf77ab4e82ae097af17310b40b5ac0c64421d0f824f6; file=Cambridge-IELTS-10-Ebook.pdf; locator=Academic Reading True/False/Not Given and Yes/No/Not Given strategy reference only.",
+      "sourceId=src-9c0de2efd4c7d4dc; sha256=2249e9db6a14822f5508ea2b2014712a9b716ce69a6672430ce5f690ab141f3f; file=Cambridge-IELTS-11-Academic.pdf; locator=Academic Reading True/False/Not Given and Yes/No/Not Given strategy reference only. All excerpts, statements, MCQs, and explanations are 100% original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

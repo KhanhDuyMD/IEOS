@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "hacker-reading-adv-u01-yes-no-not-given",
+  "title": "Reading Strategy: Yes / No / Not Given (Authorial Claims vs. Facts)",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Distinguishing writer opinion, stance, and evaluative claims from objective facts in Yes / No / Not Given tasks",
+  "objectives": [
+    "Separate Yes / No / Not Given (writer's views or claims) from True / False / Not Given (factual information).",
+    "Track attribution markers (e.g., 'critics argue', 'it seems plausible', 'unfortunately') to identify whose view a sentence expresses.",
+    "Distinguish direct contradiction of the author's stance (NO) from an unexpressed evaluation or absent comparison (NOT GIVEN)."
+  ],
+  "concepts": [
+    {
+      "name": "Views vs. Facts (Who holds the claim?)",
+      "explanation": "In Yes / No / Not Given, the question asks whether a statement agrees with the views or claims of the writer. A statement summarizing a third-party study is only the writer's view if the writer endorses it or adopts it without distancing.",
+      "examples": [
+        "Text: 'Some economists insist deregulation lowers fares, yet this overlooks hidden airport fees.' -> Writer's view: deregulation does NOT simply lower total costs."
+      ]
+    },
+    {
+      "name": "Evaluative language and hedging",
+      "explanation": "Authors signal stance through modal verbs ('might', 'ought to'), adverbs ('regrettably', 'arguably'), and reporting verbs ('claim' vs. 'demonstrate'). Changing a hedged claim into an absolute necessity often turns YES into NO or NOT GIVEN.",
+      "examples": [
+        "Text: 'Urban forests may modestly cool street surfaces.' vs. Statement: 'The writer believes urban forests are the sole effective cooling method.' -> NO (contradicts 'modestly' / scope)."
+      ]
+    },
+    {
+      "name": "NO vs. NOT GIVEN on authorial judgment",
+      "explanation": "Choose NO only when the writer takes a clear opposing position. Choose NOT GIVEN when the passage mentions the topic neutrally or reports an outcome without stating the writer's judgment on the specific claim.",
+      "examples": [
+        "Text: 'The museum extended evening hours in May.' Statement: 'The writer welcomes the museum's decision to stay open later.' -> NOT GIVEN (no authorial attitude stated)."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Confirm the task label is YES / NO / NOT GIVEN (writer's views/claims) rather than TRUE / FALSE / NOT GIVEN, and underline opinion or degree words in the statement."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Map attribution cues in academic prose: distinguish the writer's own voice from cited critics, and note how qualifiers ('largely', 'premature', 'overstated') flip polarity."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Evaluate a short commentary extract where the author cites a popular theory and then qualifies it; label whether the statement agrees (YES), opposes (NO), or is unjudged (NOT GIVEN)."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete five original MCQs testing authorial stance, third-party attribution traps, hedging shifts, and NO vs. NOT GIVEN boundaries."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Verify each answer by pointing to the exact evaluative cue or confirming the absence of any stance in the extract."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hr-adv-u01-01",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct answer (YES, NO, or NOT GIVEN) to the statement.\n\nExtract: 'Proponents of four-day workweeks frequently cite pilot studies showing stable quarterly output. While those early numbers are encouraging, they rarely account for the burnout experienced by managers who must compress five days of client coordination into thirty-two hours.'\n\nStatement: The writer believes current four-day workweek studies capture the full workload impact on all staff.\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "YES — the writer endorses the pilot studies as complete.",
+        "NO — the writer argues the studies overlook added strain on managers.",
+        "NOT GIVEN — the writer does not comment on pilot studies.",
+        "YES — the writer states that managers prefer thirty-two-hour weeks."
+      ],
+      "answer": "NO — the writer argues the studies overlook added strain on managers.",
+      "explanation": "The writer concedes that early output numbers are encouraging ('While those early numbers are encouraging') but explicitly criticizes them for rarely accounting for managerial burnout, directly contradicting 'capture the full workload impact on all staff'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Yes / No / Not Given (concession & authorial critique)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 03 'Y/N/NG (Yes/No/Not Given)' (PDF pp. 63–85); writer-stance and concession-clause strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "The contrast marker 'While... rarely account for' establishes that the writer rejects the idea that studies capture the full impact."
+      }
+    },
+    {
+      "id": "hr-adv-u01-02",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct evaluation.\n\nExtract: 'Several municipal planners argue that converting downtown lanes into pedestrian plazas automatically revives independent retail. However, foot-traffic counts alone reveal little about whether shoppers actually spend more or simply pass through on their way to transit hubs.'\n\nStatement: The writer agrees that pedestrian plazas reliably boost sales at independent shops.\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "NO — the writer questions whether higher foot traffic translates into spending.",
+        "YES — the writer confirms that planners' predictions are consistently accurate.",
+        "NOT GIVEN — the writer mentions plazas without expressing any skepticism.",
+        "NO — the writer recommends closing transit hubs near downtown plazas."
+      ],
+      "answer": "NO — the writer questions whether higher foot traffic translates into spending.",
+      "explanation": "The claim that plazas 'automatically' revive retail is attributed to 'Several municipal planners', and the writer counters with 'However, foot-traffic counts alone reveal little about whether shoppers actually spend more', which opposes 'reliably boost sales'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Yes / No / Not Given (attribution vs. writer stance)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 03 'Y/N/NG (Yes/No/Not Given)' (PDF pp. 63–85); separating cited views from writer's view reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "The writer distances themselves from the planners' automatic-revival claim."
+      }
+    },
+    {
+      "id": "hr-adv-u01-03",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct evaluation.\n\nExtract: 'Digitizing nineteenth-century ship logs has allowed climatologists to reconstruct historical wind patterns across the Pacific. Volunteers transcribed more than four million weather entries over six years, though the archive has yet to be cross-checked against port-authority ledgers in South America.'\n\nStatement: The writer believes the volunteer transcription project took longer than necessary.\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "NOT GIVEN — the writer states the six-year duration neutrally without judging its pace.",
+        "YES — the writer criticizes volunteers for taking six years.",
+        "NO — the writer praises the project as remarkably rapid.",
+        "NO — the writer claims South American ledgers delayed the volunteers."
+      ],
+      "answer": "NOT GIVEN — the writer states the six-year duration neutrally without judging its pace.",
+      "explanation": "The extract reports 'over six years' as a neutral timeframe and notes an uncompleted cross-check, but expresses no opinion on whether six years was too long or fast.",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Yes / No / Not Given (absent authorial judgment)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 03 'Y/N/NG (Yes/No/Not Given)' (PDF pp. 63–85); distinguishing NO from NOT GIVEN reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "No evaluative adjective or stance marker judges the six-year duration."
+      }
+    },
+    {
+      "id": "hr-adv-u01-04",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct evaluation.\n\nExtract: 'Replacing printed museum guides with QR-code audio tours undeniably trims paper waste. Even so, treating smartphones as universal defaults is shortsighted when older visitors frequently struggle with glare and small screens in dimly lit galleries.'\n\nStatement: The writer thinks relying exclusively on smartphone guides overlooks accessibility barriers for some visitors.\n\nDoes this statement agree with the views of the writer?",
+      "options": [
+        "YES — calling smartphone defaults 'shortsighted' supports the statement.",
+        "NO — the writer argues paper guides should be banned immediately.",
+        "NOT GIVEN — the writer does not mention older visitors.",
+        "NO — the writer believes screen glare is easily solved in galleries."
+      ],
+      "answer": "YES — calling smartphone defaults 'shortsighted' supports the statement.",
+      "explanation": "The writer explicitly calls treating smartphones as universal defaults 'shortsighted' because older visitors struggle with glare and small screens, matching 'overlooks accessibility barriers for some visitors'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Yes / No / Not Given (evaluative adjective paraphrase)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 03 'Y/N/NG (Yes/No/Not Given)' (PDF pp. 63–85); evaluative paraphrase matching reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Shortsighted' + 'struggle with glare and small screens' directly aligns with the statement."
+      }
+    },
+    {
+      "id": "hr-adv-u01-05",
+      "type": "mcq",
+      "prompt": "In a Yes / No / Not Given passage, a paragraph reads: 'Dr. Patel contends that nocturnal lighting disorients migrating songbirds.' The writer neither endorses nor challenges Dr. Patel's view. How should you evaluate the statement: 'The writer is convinced that artificial night lighting harms songbird migration'?",
+      "options": [
+        "NOT GIVEN, because Dr. Patel's view is reported without the writer adopting it as their own.",
+        "YES, because any cited expert's claim automatically counts as the writer's belief.",
+        "NO, because the writer uses the neutral verb 'contends' instead of 'proves'.",
+        "YES, provided the word 'songbirds' appears in the same paragraph."
+      ],
+      "answer": "NOT GIVEN, because Dr. Patel's view is reported without the writer adopting it as their own.",
+      "explanation": "Neutral reporting of a third party's view ('Dr. Patel contends...') without endorsement or rebuttal does not establish the writer's own stance, so 'the writer is convinced' is NOT GIVEN.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Yes / No / Not Given (methodology check)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 03 'Y/N/NG (Yes/No/Not Given)' (PDF pp. 63–85); third-party attribution rule reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Y/N/NG attribution rules."
+        },
+        "explanation": "Third-party attribution without writer endorsement leaves the writer's own view unstated."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Chapter 03 'Y/N/NG (Yes/No/Not Given)' (PDF pp. 63–85). Strategy for authorial stance, attribution markers, hedging, and NO vs. NOT GIVEN boundaries used as pedagogical reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

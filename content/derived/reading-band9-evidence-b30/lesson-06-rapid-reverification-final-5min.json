@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-b9e-30-06",
+  "title": "Reading: Rapid Re-Verification in the Final 5 Minutes",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Triage and rapid evidence re-verification of flagged uncertain items during the final 5 minutes of IELTS Reading",
+  "objectives": [
+    "Prioritize high-ROI flagged items (TFNG/YNNG and exact-word completion) over low-ROI full-paragraph re-reads in the final 5 minutes.",
+    "Run a 30-second 'anchor + polarity + word-limit' audit on uncertain answers instead of second-guessing without textual evidence.",
+    "Eliminate mechanical transfer errors: spelling, singular/plural agreement, word-count violations, and blank items."
+  ],
+  "concepts": [
+    {
+      "name": "High-ROI vs. low-ROI triage in minutes 55–60",
+      "explanation": "With only 5 minutes left across 40 questions, re-reading an entire Passage 3 paragraph from scratch rarely pays off. Instead, target flagged items with localized evidence: (1) TFNG/YNNG items where you hesitated between FALSE and NOT GIVEN, and (2) completion gaps where you already know the paragraph.",
+      "examples": [
+        "Flagged Q34 (YNNG): Re-check only the exact sentence containing the anchor noun and its adjacent sentence for 'yet/however/only', rather than re-reading all of Section D."
+      ]
+    },
+    {
+      "name": "The 3-point evidence audit (Anchor, Polarity, Boundary)",
+      "explanation": "Never change an initial answer on a hunch. Change it only if your 30-second audit uncovers a concrete mismatch: (1) wrong anchor sentence, (2) missed negation/quantifier/reporting verb (polarity), or (3) a word-limit/plurality/boundary-preposition error.",
+      "examples": [
+        "Audit catches 'effect' written for 'effects' when the stem reads 'several ___' -> Fix plural '-s' immediately."
+      ]
+    },
+    {
+      "name": "Zero-blank and transfer-hygiene sweep",
+      "explanation": "Because IELTS Reading carries no penalty for wrong answers, leaving a question blank is a guaranteed loss. Reserve the final 60 seconds to confirm all 40 slots are filled, Matching letters (A–G, i–viii) match the requested format, and completion words match passage spelling.",
+      "examples": [
+        "Check that Heading items use Roman numerals (i, ii, iii) if requested, and no completion answer exceeds the stated word limit."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify which question types yield the fastest verification return when only 5 minutes remain."},
+    {"type": "teach", "minutes": 6, "instruction": "Learn the 30-second Anchor-Polarity-Boundary audit to decide when to keep vs. revise a flagged answer."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice spotting mechanical errors (plurality, spelling, word limit, blank slots) in simulated answer sheets."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing final-5-minute triage and rapid re-verification."},
+    {"type": "review", "minutes": 3, "instruction": "Commit to a fixed final-60-second rule: zero blanks and verified word limits before time is called."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-b9e-30-06-01",
+      "type": "mcq",
+      "prompt": "You have 4 minutes left in the Reading test and three flagged items: (A) a Matching Information item in Passage 3 whose paragraph you haven't found yet, (B) a TFNG item in Passage 2 where you marked the exact sentence and hesitated between FALSE and NOT GIVEN, and (C) a summary-completion gap where you wrote a two-word phrase but aren't sure of the word limit. Which order maximizes expected score?",
+      "options": [
+        "Check C (word limit), then B (localized TFNG sentence), then attempt/guess A last.",
+        "Spend all 4 minutes re-reading Passage 3 from top to bottom for A.",
+        "Leave A blank so you have more time to double-check answers you already feel sure about.",
+        "Change B from NOT GIVEN to TRUE based on general knowledge, then skip C."
+      ],
+      "answer": "Check C (word limit), then B (localized TFNG sentence), then attempt/guess A last.",
+      "explanation": "C takes 10 seconds to verify and prevents an automatic 0 on a known answer. B has a pre-located sentence and takes ~45 seconds. A requires scanning an entire passage, so it belongs last—and must still be filled rather than left blank.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · final-5-minute triage priority",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Time-management and final-review triage strategies reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against expected-value test triage."
+        },
+        "explanation": "Fastest deterministic fixes (word limit, localized TFNG) precede open-ended passage scans."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-06-02",
+      "type": "mcq",
+      "prompt": "During a final-5-minute audit, you see you wrote 'coastal erosion' for a gap under the instruction 'ONE WORD ONLY'. The passage reads: 'Wave barriers slowed coastal erosion along the harbor.' The prompt reads: 'Wave barriers reduced ___ near the harbor.' What is the fastest valid fix?",
+      "options": [
+        "Replace 'coastal erosion' with 'erosion', which fits both the grammar and the ONE WORD ONLY limit.",
+        "Replace 'coastal erosion' with 'coastal', since it comes first in the phrase.",
+        "Keep 'coastal erosion' because both words appear together in the passage.",
+        "Write 'erosions' to make it sound more general."
+      ],
+      "answer": "Replace 'coastal erosion' with 'erosion', which fits both the grammar and the ONE WORD ONLY limit.",
+      "explanation": "'Coastal erosion' violates ONE WORD ONLY and scores 0. The head noun 'erosion' fits 'reduced ___' grammatically and matches the passage verbatim.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · rapid word-limit repair",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Word-limit compliance and head-noun selection reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against ONE WORD ONLY head-noun rule."
+        },
+        "explanation": "Dropping the modifier 'coastal' preserves the exact head noun 'erosion' within the 1-word limit."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-06-03",
+      "type": "mcq",
+      "prompt": "On a flagged YNNG item, you initially chose YES, but during your 30-second audit you re-read the anchor sentence: 'Biographer T. Sato asserts that the composer destroyed his early drafts out of financial desperation, a motive that surviving letters neither confirm nor refute.' Why should you change YES to NOT GIVEN?",
+      "options": [
+        "The writer explicitly states surviving letters 'neither confirm nor refute' Sato's asserted motive, so the writer does not endorse it as fact.",
+        "The word 'asserts' always means a statement is factually false, so it should be NO.",
+        "You should never change an initial YES answer during the final 5 minutes.",
+        "The phrase 'surviving letters' proves the composer never had financial trouble."
+      ],
+      "answer": "The writer explicitly states surviving letters 'neither confirm nor refute' Sato's asserted motive, so the writer does not endorse it as fact.",
+      "explanation": "This is a concrete polarity/attribution catch: Sato asserts the motive, and the writer explicitly notes the evidence neither confirms nor refutes it. That concrete textual discovery justifies switching from YES to NOT GIVEN.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · evidence-based answer revision",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG attribution and unverified-motive audit reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against YNNG attribution audit."
+        },
+        "explanation": "'Neither confirm nor refute' directly signals NOT GIVEN rather than YES."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-06-04",
+      "type": "mcq",
+      "prompt": "With 60 seconds remaining, you audit a summary completion where you wrote 'subsidy' for the sentence: 'Farmers relied on government ___ to adopt drip irrigation.' The passage reads: 'Smallholders depended on state subsidies before purchasing drip-irrigation lines.' Which detail makes 'subsidy' risky, and what is the fix?",
+      "options": [
+        "Grammatical number: 'government ___' without 'a' requires the plural 'subsidies' from the passage.",
+        "Spelling: 'subsidy' should be changed to 'subsidise' to match British English.",
+        "Meaning: 'state' and 'government' are incompatible, so write 'lines' instead.",
+        "No change is needed because singular and plural nouns are interchangeable in IELTS."
+      ],
+      "answer": "Grammatical number: 'government ___' without 'a' requires the plural 'subsidies' from the passage.",
+      "explanation": "Countable singular nouns require a determiner ('a government subsidy'). Without 'a', the sentence requires the plural 'subsidies', which also matches the passage verbatim.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · singular/plural boundary check",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Grammar and plurality checks in summary completion reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against countable-noun agreement."
+        },
+        "explanation": "Omitting an indefinite article before a countable noun requires the plural 'subsidies'."
+      }
+    },
+    {
+      "id": "rdg-b9e-30-06-05",
+      "type": "mcq",
+      "prompt": "In the final 30 seconds, you discover two unanswered TFNG questions (Q25 and Q26) in Passage 2 and have no time to re-read the passage. What is the optimal action under IELTS scoring rules?",
+      "options": [
+        "Enter your best-guess TFNG answers for both Q25 and Q26 immediately, because there is no negative marking for wrong answers.",
+        "Leave both blank so you do not risk lowering your accuracy percentage.",
+        "Write 'TRUE/FALSE' in each box so one of them is counted.",
+        "Leave Q25 blank and copy your Q24 answer into Q26 only if it was TRUE."
+      ],
+      "answer": "Enter your best-guess TFNG answers for both Q25 and Q26 immediately, because there is no negative marking for wrong answers.",
+      "explanation": "IELTS Reading scores only total correct answers (0–40) with zero penalty for incorrect guesses. Entering a valid single choice gives a 1-in-3 chance per item, whereas blanks or double-answers ('TRUE/FALSE') guarantee 0.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · zero-blank final-30-second rule",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "IELTS Reading scoring and zero-blank completion rule reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against IELTS Reading scoring rules."
+        },
+        "explanation": "No penalty applies to wrong answers, so every blank must be filled with one valid option."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Final-review triage and zero-blank scoring strategies used as pedagogical reference only. All excerpts, MCQs, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Rapid word-limit and grammatical verification techniques used as pedagogical reference only. All excerpts, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

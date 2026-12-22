@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-crt-38-06",
+  "title": "Reading: Exact-Word Short-Answer Extraction with Article & Hyphen Checks",
+  "level": "IELTS Academic 8.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Extracting exact-word short answers under strict word-limit rules, handling articles, hyphenated compounds, and plural endings accurately",
+  "objectives": [
+    "Apply IELTS word-limit counting rules accurately, especially for hyphenated compounds (1 word) and numbers.",
+    "Preserve exact passage morphology (singular/plural, verb form, spelling) without paraphrasing when the rubric says 'FROM THE PASSAGE'.",
+    "Trim unnecessary articles ('a', 'an', 'the') when a strict word limit (e.g., 'NO MORE THAN TWO WORDS') would otherwise be exceeded."
+  ],
+  "concepts": [
+    {
+      "name": "Exact-copy rule: no paraphrasing allowed",
+      "explanation": "When instructions state 'Choose NO MORE THAN TWO WORDS FROM THE PASSAGE', every word in your answer must appear verbatim in the text. Changing 'coastal erosion' to 'shoreline erosion' or 'batteries' to 'battery' forfeits the mark.",
+      "examples": [
+        "Text: 'heat-resistant tiles' -> Prompt: 'NO MORE THAN TWO WORDS' -> Answer: 'heat-resistant tiles' (2 words, exact copy; 'heat-resistant' counts as 1 hyphenated word)."
+      ]
+    },
+    {
+      "name": "Hyphenated compounds and numbers",
+      "explanation": "In IELTS Reading, hyphenated words ('long-term', 'well-preserved', 'carbon-neutral') count as ONE word, and written numerals ('24', '1998') count as ONE number. Dropping a hyphenated modifier to stay under a limit often breaks the answer's meaning.",
+      "examples": [
+        "'state-of-the-art sensors' = 2 words ('state-of-the-art' + 'sensors'). Fits 'NO MORE THAN TWO WORDS'."
+      ]
+    },
+    {
+      "name": "Article trimming under tight word limits",
+      "explanation": "Short-answer questions ('What did the team use to seal the chamber?') accept noun phrases without leading articles ('a', 'an', 'the'). If including 'the' pushes a 2-word noun phrase to 3 words under a TWO WORDS limit, omit the article—never omit the modifying adjective.",
+      "examples": [
+        "Text: 'used a synthetic resin' -> Limit: 'NO MORE THAN TWO WORDS' -> Write 'synthetic resin' (2 words), NOT 'a synthetic' or 'a synthetic resin' (3 words)."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "State how many words 'low-emission vehicles' and 'the solar panel' count as under IELTS word-count rules."
+    },
+    {
+      "type": "teach",
+      "minutes": 6,
+      "instruction": "Review why dropping 'a/the' preserves meaning while dropping a core adjective or changing singular/plural loses the mark."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Extract exact answers from three mini-excerpts under 'ONE WORD ONLY' and 'NO MORE THAN TWO WORDS' limits."
+    },
+    {
+      "type": "independent",
+      "minutes": 8,
+      "instruction": "Complete the five original Band 9 MCQs testing exact-word extraction, article trimming, and hyphenated-word counting."
+    },
+    {
+      "type": "review",
+      "minutes": 3,
+      "instruction": "Double-check spelling, plural '-s', and word count against the rubric before finalizing."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rdg-crt-38-06-01",
+      "type": "mcq",
+      "prompt": "Rubric: 'NO MORE THAN TWO WORDS FROM THE PASSAGE.' Excerpt: 'To prevent glare during midnight observations, astronomers coated the secondary mirror with a matte-black polymer.' Question: 'What substance was applied to the secondary mirror?' Which answer is valid and exact?",
+      "options": [
+        "matte-black polymer",
+        "a matte-black polymer",
+        "black polymer",
+        "matte-black coatings"
+      ],
+      "answer": "matte-black polymer",
+      "explanation": "'matte-black' is 1 hyphenated word, so 'matte-black polymer' is 2 words, exact from the text, and trims the unneeded article 'a' (which would make 3 words).",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer hyphen & article check",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Short-answer word-limit and hyphenation rules reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against IELTS word-count rules."
+        },
+        "explanation": "'matte-black polymer' = 2 words, verbatim, with leading 'a' omitted."
+      }
+    },
+    {
+      "id": "rdg-crt-38-06-02",
+      "type": "mcq",
+      "prompt": "Rubric: 'ONE WORD ONLY FROM THE PASSAGE.' Excerpt: 'Although the archive originally stored film reels in cardboard boxes, humidity warped the edges until curators transferred them into aluminum canisters.' Question: 'What damaged the edges of the film reels?' Which answer is valid?",
+      "options": [
+        "humidity",
+        "cardboard",
+        "water",
+        "canisters"
+      ],
+      "answer": "humidity",
+      "explanation": "'humidity warped the edges' directly identifies 'humidity' as the damaging agent, in 1 verbatim word.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer exact-word extraction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Short-answer scanning and exact-word rules reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against excerpt text."
+        },
+        "explanation": "'humidity' is the exact 1-word cause; 'water' is a paraphrase not in the text."
+      }
+    },
+    {
+      "id": "rdg-crt-38-06-03",
+      "type": "mcq",
+      "prompt": "Rubric: 'NO MORE THAN TWO WORDS AND/OR A NUMBER FROM THE PASSAGE.' Excerpt: 'Excavations uncovered 14 clay-lined kilns dating to the late Bronze Age.' Question: 'How many clay-lined kilns did the excavations reveal?' Which answer strictly obeys the rubric?",
+      "options": [
+        "14",
+        "fourteen",
+        "14 clay-lined",
+        "the 14 kilns"
+      ],
+      "answer": "14",
+      "explanation": "The question asks 'How many...?', so the exact number '14' from the passage is required; 'fourteen' is not verbatim, and '14 clay-lined' is incomplete.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer number rule",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Number-vs-word exact extraction rules reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against numeric extraction rules."
+        },
+        "explanation": "Copy '14' verbatim rather than converting to 'fourteen'."
+      }
+    },
+    {
+      "id": "rdg-crt-38-06-04",
+      "type": "mcq",
+      "prompt": "Rubric: 'NO MORE THAN TWO WORDS FROM THE PASSAGE.' Excerpt: 'Before launching the submersible, technicians replaced the corroded copper gaskets with pressure-tested titanium rings.' Question: 'Which components were installed to replace the copper gaskets?' Which answer is correct?",
+      "options": [
+        "titanium rings",
+        "pressure-tested titanium rings",
+        "titanium ring",
+        "metal rings"
+      ],
+      "answer": "titanium rings",
+      "explanation": "'pressure-tested titanium rings' is 3 words (over the 2-word limit), 'titanium ring' alters plural morphology, and 'metal rings' paraphrases. 'titanium rings' is 2 exact words preserving the plural.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer word-limit & plural check",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Trimming modifiers to meet strict 2-word limits reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 2-word limit and plural preservation."
+        },
+        "explanation": "'titanium rings' fits the 2-word ceiling and preserves exact plural form."
+      }
+    },
+    {
+      "id": "rdg-crt-38-06-05",
+      "type": "mcq",
+      "prompt": "Rubric: 'NO MORE THAN THREE WORDS FROM THE PASSAGE.' Excerpt: 'The observatory relies on an ultra-low-noise cryogenic amplifier to detect faint radio bursts.' Question: 'What device detects the faint radio bursts?' Which answer is valid and most complete?",
+      "options": [
+        "ultra-low-noise cryogenic amplifier",
+        "an ultra-low-noise cryogenic amplifier",
+        "cryogenic amplifier",
+        "ultra low noise amplifier"
+      ],
+      "answer": "ultra-low-noise cryogenic amplifier",
+      "explanation": "'ultra-low-noise' is 1 hyphenated word, so 'ultra-low-noise cryogenic amplifier' is 3 words—exact, complete, and within the 3-word limit once 'an' is trimmed. Dropping the hyphens (Option D) violates exact-copy rules.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer multi-hyphen compound",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Multi-hyphenated compound counting and article omission reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against hyphenation and 3-word limit."
+        },
+        "explanation": "Multi-hyphenated 'ultra-low-noise' counts as 1 word, making the full 3-word phrase valid."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Short-answer extraction, hyphenation, and word-limit rules reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Exact-copy morphology and article trimming reference only. All excerpts, concepts, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-crt-38-02",
+  "title": "Reading: YNNG Nuance Traps — 'Imply' vs. 'Explicitly State' vs. 'Contradict'",
+  "level": "IELTS Academic 8.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Navigating Yes / No / Not Given questions where statements test authorial implication, unstated causal links, or subtle contradiction",
+  "objectives": [
+    "Separate logical implications supported by the author's tone and claims (YES) from plausible real-world inferences that lack textual warrant (NOT GIVEN).",
+    "Detect subtle contradictions (NO) created by scope shifts, reversed causality, or absolute qualifiers ('solely', 'invariably') against hedged claims.",
+    "Distinguish what a cited third party claims from what the passage author actually endorses in YES/NO/NOT GIVEN items."
+  ],
+  "concepts": [
+    {
+      "name": "Textual implication (YES) vs. speculative extrapolation (NOT GIVEN)",
+      "explanation": "In YES/NO/NOT GIVEN, 'YES' does not require identical wording; a statement is YES if it necessarily follows from what the author claims. However, if a statement introduces a new comparison, motive, or future consequence that is merely plausible—not entailed—it is NOT GIVEN.",
+      "examples": [
+        "Text: 'No other archipelago has recorded such rapid speciation.' -> Statement: 'Speciation in this archipelago is faster than elsewhere.' = YES (necessary entailment).",
+        "Text: 'Urban noise disrupts dawn choruses.' -> Statement: 'Urban birds therefore suffer higher predation.' = NOT GIVEN (plausible, but unstated causal link)."
+      ]
+    },
+    {
+      "name": "Qualifier and scope reversals (NO vs. NOT GIVEN)",
+      "explanation": "When a passage hedges ('often', 'in several trials', 'primarily') and the question asserts an absolute ('always', 'without exception', 'exclusively'), the question directly contradicts the author's qualified claim, making the answer NO—not NOT GIVEN.",
+      "examples": [
+        "Text: 'Early prototypes rarely survived sub-zero flights.' -> Statement: 'Early prototypes were incapable of operating below zero.' = NO ('rarely' means some did survive)."
+      ]
+    },
+    {
+      "name": "Author's view vs. reported view",
+      "explanation": "YES/NO/NOT GIVEN specifically asks whether the statement agrees with the views or claims of the writer. If the text reports that 'critics feared X' and the author neither endorses nor refutes X, the author's view on X's truth is NOT GIVEN.",
+      "examples": [
+        "Text: 'Economists predicted a sharp contraction, though the central bank remained silent.' -> Statement: 'The author believes a sharp contraction was inevitable.' = NOT GIVEN."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Define the operational difference between NO (contradicts the writer's claim) and NOT GIVEN (absent or unentailed)."
+    },
+    {
+      "type": "teach",
+      "minutes": 6,
+      "instruction": "Examine how absolute qualifiers ('solely', 'all', 'never') convert hedged passage statements into NO traps."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Test three sample claims against a short excerpt and label each as Entailed (YES), Contradicted (NO), or Unwarranted Leap (NOT GIVEN)."
+    },
+    {
+      "type": "independent",
+      "minutes": 8,
+      "instruction": "Complete the five original Band 9 MCQs targeting YNNG implication, contradiction, and attribution traps."
+    },
+    {
+      "type": "review",
+      "minutes": 3,
+      "instruction": "Check every NOT GIVEN choice to confirm you did not import outside knowledge to bridge a missing logical step."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "rdg-crt-38-02-01",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'While municipal bike-share schemes rarely eliminate peak-hour congestion on their own, cities that paired them with dedicated curb lanes saw measurable drops in short car journeys.' Statement: 'Bike-share schemes by themselves are sufficient to solve rush-hour traffic congestion.' How should this statement be classified?",
+      "options": [
+        "NO — it directly contradicts the writer's claim that they 'rarely eliminate' congestion on their own.",
+        "YES — it paraphrases the measurable drops in short car journeys.",
+        "NOT GIVEN — the writer does not mention rush-hour traffic.",
+        "YES — 'rarely' implies that bike-share schemes usually succeed."
+      ],
+      "answer": "NO — it directly contradicts the writer's claim that they 'rarely eliminate' congestion on their own.",
+      "explanation": "'By themselves are sufficient' directly opposes 'rarely eliminate peak-hour congestion on their own', making the statement NO.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG qualifier contradiction",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG contradiction and qualifier-reversal strategy reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against YNNG rules."
+        },
+        "explanation": "'Sufficient on their own' contradicts 'rarely eliminate ... on their own'."
+      }
+    },
+    {
+      "id": "rdg-crt-38-02-02",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'The archive's curator insists that digitizing fragile parchment is our only safeguard against permanent loss, yet the process itself exposes manuscripts to intense light that accelerates ink fading.' Statement: 'The writer believes digitization carries a physical risk to the manuscripts it aims to preserve.' How should this statement be classified?",
+      "options": [
+        "YES — the writer explicitly states that digitization exposes manuscripts to light that speeds up ink fading.",
+        "NO — the curator states digitization is a safeguard against loss.",
+        "NOT GIVEN — the writer does not say whether ink fading is permanent.",
+        "NO — the writer opposes all forms of manuscript preservation."
+      ],
+      "answer": "YES — the writer explicitly states that digitization exposes manuscripts to light that speeds up ink fading.",
+      "explanation": "Even though the curator praises digitization, the writer's own clause ('yet the process itself...') states that it accelerates ink fading—a physical risk.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG writer view vs. cited view",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Distinguishing writer's stance from quoted speakers reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against YNNG attribution rules."
+        },
+        "explanation": "The 'yet' clause expresses the writer's own counter-observation about physical damage."
+      }
+    },
+    {
+      "id": "rdg-crt-38-02-03",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Although desalination plants now supply nearly half of the coastal province's drinking water, their energy demand remains three times higher than that of treated river water.' Statement: 'Residents in the coastal province pay more for desalinated water than for river water.' How should this statement be classified?",
+      "options": [
+        "NOT GIVEN — higher energy demand is stated, but consumer pricing is never mentioned.",
+        "YES — three times the energy demand necessarily implies higher retail water bills.",
+        "NO — the province supplies half its water from rivers, keeping prices equal.",
+        "YES — desalination is explicitly described as expensive for residents."
+      ],
+      "answer": "NOT GIVEN — higher energy demand is stated, but consumer pricing is never mentioned.",
+      "explanation": "Higher energy cost might be subsidized by the state; without a statement about retail pricing or resident payments, inferring higher consumer bills is an unwarranted leap (NOT GIVEN).",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG unstated consequence",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG plausible-inference trap reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against textual entailment."
+        },
+        "explanation": "Energy demand does not logically entail what residents are charged."
+      }
+    },
+    {
+      "id": "rdg-crt-38-02-04",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'Not until the 1970s did linguists recognize that Nicaraguan Sign Language had emerged spontaneously among deaf children rather than being borrowed from Spanish.' Statement: 'Before the 1970s, linguists already understood the spontaneous origins of Nicaraguan Sign Language.' How should this statement be classified?",
+      "options": [
+        "NO — 'Not until the 1970s' means recognition did not happen prior to that decade.",
+        "NOT GIVEN — the excerpt does not say what linguists believed before the 1970s.",
+        "YES — linguists recognized its origins in the 1970s.",
+        "NOT GIVEN — Spanish sign language is not compared with Nicaraguan Sign Language."
+      ],
+      "answer": "NO — 'Not until the 1970s' means recognition did not happen prior to that decade.",
+      "explanation": "Inverted negative time structures ('Not until X did Y') entail that Y did not occur before X, so claiming it was 'already understood' before the 1970s is NO.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG negative inversion",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Grammar-driven YNNG traps (negative inversion) reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against negative inversion semantics."
+        },
+        "explanation": "'Not until the 1970s did linguists recognize' directly contradicts 'Before the 1970s, linguists already understood'."
+      }
+    },
+    {
+      "id": "rdg-crt-38-02-05",
+      "type": "mcq",
+      "prompt": "Passage excerpt: 'The committee's report stopped short of blaming the bridge failure on contractor negligence, noting instead that inspection guidelines had not been updated since 1968.' Statement: 'The committee's report implied that outdated inspection standards played a role in the bridge failure.' How should this statement be classified?",
+      "options": [
+        "YES — by declining to blame negligence and pointing 'instead' to un-updated 1968 guidelines, the report implies those standards contributed.",
+        "NO — the report explicitly cleared inspection guidelines of any responsibility.",
+        "NOT GIVEN — the excerpt only mentions contractor negligence, not bridge standards.",
+        "NO — 'stopped short of' means the report blamed contractor negligence completely."
+      ],
+      "answer": "YES — by declining to blame negligence and pointing 'instead' to un-updated 1968 guidelines, the report implies those standards contributed.",
+      "explanation": "The contrast 'stopped short of blaming X, noting instead Y' is an unmistakable textual implication that Y was a contributing factor.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG 'stopped short of' implication",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG implicit vs. explicit meaning reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against contrastive implication."
+        },
+        "explanation": "'Noting instead' redirects causal implication toward the outdated 1968 guidelines."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=YNNG implication vs. contradiction and scope traps reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Writer's view vs. reported claims reference only. All passages, concepts, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

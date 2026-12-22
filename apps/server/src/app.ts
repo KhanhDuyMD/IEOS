@@ -55,6 +55,7 @@ import { getProgressReport } from './progress-report-service';
 import { getContentHealth } from './content-health-service';
 import { getDueQueue, getSpeakingEvidence, getTutorJobCenter, reviseSpeakingEvidence } from './learning-features-service';
 import { getAgentRunAggregates, getAgentRunDetail, listAgentRuns, agentRunFilterSchema, agentRunListQuerySchema } from './agent-run-service';
+import { buildRemediationPlan, remediationRequestSchema } from './remediation-agent-service';
 import { getMockAnalytics } from './mock-analytics-service';
 import { alignShadowingTranscript, isShadowingAlignmentTooLarge, SHADOWING_ALIGNMENT_MAX_RAW_TEXT_LENGTH, SHADOWING_ALIGNMENT_TOO_LARGE_CODE, ShadowingAlignmentTooLargeError } from './shadowing-alignment';
 import { createMemoryItem, deleteMemoryItem, getMemoryItem, listMemoryItems, searchMemoryItems, updateMemoryItem } from './learner-memory-service';
@@ -207,6 +208,21 @@ export function createApp(prisma: PrismaClient): express.Express {
     const run = await getAgentRunDetail(prisma, config.learnerId, req.params.id);
     if (!run) return res.status(404).json({ error: { code: 'AGENT_RUN_NOT_FOUND', message: 'Agent run not found.' } });
     res.json(run);
+  });
+
+  app.post('/api/v1/agent/remediate', async (req, res) => {
+    const input = remediationRequestSchema.parse(req.body ?? {});
+    await ensureLocalData(prisma);
+    res.json(await buildRemediationPlan(prisma, input));
+  });
+
+  app.get('/api/v1/agent/runs/summary', async (_req, res) => {
+    await ensureLocalData(prisma);
+    const [aggregates, recentRuns] = await Promise.all([
+      getAgentRunAggregates(prisma, config.learnerId),
+      listAgentRuns(prisma, config.learnerId, { page: 1, pageSize: 10 }),
+    ]);
+    res.json({ aggregates, recentRuns });
   });
 
   app.get('/api/v1/profile', async (_req, res) => {

@@ -1,0 +1,2642 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-13-test-3",
+  "title": "IELTS Compass Academic Mock 49 (Cambridge 13 Test 3, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-4636840dbbc021d4",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 13/13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "bytes": 22152599,
+      "catalogSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": 140
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-129e38040c36ca74",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test3/IELTS13-Tests1-4CD2Track_01.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test3\\IELTS13-Tests1-4CD2Track_01.mp3",
+        "sha256": "b910b464c306f4984a3360f68ee671949828f04a1278f987c767db042cadcc0c",
+        "bytes": 6581260
+      },
+      "2": {
+        "sourceId": "src-0258770f5968a388",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test3/IELTS13-Tests1-4CD2Track_02.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test3\\IELTS13-Tests1-4CD2Track_02.mp3",
+        "sha256": "da1518b6ca3bb1846693e0d38283d053dbd174aa6b07a28f7fb764d6c71a1d04",
+        "bytes": 4570861
+      },
+      "3": {
+        "sourceId": "src-2c271ab77d1dca8e",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test3/IELTS13-Tests1-4CD2Track_03.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test3\\IELTS13-Tests1-4CD2Track_03.mp3",
+        "sha256": "d899b6f94f9765dd4104e71cd280517ed8bea360c0ccf34273a6ce1bdd83f62e",
+        "bytes": 4776502
+      },
+      "4": {
+        "sourceId": "src-bc6b44f964018d5a",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test3/IELTS13-Tests1-4CD2Track_04.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test3\\IELTS13-Tests1-4CD2Track_04.mp3",
+        "sha256": "712360143296aa43d91e43e02fda7ff61b9e6f379ebc36b77b18d0b7ddd5b285",
+        "bytes": 4789022
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-4636840dbbc021d4",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+    "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+    "listeningLocator": "pdf-page=120;test=3;skill=LISTENING",
+    "readingLocator": "pdf-page=121;test=3;skill=READING"
+  },
+  "audio": {
+    "src-129e38040c36ca74": {
+      "sourceId": "src-129e38040c36ca74",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test3\\IELTS13-Tests1-4CD2Track_01.mp3",
+      "sha256": "b910b464c306f4984a3360f68ee671949828f04a1278f987c767db042cadcc0c",
+      "bytes": 6581260
+    },
+    "src-0258770f5968a388": {
+      "sourceId": "src-0258770f5968a388",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test3\\IELTS13-Tests1-4CD2Track_02.mp3",
+      "sha256": "da1518b6ca3bb1846693e0d38283d053dbd174aa6b07a28f7fb764d6c71a1d04",
+      "bytes": 4570861
+    },
+    "src-2c271ab77d1dca8e": {
+      "sourceId": "src-2c271ab77d1dca8e",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test3\\IELTS13-Tests1-4CD2Track_03.mp3",
+      "sha256": "d899b6f94f9765dd4104e71cd280517ed8bea360c0ccf34273a6ce1bdd83f62e",
+      "bytes": 4776502
+    },
+    "src-bc6b44f964018d5a": {
+      "sourceId": "src-bc6b44f964018d5a",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test3\\IELTS13-Tests1-4CD2Track_04.mp3",
+      "sha256": "712360143296aa43d91e43e02fda7ff61b9e6f379ebc36b77b18d0b7ddd5b285",
+      "bytes": 4789022
+    }
+  },
+  "passages": {
+    "pdf-pages=59-62;test=3;reading-passage=1": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "locator": "pdf-pages=59-62;test=3;reading-passage=1"
+    },
+    "pdf-pages=63-66;test=3;reading-passage=2": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "locator": "pdf-pages=63-66;test=3;reading-passage=2"
+    },
+    "pdf-pages=67-71;test=3;reading-passage=3": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "locator": "pdf-pages=67-71;test=3;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=53;test=3;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-129e38040c36ca74",
+      "audioSourceId": "src-129e38040c36ca74",
+      "audioLocator": "file=IELTS13-Tests1-4CD2Track_01.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 850",
+          "answer": "850",
+          "answerKeyText": "850",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 1. Moving to Banford City | Accommodation: Average rent £ ______ a month"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=2",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "2 bike / bicycle",
+          "answer": [
+            "bike",
+            "bicycle"
+          ],
+          "answerKeyText": "bike / bicycle",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 2. Moving to Banford City | Transport: Linda travels to work by ______"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 parking",
+          "answer": "parking",
+          "answerKeyText": "parking",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 3. Moving to Banford City | Transport: Limited ______ in city centre"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=4",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "4 30 / thirty",
+          "answer": [
+            "30",
+            "thirty"
+          ],
+          "answerKeyText": "30 / thirty",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 4. Moving to Banford City | Transport: Trains to London every ______ minutes"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=5",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "5 weekend / weekends",
+          "answer": [
+            "weekend",
+            "weekends"
+          ],
+          "answerKeyText": "weekend / weekends",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 5. Moving to Banford City | Transport: Poor train service at ______"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 cinema",
+          "answer": "cinema",
+          "answerKeyText": "cinema",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 6. Moving to Banford City | Advantages of living in Banford: New ______ opened recently"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 hospital",
+          "answer": "hospital",
+          "answerKeyText": "hospital",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 7. Moving to Banford City | Advantages of living in Banford: ______ has excellent reputation"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 dentist",
+          "answer": "dentist",
+          "answerKeyText": "dentist",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 8. Moving to Banford City | Advantages of living in Banford: Good ______ on Bridge Street"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 Thursday",
+          "answer": "Thursday",
+          "answerKeyText": "Thursday",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 9. Moving to Banford City | Meet Linda: Meet Linda on ______ after 5.30 pm"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=10",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "10 café / cafe",
+          "answer": [
+            "café",
+            "cafe"
+          ],
+          "answerKeyText": "café / cafe",
+          "audioRef": "src-129e38040c36ca74",
+          "audioSourceId": "src-129e38040c36ca74",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=53;test=3;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 3\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nMoving to Banford City\nQuestion 10. Moving to Banford City | Meet Linda: In the ______ opposite the station"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=54;test=3;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-0258770f5968a388",
+      "audioSourceId": "src-0258770f5968a388",
+      "audioLocator": "file=IELTS13-Tests1-4CD2Track_02.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nWhat advantage does the speaker mention for each of the following physical activities? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nAdvantages\nA. not dependent on season\nB. enjoyable\nC. low risk of injury\nD. fitness level unimportant\nE. sociable\nF. fast results\nG. motivating\n\nQuestion 11. Physical activity: using a gym"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nWhat advantage does the speaker mention for each of the following physical activities? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nAdvantages\nA. not dependent on season\nB. enjoyable\nC. low risk of injury\nD. fitness level unimportant\nE. sociable\nF. fast results\nG. motivating\n\nQuestion 12. Physical activity: running"
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nWhat advantage does the speaker mention for each of the following physical activities? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nAdvantages\nA. not dependent on season\nB. enjoyable\nC. low risk of injury\nD. fitness level unimportant\nE. sociable\nF. fast results\nG. motivating\n\nQuestion 13. Physical activity: swimming"
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nWhat advantage does the speaker mention for each of the following physical activities? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nAdvantages\nA. not dependent on season\nB. enjoyable\nC. low risk of injury\nD. fitness level unimportant\nE. sociable\nF. fast results\nG. motivating\n\nQuestion 14. Physical activity: cycling"
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nWhat advantage does the speaker mention for each of the following physical activities? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nAdvantages\nA. not dependent on season\nB. enjoyable\nC. low risk of injury\nD. fitness level unimportant\nE. sociable\nF. fast results\nG. motivating\n\nQuestion 15. Physical activity: doing yoga"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=54;test=3;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nWhat advantage does the speaker mention for each of the following physical activities? Choose SIX answers from the box and write the correct letter, A–G, next to Questions 11–16.\n\nAdvantages\nA. not dependent on season\nB. enjoyable\nC. low risk of injury\nD. fitness level unimportant\nE. sociable\nF. fast results\nG. motivating\n\nQuestion 16. Physical activity: training with a personal trainer"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=17-18",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "17&18 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L17",
+              "L18"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=120;test=3;skill=LISTENING;questions=17-18"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=17-18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nChoose TWO letters, A–E.\n\nPhysical activities\nFor which TWO reasons does the speaker say people give up going to the gym?\nA. lack of time\nB. loss of confidence\nC. too much effort required\nD. high costs\nE. feeling less successful than others\n\nQuestion 17 (First selection of Questions 17–18; either order accepted)."
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=17-18",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "17&18 IN EITHER ORDER: B, C",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "C"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L17",
+              "L18"
+            ],
+            "answers": [
+              "B",
+              "C"
+            ],
+            "sourceLocator": "pdf-page=120;test=3;skill=LISTENING;questions=17-18"
+          },
+          "answerKeyText": "B, C",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=17-18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nChoose TWO letters, A–E.\n\nPhysical activities\nFor which TWO reasons does the speaker say people give up going to the gym?\nA. lack of time\nB. loss of confidence\nC. too much effort required\nD. high costs\nE. feeling less successful than others\n\nQuestion 18 (Second selection of Questions 17–18; either order accepted)."
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=120;test=3;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nChoose TWO letters, A–E.\n\nPhysical activities\nWhich TWO pieces of advice does the speaker give for setting goals?\nA. write goals down\nB. have achievable aims\nC. set a time limit\nD. give yourself rewards\nE. challenge yourself\n\nQuestion 19 (First selection of Questions 19–20; either order accepted)."
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=120;test=3;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-0258770f5968a388",
+          "audioSourceId": "src-0258770f5968a388",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=55;test=3;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 3\n\nChoose TWO letters, A–E.\n\nPhysical activities\nWhich TWO pieces of advice does the speaker give for setting goals?\nA. write goals down\nB. have achievable aims\nC. set a time limit\nD. give yourself rewards\nE. challenge yourself\n\nQuestion 20 (Second selection of Questions 19–20; either order accepted)."
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=56;test=3;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-2c271ab77d1dca8e",
+      "audioSourceId": "src-2c271ab77d1dca8e",
+      "audioLocator": "file=IELTS13-Tests1-4CD2Track_03.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nProject on using natural dyes to colour fabrics\nQuestion 21. What first inspired Jim to choose this project?\nA. textiles displayed in an exhibition\nB. a book about a botanic garden\nC. carpets he saw on holiday"
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nProject on using natural dyes to colour fabrics\nQuestion 22. Jim eventually decided to do a practical investigation which involved\nA. using a range of dyes with different fibres.\nB. applying different dyes to one type of fibre.\nC. testing one dye and a range of fibres."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nProject on using natural dyes to colour fabrics\nQuestion 23. When doing his experiments, Jim was surprised by\nA. how much natural material was needed to make the dye.\nB. the fact that dyes were widely available on the internet.\nC. the time that he had to leave the fabric in the dye."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=56;test=3;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nChoose the correct letter, A, B or C.\n\nProject on using natural dyes to colour fabrics\nQuestion 24. What problem did Jim have with using tartrazine as a fabric dye?\nA. It caused a slight allergic reaction.\nB. It was not a permanent dye on cotton.\nC. It was ineffective when used on nylon."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nWhat problem is identified with each of the following natural dyes? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nProblems\nA. It is expensive.\nB. The colour is too strong.\nC. The colour is not long-lasting.\nD. It is very poisonous.\nE. It can damage the fabric.\nF. The colour may be unexpected.\nG. It is unsuitable for some fabrics.\nH. It is not generally available.\n\nQuestion 25. Natural dye: turmeric"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nWhat problem is identified with each of the following natural dyes? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nProblems\nA. It is expensive.\nB. The colour is too strong.\nC. The colour is not long-lasting.\nD. It is very poisonous.\nE. It can damage the fabric.\nF. The colour may be unexpected.\nG. It is unsuitable for some fabrics.\nH. It is not generally available.\n\nQuestion 26. Natural dye: beetroot"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nWhat problem is identified with each of the following natural dyes? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nProblems\nA. It is expensive.\nB. The colour is too strong.\nC. The colour is not long-lasting.\nD. It is very poisonous.\nE. It can damage the fabric.\nF. The colour may be unexpected.\nG. It is unsuitable for some fabrics.\nH. It is not generally available.\n\nQuestion 27. Natural dye: Tyrian purple"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nWhat problem is identified with each of the following natural dyes? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nProblems\nA. It is expensive.\nB. The colour is too strong.\nC. The colour is not long-lasting.\nD. It is very poisonous.\nE. It can damage the fabric.\nF. The colour may be unexpected.\nG. It is unsuitable for some fabrics.\nH. It is not generally available.\n\nQuestion 28. Natural dye: logwood"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nWhat problem is identified with each of the following natural dyes? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nProblems\nA. It is expensive.\nB. The colour is too strong.\nC. The colour is not long-lasting.\nD. It is very poisonous.\nE. It can damage the fabric.\nF. The colour may be unexpected.\nG. It is unsuitable for some fabrics.\nH. It is not generally available.\n\nQuestion 29. Natural dye: cochineal"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "audioRef": "src-2c271ab77d1dca8e",
+          "audioSourceId": "src-2c271ab77d1dca8e",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=57;test=3;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 3\n\nWhat problem is identified with each of the following natural dyes? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 25–30.\n\nProblems\nA. It is expensive.\nB. The colour is too strong.\nC. The colour is not long-lasting.\nD. It is very poisonous.\nE. It can damage the fabric.\nF. The colour may be unexpected.\nG. It is unsuitable for some fabrics.\nH. It is not generally available.\n\nQuestion 30. Natural dye: metal oxide"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=58;test=3;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-bc6b44f964018d5a",
+      "audioSourceId": "src-bc6b44f964018d5a",
+      "audioLocator": "file=IELTS13-Tests1-4CD2Track_04.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=31",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "31 tongue / tongues",
+          "answer": [
+            "tongue",
+            "tongues"
+          ],
+          "answerKeyText": "tongue / tongues",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 31. Description: They are brown, but recognisable by their blue ______"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 plants",
+          "answer": "plants",
+          "answerKeyText": "plants",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 32. Description: Their diet consists mainly of ______"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 snakes",
+          "answer": "snakes",
+          "answerKeyText": "snakes",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 33. Description: Their main predators are large birds and ______"
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 sky",
+          "answer": "sky",
+          "answerKeyText": "sky",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 34. Navigation study: One study found that lizards can use the ______ to help them navigate"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=35",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "35 partner / partners",
+          "answer": [
+            "partner",
+            "partners"
+          ],
+          "answerKeyText": "partner / partners",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 35. Observations in the wild: Observations show that these lizards keep the same ______ for several years"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 contact",
+          "answer": "contact",
+          "answerKeyText": "contact",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 36. Observations in the wild: Possible reasons — to improve the survival of their young (but little ______ has been noted between parents and children)"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 protection",
+          "answer": "protection",
+          "answerKeyText": "protection",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 37. Observations in the wild: Possible reasons — to provide ______ for female lizards"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=38",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "38 tail / tails",
+          "answer": [
+            "tail",
+            "tails"
+          ],
+          "answerKeyText": "tail / tails",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 38. Tracking study: A study was carried out using GPS systems attached to the ______ of the lizards"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 steps",
+          "answer": "steps",
+          "answerKeyText": "steps",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 39. Tracking study: This provided information on the lizards’ location and even the number of ______ taken"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=40",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "40 injury / injuries",
+          "answer": [
+            "injury",
+            "injuries"
+          ],
+          "answerKeyText": "injury / injuries",
+          "audioRef": "src-bc6b44f964018d5a",
+          "audioSourceId": "src-bc6b44f964018d5a",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=58;test=3;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=120;test=3;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 3\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nThe sleepy lizard (tiliqua rugosa)\nQuestion 40. Tracking study: It appeared that the lizards were trying to avoid one another — this may be in order to reduce chances of ______"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=59-62;test=3;skill=READING;passage=1",
+      "passageRef": "pdf-pages=59-62;test=3;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=61;test=3;skill=READING;question=1",
+          "number": 1,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 furniture",
+          "answer": "furniture",
+          "answerKeyText": "furniture",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=61;test=3;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer.\n\nTHE COCONUT PALM\nQuestion 1. THE COCONUT PALM | trunk (up to 30 metres) | Uses: timber for houses and the making of ______"
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=61;test=3;skill=READING;question=2",
+          "number": 2,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 sugar",
+          "answer": "sugar",
+          "answerKeyText": "sugar",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=61;test=3;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer.\n\nTHE COCONUT PALM\nQuestion 2. THE COCONUT PALM | flowers (at the top of the trunk) | Uses: stems provide sap, used as a drink or a source of ______"
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=61;test=3;skill=READING;question=3",
+          "number": 3,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 ropes",
+          "answer": "ropes",
+          "answerKeyText": "ropes",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=61;test=3;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer.\n\nTHE COCONUT PALM\nQuestion 3. THE COCONUT PALM | fruits — middle layer (coir fibres) | Uses: used for ______, etc."
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=61;test=3;skill=READING;question=4",
+          "number": 4,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 charcoal",
+          "answer": "charcoal",
+          "answerKeyText": "charcoal",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=61;test=3;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer.\n\nTHE COCONUT PALM\nQuestion 4. THE COCONUT PALM | fruits — inner layer (shell) | Uses: a source of ______"
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=61;test=3;skill=READING;question=5",
+          "number": 5,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 bowls",
+          "answer": "bowls",
+          "answerKeyText": "bowls",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=61;test=3;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer.\n\nTHE COCONUT PALM\nQuestion 5. THE COCONUT PALM | fruits — inner layer (shell) | Uses: (when halved) for ______"
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=61;test=3;skill=READING;question=6",
+          "number": 6,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 hormones",
+          "answer": "hormones",
+          "answerKeyText": "hormones",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=61;test=3;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer.\n\nTHE COCONUT PALM\nQuestion 6. THE COCONUT PALM | fruits — coconut water | Uses: a source of ______ for other plants"
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=61;test=3;skill=READING;question=7",
+          "number": 7,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 cosmetics",
+          "answer": "cosmetics",
+          "answerKeyText": "cosmetics",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=61;test=3;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer.\n\nTHE COCONUT PALM\nQuestion 7. THE COCONUT PALM | fruits — coconut flesh | Uses: oil and milk for cooking and ______"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=61;test=3;skill=READING;question=8",
+          "number": 8,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 dynamite",
+          "answer": "dynamite",
+          "answerKeyText": "dynamite",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=61;test=3;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nComplete the table below. Choose ONE WORD ONLY from the passage for each answer.\n\nTHE COCONUT PALM\nQuestion 8. THE COCONUT PALM | fruits — coconut flesh | Uses: glycerine (an ingredient in ______)"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=62;test=3;skill=READING;question=9",
+          "number": 9,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=62;test=3;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 9. Coconut seeds need shade in order to germinate."
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=62;test=3;skill=READING;question=10",
+          "number": 10,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=62;test=3;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 10. Coconuts were probably transported to Asia from America in the 16th century."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=62;test=3;skill=READING;question=11",
+          "number": 11,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=62;test=3;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 11. Coconuts found on the west coast of America were a different type from those found on the east coast."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=62;test=3;skill=READING;question=12",
+          "number": 12,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=62;test=3;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 12. All the coconuts found in Asia are cultivated varieties."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=62;test=3;skill=READING;question=13",
+          "number": 13,
+          "passageLocator": "pdf-pages=59-62;test=3;reading-passage=1",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=62;test=3;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — The coconut palm\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 13. Coconuts are cultivated in different ways in America and the Pacific."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=63-66;test=3;skill=READING;passage=2",
+      "passageRef": "pdf-pages=63-66;test=3;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=14",
+          "number": 14,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nLook at the following ideas (Questions 14–17) and the list of researchers below. Match each idea with the correct researcher, A, B or C. NB You may use any letter more than once.\n\nList of Researchers\nA. Mark VanDam\nB. Nairan Ramirez-Esparza\nC. Patricia Kuhl\n\nQuestion 14. the importance of adults giving babies individual attention when talking to them"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=15",
+          "number": 15,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nLook at the following ideas (Questions 14–17) and the list of researchers below. Match each idea with the correct researcher, A, B or C. NB You may use any letter more than once.\n\nList of Researchers\nA. Mark VanDam\nB. Nairan Ramirez-Esparza\nC. Patricia Kuhl\n\nQuestion 15. the connection between what babies hear and their own efforts to create speech"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=16",
+          "number": 16,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nLook at the following ideas (Questions 14–17) and the list of researchers below. Match each idea with the correct researcher, A, B or C. NB You may use any letter more than once.\n\nList of Researchers\nA. Mark VanDam\nB. Nairan Ramirez-Esparza\nC. Patricia Kuhl\n\nQuestion 16. the advantage for the baby of having two parents each speaking in a different way"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=65;test=3;skill=READING;question=17",
+          "number": 17,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=65;test=3;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nLook at the following ideas (Questions 14–17) and the list of researchers below. Match each idea with the correct researcher, A, B or C. NB You may use any letter more than once.\n\nList of Researchers\nA. Mark VanDam\nB. Nairan Ramirez-Esparza\nC. Patricia Kuhl\n\nQuestion 17. the connection between the amount of baby talk babies hear and how much vocalising they do themselves"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=18",
+          "number": 18,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 recording devices",
+          "answer": "recording devices",
+          "answerKeyText": "recording devices",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nResearch into how parents talk to babies\nQuestion 18. Research into how parents talk to babies | Researchers at Washington State University used ______, together with specialised computer programs, to analyse how parents interacted with their babies during a normal day."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=19",
+          "number": 19,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=19",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "19 fathers / dads",
+          "answer": [
+            "fathers",
+            "dads"
+          ],
+          "answerKeyText": "fathers / dads",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nResearch into how parents talk to babies\nQuestion 19. Research into how parents talk to babies | The study revealed that ______ tended not to modify their ordinary speech patterns when interacting with their babies."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=20",
+          "number": 20,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 bridge hypothesis",
+          "answer": "bridge hypothesis",
+          "answerKeyText": "bridge hypothesis",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nResearch into how parents talk to babies\nQuestion 20. Research into how parents talk to babies | According to an idea known as the ______, they may use a more adult type of speech to prepare infants for the language they will hear outside the family home."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=21",
+          "number": 21,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 repertoire",
+          "answer": "repertoire",
+          "answerKeyText": "repertoire",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nResearch into how parents talk to babies\nQuestion 21. Research into how parents talk to babies | According to the researchers, hearing baby talk from one parent and ‘normal’ language from the other expands the baby’s ______ of types of speech which they can practise."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=22",
+          "number": 22,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=22",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "22 vests / audio-recording vests",
+          "answer": [
+            "vests",
+            "audio-recording vests"
+          ],
+          "answerKeyText": "vests / audio-recording vests",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nResearch into how parents talk to babies\nQuestion 22. Research into how parents talk to babies | Scientists from the University of Washington and the University of Connecticut recorded speech and sound using special ______ that the babies were equipped with."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=23",
+          "number": 23,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 vocabulary",
+          "answer": "vocabulary",
+          "answerKeyText": "vocabulary",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nComplete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.\n\nResearch into how parents talk to babies\nQuestion 23. Research into how parents talk to babies | When they studied the babies again at age two, they found that those who had heard a lot of baby talk in infancy had a much larger ______ than those who had not."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=24",
+          "number": 24,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nReading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F, in boxes 24–26 on your answer sheet.\n\nQuestion 24. a reference to a change which occurs in babies’ brain activity before the end of their first year"
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=25",
+          "number": 25,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nReading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F, in boxes 24–26 on your answer sheet.\n\nQuestion 25. an example of what some parents do for their baby’s benefit before birth"
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=66;test=3;skill=READING;question=26",
+          "number": 26,
+          "passageLocator": "pdf-pages=63-66;test=3;reading-passage=2",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=66;test=3;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — How baby talk gives infant brains a boost\n\nReading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F, in boxes 24–26 on your answer sheet.\n\nQuestion 26. a mention of babies’ preference for the sounds that other babies make"
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=67-71;test=3;skill=READING;passage=3",
+      "passageRef": "pdf-pages=67-71;test=3;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=27",
+          "number": 27,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–31 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 27. proposed explanations for the decline of the Harappan Civilisation"
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=28",
+          "number": 28,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 H",
+          "answer": "H",
+          "answerKeyText": "H",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–31 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 28. reference to a present-day application of some archaeological research findings"
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=29",
+          "number": 29,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–31 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 29. a difference between the Harappan Civilisation and another culture of the same period"
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=30",
+          "number": 30,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–31 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 30. a description of some features of Harappan urban design"
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=69;test=3;skill=READING;question=31",
+          "number": 31,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=69;test=3;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nReading Passage 3 has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H, in boxes 27–31 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 31. reference to the discovery of errors made by previous archaeologists"
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=32",
+          "number": 32,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 shells",
+          "answer": "shells",
+          "answerKeyText": "shells",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nLooking at evidence of climate change\nQuestion 32. Looking at evidence of climate change | By collecting the ______ of snails and analysing them, Yama Dixit and David Hodell discovered evidence of a change in water levels..."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=33",
+          "number": 33,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 lake",
+          "answer": "lake",
+          "answerKeyText": "lake",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nLooking at evidence of climate change\nQuestion 33. Looking at evidence of climate change | ...in a ______ in the region."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=34",
+          "number": 34,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 rainfall",
+          "answer": "rainfall",
+          "answerKeyText": "rainfall",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nLooking at evidence of climate change\nQuestion 34. Looking at evidence of climate change | This occurred when there was less ______ than evaporation, and suggests that there was an extended period of drought."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=35",
+          "number": 35,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 grains",
+          "answer": "grains",
+          "answerKeyText": "grains",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nLooking at evidence of climate change\nQuestion 35. Looking at evidence of climate change | Petrie and Singh’s team are using archaeological records to look at ______ from five millennia ago, in order to know whether people had adapted their agricultural practices to changing climatic conditions."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=70;test=3;skill=READING;question=36",
+          "number": 36,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 pottery",
+          "answer": "pottery",
+          "answerKeyText": "pottery",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=70;test=3;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nLooking at evidence of climate change\nQuestion 36. Looking at evidence of climate change | They are also examining objects including ______ so as to find out about links between inhabitants of different parts of the region and whether these changed over time."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=37",
+          "number": 37,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nLook at the following statements (Questions 37–40) and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. NB You may use any letter more than once.\n\nList of Researchers\nA. Cameron Petrie\nB. Ravindanath Singh\nC. Yama Dixit\nD. David Hodell\n\nQuestion 37. Finding further information about changes to environmental conditions in the region is vital."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=38",
+          "number": 38,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nLook at the following statements (Questions 37–40) and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. NB You may use any letter more than once.\n\nList of Researchers\nA. Cameron Petrie\nB. Ravindanath Singh\nC. Yama Dixit\nD. David Hodell\n\nQuestion 38. Examining previous patterns of behaviour may have long-term benefits."
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=39",
+          "number": 39,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nLook at the following statements (Questions 37–40) and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. NB You may use any letter more than once.\n\nList of Researchers\nA. Cameron Petrie\nB. Ravindanath Singh\nC. Yama Dixit\nD. David Hodell\n\nQuestion 39. Rough calculations indicate the approximate length of a period of water shortage."
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=71;test=3;skill=READING;question=40",
+          "number": 40,
+          "passageLocator": "pdf-pages=67-71;test=3;reading-passage=3",
+          "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=71;test=3;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=121;test=3;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — Whatever happened to the Harappan Civilisation?\n\nLook at the following statements (Questions 37–40) and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. NB You may use any letter more than once.\n\nList of Researchers\nA. Cameron Petrie\nB. Ravindanath Singh\nC. Yama Dixit\nD. David Hodell\n\nQuestion 40. Information about the decline of the Harappan Civilisation has been lacking."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=72;test=3;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=72;test=3;skill=WRITING;task_1",
+          "title": "Writing Task 1 — Top ten countries for electricity production and consumption (2014)",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=72;test=3;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows the top ten countries for the production and consumption of electricity in 2014.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\nData (Production / Consumption in billion kWh):\n1. China: 5,398 / 5,322\n2. United States: 4,099 / 3,866\n3. Russia: 1,057 / 1,038\n4. Japan: 936.2 / 856.7\n5. India: 871 / 698.8\n6. Canada: 618.9 / 499.9\n7. France: 561.2 / 462.9\n8. Brazil: 530.7 / 455.8\n9. Germany: 526.6 / 582.5\n10. Korea, Rep.: 485.1 / 449.5"
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=73;test=3;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=73;test=3;skill=WRITING;task_2",
+          "title": "Writing Task 2 — History vs Science and Technology",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=73;test=3;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people say History is one of the most important school subjects. Other people think that, in today’s world, subjects like Science and Technology are more important than History.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_1",
+          "title": "Speaking Part 1 — Money",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "The examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nEXAMPLE — Money\n- When you go shopping, do you prefer to pay for things in cash or by card? [Why?]\n- Do you ever save money to buy special things? [Why/Why not?]\n- Would you ever take a job which had low pay? [Why/Why not?]\n- Would winning a lot of money make a big difference to your life? [Why/Why not?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_2",
+          "title": "Speaking Part 2 — An interesting discussion",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Describe an interesting discussion you had as part of your work or studies.\n\nYou should say:\n- what the subject of the discussion was\n- who you discussed the subject with\n- what opinions were expressed\nand explain why you found the discussion interesting.\n\n(1 minute preparation, 1–2 minutes talk.)"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_3",
+          "title": "Speaking Part 3 — Discussing problems with others; Communication skills at work",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=74;test=3;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Discussion topics:\n\nDiscussing problems with others\n- Why is it good to discuss problems with other people?\n- Do you think that it’s better to talk to friends and not family about problems?\n- Is it always a good idea to tell lots of people about a problem?\n\nCommunication skills at work\n- Which communication skills are most important when taking part in meetings with colleagues?\n- What are the possible effects of poor written communication skills at work?\n- What do you think will be the future impact of technology on communication in the workplace?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioHashes": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Transcribed from and visually verified against PDF pages 120-121; prompts verified against PDF OCR and rendered pages.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

@@ -80,12 +80,16 @@ export function classifyLessonMetadata(lesson: LessonClassificationInput): {
   questionTypes: LessonQuestionType[];
 } {
   const identityText = `${lesson.id ?? ''} ${lesson.title} ${lesson.sourceTitle ?? ''}`.toLowerCase();
+  const bodyText = lesson.bodyMarkdown ?? '';
+  const targetBandRegex = /(band\s*[789]|7\.5|8\.0|8\.5|9\.0|b[234]\d|band75|band8|band85|band9)/i;
 
   let bandTier: LessonBandTier = 'BRIDGE';
   if (
     /\b(simon|improve|31 high-scoring|formulas|achieve)\b/i.test(identityText) ||
     /(6\.0\s*[-–]\s*7\.5|6\.5\s*[-–]\s*7\.5)/i.test(identityText) ||
-    /cambridge[-_\s]*(1[1-9])\b/i.test(identityText)
+    /cambridge[-_\s]*(1[1-9])\b/i.test(identityText) ||
+    targetBandRegex.test(identityText) ||
+    targetBandRegex.test(bodyText)
   ) {
     bandTier = 'TARGET';
   } else if (

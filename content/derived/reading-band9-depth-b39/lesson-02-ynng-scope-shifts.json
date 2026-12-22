@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-dpt-39-02",
+  "title": "Reading: Yes / No / Not Given Traps Involving Scope Shifts ('Some' vs. 'All', 'May' vs. 'Will')",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Separating NO (direct contradiction) from NOT GIVEN (unverified universalization or certainty upgrade) in IELTS YNNG statements",
+  "objectives": [
+    "Identify quantifier scope shifts ('some', 'many', 'rarely' vs. 'all', 'always', 'never') that turn a partial claim into NO or NOT GIVEN.",
+    "Distinguish epistemic modal shifts ('may', 'could', 'tends to' vs. 'will', 'must', 'inevitably') in author-opinion passages.",
+    "Apply a two-step test—explicit negation vs. unstated extension—before selecting NO or NOT GIVEN."
+  ],
+  "concepts": [
+    {
+      "name": "Quantifier shifts: partial truth vs. universal claim",
+      "explanation": "When a passage states 'some linguists argue X', a statement claiming 'all linguists agree X' is NO if the text also shows disagreement or restricts X to a subset, because 'all' contradicts the stated subset limitation. If the passage says 'linguist A argues X' without mentioning others, 'all linguists agree X' is NOT GIVEN.",
+      "examples": [
+        "Passage: 'Only a handful of coastal municipalities have adopted permeable pavement.' -> Statement: 'All coastal municipalities use permeable pavement.' = NO (contradicted by 'only a handful')."
+      ]
+    },
+    {
+      "name": "Modal certainty upgrades ('may' / 'might' vs. 'will' / 'certainly')",
+      "explanation": "If an author writes that a policy 'may reduce congestion', upgrading it to 'will inevitably eliminate congestion' contradicts the author's expressed uncertainty (NO) when the author explicitly emphasizes doubt or conditional outcomes, or is NOT GIVEN when the passage simply never addresses certainty.",
+      "examples": [
+        "Passage: 'Automated grading might ease workload, though its reliability on nuanced essays remains unproven.' -> Statement: 'Automated grading will reliably score nuanced essays.' = NO."
+      ]
+    },
+    {
+      "name": "Frequency and conditional boundaries",
+      "explanation": "Adverbs such as 'occasionally', 'under drought conditions', or 'in early trials' bound a claim's validity. Stripping these conditions in a YNNG prompt either contradicts the stated restriction (NO) or projects onto an unmentioned context (NOT GIVEN).",
+      "examples": [
+        "Passage: 'In laboratory mice, compound Z slowed tumor growth.' -> Statement: 'Compound Z is effective in human patients.' = NOT GIVEN (human efficacy is unaddressed)."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall the core rule separating NO (contradicts the writer's claim) from NOT GIVEN (the writer neither confirms nor denies it)."},
+    {"type": "teach", "minutes": 5, "instruction": "Examine how 'only some' + explicit contrast triggers NO for 'all', whereas 'one group' with no mention of others triggers NOT GIVEN for 'all'."},
+    {"type": "guided", "minutes": 6, "instruction": "Contrast modal verbs ('may', 'could', 'rarely') against absolute traps ('will', 'always', 'inevitably') in sample YNNG statements."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs diagnosing YES, NO, and NOT GIVEN scope-shift traps."},
+    {"type": "review", "minutes": 4, "instruction": "Check that every NO decision points to an explicit textual contradiction rather than an assumption."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-dpt-39-02-01",
+      "type": "mcq",
+      "prompt": "Passage: 'While several European cities have successfully restricted diesel cars in historic centers, rural commuters elsewhere continue to rely heavily on older diesel vehicles.' Statement: 'All European regions have phased out diesel vehicles.' How should this statement be classified?",
+      "options": [
+        "NO — 'several cities' and 'continue to rely heavily on older diesel vehicles' directly contradict 'all European regions'.",
+        "NOT GIVEN — the passage does not mention whether rural commuters use diesel vehicles.",
+        "YES — restricting diesel cars in historic centers means diesel is phased out everywhere.",
+        "NOT GIVEN — the passage only discusses cities outside Europe."
+      ],
+      "answer": "NO — 'several cities' and 'continue to rely heavily on older diesel vehicles' directly contradict 'all European regions'.",
+      "explanation": "The passage explicitly contrasts 'several European cities' with rural commuters who 'continue to rely heavily on older diesel vehicles', directly refuting the universal 'all European regions have phased out'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG quantifier contradiction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG quantifier traps ('some' vs. 'all') (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against explicit rural-commuter contrast."
+        },
+        "explanation": "Explicit continued reliance in rural areas contradicts a universal phase-out."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-02-02",
+      "type": "mcq",
+      "prompt": "Passage: 'In a 2021 pilot, vertical farms in Singapore produced leafy greens using 90 percent less water than open-field agriculture.' Statement: 'Vertical farming can grow staple grain crops such as wheat with 90 percent less water.' How should this statement be classified?",
+      "options": [
+        "NOT GIVEN — the passage reports water savings only for leafy greens and says nothing about staple grains.",
+        "NO — the passage states that wheat cannot be grown in vertical farms.",
+        "YES — a 90 percent water reduction applies equally to all agricultural crops.",
+        "NO — Singapore's pilot used more water than open-field agriculture."
+      ],
+      "answer": "NOT GIVEN — the passage reports water savings only for leafy greens and says nothing about staple grains.",
+      "explanation": "The passage specifies 'leafy greens' and never affirms or denies whether staple grain crops like wheat achieve the same water savings; therefore it is NOT GIVEN.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG unstated category extension",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Distinguishing NO from NOT GIVEN in scope extensions (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against missing grain-crop evidence."
+        },
+        "explanation": "Leafy-green water savings cannot be assumed or denied for wheat without textual evidence."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-02-03",
+      "type": "mcq",
+      "prompt": "Passage: 'Congestion pricing may curb peak-hour traffic in dense capitals, yet economists warn that without parallel bus investment it could simply divert cars onto residential side streets.' Statement: 'The writer believes congestion pricing will inevitably reduce total urban traffic.' How should this statement be classified?",
+      "options": [
+        "NO — 'may curb' and the warning about diverting traffic contradict 'will inevitably reduce'.",
+        "YES — congestion pricing always lowers total urban traffic regardless of bus investment.",
+        "NOT GIVEN — the writer expresses no view on the potential outcomes of congestion pricing.",
+        "YES — 'may' and 'will inevitably' carry identical certainty in academic prose."
+      ],
+      "answer": "NO — 'may curb' and the warning about diverting traffic contradict 'will inevitably reduce'.",
+      "explanation": "The writer frames reduction as tentative ('may curb') and explicitly warns of mere diversion without bus investment, contradicting 'will inevitably reduce'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG modal certainty upgrade",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Modal shift traps ('may' vs. 'will') in YNNG (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against modal hedging and diversion caveat."
+        },
+        "explanation": "Tentative 'may' plus conditional warning contradicts 'will inevitably'."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-02-04",
+      "type": "mcq",
+      "prompt": "Passage: 'Most archaeologists now accept that the settlement's stone walls served a flood-control purpose rather than a military one, though a minority still point to arrow fragments near the eastern gate.' Statement: 'Archaeologists are divided, with at least some researchers questioning a purely flood-control explanation.' How should this statement be classified?",
+      "options": [
+        "YES — 'most' paired with 'a minority still point to arrow fragments' matches 'at least some researchers questioning'.",
+        "NO — all archaeologists agree that the walls were built exclusively for flood control.",
+        "NOT GIVEN — the passage never mentions any disagreement among archaeologists.",
+        "NO — the minority believes the eastern gate was built for flood control."
+      ],
+      "answer": "YES — 'most' paired with 'a minority still point to arrow fragments' matches 'at least some researchers questioning'.",
+      "explanation": "'Most' implies non-unanimity, and 'a minority still point to arrow fragments' directly confirms that some researchers question the purely flood-control view.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG accurate scope preservation",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Matching hedged quantifiers ('a minority' -> 'at least some') (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against minority-dissent paraphrase."
+        },
+        "explanation": "'A minority' accurately paraphrases 'at least some researchers'."
+      }
+    },
+    {
+      "id": "rdg-dpt-39-02-05",
+      "type": "mcq",
+      "prompt": "Passage: 'Deep-sea hydrothermal vents host bacteria that oxidize hydrogen sulfide without sunlight, and some biologists speculate that similar chemistry could occur beneath Europa's ice crust.' Statement: 'Biologists have confirmed that hydrogen-sulfide bacteria live beneath Europa's ice crust.' How should this statement be classified?",
+      "options": [
+        "NO — 'speculate that similar chemistry could occur' contradicts 'have confirmed that... live'.",
+        "NOT GIVEN — the passage does not mention Europa or its ice crust.",
+        "YES — deep-sea vent bacteria prove that life exists on Europa.",
+        "NOT GIVEN — the passage states that sunlight is required beneath Europa's ice."
+      ],
+      "answer": "NO — 'speculate that similar chemistry could occur' contradicts 'have confirmed that... live'.",
+      "explanation": "The writer explicitly labels the Europa claim as speculation ('speculate... could occur'), which directly contradicts 'have confirmed'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG speculation vs. confirmation",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG epistemic status traps: speculation vs. confirmed fact (pedagogical reference only; passage and item are original)."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'speculate' vs. 'confirmed'."
+        },
+        "explanation": "Speculation ('could occur') directly contradicts 'have confirmed'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=YNNG quantifier and modal scope-shift traps (pedagogical reference only).",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Distinguishing NO from NOT GIVEN in academic opinion texts (pedagogical reference only). All passages, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

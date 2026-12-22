@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lessons-for-reading-u05-summary-sentence-completion",
+  "title": "Reading Strategy: Summary Completion & Sentence Completion (Type A & B)",
+  "level": "IELTS Academic 5.5–6.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using grammar prediction, connecting words, and word-limit checks to solve Summary Completion and both Sentence Completion formats",
+  "objectives": [
+    "Predict the part of speech and semantic category required by each gap in a summary or Type A sentence completion task before scanning.",
+    "Match sentence beginnings to endings (Type B) by checking both logical connectors (e.g., 'whereas', 'consequently') and factual alignment with the passage.",
+    "Respect strict word-count instructions (e.g., NO MORE THAN TWO WORDS) and avoid repeating words already printed outside the gap."
+  ],
+  "concepts": [
+    {
+      "name": "Grammar and collocation prediction",
+      "explanation": "Before looking back at the passage, inspect the words immediately before and after the blank. Articles ('a', 'an'), prepositions ('by', 'in'), and verb forms tell you whether the gap needs a singular noun, plural noun, adjective, or -ing verb.",
+      "examples": [
+        "'Infants recognize tonal patterns before they can produce ___.' -> Needs a plural noun or uncountable noun such as 'words' or 'speech'."
+      ]
+    },
+    {
+      "name": "Sentence Completion Type A vs. Type B",
+      "explanation": "Type A requires lifting exact words from the passage within a word limit. Type B gives you a list of sentence endings to match; here, watch connecting words ('although', 'despite', 'because') so the completed sentence preserves the passage's cause-effect or contrast.",
+      "examples": [
+        "Stem: 'Early voice-recognition software struggled because...' -> Look for a reason/cause in the text, not a later solution."
+      ]
+    },
+    {
+      "name": "Word-bank Summary Completion checks",
+      "explanation": "When a summary provides a box of words, distractors often share the right topic or part of speech. Check both grammatical fit and whether the word paraphrases the passage's meaning accurately.",
+      "examples": [
+        "Passage: 'battery weight limited flight time' -> Summary: 'aircraft endurance was restricted by ___' -> 'mass' or 'weight', not 'speed'."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Read two gapped summary sentences and predict the exact part of speech needed in each blank without seeing the passage."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Compare Summary Completion (passage words vs. word bank) with Sentence Completion Type A (word-limit lifting) and Type B (connector-based ending matching)."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Complete a short language-acquisition summary and check why a grammatically plausible distractor fails meaning verification."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete the five original MCQs testing gap grammar, word-limit accuracy, word-bank selection, and Type B sentence endings."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Re-read each completed sentence or summary to verify grammar, word count, and factual fidelity."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "lfr-u05-01",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the option that best completes the summary gap (NO MORE THAN TWO WORDS from the extract).\n\nExtract: 'At six months old, babies can distinguish phonetic contrasts from nearly any human language. By twelve months, however, this broad sensitivity narrows as neural pathways prune unused sound categories, tuning the brain to the specific rhythms of the household tongue.'\n\nSummary: 'Around their first birthday, infants lose universal phonetic sensitivity because ___ eliminate rarely heard sound distinctions.'",
+      "options": [
+        "neural pathways",
+        "six months",
+        "human language",
+        "household tongue"
+      ],
+      "answer": "neural pathways",
+      "explanation": "The gap sits before the plural verb 'eliminate', requiring a plural noun phrase acting as the subject. In the extract, 'neural pathways prune unused sound categories' directly matches 'eliminate rarely heard sound distinctions.'",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion (passage words & grammar fit)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 7 'Learning to Speak' (book pp. 54–61; PDF pp. 56–63); Summary Completion reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Neural pathways' is two words, plural, and is the exact agent performing 'prune'."
+      }
+    },
+    {
+      "id": "lfr-u05-02",
+      "type": "mcq",
+      "prompt": "Read the extract and complete the sentence using Type A rules (ONE WORD ONLY from the extract).\n\nExtract: 'Modern optical-fibre cables transmit data using pulses of laser light rather than electrical currents, allowing signals to travel across ocean basins with minimal attenuation and virtually zero electromagnetic interference.'\n\nSentence: 'Because optical fibres rely on light pulses instead of electricity, signals experience very little ___ over long underwater distances.'",
+      "options": [
+        "attenuation",
+        "interference",
+        "currents",
+        "basins"
+      ],
+      "answer": "attenuation",
+      "explanation": "The extract pairs 'minimal attenuation' with 'travel across ocean basins', which directly paraphrases 'very little attenuation over long underwater distances.' By contrast, 'electromagnetic interference' refers to external signal noise rather than distance-based loss.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence Completion Type A",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 3 'Health' (book p. 27; PDF p. 29) & Unit 11 'Technology' (book pp. 98–105; PDF pp. 100–107); Sentence Completion Type A reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Minimal attenuation' over ocean basins maps directly to 'very little attenuation' over long underwater distances."
+      }
+    },
+    {
+      "id": "lfr-u05-03",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the correct sentence ending (Type B).\n\nExtract: 'When assistive speech-generating tablets were first piloted in regional clinics, therapists worried that visual symbol boards might delay spoken vocabulary. Follow-up assessments revealed the opposite: children who practised with audio-output symbols spoke more spontaneous words than control peers.'\n\nSentence beginning: 'Although clinicians initially feared that symbol tablets would hinder speech development, ...'",
+      "options": [
+        "trial participants actually produced a greater number of unprompted spoken words.",
+        "parents refused to allow their children to use tablets during clinic visits.",
+        "the pilot program was cancelled before any follow-up assessments occurred.",
+        "children stopped using spoken language entirely in favour of symbols."
+      ],
+      "answer": "trial participants actually produced a greater number of unprompted spoken words.",
+      "explanation": "The connector 'Although' requires an outcome that contrasts with the initial fear. In the extract, 'revealed the opposite: children ... spoke more spontaneous words' matches 'actually produced a greater number of unprompted spoken words.'",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence Completion Type B (matching endings)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 11 'Technology' (book p. 102; PDF p. 104); Sentence Completion Type B reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Spontaneous words' paraphrases 'unprompted spoken words' and satisfies the 'Although' contrast."
+      }
+    },
+    {
+      "id": "lfr-u05-04",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the best word from the box to fill the summary gap.\n\nExtract: 'Autonomous delivery robots navigate pavements using lidar sensors and stereo cameras, yet heavy snowfall still blinds their optical lenses and forces remote human operators to intervene.'\n\nSummary: 'Despite advanced onboard sensors, severe winter weather can ___ robotic navigation and require human takeover.'\n\nWord box options:",
+      "options": [
+        "disrupt",
+        "accelerate",
+        "subsidize",
+        "memorize"
+      ],
+      "answer": "disrupt",
+      "explanation": "After the modal 'can', the gap requires a base-form transitive verb meaning impair or interfere with, matching 'blinds their optical lenses and forces remote human operators to intervene.'",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Word-bank Summary Completion",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Practice 3 (book p. 119; PDF p. 121) & Unit 11 'Technology' (book pp. 98–105; PDF pp. 100–107); Summary Completion reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Disrupt' fits both the modal verb slot and the meaning of 'blinds ... and forces operators to intervene'."
+      }
+    },
+    {
+      "id": "lfr-u05-05",
+      "type": "mcq",
+      "prompt": "In a Sentence Completion (Type A) task with the instruction 'CHOOSE NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage', which response is guaranteed to be marked wrong even if the meaning is right?",
+      "options": [
+        "Writing 'approximately forty-five minutes' (three words) when the passage says '45 minutes'.",
+        "Writing '45 minutes' (one number and one word) exactly as printed in the passage.",
+        "Writing 'wireless charging' (two words) for a gap after 'relies on'.",
+        "Writing '1998' (one number) for a gap after 'launched in'."
+      ],
+      "answer": "Writing 'approximately forty-five minutes' (three words) when the passage says '45 minutes'.",
+      "explanation": "Hyphenated words like 'forty-five' count as one word, so 'approximately forty-five minutes' is three words (or exceeds two words), violating 'NO MORE THAN TWO WORDS AND/OR A NUMBER'. Always stay strictly within the word limit.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Word-limit compliance in completion tasks",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-0d070741998ecb4d",
+          "title": "IELTS Lessons for Reading.pdf",
+          "locator": "Unit 7 'Learning to Speak' (book p. 57; PDF p. 59) & Unit 11 'Technology' (book p. 102; PDF p. 104); completion rules reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS completion rules."
+        },
+        "explanation": "'Approximately forty-five minutes' exceeds the two-word cap."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-0d070741998ecb4d"],
+    "locators": [
+      "sourceId=src-0d070741998ecb4d; sha256=384bfc38e3f844f5b666eb59f9fa4646cea8ebc1542288a91853546240bac03a; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Lessons for IELTS/IELTS Lessons for Reading.pdf; locator=Unit 3 'Health' (book p. 27; PDF p. 29), Unit 7 'Learning to Speak' (book pp. 54–61; PDF pp. 56–63), Unit 11 'Technology' (book pp. 98–105; PDF pp. 100–107), & Practice 3 (book p. 119; PDF p. 121). Summary Completion and Sentence Completion Type A/B strategies used as pedagogical reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

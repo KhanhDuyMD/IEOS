@@ -17,7 +17,10 @@ vi.mock('./repositories', async (importOriginal) => {
   return { ...actual, getProviderConfig: mocks.getProviderConfig };
 });
 
-vi.mock('./retrieval-service', () => ({ searchTutorContext: mocks.searchTutorContext }));
+vi.mock('./retrieval-service', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('./retrieval-service')>();
+  return { ...actual, searchTutorContext: mocks.searchTutorContext };
+});
 
 import { answerTutorChat, createDiagnosticStudyPlan, enqueueDiagnosticStudyPlan, explainMistake, resumeDiagnosticStudyPlanJobs, upgradeSpeakingResponse } from './tutor-service';
 import { claimDiagnosticPlanJobRerun } from './planner-service';
@@ -306,6 +309,41 @@ describe('Tutor chat reliability', () => {
     expect(query).toContain('Cho thêm ví dụ');
     expect(query).toContain('Giải thích câu điều kiện loại hai');
     expect(query).not.toContain('Ví dụ trước.');
+  });
+
+  it('includes recommended lessons and due vocabulary in Tutor prompt and records toolsUsed in AgentRun.trace', async () => {
+    mocks.searchTutorContext.mockResolvedValue([]);
+    mocks.structured.mockResolvedValue({ reply: 'Hãy ôn bài đảo ngữ.' });
+    const prisma = {
+      ...tutorDb(),
+      lesson: {
+        findMany: vi.fn().mockResolvedValue([
+          { id: 'lesson-inv-1', title: 'Inversion & negative adverbials', skill: 'GRAMMAR', lessonType: 'DERIVED', objectivesJson: '["inversion"]' },
+        ]),
+      },
+      vocabularyItem: {
+        findMany: vi.fn().mockResolvedValue([{ lemma: 'seldom' }, { lemma: 'hardly' }]),
+        count: vi.fn().mockResolvedValue(4),
+      },
+    };
+
+    await answerTutorChat(prisma as never, {
+      skill: 'GRAMMAR',
+      messages: [{ role: 'user', content: 'Giải thích đảo ngữ' }],
+    });
+
+    const system = mocks.structured.mock.calls[0]![0].messages[0].content as string;
+    expect(system).toContain('[lesson-inv-1] Inversion & negative adverbials');
+    expect(system).toContain('Due vocabulary cards: 4 due (samples: seldom, hardly)');
+    expect(mocks.recordAgentRun).toHaveBeenCalledWith(
+      prisma,
+      expect.objectContaining({
+        status: 'SUCCESS',
+        trace: expect.objectContaining({
+          toolsUsed: ['lookupLearnerWeaknesses', 'searchRecommendedLessons', 'getDueVocabularySummary'],
+        }),
+      }),
+    );
   });
 });
 

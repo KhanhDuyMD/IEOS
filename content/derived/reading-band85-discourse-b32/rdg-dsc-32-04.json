@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-dsc-32-04",
+  "title": "Reading: Identifying Unstated Assumptions in Writer's Claims (YNNG)",
+  "level": "IELTS Academic 7.5–8.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Separating logically entailed implications (YES) from plausible but unstated assumptions (NOT GIVEN) and direct contradictions (NO) in Yes/No/Not Given",
+  "objectives": [
+    "Distinguish what a writer's claim logically entails from what a reader merely assumes is true in the real world.",
+    "Spot scope shifts (e.g., 'can improve' vs. 'always improves', 'some critics' vs. 'most researchers') that turn a plausible claim into NOT GIVEN or NO.",
+    "Verify YNNG items using the negation test: does the passage actively contradict the statement (NO), or simply leave a gap (NOT GIVEN)?"
+  ],
+  "concepts": [
+    {
+      "name": "Logical Entailment vs. Real-World Plausibility",
+      "explanation": "In Band 8.5 YNNG items, a statement often sounds completely reasonable given the paragraph's topic. However, if the writer never commits to that specific link—such as motive, frequency, or superiority—the answer is NOT GIVEN, even if it feels implied.",
+      "examples": [
+        "Passage: 'The city installed 400 sensors to monitor bridge vibration.' Claim: 'The sensors were installed because older inspection methods had failed.' -> NOT GIVEN (motive/failure of older methods is an unstated assumption)."
+      ]
+    },
+    {
+      "name": "Scope and Modality Shifts",
+      "explanation": "Writers hedge claims with modals ('may', 'could', 'tends to') and quantifiers ('a minority of', 'rarely'). If a YNNG statement upgrades 'may' to 'will inevitably' or 'a few' to 'the majority', check carefully whether it contradicts the writer's hedged stance (NO) or adds an unverified claim (NOT GIVEN).",
+      "examples": [
+        "Passage: 'Remote work can lower commercial energy use, though residential heating often rises.' Claim: 'Remote work always reduces total energy consumption.' -> NO (contradicted by the 'though' qualification)."
+      ]
+    },
+    {
+      "name": "The Negation Test for NO vs. NOT GIVEN",
+      "explanation": "To decide between NO and NOT GIVEN, negate the question statement. If the negated version is explicitly stated in the text, the answer is NO. If neither the statement nor its opposite is supported by the text, the answer is NOT GIVEN.",
+      "examples": [
+        "Claim: 'The author believes subsidy cuts were popular with voters.' Negation: 'Subsidy cuts were unpopular.' If the text never mentions voter opinion, neither is supported -> NOT GIVEN."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain the difference between FALSE/NO (contradicts the text) and NOT GIVEN (cannot be verified from the text)."},
+    {"type": "teach", "minutes": 6, "instruction": "Learn why unstated motives, unstated comparisons ('more than'), and unstated causes are the top Band 8 YNNG traps."},
+    {"type": "guided", "minutes": 6, "instruction": "Apply the negation test to three hedged academic sentences to separate NO from NOT GIVEN."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original YNNG-analysis MCQs."},
+    {"type": "review", "minutes": 3, "instruction": "Review each NOT GIVEN item and name the exact missing link that the text omitted."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-dsc-32-04-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'By 2018, several Nordic municipalities had begun replacing diesel ferries with battery-electric vessels on short fjord crossings.' Evaluate the claim: 'Diesel ferries were replaced because they were too expensive to maintain.'",
+      "options": [
+        "NOT GIVEN — the excerpt states that replacements began, but gives no reason why.",
+        "YES — battery-electric vessels are logically cheaper to maintain.",
+        "NO — the excerpt states they were replaced for environmental reasons.",
+        "YES — short fjord crossings make diesel maintenance uneconomical."
+      ],
+      "answer": "NOT GIVEN — the excerpt states that replacements began, but gives no reason why.",
+      "explanation": "Maintenance cost is a plausible real-world assumption, but the text never states any motive for the transition.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG unstated motive",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "YNNG unstated reason/motive traps reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against absence of causal/motive clause."
+        },
+        "explanation": "Never infer a motive ('because...') unless the passage supplies it."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-04-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'While sleep-tracking wearables accurately log total bedrest duration, their estimates of deep-sleep stages diverge sharply from clinical polysomnography.' Evaluate the claim: 'Sleep-tracking wearables are reliable across all sleep metrics.'",
+      "options": [
+        "NO — the excerpt explicitly states they diverge sharply on deep-sleep stages.",
+        "NOT GIVEN — clinical polysomnography is not compared to wearables.",
+        "YES — they accurately log total bedrest duration.",
+        "NOT GIVEN — the excerpt does not mention REM sleep."
+      ],
+      "answer": "NO — the excerpt explicitly states they diverge sharply on deep-sleep stages.",
+      "explanation": "'Across all sleep metrics' is directly contradicted by 'diverge sharply from clinical polysomnography' on deep-sleep stages.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG universal quantifier contradiction",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Extreme qualifiers ('all') in YNNG items reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'diverge sharply' contradiction of 'all'."
+        },
+        "explanation": "Negating 'reliable across all metrics' gives 'unreliable on at least some metrics', which the text explicitly confirms."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-04-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Archivist Hannah Cho spent four years digitizing 12,000 handwritten shipping ledgers from nineteenth-century port towns, making previously inaccessible cargo records searchable to economic historians.' Evaluate the claim: 'Economic historians had lobbied the archive to prioritize shipping ledgers over other collections.'",
+      "options": [
+        "NOT GIVEN — the excerpt notes historians benefited, not that they lobbied or set priorities.",
+        "YES — making records searchable implies historians requested them.",
+        "NO — Hannah Cho chose the ledgers independently of historians.",
+        "YES — 12,000 ledgers could only be digitized after formal academic requests."
+      ],
+      "answer": "NOT GIVEN — the excerpt notes historians benefited, not that they lobbied or set priorities.",
+      "explanation": "Benefiting from an outcome does not prove prior lobbying or prioritization over other collections.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG unstated prior demand",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Separating outcome from unstated prior cause in YNNG reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against missing lobbying/priority evidence."
+        },
+        "explanation": "There is no mention of lobbying or competing collections."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-04-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Contrary to popular belief, bilingual children do not suffer long-term vocabulary deficits; any early gap in single-language word counts disappears once total conceptual vocabulary across both languages is measured.' Evaluate the claim: 'Bilingual children permanently lag behind monolingual peers in vocabulary size.'",
+      "options": [
+        "NO — the writer explicitly rejects long-term deficits and states any early gap disappears.",
+        "NOT GIVEN — monolingual peers are not mentioned by name.",
+        "YES — single-language word counts show a permanent deficit.",
+        "NOT GIVEN — total conceptual vocabulary is difficult to measure."
+      ],
+      "answer": "NO — the writer explicitly rejects long-term deficits and states any early gap disappears.",
+      "explanation": "'Permanently lag behind' directly contradicts 'do not suffer long-term vocabulary deficits' and 'any early gap... disappears'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG direct contradiction of permanence",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Contradiction via temporal adverbs ('permanently' vs 'disappears') reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against explicit rejection of long-term deficits."
+        },
+        "explanation": "The text explicitly denies a permanent deficit."
+      }
+    },
+    {
+      "id": "rdg-dsc-32-04-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Critics of congestion-free pedestrian plazas warn that banning delivery vans during midday hours can squeeze small corner grocers. However, retail turnover data from six European pilot zones showed net footfall gains that more than compensated for rescheduled deliveries.' Evaluate the claim: 'All six European pilot zones saw identical percentage increases in retail turnover.'",
+      "options": [
+        "NOT GIVEN — net footfall gains are reported, but whether every zone had identical percentage increases is unstated.",
+        "YES — 'six European pilot zones' implies uniform results across all six.",
+        "NO — the excerpt states that corner grocers lost money in at least one zone.",
+        "YES — rescheduled deliveries caused identical turnover gains."
+      ],
+      "answer": "NOT GIVEN — net footfall gains are reported, but whether every zone had identical percentage increases is unstated.",
+      "explanation": "Reporting overall 'net footfall gains' across six zones does not specify whether the percentage gains were identical in each zone.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · YNNG unstated uniformity assumption",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Aggregate vs. uniform distribution traps in YNNG reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against aggregate vs. identical-rate distinction."
+        },
+        "explanation": "Aggregate net gains do not entail identical percentages per site."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=YNNG logical entailment vs. unstated assumption analysis used as pedagogical reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Modality and quantifier shifts in YNNG questions used as pedagogical reference only. All excerpts, concepts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cam1719-lr-exp-06",
+  "title": "Reading Strategy: Summary Completion Paraphrasing and Writer Attitude Inference",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Using grammatical constraints and synonym networks for summary completion, and detecting writer tone, qualification, and implicit evaluation in Passage 3",
+  "objectives": [
+    "Predict the part of speech and semantic category (e.g., plural noun, past participle, abstract cause) required by a summary gap before scanning.",
+    "Match summary paraphrases accurately to the passage without falling for near-synonym distractors that alter meaning.",
+    "Infer a writer's nuanced attitude (cautiously optimistic, skeptical, dismissive, neutral) from hedging, evaluative adjectives, and concession clauses."
+  ],
+  "concepts": [
+    {
+      "name": "Grammar-first filtering in Summary Completion",
+      "explanation": "Before looking at a word bank or passage, check what precedes and follows the gap ('a lack of ___', 'was ___ by', 'tend to ___'). Eliminating grammatically impossible options cuts error rates sharply.",
+      "examples": [
+        "'...led to a sharp ___ in soil fertility' requires a singular countable noun (e.g., 'decline', 'drop'), ruling out adjectives or plural nouns."
+      ]
+    },
+    {
+      "name": "Semantic precision in word-bank summaries",
+      "explanation": "When choosing from a box of synonyms, two words may fit grammatically while only one preserves the passage's direction or intensity (e.g., 'reluctant' vs. 'unable'; 'temporary' vs. 'permanent').",
+      "examples": [
+        "Passage: 'Factories were slow to adopt the filter because upfront costs were steep.' -> Word bank: 'hesitant' fits; 'forbidden' does not."
+      ]
+    },
+    {
+      "name": "Evaluating writer tone and hedged claims",
+      "explanation": "Passage 3 writers rarely express extreme praise or anger. Look for evaluative markers ('promising, though premature', 'overlooks a crucial variable', 'remains largely speculative') to pinpoint balanced or skeptical stances.",
+      "examples": [
+        "'While the trial's short-term gains are encouraging, extrapolating them to national policy is reckless.' -> Tone: appreciative of initial data, critical of overgeneralization."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify how articles ('a/an'), prepositions ('of/by'), and auxiliaries ('was/has been') constrain a summary gap."},
+    {"type": "teach", "minutes": 6, "instruction": "Review common evaluative adjectives and hedging adverbs that signal a writer's attitude in Passage 3."},
+    {"type": "guided", "minutes": 6, "instruction": "Compare grammatical fit against semantic accuracy on short summary-completion prompts."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs covering summary completion, paraphrase accuracy, and writer tone inference."},
+    {"type": "review", "minutes": 3, "instruction": "Double-check that your chosen summary word matches both the sentence grammar and the passage's exact logic."}
+  ],
+  "exercises": [
+    {
+      "id": "cam1719-lr-06-01",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'Unlike synthetic dyes, which bond rapidly at room temperature, natural indigo requires repeated dipping and air oxidation, making small-batch artisanal dyeing far more labor-intensive.' Complete the summary: 'Natural indigo differs from synthetic alternatives because its application demands greater ___.'",
+      "options": [
+        "effort",
+        "heat",
+        "toxicity",
+        "speed"
+      ],
+      "answer": "effort",
+      "explanation": "'Greater ___' requires an uncountable noun paraphrasing 'far more labor-intensive' (requiring repeated dipping and oxidation). 'Effort' accurately captures labor intensity; heat, toxicity, and speed do not.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion with synonym box",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-2655001eff3fd3a6",
+          "title": "Cambridge 19.pdf",
+          "locator": "Reading Summary Completion word-bank paraphrase pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'far more labor-intensive' -> 'greater effort'."
+        },
+        "explanation": "'Labor-intensive' paraphrases as 'demands greater effort'."
+      }
+    },
+    {
+      "id": "cam1719-lr-06-02",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'Although early acoustic sensors were frequently triggered by passing lorries, engineers solved the false-alarm problem by filtering out vibrations below 15 hertz.' Complete the summary: 'Engineers prevented traffic from activating the sensors by ___ low-frequency vibrations.'",
+      "options": [
+        "eliminating",
+        "amplifying",
+        "measuring",
+        "ignoring"
+      ],
+      "answer": "eliminating",
+      "explanation": "'By ___' requires a gerund (-ing form) paraphrasing 'filtering out' (removing). 'Eliminating' matches 'filtering out', whereas 'ignoring' implies passive neglect rather than active signal filtering.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary Completion gerund & precision",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-2655001eff3fd3a6",
+          "title": "Cambridge 19.pdf",
+          "locator": "Reading Summary Completion gerund-paraphrase pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'filtering out' -> 'eliminating'."
+        },
+        "explanation": "'Filtering out vibrations below 15 hertz' means actively removing/eliminating low-frequency vibrations."
+      }
+    },
+    {
+      "id": "cam1719-lr-06-03",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 excerpt: 'Dr. Hollis's hypothesis—that medieval trade guilds intentionally restricted apprenticeships to protect craft quality rather than wages—is elegantly argued, yet it rests heavily on guild charters written by masters themselves, leaving workers' perspectives largely invisible.' What is the writer's assessment of Dr. Hollis's hypothesis?",
+      "options": [
+        "Persuasively presented, but reliant on one-sided historical evidence",
+        "Completely disproved by surviving records from medieval apprentices",
+        "Too poorly written to be taken seriously by economic historians",
+        "Fully confirmed because guild charters are objective legal documents"
+      ],
+      "answer": "Persuasively presented, but reliant on one-sided historical evidence",
+      "explanation": "'Elegantly argued' shows respect for the presentation, while 'yet it rests heavily on guild charters written by masters themselves, leaving workers' perspectives largely invisible' criticizes the one-sided evidence.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Passage 3 · writer attitude & qualification",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-2655001eff3fd3a6",
+          "title": "Cambridge 19.pdf",
+          "locator": "Reading Passage 3 balanced critique pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'elegantly argued, yet... leaving workers' perspectives largely invisible'."
+        },
+        "explanation": "The writer praises the argument's style while noting its source bias."
+      }
+    },
+    {
+      "id": "cam1719-lr-06-04",
+      "type": "mcq",
+      "prompt": "Read the Passage 3 excerpt: 'Proponents of four-day workweeks celebrate productivity spikes in six-month pilot programs. However, novelty effects often inflate short-term output, and until multi-year data track employee burnout and client turnaround across economic downturns, sweeping claims of universal success remain premature.' Which word best describes the writer's view of sweeping claims about four-day workweeks?",
+      "options": [
+        "Cautious",
+        "Indifferent",
+        "Hostile",
+        "Overjoyed"
+      ],
+      "answer": "Cautious",
+      "explanation": "The writer does not reject four-day workweeks outright; instead, they call sweeping claims 'premature' until longer-term data across downturns are available, signaling a cautious, evidence-focused stance.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Passage 3 · writer tone inference",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-2655001eff3fd3a6",
+          "title": "Cambridge 19.pdf",
+          "locator": "Reading Passage 3 hedging & tone inference pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'until multi-year data... remain premature'."
+        },
+        "explanation": "Calling claims 'premature' pending multi-year data reflects a cautious stance, not hostility."
+      }
+    },
+    {
+      "id": "cam1719-lr-06-05",
+      "type": "mcq",
+      "prompt": "Read the passage excerpt: 'While biodegradable mulch films spare farmers the expense of retrieving plastic sheets after harvest, they degrade unpredictably in dry climates, sometimes leaving rigid fragments that clog seed drills the following spring.' Which statement accurately summarizes the drawback described?",
+      "options": [
+        "In arid conditions, incomplete breakdown of the film can interfere with next season's planting equipment.",
+        "Biodegradable mulch films are more expensive to collect after harvest than conventional plastic.",
+        "Farmers in dry climates must replace biodegradable mulch films every week during the growing season.",
+        "Seed drills actively shred biodegradable mulch films before they can protect crops."
+      ],
+      "answer": "In arid conditions, incomplete breakdown of the film can interfere with next season's planting equipment.",
+      "explanation": "'In dry climates' = 'In arid conditions'; 'degrade unpredictably... leaving rigid fragments' = 'incomplete breakdown'; 'clog seed drills the following spring' = 'interfere with next season's planting equipment'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · multi-clause paraphrase verification",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-2655001eff3fd3a6",
+          "title": "Cambridge 19.pdf",
+          "locator": "Reading Passage 3 multi-clause paraphrase pattern reference only; excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Local user-provided reference; original derived practice content, not for redistribution.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'dry climates' + 'rigid fragments' + 'clog seed drills'."
+        },
+        "explanation": "All three clauses match: dry climates -> arid conditions; rigid fragments -> incomplete breakdown; clog seed drills -> interfere with planting equipment."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-2655001eff3fd3a6"],
+    "locators": [
+      "sourceId=src-2655001eff3fd3a6; sha256=5c90a5e726950294982f8971a1c15b1ccd74fff6e7d8c040d602116825ad6f38; file=Cambridge 19.pdf; locator=Reading Summary Completion and Passage 3 writer attitude inference strategies used as pedagogical reference only. All excerpts, concepts, MCQs, and explanations are 100% original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

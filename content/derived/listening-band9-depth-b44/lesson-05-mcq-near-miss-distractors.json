@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-dpt-44-05",
+  "title": "Listening Strategy: Filtering Near-Miss Distractors in 3-Option MCQs",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Diagnosing and eliminating near-miss distractors in IELTS Listening 3-option MCQs (word-match traps, scope mismatches, and reversed polarity)",
+  "objectives": [
+    "Reject lexical word-match traps where a distractor repeats exact nouns from the audio while altering the verb or outcome.",
+    "Detect scope and degree mismatches ('all' vs. 'some', 'halved' vs. 'eliminated', 'planned' vs. 'completed').",
+    "Spot reversed-polarity distractors that flip who benefited, who objected, or which direction a trend moved."
+  ],
+  "concepts": [
+    {
+      "name": "The exact-wording trap (lexical echo without logical match)",
+      "explanation": "In 3-option MCQs (common in Sections 2 and 3), wrong options routinely echo striking phrases from the recording ('solar roof', 'student committee', 'night shift') while changing the relationship. Correct options usually paraphrase the speaker's meaning.",
+      "examples": [
+        "Audio: 'We considered adding a night shift, but overtime costs ruled it out.' -> Distractor: 'They introduced a night shift to cut costs.'"
+      ]
+    },
+    {
+      "name": "Scope, tense, and quantifier distortion",
+      "explanation": "A near-miss option may be 90% true yet fail on a single quantifier ('most' vs. 'every'), time frame ('next quarter' vs. 'last quarter'), or degree ('slightly cheaper' vs. 'free').",
+      "examples": [
+        "Audio: 'Half the regional depots now run electric vans.' -> Distractor: 'All regional depots have switched to electric vans.'"
+      ]
+    },
+    {
+      "name": "Actor and polarity reversal",
+      "explanation": "When two parties interact (e.g., council vs. residents, tutor vs. student), a distractor may swap who raised the objection or reverse support into opposition.",
+      "examples": [
+        "Audio: 'Residents welcomed the pedestrian zone, though shopkeepers feared delivery delays.' -> Distractor: 'Local residents opposed the pedestrian zone.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Name the three most common near-miss distractor types in IELTS Listening MCQs."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice underlining the verb, quantifier, and actor in each MCQ option before listening."},
+    {"type": "guided", "minutes": 6, "instruction": "Compare a transcript sentence against three candidate options to see why two are near-misses."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the 5 original MCQs diagnosing near-miss distractors."},
+    {"type": "review", "minutes": 3, "instruction": "Confirm that your chosen answer matches actor, polarity, tense, and scope simultaneously."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-dpt-44-05-01",
+      "type": "mcq",
+      "prompt": "Read the Listening excerpt and evaluate the 3-option MCQ question below.\nExcerpt: 'Manager: We did trial an automated phone menu in March, which visitors hated, so by May we'd replaced it with a live callback queue — though staffing shortages meant wait times stayed around ten minutes.'\nQuestion: What happened to the visitor phone service by May?",
+      "options": [
+        "A live callback queue replaced the automated menu, though wait times remained",
+        "The automated phone menu was kept despite visitor complaints",
+        "Wait times dropped sharply once extra staff joined the callback queue",
+        "Visitors preferred the automated phone menu over the callback queue"
+      ],
+      "answer": "A live callback queue replaced the automated menu, though wait times remained",
+      "explanation": "Option 2 echoes 'automated phone menu' but reverses the outcome (it was replaced). Option 3 reverses 'staffing shortages' and 'wait times stayed around ten minutes'. Option 4 reverses visitor preference.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "3-option MCQ · lexical echo & outcome reversal",
+        "difficulty": 3,
+        "band": 8.0,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 4 (Multiple Choice) — lexical echo and reversed-outcome distractors; original script and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against replacement and wait-time clauses."
+        },
+        "explanation": "Check both halves of an MCQ option: a true first clause can hide a false second clause.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Manager: We did trial an automated phone menu in March, which visitors hated, so by May we'd replaced it with a live callback queue — though staffing shortages meant wait times stayed around ten minutes."
+        }
+      }
+    },
+    {
+      "id": "lis-dpt-44-05-02",
+      "type": "mcq",
+      "prompt": "Read the Listening excerpt: 'Researcher: Nearly three-quarters of the surveyed nurses praised the new tablet charting app for cutting handover errors, yet almost all of them complained that battery life barely lasted a single twelve-hour shift.' Which statement accurately reflects the nurses' feedback?",
+      "options": [
+        "A large majority valued its error reduction, while nearly everyone criticized its battery life",
+        "Every nurse surveyed praised both the error reduction and the battery life",
+        "About three-quarters of nurses rejected the app because of handover errors",
+        "Battery life improved enough to cover two consecutive twelve-hour shifts"
+      ],
+      "answer": "A large majority valued its error reduction, while nearly everyone criticized its battery life",
+      "explanation": "'Nearly three-quarters' maps to 'a large majority', and 'almost all of them complained' maps to 'nearly everyone criticized'. The other options distort quantifiers ('every', 'rejected') or reverse the battery complaint.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "3-option MCQ · quantifier & polarity precision",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 7 (Work & technology) — quantifier paraphrasing in MCQs; original script and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'nearly three-quarters' and 'almost all' quantifiers."
+        },
+        "explanation": "Match exact proportions ('nearly three-quarters' vs. 'every') before selecting an MCQ answer.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Researcher: Nearly three-quarters of the surveyed nurses praised the new tablet charting app for cutting handover errors, yet almost all of them complained that battery life barely lasted a single twelve-hour shift."
+        }
+      }
+    },
+    {
+      "id": "lis-dpt-44-05-03",
+      "type": "mcq",
+      "prompt": "Read the Listening excerpt: 'Planner: Local shopkeepers worried that banning delivery vans after 9 a.m. would hurt morning stock, whereas evening diners welcomed the quieter street — and in fact, footfall data showed café takings rose 12%.' Which near-miss distractor swaps the actors?",
+      "options": [
+        "Evening diners worried that the van ban would hurt morning stock",
+        "Café takings rose by 12% after the street became quieter",
+        "Shopkeepers expressed concern about morning deliveries",
+        "The van ban took effect after 9 a.m."
+      ],
+      "answer": "Evening diners worried that the van ban would hurt morning stock",
+      "explanation": "Shopkeepers—not evening diners—worried about morning stock. The other three statements accurately reflect the excerpt.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "3-option MCQ · actor-swap distractor diagnosis",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 4 (Multiple Choice) — actor-swapping distractor analysis; original script and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against actor-concern pairing."
+        },
+        "explanation": "Always verify which group holds which attitude when two stakeholder groups appear in one sentence.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Planner: Local shopkeepers worried that banning delivery vans after 9 a.m. would hurt morning stock, whereas evening diners welcomed the quieter street — and in fact, footfall data showed café takings rose 12%."
+        }
+      }
+    },
+    {
+      "id": "lis-dpt-44-05-04",
+      "type": "mcq",
+      "prompt": "Read the Listening excerpt: 'Tutor: Your bibliography is thorough, Maya, and the graphs are crisp, though the methods section reads like a list of bullet points rather than a justified design — I'd tighten that before Friday's submission.' What does the tutor advise Maya to revise?",
+      "options": [
+        "Explain the reasoning behind her methods instead of just listing steps",
+        "Add more sources to her bibliography before Friday",
+        "Redraw the graphs so they look crisper",
+        "Convert the entire report into bullet points"
+      ],
+      "answer": "Explain the reasoning behind her methods instead of just listing steps",
+      "explanation": "The bibliography and graphs are praised; the tutor asks her to revise the methods section so it justifies the design rather than reading like bullet points.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "3-option MCQ · praise-then-critique pivot",
+        "difficulty": 3,
+        "band": 8.0,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 8 (Education) — Section 3 praise-before-critique MCQ pattern; original script and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'though the methods section... I'd tighten that' critique."
+        },
+        "explanation": "Options built from the praised items ('bibliography', 'graphs') are classic near-miss distractors when the question asks what needs revision.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Tutor: Your bibliography is thorough, Maya, and the graphs are crisp, though the methods section reads like a list of bullet points rather than a justified design — I'd tighten that before Friday's submission."
+        }
+      }
+    },
+    {
+      "id": "lis-dpt-44-05-05",
+      "type": "mcq",
+      "prompt": "Read the Listening excerpt: 'Director: We're not scrapping the Saturday youth orchestra; we're simply pausing the beginner strings group until our new rehearsal wing opens in October, while intermediate and senior ensembles continue as normal.' Which statement is true?",
+      "options": [
+        "Only the beginner strings group is temporarily suspended until October",
+        "The entire Saturday youth orchestra has been cancelled permanently",
+        "Senior ensembles are moving to the new rehearsal wing this Saturday",
+        "Beginner strings will continue as normal while senior ensembles pause"
+      ],
+      "answer": "Only the beginner strings group is temporarily suspended until October",
+      "explanation": "Only the beginner strings group is paused until October; the rest of the Saturday youth orchestra continues as normal.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "3-option MCQ · scope narrowing & temporary vs. permanent",
+        "difficulty": 5,
+        "band": 9.0,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 4 (Multiple Choice) — partial-pause vs. full-cancellation traps; original script and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'pausing the beginner strings group until... October' clause."
+        },
+        "explanation": "Distinguish a temporary pause for one sub-group from permanent cancellation of the whole programme.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Director: We're not scrapping the Saturday youth orchestra; we're simply pausing the beginner strings group until our new rehearsal wing opens in October, while intermediate and senior ensembles continue as normal."
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=COACHING FLY19/Collins Listening  for IELTS + CD/Listening For IELTS (Collins).pdf; locator=MCQ distractor elimination and paraphrase-matching principles used as pedagogical reference only.",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=Chapter 4 Multiple Choice near-miss distractor categories used as pedagogical reference only. All transcripts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

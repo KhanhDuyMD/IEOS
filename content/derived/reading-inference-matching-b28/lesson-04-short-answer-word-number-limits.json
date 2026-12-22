@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-inf-28-04",
+  "title": "Reading: Short-Answer Questions with Strict Word and Number Limits",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Enforcing exact IELTS word-count rules, hyphenation conventions, article trimming, and verbatim extraction in Short-Answer Questions",
+  "objectives": [
+    "Apply IELTS word-limit rubrics ('ONE WORD ONLY', 'NO MORE THAN TWO WORDS AND/OR A NUMBER') without exceeding the maximum count.",
+    "Count hyphenated compounds, numbers, percentages, and articles accurately under official IELTS scoring conventions.",
+    "Extract exact passage words without paraphrasing, changing singular/plural forms unnecessarily, or repeating words already printed in the question."
+  ],
+  "concepts": [
+    {
+      "name": "Word-limit counting rules (articles, hyphenation, numbers)",
+      "explanation": "Every word you write—including 'a', 'an', 'the', and prepositions—counts toward the word limit, so trim unnecessary articles when a bare noun phrase answers the question. Under IELTS conventions, a hyphenated compound (e.g., 'low-cost', 'solar-powered') counts as ONE word, and a number written in digits (e.g., '45', '1,200', '1998') counts as ONE number.",
+      "examples": [
+        "Limit: 'NO MORE THAN TWO WORDS'. Passage: 'the northern coastal wetlands'. -> Write 'coastal wetlands' (2 words), NOT 'the coastal wetlands' (3 words — automatic zero).",
+        "Limit: 'ONE WORD AND/OR A NUMBER'. Passage: 'a 15% reduction'. -> '15% reduction' (1 number + 1 word) or '15%' if asking 'By how much...'."
+      ]
+    },
+    {
+      "name": "Exact passage wording vs. paraphrasing",
+      "explanation": "IELTS Short-Answer Questions test whether you can locate and copy the exact word(s) from the text. Never substitute your own synonym—even a correct synonym like writing 'cars' when the passage says 'automobiles'—and never alter spelling or pluralization unless grammar strictly forces it (which rarely happens in standalone short answers).",
+      "examples": [
+        "Question: 'What material did artisans use to seal the amphorae?' Passage: '...coated the interior with pine resin.' -> Copy 'pine resin' verbatim; do not paraphrase as 'tree sap'."
+      ]
+    },
+    {
+      "name": "Question-stem grammar and redundant-word traps",
+      "explanation": "Match the grammatical category requested by the wh-word: 'Who' expects a person/group, 'Where' a place (often without repeating a preposition if 'Where' already implies it), 'How many/much' a number or quantity, and 'What' a noun phrase. Also check that you do not include a unit or noun already implied or printed in the prompt.",
+      "examples": [
+        "Prompt: 'In which city was the first tidal barrage built?' Passage: 'Engineers constructed the prototype in La Rance.' -> Write 'La Rance' (2 words), not 'in La Rance' (3 words)."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall how IELTS counts articles ('a/the'), hyphenated words ('well-known'), and digits ('2015') against a word limit."},
+    {"type": "teach", "minutes": 6, "instruction": "Review the difference between 'NO MORE THAN TWO WORDS' (numbers disallowed unless written as words) and 'NO MORE THAN TWO WORDS AND/OR A NUMBER'."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice trimming leading articles and prepositions from extracted passage spans while keeping exact spelling."},
+    {"type": "independent", "minutes": 9, "instruction": "Complete the five original MCQs testing word-limit compliance, verbatim extraction, and wh-word alignment."},
+    {"type": "review", "minutes": 3, "instruction": "Count every token in your final answer against the rubric before moving to the next question."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-inf-28-04-01",
+      "type": "mcq",
+      "prompt": "Rubric: 'CHOOSE NO MORE THAN TWO WORDS from the passage for each answer.' Question: 'What did early cartographers use to measure ocean depth?' Passage excerpt: '...crews lowered a weighted hemp rope over the stern until it struck the seabed.' Which answer is valid and exact?",
+      "options": [
+        "hemp rope",
+        "a weighted hemp rope",
+        "weighted rope",
+        "strong cord"
+      ],
+      "answer": "hemp rope",
+      "explanation": "'a weighted hemp rope' is 4 words (exceeds the 2-word limit). 'strong cord' is an unpermitted paraphrase. 'hemp rope' is 2 exact words from the passage.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer (word-limit trimming)",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 09 (Short Answer Questions: respecting word limits and exact wording); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 2-word verbatim rule."
+        },
+        "explanation": "'hemp rope' is verbatim and fits the two-word maximum."
+      }
+    },
+    {
+      "id": "rdg-inf-28-04-02",
+      "type": "mcq",
+      "prompt": "Rubric: 'ONE WORD AND/OR A NUMBER.' Question: 'How much did the prototype solar kiln cost to build?' Passage: 'Thanks to salvaged bricks, the community built the prototype for 350 dollars.' Which answer complies with the rubric?",
+      "options": [
+        "350 dollars",
+        "about 350 dollars",
+        "three hundred fifty dollars",
+        "350 US dollars"
+      ],
+      "answer": "350 dollars",
+      "explanation": "'350 dollars' consists of one number ('350') and one word ('dollars'), matching 'ONE WORD AND/OR A NUMBER'. The other options either add extra words ('about', 'US') or spell out the number as multiple words.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer (number + word counting)",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 7 (Short-answer questions: numbers and units); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against ONE WORD AND/OR A NUMBER rule."
+        },
+        "explanation": "'350' counts as one number and 'dollars' counts as one word."
+      }
+    },
+    {
+      "id": "rdg-inf-28-04-03",
+      "type": "mcq",
+      "prompt": "Rubric: 'NO MORE THAN TWO WORDS.' Question: 'Which type of bridge did the municipal council reject?' Passage: 'After reviewing noise complaints, the council rejected the proposed steel-truss bridge in favor of a stone arch.' Which answer fits the word limit while retaining the key modifier?",
+      "options": [
+        "steel-truss bridge",
+        "the steel-truss bridge",
+        "proposed steel-truss bridge",
+        "metal bridge"
+      ],
+      "answer": "steel-truss bridge",
+      "explanation": "Under IELTS conventions, a hyphenated compound ('steel-truss') counts as ONE word, so 'steel-truss bridge' is 2 words. Including 'the' or 'proposed' pushes it to 3 words, and 'metal bridge' is a paraphrase.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer (hyphenated compounds)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 09 (Short Answer Questions: hyphenated word counting); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS hyphenation rule."
+        },
+        "explanation": "Hyphenated 'steel-truss' counts as 1 word, making 'steel-truss bridge' 2 words."
+      }
+    },
+    {
+      "id": "rdg-inf-28-04-04",
+      "type": "mcq",
+      "prompt": "Rubric: 'ONE WORD ONLY.' Question: 'Where were the preserved Roman letters discovered?' Passage: 'Excavators uncovered the ink-stained wooden tablets inside a waterlogged ditch.' Which answer is correct?",
+      "options": [
+        "ditch",
+        "inside a ditch",
+        "waterlogged ditch",
+        "tablets"
+      ],
+      "answer": "ditch",
+      "explanation": "'ONE WORD ONLY' restricts the answer to a single word. 'ditch' answers 'Where', whereas 'tablets' answers 'What' and 'waterlogged ditch' is two words.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer (ONE WORD ONLY & wh-alignment)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Unit 7 (Short-answer questions: matching wh-word target); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against ONE WORD ONLY constraint."
+        },
+        "explanation": "Only 'ditch' is one word and answers the location question 'Where'."
+      }
+    },
+    {
+      "id": "rdg-inf-28-04-05",
+      "type": "mcq",
+      "prompt": "Rubric: 'NO MORE THAN THREE WORDS.' Question: 'What caused the observatory telescope to shut down in January?' Passage: 'Although minor software glitches delayed calibration in December, it was a frozen hydraulic valve that forced the dome to close in January.' Which answer avoids the time-frame distractor and stays within the limit?",
+      "options": [
+        "frozen hydraulic valve",
+        "minor software glitches",
+        "a frozen hydraulic valve",
+        "calibration delay"
+      ],
+      "answer": "frozen hydraulic valve",
+      "explanation": "'minor software glitches' occurred in December, not January. 'a frozen hydraulic valve' is 4 words (over the 3-word limit). 'frozen hydraulic valve' is 3 exact words from the passage.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Short-Answer (distractor filtering + article trim)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Ch. 09 (Short Answer Questions: eliminating wrong-time distractors); pedagogical strategy reference only. Scenario and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 3-word limit and January constraint."
+        },
+        "explanation": "Dropping the leading article 'a' keeps 'frozen hydraulic valve' within three words."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Ch. 09 (Short Answer Questions). Methodological principles used as pedagogical reference only. All explanations, scenarios, MCQs, and answer keys are original; no source exercises were copied.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Unit 7 (Short-answer questions). Methodological principles used as pedagogical reference only. All explanations, scenarios, MCQs, and answer keys are original; no source exercises were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "hacker-reading-adv-u02-sentence-completion",
+  "title": "Reading Strategy: Sentence Completion (Grammatical & Lexical Fit)",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Predicting part of speech, respecting word limits, and matching paraphrased context in Sentence Completion",
+  "objectives": [
+    "Predict the required part of speech, number (singular/plural), and collocation around the blank before scanning.",
+    "Distinguish exact-lift Sentence Completion (e.g., NO MORE THAN TWO WORDS) from word-bank or option-based variants.",
+    "Reject candidate words from the target sentence that duplicate words already printed before or after the blank."
+  ],
+  "concepts": [
+    {
+      "name": "Grammatical prediction at the gap",
+      "explanation": "The words immediately before and after the blank lock down grammar: an article ('a/an') requires a singular countable noun, 'to' after a modal or verb may require a bare infinitive, and prepositions ('by', 'through') often take a gerund or noun phrase.",
+      "examples": [
+        "Prompt: 'Early bridges collapsed mainly due to ______ in the iron.' -> After 'due to' and before 'in', predict an uncountable or plural noun (e.g., 'fractures', 'impurities')."
+      ]
+    },
+    {
+      "name": "Word-limit and duplication traps",
+      "explanation": "If the instruction says ONE WORD ONLY, hyphenated compounds usually count as one word, while two separate words fail automatically. Never copy a word into the blank if its synonym or exact form already sits next to the gap.",
+      "examples": [
+        "Prompt: 'Researchers measured daily ______.' If the text says 'measured daily water intake', 'water intake' fits TWO WORDS, whereas 'daily water intake' repeats 'daily'."
+      ]
+    },
+    {
+      "name": "Paraphrase around the anchor",
+      "explanation": "The stem paraphrases the passage sentence; the answer word itself is lifted verbatim from the passage (in short-answer Sentence Completion) without changing its spelling or tense unless instructed.",
+      "examples": [
+        "Text: 'The canal reduced freight expenses.' Prompt: 'Shipping costs fell because of the ______.' -> 'canal'."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Read the word-limit instruction first and mark the grammatical role (noun, verb, adjective, number) needed in each blank."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Walk through the 3-step method: analyze stem grammar and anchors, scan the passage in order, and test the candidate word inside the full stem for syntax and meaning."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Compare three candidate lifts from a short passage against a gapped sentence, eliminating options that violate word count, number agreement, or collocation."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete five original MCQs testing part-of-speech prediction, word-limit compliance, duplicate-word traps, and paraphrase alignment."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Re-read each completed sentence aloud to confirm natural syntax, exact spelling, and strict adherence to the passage."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hr-adv-u02-01",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the option that best completes the sentence using NO MORE THAN TWO WORDS from the extract.\n\nExtract: 'Before refrigeration became widespread in the late nineteenth century, dairy farmers relied on underground stone cellars lined with river ice to delay spoilage during humid summers.'\n\nSentence: Prior to modern cooling, farmers slowed milk ______ by storing it in ice-lined stone cellars.",
+      "options": [
+        "spoilage",
+        "to delay spoilage",
+        "humid summers",
+        "underground stone"
+      ],
+      "answer": "spoilage",
+      "explanation": "'Slowed' already supplies the verb ('delay'), and 'milk' modifies the missing noun, so 'spoilage' fits both grammatically and within the two-word limit. 'To delay spoilage' exceeds two words and duplicates 'slowed'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence Completion (grammatical fit & duplication trap)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 05 'Sentence Completion' (PDF pp. 113–135); grammatical prediction and exact-lift strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Spoilage' is a single noun that completes 'slowed milk ______' without repeating 'delay/slowed'."
+      }
+    },
+    {
+      "id": "hr-adv-u02-02",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the option that best completes the sentence using ONE WORD ONLY from the extract.\n\nExtract: 'Although engineers initially blamed metal fatigue for the tramway's frequent breakdowns, laboratory tests showed that fine quartz dust from nearby quarries was eroding the wheel bearings.'\n\nSentence: Subsequent testing revealed that airborne ______ from local quarries was damaging the tramway bearings.",
+      "options": [
+        "dust",
+        "quartz dust",
+        "fatigue",
+        "breakdowns"
+      ],
+      "answer": "dust",
+      "explanation": "The instruction allows ONE WORD ONLY, eliminating 'quartz dust' (two words). 'Dust' is the head noun matching 'airborne ______ from local quarries' and 'eroding the wheel bearings'. 'Fatigue' was the disproven initial blame.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence Completion (one-word limit & head noun)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 05 'Sentence Completion' (PDF pp. 113–135); word-limit check and head-noun selection reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "Only 'dust' satisfies both the one-word limit and the actual cause identified by laboratory tests."
+      }
+    },
+    {
+      "id": "hr-adv-u02-03",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the option that best completes the sentence using NO MORE THAN TWO WORDS from the extract.\n\nExtract: 'When acoustic panels were installed along the elevated rail corridor, nearby residents reported fewer sleep disturbances, even though decibel meters recorded only a modest drop in peak noise.'\n\nSentence: Despite a limited reduction in ______, residents experienced better sleep after acoustic panels were added.",
+      "options": [
+        "peak noise",
+        "decibel meters",
+        "sleep disturbances",
+        "rail corridor"
+      ],
+      "answer": "peak noise",
+      "explanation": "'A limited reduction in' paraphrases 'only a modest drop in', so the object of 'in' must be 'peak noise'. 'Decibel meters' were the measuring instruments, not what dropped.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence Completion (prepositional paraphrase)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 05 'Sentence Completion' (PDF pp. 113–135); paraphrase-to-gap alignment reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Peak noise' directly follows 'drop in' in the extract and fits 'reduction in ______'."
+      }
+    },
+    {
+      "id": "hr-adv-u02-04",
+      "type": "mcq",
+      "prompt": "Read the extract and choose the option that best completes the sentence using ONE WORD ONLY from the extract.\n\nExtract: 'To prevent coastal dunes from shifting onto highways, forestry crews planted hardy marram grass whose deep roots anchor loose sand during winter gales.'\n\nSentence: Deep-rooted marram grass was planted to ______ loose sand during winter storms.",
+      "options": [
+        "anchor",
+        "anchoring",
+        "prevent",
+        "gales"
+      ],
+      "answer": "anchor",
+      "explanation": "Following 'to', the sentence requires a base-form transitive verb whose object is 'loose sand'. In the extract, 'deep roots anchor loose sand' supplies the exact base verb 'anchor'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence Completion (infinitive verb fit)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 05 'Sentence Completion' (PDF pp. 113–135); part-of-speech verification reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'To anchor loose sand' is grammatically and semantically exact."
+      }
+    },
+    {
+      "id": "hr-adv-u02-05",
+      "type": "mcq",
+      "prompt": "You are completing an IELTS Sentence Completion task with the instruction 'NO MORE THAN TWO WORDS AND/OR A NUMBER'. The prompt reads: 'The observatory's mirror was polished for ______ before its first test.' The passage states: 'Technicians spent 14 months polishing the primary mirror prior to initial calibration.' Which answer is best?",
+      "options": [
+        "14 months",
+        "14 months prior",
+        "fourteen consecutive months",
+        "initial calibration"
+      ],
+      "answer": "14 months",
+      "explanation": "'14 months' uses one number and one word, fits 'for ______' grammatically, and matches the passage's 'spent 14 months polishing'. '14 months prior' repeats 'before', and 'fourteen consecutive months' is not lifted from the text.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Sentence Completion (word-and-number limit rule)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 05 'Sentence Completion' (PDF pp. 113–135); word/number limit and exact-lift rule reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Sentence Completion word-limit rules."
+        },
+        "explanation": "'14 months' is an exact lift that satisfies both grammar and the word/number limit."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Chapter 05 'Sentence Completion' (PDF pp. 113–135). Strategy for grammatical prediction, word-limit enforcement, duplication avoidance, and paraphrase matching used as pedagogical reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

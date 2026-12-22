@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-syn-37-05",
+  "title": "Reading: Sentence-Ending Matching via Logical & Syntactic Fit",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Solving Matching Sentence Endings tasks efficiently by combining syntactic compatibility, pronoun/anaphora constraints, and passage-verified logic",
+  "objectives": [
+    "Pre-filter candidate endings using grammar (subject-verb agreement, infinitive/preposition collocations, and clause structure).",
+    "Use semantic polarity and cause-effect logic to eliminate endings that reverse the passage's relationship.",
+    "Verify the surviving candidate against the exact passage sentence—never rely on grammar alone."
+  ],
+  "concepts": [
+    {
+      "name": "Syntactic pre-filtering",
+      "explanation": "IELTS sentence-ending stems end at a specific grammatical boundary (e.g., after a transitive verb, a preposition like 'despite', or a modal). Checking which endings form a grammatical sentence eliminates half the list in seconds before you even scan the passage.",
+      "examples": [
+        "Stem: 'Early telegraph engineers struggled to...' -> Ending must start with a bare infinitive verb ('insulate underwater cables'), not a finite verb ('insulated') or a noun phrase."
+      ]
+    },
+    {
+      "name": "Logical & polarity traps",
+      "explanation": "Test writers always include at least two grammatically smooth endings per stem—one that accurately paraphrases the passage and one that flips the cause, agent, or polarity ('increased' instead of 'reduced'). Grammar narrows the field; the passage decides the winner.",
+      "examples": [
+        "Stem: 'Introducing congestion charges in Stockholm...' -> Grammatical candidates: (A) 'led to a lasting drop in central traffic.' vs. (B) 'pushed commuters to buy more cars.' Only the passage confirms which occurred."
+      ]
+    },
+    {
+      "name": "Ordered scanning",
+      "explanation": "In IELTS Reading, Matching Sentence Endings questions almost always follow the order of information in the passage. Locate the stem's anchor noun in the text first, then read the surrounding 2–3 sentences carefully.",
+      "examples": [
+        "If Q27 is in Paragraph C and Q29 is in Paragraph E, scan Paragraph D for Q28."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify what grammatical form must follow 'attributed the decline to...', 'failed to...', and 'despite...'."},
+    {"type": "teach", "minutes": 6, "instruction": "Apply the two-stage method: (1) syntactic elimination, (2) passage-verified semantic confirmation."},
+    {"type": "guided", "minutes": 6, "instruction": "Eliminate grammatically broken and polarity-flipped endings on a sample stem."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs testing syntactic and logical sentence-ending matching."},
+    {"type": "review", "minutes": 3, "instruction": "Confirm that every selected ending satisfies both grammar and passage meaning."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-syn-37-05-01",
+      "type": "mcq",
+      "prompt": "Passage: 'Although early concrete bridges corroded rapidly in coastal salt spray, adding fly ash sealed microscopic pores and doubled service life.' Stem: 'Adding fly ash to coastal concrete mixes enabled engineers to...'",
+      "options": [
+        "extend the usable lifespan of bridge structures.",
+        "which prevented salt spray from reaching the coast.",
+        "corroding microscopic pores at twice the speed.",
+        "eliminated the need for any bridge maintenance."
+      ],
+      "answer": "extend the usable lifespan of bridge structures.",
+      "explanation": "'enabled engineers to' requires a bare infinitive ('extend'), eliminating 'which prevented', 'corroding', and 'eliminated'. It also accurately paraphrases 'doubled service life'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · infinitive complement + paraphrase",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching Sentence Endings grammar-first elimination reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'enable + object + to-infinitive' syntax."
+        },
+        "explanation": "Only option A is both grammatically valid after 'to' and faithful to 'doubled service life'."
+      }
+    },
+    {
+      "id": "rdg-syn-37-05-02",
+      "type": "mcq",
+      "prompt": "Passage: 'Critics predicted that open-access archives would bankrupt learned societies, yet subscription renewals among institutional libraries remained steady.' Stem: 'Contrary to critics' forecasts, the launch of open-access archives...'",
+      "options": [
+        "did not trigger a collapse in institutional library subscriptions.",
+        "forced learned societies to declare bankruptcy within a year.",
+        "because institutional libraries cancelled their renewals.",
+        "was accompanied by a steep fall in academic publishing."
+      ],
+      "answer": "did not trigger a collapse in institutional library subscriptions.",
+      "explanation": "The stem needs a finite verb phrase ('did not trigger...'), eliminating 'because...'. Among finite options, only A matches 'subscription renewals... remained steady'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · finite verb phrase + polarity check",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Matching Sentence Endings logical fit reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against clause completeness and meaning."
+        },
+        "explanation": "Option B reverses the outcome; option C leaves the main clause without a verb."
+      }
+    },
+    {
+      "id": "rdg-syn-37-05-03",
+      "type": "mcq",
+      "prompt": "Passage: 'Researchers attributed the decline in alpine bumblebee numbers not to pesticides, which were banned locally, but to earlier snowmelt that desynchronized flowering.' Stem: 'Researchers concluded that the drop in alpine bumblebee populations resulted from...'",
+      "options": [
+        "a timing mismatch between snowmelt and blossom emergence.",
+        "the continued use of banned agricultural pesticides.",
+        "they failed to adapt to late-season snowstorms.",
+        "increasingly synchronized flowering across alpine meadows."
+      ],
+      "answer": "a timing mismatch between snowmelt and blossom emergence.",
+      "explanation": "'Resulted from' requires a noun phrase (eliminating 'they failed...'), and the passage points to 'earlier snowmelt that desynchronized flowering'—a timing mismatch.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · prepositional object + 'not X, but Y' contrast",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching Sentence Endings contrast traps reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'not X, but Y' causal structure."
+        },
+        "explanation": "Pesticides were explicitly ruled out; 'desynchronized' paraphrases 'timing mismatch'."
+      }
+    },
+    {
+      "id": "rdg-syn-37-05-04",
+      "type": "mcq",
+      "prompt": "Passage: 'While tidal turbines generate predictable power, abrasive seabed sand rapidly wears down composite blades unless protective coatings are reapplied every eighteen months.' Stem: 'Tidal-turbine operators must renew protective blade coatings regularly because...'",
+      "options": [
+        "moving sediment on the sea floor erodes exposed blades.",
+        "predictable tidal currents cannot power composite rotors.",
+        "of abrasive seabed sand wears down the turbines.",
+        "operators prefer composite blades over metal ones."
+      ],
+      "answer": "moving sediment on the sea floor erodes exposed blades.",
+      "explanation": "'because' requires a complete clause (eliminating 'of abrasive seabed sand...'), and 'moving sediment on the sea floor erodes' accurately paraphrases 'abrasive seabed sand rapidly wears down'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · 'because' vs. 'because of' syntax trap",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Syntactic boundary checks in sentence endings reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against subordinator 'because' clause rules."
+        },
+        "explanation": "'because' takes a subject + finite verb clause, not 'of + noun + verb'."
+      }
+    },
+    {
+      "id": "rdg-syn-37-05-05",
+      "type": "mcq",
+      "prompt": "Passage: 'Far from replacing human archivists, optical character recognition (OCR) software shifted their workload toward verifying faint nineteenth-century handwriting that automated models misread.' Stem: 'Rather than making human archivists redundant, OCR technology...'",
+      "options": [
+        "redirected their efforts toward checking illegible historical scripts.",
+        "allowed automated models to read faint handwriting flawlessly.",
+        "was rejected by archives holding nineteenth-century manuscripts.",
+        "which increased the number of misread documents in storage."
+      ],
+      "answer": "redirected their efforts toward checking illegible historical scripts.",
+      "explanation": "The stem needs a finite predicate ('redirected their efforts...'), eliminating 'which increased...'. Option A paraphrases 'shifted their workload toward verifying faint nineteenth-century handwriting'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · 'far from' / 'rather than' paraphrase",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Band 8-9 sentence-ending paraphrase matching reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against clause syntax and lexical paraphrase."
+        },
+        "explanation": "'Far from replacing' = 'Rather than making redundant'; 'verifying faint handwriting' = 'checking illegible historical scripts'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Matching Sentence Endings syntactic filtering and paraphrase verification reference only. All passages, MCQs, and keys are original.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Sentence completion grammar and logical fit reference only. No source passages or exercises copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

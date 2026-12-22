@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "cam16-unit03-reading-matching-features-mc",
+  "title": "Reading Strategy: Matching Features and Inference Multiple Choice",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Verifying researcher/feature attribution without proximity traps and eliminating distractors in Academic Multiple Choice",
+  "objectives": [
+    "Scan for all occurrences of a person, institution, or era before matching a statement to it.",
+    "Avoid proximity traps where two researchers appear in the same paragraph with opposing views.",
+    "Eliminate Multiple Choice distractors that reverse causality, overgeneralize, or state true facts from the wrong paragraph."
+  ],
+  "concepts": [
+    {
+      "name": "Scan every mention of a named feature",
+      "explanation": "In Matching People/Features, a researcher named in Paragraph B may also be quoted in Paragraph F. Scan and underline every appearance of each name so you don't miss their second or contrasting claim."
+    },
+    {
+      "name": "Attribution check: who actually holds the view?",
+      "explanation": "Academic passages often write: 'While Lin (2018) argued X, Patel later demonstrated Y.' Make sure the statement's verb and claim belong to the person you select, not to the rival cited in the same sentence."
+    },
+    {
+      "name": "Four classic Multiple Choice distractor patterns",
+      "explanation": "IELTS Reading MCQs commonly hide wrong options using (1) reversed cause/effect, (2) unstated extreme comparisons ('the most', 'only'), (3) true-in-passage but irrelevant to the question stem, and (4) misattributed opinions."
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Recall why scanning all mentions of a researcher's surname is safer than stopping at the first mention."},
+    {"type": "teach", "minutes": 6, "instruction": "Study how contrasting clauses ('Although X claimed..., Y found...') split attribution inside a single sentence."},
+    {"type": "guided", "minutes": 6, "instruction": "Practice eliminating three wrong MCQ options by labeling each distractor type (reversed cause, extreme claim, wrong scope)."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs on Matching Features and Academic Multiple Choice."},
+    {"type": "review", "minutes": 4, "instruction": "Verify that every chosen answer directly answers the exact question stem."}
+  ],
+  "exercises": [
+    {
+      "id": "c16-u03-01",
+      "type": "mcq",
+      "prompt": "Matching People: Passage extract: 'Historian Dr. Nora Sato initially assumed medieval glassmakers imported all cobalt pigment from Persia; however, metallurgist Lukas Weber's isotope tests revealed local Saxon mines supplied nearly half of it, a finding Sato later praised.' Statement: 'Provided laboratory proof that regional mines supplied a major share of pigment.' Who does this match?",
+      "options": [
+        "Lukas Weber",
+        "Dr. Nora Sato",
+        "Both Sato and Weber equally",
+        "Neither Sato nor Weber"
+      ],
+      "answer": "Lukas Weber",
+      "explanation": "Although Sato praised the result, Lukas Weber conducted the isotope tests that provided the laboratory proof.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading Passage 3 · Matching People/Features (attribution check)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 1 Reading Passage 3 (p. 29); Matching People attribution strategy reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against subject-verb attribution in the extract."
+        },
+        "explanation": "Sato held the initial assumption and later praised the work, whereas Weber performed the isotope tests."
+      }
+    },
+    {
+      "id": "c16-u03-02",
+      "type": "mcq",
+      "prompt": "Multiple Choice: Passage extract: 'Night-blooming desert cacti open their petals after sunset not to escape heat alone, but primarily because their main pollinators—hawkmoths—forage in darkness.' Question: 'According to the extract, what is the main reason desert cacti bloom at night?'",
+      "options": [
+        "To align with the feeding hours of hawkmoths",
+        "Solely to avoid daytime desert temperatures",
+        "Because moonlight is required for petal pigmentation",
+        "To prevent hawkmoths from reaching the nectar"
+      ],
+      "answer": "To align with the feeding hours of hawkmoths",
+      "explanation": "'Not to escape heat alone, but primarily because ... hawkmoths forage in darkness' identifies pollinator timing as the primary reason.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Academic Multiple Choice (primary vs. secondary cause)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 1 Passage 3 (p. 27) & Test 2 Passage 2 (p. 45); Multiple Choice cause-filtering reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against 'primarily because' in the extract."
+        },
+        "explanation": "Option B uses 'solely', which contradicts 'not to escape heat alone'."
+      }
+    },
+    {
+      "id": "c16-u03-03",
+      "type": "mcq",
+      "prompt": "Multiple Choice: Passage extract: 'When the city replaced flat parking fees with demand-based pricing, drivers circled blocks for 35% fewer minutes, cutting rush-hour kerbside congestion without reducing total shop visits.' Question: 'What outcome followed the introduction of demand-based parking fees?'",
+      "options": [
+        "Drivers spent less time searching for spaces while retail footfall held steady.",
+        "Total shop visits declined by 35% during rush hour.",
+        "Kerbside congestion worsened because drivers avoided paid zones.",
+        "Flat parking fees were immediately reinstated by local shopkeepers."
+      ],
+      "answer": "Drivers spent less time searching for spaces while retail footfall held steady.",
+      "explanation": "'Circled blocks for 35% fewer minutes' = less time searching, and 'without reducing total shop visits' = retail footfall held steady.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Academic Multiple Choice (paraphrased outcome)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 2 Reading Passage 3 (p. 50) & Test 4 Passage 2 (p. 89); Multiple Choice outcome-paraphrase reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the paraphrased outcomes in the extract."
+        },
+        "explanation": "Option B misattaches the 35% figure to shop visits; Options C and D contradict the extract."
+      }
+    },
+    {
+      "id": "c16-u03-04",
+      "type": "mcq",
+      "prompt": "In a 'Two-Option Multiple Choice' question ('Choose TWO letters, A–E: Which two limitations of the study are mentioned?'), why is it risky to stop checking after finding two plausible options?",
+      "options": [
+        "Because one plausible-looking option may refer to a strength of the study or a different experiment, so checking all five options confirms both true limitations.",
+        "Because IELTS Two-Option questions actually require three letters.",
+        "Because the correct two letters are always adjacent in the alphabet (e.g., A and B).",
+        "Because limitations are only ever listed in the passage title."
+      ],
+      "answer": "Because one plausible-looking option may refer to a strength of the study or a different experiment, so checking all five options confirms both true limitations.",
+      "explanation": "Eliminating the three wrong options explicitly protects against picking a true-sounding detail that is not a limitation of the target study.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Two-Option Multiple Choice verification",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 1 Reading Passage 2 (p. 24) & Test 3 Passage 2 (p. 69); Choose-Two verification reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against Choose-Two MCQ distractor design."
+        },
+        "explanation": "Confirming why the other three options are wrong prevents scope-mismatch errors."
+      }
+    },
+    {
+      "id": "c16-u03-05",
+      "type": "mcq",
+      "prompt": "Multiple Choice (writer's purpose): Passage extract: 'Why does a two-minute lull in conversation feel awkward in New York yet comfortable in Helsinki? Anthropologists treat this gap not as rudeness, but as evidence that turn-taking norms are culturally calibrated.' Why does the writer open with this question?",
+      "options": [
+        "To introduce the idea that conversational silence is interpreted differently across cultures",
+        "To criticize New Yorkers for speaking too quickly in formal meetings",
+        "To prove that Finnish speakers prefer two-minute silences in every conversation",
+        "To argue that anthropology cannot measure everyday speech habits"
+      ],
+      "answer": "To introduce the idea that conversational silence is interpreted differently across cultures",
+      "explanation": "The opening contrast sets up the anthropological point that turn-taking and silence norms vary by culture.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Academic Multiple Choice (rhetorical purpose)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ed7b11bac7f3ad33",
+          "title": "Cam 16.pdf",
+          "locator": "Cambridge IELTS 16 Test 1 Passage 3 (p. 27) & Test 4 Passage 2 (p. 89); rhetorical-purpose MCQ reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the rhetorical function of the opening question."
+        },
+        "explanation": "Only the first option captures the neutral, comparative purpose of the opening."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ed7b11bac7f3ad33"],
+    "locators": [
+      "sourceId=src-ed7b11bac7f3ad33; sha256=4faa373aea992df56af91adf3744073cff6aa7124cf0c20a7ce9920d8ca00105; file=CAMBRIDGE IELTS/CAMBRIDGE 16/Cam 16.pdf; locator=Tests 1-4 Reading Passages (pp. 24, 27, 29, 45, 50, 69, 89). Matching People/Features and Academic Multiple Choice formats used as pedagogical reference only. All lesson text, extracts, options, and answer keys are original; no source passages or questions were copied."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

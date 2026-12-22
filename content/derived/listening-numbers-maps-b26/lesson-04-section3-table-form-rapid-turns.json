@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-nmp-26-04",
+  "title": "Listening Section 3: Table/Form Completion Under Rapid Turns",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Completing Section 3 academic tables and project forms accurately during fast multi-speaker turns, tutor overrides, and word-limit constraints",
+  "objectives": [
+    "Use table column headers and row labels to predict part of speech, grammatical number, and semantic category before listening.",
+    "Track who holds final decision authority when two students debate and a tutor intervenes.",
+    "Respect strict word-limit rules (e.g., ONE WORD AND/OR A NUMBER) without duplicating words already printed in the cell."
+  ],
+  "concepts": [
+    {
+      "name": "Table-grid prediction and anchor scanning",
+      "explanation": "In Section 3 tables, rows usually correspond to the sequence of the discussion (e.g., Phase 1, Phase 2, Phase 3, or Article A, Article B), while columns specify the exact attribute (Method, Sample Size, Limitation, Next Action). Predicting the grammar of the gap prevents writing a noun where an adjective or verb is needed.",
+      "examples": [
+        "Column 'Main Limitation': 'Too ___ to measure accurately' -> requires an adjective (e.g., 'brief', 'fragile').",
+        "If the cell already prints 'lack of ___', do not write 'lack of funding'—write only 'funding'."
+      ]
+    },
+    {
+      "name": "Rapid turn-taking and tutor/partner overrides",
+      "explanation": "Two students often propose an idea ('Shall we use interviews?'), challenge it ('Interviews take ages to transcribe'), and settle on a compromise ('Let's stick to a questionnaire, then'). When a tutor is present, the tutor's final recommendation usually overrides student guesses.",
+      "examples": [
+        "Student A: 'We could test 500 soils.' -> Student B: 'The lab only gave us 120 vials.' -> Final table value: '120'."
+      ]
+    },
+    {
+      "name": "Exact wording vs. paraphrase in table completion",
+      "explanation": "In gap-fill tables, the surrounding prompt text is paraphrased, but the missing word(s) itself MUST be heard verbatim in the audio and fit grammatically into the cell.",
+      "examples": [
+        "Table: 'Equipment needed: waterproof ___' | Audio: 'Make sure everyone brings a waterproof notebook.' -> Answer: 'notebook'."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Check what happens if a prompt says 'ONE WORD ONLY' and you write a two-word phrase."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice predicting part of speech from table headers and spotting the final agreed decision across three rapid turns."},
+    {"type": "guided", "minutes": 6, "instruction": "Analyze short Section 3 lab-planning dialogues to separate rejected proposals from the final table entry."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on Section 3 table/form completion under rapid turns."},
+    {"type": "review", "minutes": 3, "instruction": "Verify that every chosen answer fits both the word limit and the printed cell grammar."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-nmp-26-04-01",
+      "type": "mcq",
+      "prompt": "A table cell reads: 'Data-collection tool: online ___ (ONE WORD ONLY)'. In a rapid exchange: Maya says, 'Should we run focus groups?' Leo replies, 'Too slow—what about an online survey?' Maya answers, 'Better, though Dr. Patel told us to call it a questionnaire on the ethics form.' Leo agrees: 'Right, questionnaire it is.' What should be written in the gap?",
+      "options": [
+        "questionnaire",
+        "survey",
+        "focus groups",
+        "online questionnaire"
+      ],
+      "answer": "questionnaire",
+      "explanation": "'Focus groups' is rejected, 'survey' is overridden by Dr. Patel's term 'questionnaire', and 'online' is already printed before the gap (plus ONE WORD ONLY allows just 'questionnaire').",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 3 · rapid turn override + printed-word boundary",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 2 (Table Completion & Word Limits); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against turn agreement and word limit."
+        },
+        "explanation": "The final agreed term is 'questionnaire', and 'online' is already printed."
+      }
+    },
+    {
+      "id": "lis-nmp-26-04-02",
+      "type": "mcq",
+      "prompt": "A project-timeline table asks for 'Final submission deadline: ___ (NO MORE THAN TWO WORDS AND/OR A NUMBER)'. Tutor: 'Your draft is due on 4 May.' Student: 'And the final report on 18 May?' Tutor: 'Normally yes, but since 18 May is a Sunday, we've shifted it to 19 May.' Which entry is correct?",
+      "options": [
+        "19 May",
+        "18 May",
+        "4 May",
+        "Sunday 19 May"
+      ],
+      "answer": "19 May",
+      "explanation": "4 May is the draft, 18 May is a Sunday, and the tutor shifts the final deadline to 19 May. 'Sunday 19 May' exceeds the two-word/number limit ('19 May' = 1 number + 1 word).",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 3 · tutor override and word/number limit",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 7 (Section 3 academic tutorials & table completion); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against date shift and limit."
+        },
+        "explanation": "19 May is the shifted final deadline and fits 'NO MORE THAN TWO WORDS AND/OR A NUMBER'."
+      }
+    },
+    {
+      "id": "lis-nmp-26-04-03",
+      "type": "mcq",
+      "prompt": "A table column 'Main Weakness of Study B' reads: 'Sample was too ___ (ONE WORD ONLY)'. Student A: 'Study B only looked at forty patients.' Student B: 'True, though the tutor said the real flaw wasn't the size—it was that every participant was from one clinic, so the sample was too narrow.' Which word fits the gap?",
+      "options": [
+        "narrow",
+        "small",
+        "forty",
+        "biased"
+      ],
+      "answer": "narrow",
+      "explanation": "The student explicitly dismisses size ('wasn't the size') and quotes the exact adjective 'narrow' to fit 'too ___'. 'Biased' is not spoken in the audio.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 3 · verbatim gap word vs. unstated synonym",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 2 (Verbatim Word Requirement); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against verbatim rule."
+        },
+        "explanation": "In IELTS table completion, you must write the exact word heard ('narrow'), not an unstated synonym ('biased')."
+      }
+    },
+    {
+      "id": "lis-nmp-26-04-04",
+      "type": "mcq",
+      "prompt": "A lab-inventory form reads: 'Check ___ levels every two hours (ONE WORD ONLY)'. Student 1: 'Should we log temperature?' Student 2: 'No, the incubator automates temperature—we have to monitor humidity manually, and also watch the noise.' Student 1: 'Got it, I'll put humidity on the two-hour checklist.' What completes the form?",
+      "options": [
+        "humidity",
+        "temperature",
+        "noise",
+        "incubator"
+      ],
+      "answer": "humidity",
+      "explanation": "Temperature is automated; 'noise' is mentioned casually, while 'humidity' is explicitly confirmed for the two-hour checklist.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 3 · rapid turn filtering",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 7 (Filtering collaborative discussions); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against checklist confirmation."
+        },
+        "explanation": "Student 1 confirms 'humidity' on the two-hour checklist."
+      }
+    },
+    {
+      "id": "lis-nmp-26-04-05",
+      "type": "mcq",
+      "prompt": "A seminar-notes table reads: 'Primary cause of coral bleaching: rising sea ___ (ONE WORD ONLY)'. Speaker A: 'Is it ocean acidity?' Speaker B: 'Acidity weakens skeletons, but the lecture slide linked bleaching directly to rising sea temperatures.' What is the exact missing word?",
+      "options": [
+        "temperatures",
+        "acidity",
+        "temperature",
+        "warmth"
+      ],
+      "answer": "temperatures",
+      "explanation": "'Rising sea temperatures' matches the plural noun spoken in the audio. 'Acidity' is contrasted ('weakens skeletons'), and 'warmth' is not the spoken word.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 3 · plural accuracy in table completion",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 2 (Plural & Grammar Checks in Tables); pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against plural form."
+        },
+        "explanation": "Listen for the plural '-s' on 'temperatures' to match the exact spoken form."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=Listening For IELTS (Collins).pdf; locator=Unit 7 (Section 3 tutorials & tables).",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d5cd8e07e87ad9707f3d115ebf37981dd; file=Hackers-IELTS-Listening.pdf; locator=Chapter 2 (Table Completion). All dialogues, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-ctl-40-04",
+  "title": "Reading Band 9 Control: Summary Completion When Paraphrases Invert Active and Passive Voice",
+  "level": "IELTS Academic 8.0–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Mapping agent and patient roles accurately in IELTS Reading Summary Completion when the summary flips active clauses into passive voice or nominalizations",
+  "objectives": [
+    "Track semantic roles (who/what acts vs. who/what is acted upon) across active-to-passive transformations.",
+    "Match grammatical slot constraints (noun phrase, past participle, agent after 'by') without reversing the causal subject and object.",
+    "Recognize nominalized paraphrases ('the suppression of X by Y' <-> 'Y suppressed X') in summary completion tasks."
+  ],
+  "concepts": [
+    {
+      "name": "Voice inversion and role-reversal traps",
+      "explanation": "IELTS summaries frequently convert an active sentence ('Microbes break down lignin') into a passive one ('Lignin is broken down by ___'). If a candidate scans only for words near 'lignin' without checking the preposition 'by' or the passive auxiliary, they may pick the wrong noun.",
+      "examples": [
+        "Text: 'Coastal currents erode the limestone cliffs.'",
+        "Summary: 'The limestone cliffs are gradually worn away by ___.' -> 'coastal currents' (agent), not 'erosion'."
+      ]
+    },
+    {
+      "name": "Passive-to-active and nominalized flips",
+      "explanation": "Sometimes the passage is passive ('The treaty was ratified by six port cities') and the summary is active ('Six ___ approved the agreement'). Other times, a verb becomes a noun ('was obstructed by silt' -> 'silt ___ blocked the channel'). Always verify both grammar and semantic role.",
+      "examples": [
+        "Text: 'The sensor's output is distorted by stray magnetic fields.'",
+        "Summary: '___ interfere with the sensor's readings.' -> 'Stray magnetic fields'."
+      ]
+    },
+    {
+      "name": "Respecting word-form and article cues",
+      "explanation": "When selecting from a word bank or from the passage, check whether the blank follows 'by', 'of', or 'to', and whether a singular/plural verb follows the blank.",
+      "examples": [
+        "'was triggered by ___' requires the cause/agent, whereas 'triggered ___' requires the effect/patient."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Identify the agent and patient in: 'The alloy was strengthened by rapid quenching.'"},
+    {"type": "teach", "minutes": 5, "instruction": "Practice rewriting passive summary blanks into active questions ('Who/what + verb + object?') before scanning the passage."},
+    {"type": "guided", "minutes": 6, "instruction": "Solve a summary gap where the passage uses a nominalization ('the displacement of...') and the summary uses a passive verb ('were displaced by...')."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs testing active/passive voice inversion in summary completion."},
+    {"type": "review", "minutes": 3, "instruction": "Re-read the completed summary sentence to confirm both grammar and causal direction match the passage."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-ctl-40-04-01",
+      "type": "mcq",
+      "prompt": "Passage: 'During dry spells, deep-rooted acacia trees draw groundwater upward and release moisture into upper soil layers, sustaining shallow grasses.' Summary: 'In arid periods, shallow grasses are kept alive by ___ released from deep-rooted acacias.' Which completion is accurate?",
+      "options": [
+        "moisture",
+        "dry spells",
+        "groundwater",
+        "upper soil layers"
+      ],
+      "answer": "moisture",
+      "explanation": "In the passage, acacias 'release moisture', which sustains shallow grasses. Converting 'release moisture... sustaining shallow grasses' into passive voice yields 'shallow grasses are kept alive by moisture released from... acacias'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion active-to-passive",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Summary completion voice-inversion paraphrasing reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'release moisture' -> 'moisture released from'."
+        },
+        "explanation": "'Moisture' is the object of 'release' in the active clause and the agent after 'by' before 'released' in the passive summary."
+      }
+    },
+    {
+      "id": "rdg-ctl-40-04-02",
+      "type": "mcq",
+      "prompt": "Passage: 'The harbor's medieval timber pilings were preserved for centuries by oxygen-poor estuarine mud.' Summary: '___ prevented the harbor's medieval timber pilings from decaying for centuries.' Which completion is accurate?",
+      "options": [
+        "Oxygen-poor estuarine mud",
+        "Medieval timber pilings",
+        "Harbor currents",
+        "Centuries of decay"
+      ],
+      "answer": "Oxygen-poor estuarine mud",
+      "explanation": "The passage uses passive voice ('were preserved... by oxygen-poor estuarine mud'). The summary flips to active voice, making the former 'by'-agent the grammatical subject.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion passive-to-active",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Passive-to-active transformation in summary gaps reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'by oxygen-poor estuarine mud'."
+        },
+        "explanation": "The agent after 'by' in the passive passage becomes the subject of 'prevented' in the active summary."
+      }
+    },
+    {
+      "id": "rdg-ctl-40-04-03",
+      "type": "mcq",
+      "prompt": "Passage: 'Because automated sorting scanners frequently misread crumpled barcodes, warehouse supervisors still assign manual checkers to overflow lanes.' Summary: 'Manual checkers are still deployed on overflow lanes because crumpled barcodes are often ___ by automated scanners.' Which completion is accurate?",
+      "options": [
+        "misinterpreted",
+        "repaired",
+        "discarded",
+        "assigned"
+      ],
+      "answer": "misinterpreted",
+      "explanation": "Active 'automated sorting scanners frequently misread crumpled barcodes' becomes passive 'crumpled barcodes are often misinterpreted by automated scanners'. 'Misinterpreted' paraphrases 'misread'.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion passive participle paraphrase",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Paraphrased passive participles in summary completion reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'misread' -> 'misinterpreted'."
+        },
+        "explanation": "'Misinterpreted' accurately converts active 'misread' into the passive past participle slot."
+      }
+    },
+    {
+      "id": "rdg-ctl-40-04-04",
+      "type": "mcq",
+      "prompt": "Passage: 'The city's 1930s zoning code forbade corner groceries from operating on residential blocks, which gradually eliminated walkable neighborhood errands.' Summary: 'Walkable neighborhood errands disappeared over time after corner groceries were ___ from residential blocks.' Which completion is accurate?",
+      "options": [
+        "excluded",
+        "subsidized",
+        "relocated",
+        "monitored"
+      ],
+      "answer": "excluded",
+      "explanation": "Active 'zoning code forbade corner groceries from operating on residential blocks' is inverted into passive 'corner groceries were excluded from residential blocks'. 'Excluded' matches 'forbade... from operating on'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion verb-to-passive shift",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Summary completion with lexical paraphrase and voice flip reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'forbade... from operating' -> 'excluded'."
+        },
+        "explanation": "'Were excluded from' accurately captures 'forbade... from operating on' in passive form."
+      }
+    },
+    {
+      "id": "rdg-ctl-40-04-05",
+      "type": "mcq",
+      "prompt": "Passage: 'In high-altitude observatories, thin air reduces atmospheric blurring, enabling ground telescopes to resolve fainter binaries than sea-level instruments can detect.' Summary: 'Ground telescopes at high altitudes can distinguish dimmer binary stars because atmospheric blurring is ___ by the thinner air.' Which completion is accurate?",
+      "options": [
+        "diminished",
+        "amplified",
+        "detected",
+        "resolved"
+      ],
+      "answer": "diminished",
+      "explanation": "Active 'thin air reduces atmospheric blurring' becomes passive 'atmospheric blurring is diminished by the thinner air'. 'Detected' and 'resolved' belong to the binaries/telescopes, not the blurring.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Summary completion role-separation trap",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Avoiding adjacent-verb distractors in passive summary blanks reference only. Passage and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'reduces atmospheric blurring' -> 'diminished'."
+        },
+        "explanation": "'Diminished' paraphrases 'reduces' in the passive slot with 'blurring' as subject."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Summary completion paraphrasing and voice-inversion strategies reference only. All passages and MCQs are original.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Active-passive transformation in IELTS Reading summaries reference only. All passages and MCQs are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

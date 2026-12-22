@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-mst-35-03",
+  "title": "Listening Band 8.5 Mastery 3: Section 3 Multi-Criteria Evaluation & Prioritized Recommendations",
+  "level": "IELTS Academic 7.5–8.5",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Tracking multi-criteria trade-offs, speaker concessions, and final prioritized recommendations in IELTS Listening Section 3 academic discussions",
+  "objectives": [
+    "Track how students and tutors weigh competing criteria (cost, sample size, ethics, feasibility, time) before reaching a joint decision.",
+    "Distinguish an acknowledged strength ('granted, it's fast, but...') from the overriding criterion that determines the final recommendation.",
+    "Identify who holds the final decision or which action item is ranked top priority when speakers initially disagree."
+  ],
+  "concepts": [
+    {
+      "name": "Concession-then-override ('Granted... however / that said')",
+      "explanation": "In Band 8+ Section 3 dialogues, speakers rarely dismiss an option outright. They first validate one criterion ('Admittedly, Method A is cheaper') and then pivot to the decisive flaw or higher-priority criterion ('...yet its error margin makes it unusable for our sample'). The answer follows the pivot, not the concession.",
+      "examples": [
+        "'Sure, an online survey reaches more respondents, but without lab calibration we can't verify the acoustic data—so let's stick to the controlled trials.'",
+        "'Cost matters, of course; still, the ethics board deadline is non-negotiable, which rules out Option C.'"
+      ]
+    },
+    {
+      "name": "Weighted criteria and trade-off matrices",
+      "explanation": "When two students compare three articles, software tools, or research sites, each option usually wins on one criterion and loses on another. Listen for explicit weighting language: 'the deciding factor', 'what tips the balance', 'our main bottleneck', or 'secondary to'.",
+      "examples": [
+        "'Dataset X has ten years of records, whereas Y only has three—but Y includes hourly readings, and granularity is what our model actually needs.' -> Chosen: Dataset Y.",
+        "'Speed is nice to have; reproducibility is essential.'"
+      ]
+    },
+    {
+      "name": "Prioritized recommendations ('first and foremost', 'park for later')",
+      "explanation": "Section 3 endings often ask what the speakers decide to do FIRST or prioritize. Speakers may list three good ideas and then sequence them: one is immediate/urgent, one is conditional, and one is deferred ('save that for the appendix' or 'if time permits').",
+      "examples": [
+        "'Before we rewrite the introduction or rerun the regressions, we'd better standardize the missing-value codes—otherwise every subsequent step is off.' -> Top priority: standardize missing-value codes."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List three concession markers ('admittedly', 'granted', 'while it's true') and three override markers ('still', 'nonetheless', 'what tips the balance')."},
+    {"type": "teach", "minutes": 6, "instruction": "Analyze how Section 3 speakers evaluate options across multiple criteria before ranking a final recommendation."},
+    {"type": "guided", "minutes": 6, "instruction": "Map each dialogue's criteria (e.g., cost vs. accuracy vs. deadline) and circle the criterion both speakers treat as decisive."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original Section 3 evaluation and priority MCQs."},
+    {"type": "review", "minutes": 3, "instruction": "Confirm why each rejected option failed despite having one attractive feature."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-mst-35-03-01",
+      "type": "mcq",
+      "prompt": "Liam: 'Software Alpha is free on the university licence and renders charts in seconds.' Maya: 'True, and I like the export templates. The catch is it can't handle nested random effects, whereas Beta can—even if Beta takes half an hour to learn.' Liam: 'Fair point. Accurate modelling beats convenience here, so let's go with Beta.' Why do the students choose Software Beta?",
+      "options": [
+        "It supports the statistical model structure they need",
+        "It is free on the university licence",
+        "It produces charts faster than Alpha",
+        "It requires almost no learning time"
+      ],
+      "answer": "It supports the statistical model structure they need",
+      "explanation": "Alpha is free and fast (concessions), but it cannot handle nested random effects; accurate modelling overrides convenience, so they choose Beta.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 3 · concession vs. decisive criterion",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Section 3 academic discussion & criterion-weighing patterns; pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'handle nested random effects... Accurate modelling beats convenience'."
+        },
+        "explanation": "Do not mistake acknowledged pros of the rejected option for the reason the chosen option won."
+      }
+    },
+    {
+      "id": "lis-mst-35-03-02",
+      "type": "mcq",
+      "prompt": "Tutor: 'You've listed three field sites for your urban heat-island study. Site 1 has the widest temperature variation; Site 2 is a ten-minute walk from campus; Site 3 already has five years of baseline sensor data.' Priya: 'Site 1 sounds exciting, though we only have six weeks to collect data.' Tutor: 'Exactly—without existing baseline records, six weeks won't give you enough context to isolate anomalies.' Which site is recommended as most viable?",
+      "options": [
+        "Site 3, because it provides historical baseline records",
+        "Site 1, because it has the widest temperature variation",
+        "Site 2, because it is closest to campus",
+        "Both Site 1 and Site 2 combined"
+      ],
+      "answer": "Site 3, because it provides historical baseline records",
+      "explanation": "Given the six-week constraint, the tutor identifies existing baseline sensor data (Site 3) as essential for isolating anomalies.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 3 · constraint-driven site selection",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Section 3 tutor-student evaluation & feasibility constraints; pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'without existing baseline records, six weeks won't give you enough context'."
+        },
+        "explanation": "Match the time constraint ('six weeks') to the criterion that solves it ('baseline sensor data')."
+      }
+    },
+    {
+      "id": "lis-mst-35-03-03",
+      "type": "mcq",
+      "prompt": "Noah: 'For the dissertation revision, we could expand the literature review, redesign the figures, or tighten the methodology section.' Tutor: 'Your figures are already publication-grade, and the lit review can wait until after you verify the core claims. What examiners will penalize immediately is the vague sampling protocol in the methods.' What should Noah prioritize first?",
+      "options": [
+        "Clarifying the sampling protocol in the methodology section",
+        "Redesigning the figures for publication",
+        "Expanding the literature review",
+        "Rewriting the abstract and conclusion"
+      ],
+      "answer": "Clarifying the sampling protocol in the methodology section",
+      "explanation": "Figures are already strong and the lit review can wait; the tutor flags the vague sampling protocol in the methods as what examiners will penalize immediately.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 3 · prioritized revision recommendation",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Section 3 action-item prioritization & tutor feedback; pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'examiners will penalize immediately is the vague sampling protocol'."
+        },
+        "explanation": "Distinguish deferred tasks ('can wait') and already-sufficient items from the urgent priority."
+      }
+    },
+    {
+      "id": "lis-mst-35-03-04",
+      "type": "mcq",
+      "prompt": "Elena: 'Paper A has a huge sample—over 4,000 participants—but it relies solely on self-reported sleep logs.' Sam: 'And Paper B only tracked 90 volunteers, yet it used wrist actigraphy plus polysomnography.' Elena: 'Right, size is tempting, though for validating objective sleep latency, Paper B's measurement validity outweighs Paper A's scale.' Which criterion tips the balance in favour of Paper B?",
+      "options": [
+        "Objective measurement validity",
+        "Large participant sample size",
+        "Lower participant dropout rate",
+        "Longer follow-up duration"
+      ],
+      "answer": "Objective measurement validity",
+      "explanation": "Elena concedes Paper A's large sample ('size is tempting') but concludes that Paper B's objective measurement validity outweighs scale.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 3 · weighted criteria trade-off",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Section 3 comparative source critique & methodological trade-offs; pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'measurement validity outweighs Paper A's scale'."
+        },
+        "explanation": "Track explicit weighting verbs such as 'outweighs' and 'tips the balance'."
+      }
+    },
+    {
+      "id": "lis-mst-35-03-05",
+      "type": "mcq",
+      "prompt": "Tutor: 'Both of you want to include interviews with hospital pharmacists, plus a cost-benefit model and a policy timeline. You've got three weeks left. I wouldn't drop the cost-benefit model—that's your core contribution—but unless ethics clearance is already signed off, conducting new interviews will stall you. Park the interviews for a follow-up paper and build the policy timeline if you have spare days at the end.' Which component is designated as optional/secondary?",
+      "options": [
+        "The policy timeline",
+        "The cost-benefit model",
+        "The ethics clearance application",
+        "The literature summary"
+      ],
+      "answer": "The policy timeline",
+      "explanation": "The cost-benefit model is the core contribution (keep), the interviews are parked/dropped for a follow-up paper, and the policy timeline is conditional ('if you have spare days at the end'), making it the optional secondary task.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening Section 3 · core vs. dropped vs. optional tasks",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Section 3 multi-task triage & scope management; pedagogical reference only. Dialogue and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'build the policy timeline if you have spare days at the end'."
+        },
+        "explanation": "Separate 'park/drop' from 'core' and 'conditional/optional'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; file=Listening For IELTS (Collins).pdf; locator=Section 3 evaluation & priority-ranking patterns (pedagogical reference only).",
+      "sourceId=src-b93a30224997f293; file=Hackers-IELTS-Listening.pdf; locator=Section 3 concession-override & trade-off dialogues (pedagogical reference only). All dialogues, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

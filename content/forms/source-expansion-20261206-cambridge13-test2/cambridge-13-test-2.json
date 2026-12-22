@@ -1,0 +1,2601 @@
+{
+  "schemaVersion": "cambridge-candidate-form-v1",
+  "formId": "cambridge-13-test-2",
+  "title": "IELTS Compass Academic Mock 48 (Cambridge 13 Test 2, local-only)",
+  "status": "READY_FOR_IMPORT_LOCAL_ONLY",
+  "scope": [
+    "LISTENING",
+    "READING",
+    "WRITING",
+    "SPEAKING"
+  ],
+  "readyForImport": true,
+  "fullMockReady": true,
+  "databaseImportAttempted": false,
+  "sqliteWrites": false,
+  "resetPerformed": false,
+  "localOnly": true,
+  "redistribution": "forbidden",
+  "rightsNote": "User states rights are held for local-only use; redistribution is forbidden.",
+  "requiredCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "questionCounts": {
+    "LISTENING": 40,
+    "READING": 40,
+    "WRITING": 2,
+    "SPEAKING": 3
+  },
+  "sources": {
+    "book": {
+      "sourceId": "src-4636840dbbc021d4",
+      "rootId": "ielts",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "relativePath": "CAMBRIDGE IELTS/CAMBRIDGE 13/13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "bytes": 22152599,
+      "catalogSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": 140
+    },
+    "localAudio": {
+      "1": {
+        "sourceId": "src-51a0d0dec1ce6178",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test2/IELTS13-Tests1-4CD1Track_05.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test2\\IELTS13-Tests1-4CD1Track_05.mp3",
+        "sha256": "1dd8543e023886e4fe4c1cbdedfa6e49a36da295f94a8409561857920edc6ebb",
+        "bytes": 6252297
+      },
+      "2": {
+        "sourceId": "src-749612170cc5b046",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test2/IELTS13-Tests1-4CD1Track_06.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test2\\IELTS13-Tests1-4CD1Track_06.mp3",
+        "sha256": "e8cbf90eb071982cd093dd97781d0b364c3795ab0f8ad54a6f96bb24f2183480",
+        "bytes": 5279180
+      },
+      "3": {
+        "sourceId": "src-5cd49a85d0c16266",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test2/IELTS13-Tests1-4CD1Track_07.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test2\\IELTS13-Tests1-4CD1Track_07.mp3",
+        "sha256": "a3bf4816b650c579cdc66ab798745fcaf6c369ac61a0e236d80f5b504a53fcf5",
+        "bytes": 5142399
+      },
+      "4": {
+        "sourceId": "src-94c584e62b3a34ce",
+        "rootId": "ieos-data-audio",
+        "relativePath": "cambridge13-test2/IELTS13-Tests1-4CD1Track_08.mp3",
+        "sourcePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test2\\IELTS13-Tests1-4CD1Track_08.mp3",
+        "sha256": "7583625dc59bbb8a4b7b44bf7086125659af402093a88e6fb6feb4b8cf8ff521",
+        "bytes": 6521790
+      }
+    }
+  },
+  "answerKey": {
+    "sourceId": "src-4636840dbbc021d4",
+    "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+    "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+    "listeningLocator": "pdf-page=118;test=2;skill=LISTENING",
+    "readingLocator": "pdf-page=119;test=2;skill=READING"
+  },
+  "audio": {
+    "src-51a0d0dec1ce6178": {
+      "sourceId": "src-51a0d0dec1ce6178",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test2\\IELTS13-Tests1-4CD1Track_05.mp3",
+      "sha256": "1dd8543e023886e4fe4c1cbdedfa6e49a36da295f94a8409561857920edc6ebb",
+      "bytes": 6252297
+    },
+    "src-749612170cc5b046": {
+      "sourceId": "src-749612170cc5b046",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test2\\IELTS13-Tests1-4CD1Track_06.mp3",
+      "sha256": "e8cbf90eb071982cd093dd97781d0b364c3795ab0f8ad54a6f96bb24f2183480",
+      "bytes": 5279180
+    },
+    "src-5cd49a85d0c16266": {
+      "sourceId": "src-5cd49a85d0c16266",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test2\\IELTS13-Tests1-4CD1Track_07.mp3",
+      "sha256": "a3bf4816b650c579cdc66ab798745fcaf6c369ac61a0e236d80f5b504a53fcf5",
+      "bytes": 5142399
+    },
+    "src-94c584e62b3a34ce": {
+      "sourceId": "src-94c584e62b3a34ce",
+      "absolutePath": "D:\\IEOS\\data\\content\\audio\\cambridge13-test2\\IELTS13-Tests1-4CD1Track_08.mp3",
+      "sha256": "7583625dc59bbb8a4b7b44bf7086125659af402093a88e6fb6feb4b8cf8ff521",
+      "bytes": 6521790
+    }
+  },
+  "passages": {
+    "pdf-pages=37-40;test=2;reading-passage=1": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "locator": "pdf-pages=37-40;test=2;reading-passage=1"
+    },
+    "pdf-pages=41-44;test=2;reading-passage=2": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "locator": "pdf-pages=41-44;test=2;reading-passage=2"
+    },
+    "pdf-pages=45-49;test=2;reading-passage=3": {
+      "sourceId": "src-4636840dbbc021d4",
+      "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+      "sha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+      "pages": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "locator": "pdf-pages=45-49;test=2;reading-passage=3"
+    }
+  },
+  "sections": [
+    {
+      "id": "L-S1",
+      "skill": "LISTENING",
+      "section": 1,
+      "questionLocator": "pdf-page=31;test=2;skill=LISTENING;section=1;questions=1-10",
+      "audioRef": "src-51a0d0dec1ce6178",
+      "audioSourceId": "src-51a0d0dec1ce6178",
+      "audioLocator": "file=IELTS13-Tests1-4CD1Track_05.mp3",
+      "questions": [
+        {
+          "id": "L01",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=1",
+          "number": 1,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 races",
+          "answer": "races",
+          "answerKeyText": "races",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=1",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=1"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 1. South City Cycling Club | Membership: Full membership costs $260; this covers cycling and ______ all over Australia"
+        },
+        {
+          "id": "L02",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=2",
+          "number": 2,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 insurance",
+          "answer": "insurance",
+          "answerKeyText": "insurance",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=2",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=2"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 2. South City Cycling Club | Membership: Cost of membership includes the club fee and ______"
+        },
+        {
+          "id": "L03",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=3",
+          "number": 3,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 Jerriz",
+          "answer": "Jerriz",
+          "answerKeyText": "Jerriz",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=3",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=3"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 3. South City Cycling Club | Membership: The club kit is made by a company called ______"
+        },
+        {
+          "id": "L04",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=4",
+          "number": 4,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=4",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "4 25 / twenty-five",
+          "answer": [
+            "25",
+            "twenty-five"
+          ],
+          "answerKeyText": "25 / twenty-five",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=4",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=4"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 4. South City Cycling Club | Training rides: Level B: speed about ______ kph"
+        },
+        {
+          "id": "L05",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=5",
+          "number": 5,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 stadium",
+          "answer": "stadium",
+          "answerKeyText": "stadium",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=5",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=5"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 5. South City Cycling Club | Training rides: Weekly sessions — Tuesdays at 5.30 am, meet at the ______"
+        },
+        {
+          "id": "L06",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=6",
+          "number": 6,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 park",
+          "answer": "park",
+          "answerKeyText": "park",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=6",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=6"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 6. South City Cycling Club | Training rides: Weekly sessions — Thursdays at 5.30 am, meet at the entrance to the ______"
+        },
+        {
+          "id": "L07",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=7",
+          "number": 7,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 coffee",
+          "answer": "coffee",
+          "answerKeyText": "coffee",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=7",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=7"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 7. South City Cycling Club | Further information: Rides are about an hour and a half; members often have ______ together afterwards"
+        },
+        {
+          "id": "L08",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=8",
+          "number": 8,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 leader",
+          "answer": "leader",
+          "answerKeyText": "leader",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=8",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=8"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 8. South City Cycling Club | Further information: There is not always a ______ with the group on these rides"
+        },
+        {
+          "id": "L09",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=9",
+          "number": 9,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 route",
+          "answer": "route",
+          "answerKeyText": "route",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=9",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=9"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 9. South City Cycling Club | Further information: Check and print the ______ on the website beforehand"
+        },
+        {
+          "id": "L10",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=10",
+          "number": 10,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 lights",
+          "answer": "lights",
+          "answerKeyText": "lights",
+          "audioRef": "src-51a0d0dec1ce6178",
+          "audioSourceId": "src-51a0d0dec1ce6178",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=31;test=2;skill=LISTENING;question=10",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=10"
+          },
+          "promptMarkdown": "Listening Section 1 — Test 2\n\nComplete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.\n\nSouth City Cycling Club\nQuestion 10. South City Cycling Club | Further information: Bikes must have ______"
+        }
+      ]
+    },
+    {
+      "id": "L-S2",
+      "skill": "LISTENING",
+      "section": 2,
+      "questionLocator": "pdf-page=32;test=2;skill=LISTENING;section=2;questions=11-20",
+      "audioRef": "src-749612170cc5b046",
+      "audioSourceId": "src-749612170cc5b046",
+      "audioLocator": "file=IELTS13-Tests1-4CD1Track_06.mp3",
+      "questions": [
+        {
+          "id": "L11",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=11",
+          "number": 11,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=11",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=11"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nInformation on company volunteering projects\nQuestion 11. How much time for volunteering does the company allow per employee?\nA. two hours per week\nB. one day per month\nC. 8 hours per year"
+        },
+        {
+          "id": "L12",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=12",
+          "number": 12,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=12",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=12"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nInformation on company volunteering projects\nQuestion 12. In feedback almost all employees said that volunteering improved their\nA. chances of promotion.\nB. job satisfaction.\nC. relationships with colleagues."
+        },
+        {
+          "id": "L13",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=13",
+          "number": 13,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=13",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=13"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nInformation on company volunteering projects\nQuestion 13. Last year some staff helped unemployed people with their\nA. literacy skills.\nB. job applications.\nC. communication skills."
+        },
+        {
+          "id": "L14",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=14",
+          "number": 14,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=14",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=14"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nInformation on company volunteering projects\nQuestion 14. This year the company will start a new volunteering project with a local\nA. school.\nB. park.\nC. charity."
+        },
+        {
+          "id": "L15",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=15",
+          "number": 15,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=15",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=15"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nInformation on company volunteering projects\nQuestion 15. Where will the Digital Inclusion Day be held?\nA. at the company’s training facility\nB. at a college\nC. in a community centre"
+        },
+        {
+          "id": "L16",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=16",
+          "number": 16,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=32;test=2;skill=LISTENING;question=16",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=16"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose the correct letter, A, B or C.\n\nInformation on company volunteering projects\nQuestion 16. What should staff do if they want to take part in the Digital Inclusion Day?\nA. fill in a form\nB. attend a training workshop\nC. get permission from their manager"
+        },
+        {
+          "id": "L17",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=17",
+          "number": 17,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=17-18",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "17&18 IN EITHER ORDER: C, E",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L17",
+              "L18"
+            ],
+            "answers": [
+              "C",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=118;test=2;skill=LISTENING;questions=17-18"
+          },
+          "answerKeyText": "C, E",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=17",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=17-18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose TWO letters, A–E.\n\nDigital Inclusion Day\nWhat TWO things are mentioned about the participants on the last Digital Inclusion Day?\nA. They were all over 70.\nB. They never used their computer.\nC. Their phones were mostly old-fashioned.\nD. They only used their phones for making calls.\nE. They initially showed little interest.\n\nQuestion 17 (First selection of Questions 17–18; either order accepted)."
+        },
+        {
+          "id": "L18",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=18",
+          "number": 18,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=17-18",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "17&18 IN EITHER ORDER: C, E",
+          "answer": null,
+          "answerCandidates": [
+            "C",
+            "E"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L17",
+              "L18"
+            ],
+            "answers": [
+              "C",
+              "E"
+            ],
+            "sourceLocator": "pdf-page=118;test=2;skill=LISTENING;questions=17-18"
+          },
+          "answerKeyText": "C, E",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=18",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=17-18"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose TWO letters, A–E.\n\nDigital Inclusion Day\nWhat TWO things are mentioned about the participants on the last Digital Inclusion Day?\nA. They were all over 70.\nB. They never used their computer.\nC. Their phones were mostly old-fashioned.\nD. They only used their phones for making calls.\nE. They initially showed little interest.\n\nQuestion 18 (Second selection of Questions 17–18; either order accepted)."
+        },
+        {
+          "id": "L19",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=19",
+          "number": 19,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=118;test=2;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=19",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose TWO letters, A–E.\n\nDigital Inclusion Day\nWhat TWO activities on the last Digital Inclusion Day did participants describe as useful?\nA. learning to use tablets\nB. communicating with family\nC. shopping online\nD. playing online games\nE. sending emails\n\nQuestion 19 (First selection of Questions 19–20; either order accepted)."
+        },
+        {
+          "id": "L20",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=20",
+          "number": 20,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=19-20",
+          "answerMode": "PAIR_IN_EITHER_ORDER",
+          "answerKeyRaw": "19&20 IN EITHER ORDER: B, D",
+          "answer": null,
+          "answerCandidates": [
+            "B",
+            "D"
+          ],
+          "answerConstraint": {
+            "questions": [
+              "L19",
+              "L20"
+            ],
+            "answers": [
+              "B",
+              "D"
+            ],
+            "sourceLocator": "pdf-page=118;test=2;skill=LISTENING;questions=19-20"
+          },
+          "answerKeyText": "B, D",
+          "audioRef": "src-749612170cc5b046",
+          "audioSourceId": "src-749612170cc5b046",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=33;test=2;skill=LISTENING;question=20",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=19-20"
+          },
+          "promptMarkdown": "Listening Section 2 — Test 2\n\nChoose TWO letters, A–E.\n\nDigital Inclusion Day\nWhat TWO activities on the last Digital Inclusion Day did participants describe as useful?\nA. learning to use tablets\nB. communicating with family\nC. shopping online\nD. playing online games\nE. sending emails\n\nQuestion 20 (Second selection of Questions 19–20; either order accepted)."
+        }
+      ]
+    },
+    {
+      "id": "L-S3",
+      "skill": "LISTENING",
+      "section": 3,
+      "questionLocator": "pdf-page=34;test=2;skill=LISTENING;section=3;questions=21-30",
+      "audioRef": "src-5cd49a85d0c16266",
+      "audioSourceId": "src-5cd49a85d0c16266",
+      "audioLocator": "file=IELTS13-Tests1-4CD1Track_07.mp3",
+      "questions": [
+        {
+          "id": "L21",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=21",
+          "number": 21,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=21",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=21"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nPlanning a presentation on nanotechnology\nQuestion 21. Russ says that his difficulty in planning the presentation is due to\nA. his lack of knowledge about the topic.\nB. his uncertainty about what he should try to achieve.\nC. the short time that he has for preparation."
+        },
+        {
+          "id": "L22",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=22",
+          "number": 22,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=22",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=22"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nPlanning a presentation on nanotechnology\nQuestion 22. Russ and his tutor agree that his approach in the presentation will be\nA. to concentrate on how nanotechnology is used in one field.\nB. to follow the chronological development of nanotechnology.\nC. to show the range of applications of nanotechnology."
+        },
+        {
+          "id": "L23",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=23",
+          "number": 23,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=23",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=23"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nPlanning a presentation on nanotechnology\nQuestion 23. In connection with slides, the tutor advises Russ to\nA. talk about things that he can find slides to illustrate.\nB. look for slides to illustrate the points he makes.\nC. consider omitting slides altogether."
+        },
+        {
+          "id": "L24",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=24",
+          "number": 24,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=24",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=24"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nPlanning a presentation on nanotechnology\nQuestion 24. They both agree that the best way for Russ to start his presentation is\nA. to encourage the audience to talk.\nB. to explain what Russ intends to do.\nC. to provide an example."
+        },
+        {
+          "id": "L25",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=25",
+          "number": 25,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=34;test=2;skill=LISTENING;question=25",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=25"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nChoose the correct letter, A, B or C.\n\nPlanning a presentation on nanotechnology\nQuestion 25. What does the tutor advise Russ to do next while preparing his presentation?\nA. summarise the main point he wants to make\nB. read the notes he has already made\nC. list the topics he wants to cover"
+        },
+        {
+          "id": "L26",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=26",
+          "number": 26,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=26",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=26"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nWhat comments do the speakers make about each of the following aspects of Russ’s previous presentation? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.\n\nComments\nA. lacked a conclusion\nB. useful in the future\nC. not enough\nD. sometimes distracting\nE. showed originality\nF. covered a wide range\nG. not too technical\n\nQuestion 26. Aspect of Russ’s previous presentation: structure"
+        },
+        {
+          "id": "L27",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=27",
+          "number": 27,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=27",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=27"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nWhat comments do the speakers make about each of the following aspects of Russ’s previous presentation? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.\n\nComments\nA. lacked a conclusion\nB. useful in the future\nC. not enough\nD. sometimes distracting\nE. showed originality\nF. covered a wide range\nG. not too technical\n\nQuestion 27. Aspect of Russ’s previous presentation: eye contact"
+        },
+        {
+          "id": "L28",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=28",
+          "number": 28,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=28",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=28"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nWhat comments do the speakers make about each of the following aspects of Russ’s previous presentation? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.\n\nComments\nA. lacked a conclusion\nB. useful in the future\nC. not enough\nD. sometimes distracting\nE. showed originality\nF. covered a wide range\nG. not too technical\n\nQuestion 28. Aspect of Russ’s previous presentation: body language"
+        },
+        {
+          "id": "L29",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=29",
+          "number": 29,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 G",
+          "answer": "G",
+          "answerKeyText": "G",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=29",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=29"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nWhat comments do the speakers make about each of the following aspects of Russ’s previous presentation? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.\n\nComments\nA. lacked a conclusion\nB. useful in the future\nC. not enough\nD. sometimes distracting\nE. showed originality\nF. covered a wide range\nG. not too technical\n\nQuestion 29. Aspect of Russ’s previous presentation: choice of words"
+        },
+        {
+          "id": "L30",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=30",
+          "number": 30,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "audioRef": "src-5cd49a85d0c16266",
+          "audioSourceId": "src-5cd49a85d0c16266",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=35;test=2;skill=LISTENING;question=30",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=30"
+          },
+          "promptMarkdown": "Listening Section 3 — Test 2\n\nWhat comments do the speakers make about each of the following aspects of Russ’s previous presentation? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.\n\nComments\nA. lacked a conclusion\nB. useful in the future\nC. not enough\nD. sometimes distracting\nE. showed originality\nF. covered a wide range\nG. not too technical\n\nQuestion 30. Aspect of Russ’s previous presentation: handouts"
+        }
+      ]
+    },
+    {
+      "id": "L-S4",
+      "skill": "LISTENING",
+      "section": 4,
+      "questionLocator": "pdf-page=36;test=2;skill=LISTENING;section=4;questions=31-40",
+      "audioRef": "src-94c584e62b3a34ce",
+      "audioSourceId": "src-94c584e62b3a34ce",
+      "audioLocator": "file=IELTS13-Tests1-4CD1Track_08.mp3",
+      "questions": [
+        {
+          "id": "L31",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=31",
+          "number": 31,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 location",
+          "answer": "location",
+          "answerKeyText": "location",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=31",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=31"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 31. Episodic memory: the ability to recall details, e.g. the time and ______ of past events"
+        },
+        {
+          "id": "L32",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=32",
+          "number": 32,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 world",
+          "answer": "world",
+          "answerKeyText": "world",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=32",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=32"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 32. Semantic memory: the ability to remember general information about the ______, which does not involve recalling personal information"
+        },
+        {
+          "id": "L33",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=33",
+          "number": 33,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 personal",
+          "answer": "personal",
+          "answerKeyText": "personal",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=33",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=33"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 33. Semantic memory: which does not involve recalling ______ information"
+        },
+        {
+          "id": "L34",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=34",
+          "number": 34,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 attention",
+          "answer": "attention",
+          "answerKeyText": "attention",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=34",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=34"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 34. Encoding: the more ______ given to an event, the more successfully it can be encoded"
+        },
+        {
+          "id": "L35",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=35",
+          "number": 35,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 name",
+          "answer": "name",
+          "answerKeyText": "name",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=35",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=35"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 35. Encoding: to remember a ______, it is useful to have a strategy for encoding such information"
+        },
+        {
+          "id": "L36",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=36",
+          "number": 36,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 network",
+          "answer": "network",
+          "answerKeyText": "network",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=36",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=36"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 36. Consolidation: most effective when memories can be added to a ______ of related information"
+        },
+        {
+          "id": "L37",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=37",
+          "number": 37,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 frequency",
+          "answer": "frequency",
+          "answerKeyText": "frequency",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=37",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=37"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 37. Consolidation: the ______ of retrieval affects the strength of memories"
+        },
+        {
+          "id": "L38",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=38",
+          "number": 38,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=38",
+          "answerMode": "ALTERNATIVES",
+          "answerKeyRaw": "38 colour / color",
+          "answer": [
+            "colour",
+            "color"
+          ],
+          "answerKeyText": "colour / color",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=38",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=38"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 38. Retrieval: memory retrieval often depends on using a prompt, e.g. the ______ of an object near to the place where you left your car"
+        },
+        {
+          "id": "L39",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=39",
+          "number": 39,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 brain",
+          "answer": "brain",
+          "answerKeyText": "brain",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=39",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=39"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 39. Episodic memory impairments: games which stimulate the ______ have been found to help people with schizophrenia"
+        },
+        {
+          "id": "L40",
+          "skill": "LISTENING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=40",
+          "number": 40,
+          "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 self",
+          "answer": "self",
+          "answerKeyText": "self",
+          "audioRef": "src-94c584e62b3a34ce",
+          "audioSourceId": "src-94c584e62b3a34ce",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=36;test=2;skill=LISTENING;question=40",
+            "answerKeyLocator": "pdf-page=118;test=2;skill=LISTENING;question=40"
+          },
+          "promptMarkdown": "Listening Section 4 — Test 2\n\nComplete the notes below. Write ONE WORD ONLY for each answer.\n\nEpisodic memory\nQuestion 40. Episodic memory impairments: children with autism may have difficulty forming episodic memories — possibly because their concept of the ______ may be absent"
+        }
+      ]
+    },
+    {
+      "id": "R-P1",
+      "skill": "READING",
+      "passage": 1,
+      "questionLocator": "pdf-pages=37-40;test=2;skill=READING;passage=1",
+      "passageRef": "pdf-pages=37-40;test=2;reading-passage=1",
+      "questions": [
+        {
+          "id": "R01",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=1",
+          "number": 1,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=1",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "1 oils",
+          "answer": "oils",
+          "answerKeyText": "oils",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=1",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=1"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 1. The Early History of Cinnamon | Biblical times: added to ______"
+        },
+        {
+          "id": "R02",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=2",
+          "number": 2,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=2",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "2 friendship",
+          "answer": "friendship",
+          "answerKeyText": "friendship",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=2",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=2"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 2. The Early History of Cinnamon | Biblical times: used to show ______ between people"
+        },
+        {
+          "id": "R03",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=3",
+          "number": 3,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=3",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "3 funerals",
+          "answer": "funerals",
+          "answerKeyText": "funerals",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=3",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=3"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 3. The Early History of Cinnamon | Ancient Rome: used for its sweet smell at ______"
+        },
+        {
+          "id": "R04",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=4",
+          "number": 4,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=4",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "4 wealth",
+          "answer": "wealth",
+          "answerKeyText": "wealth",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=4",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=4"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 4. The Early History of Cinnamon | Middle Ages: added to food, especially meat; was an indication of a person’s ______"
+        },
+        {
+          "id": "R05",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=5",
+          "number": 5,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=5",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "5 indigestion",
+          "answer": "indigestion",
+          "answerKeyText": "indigestion",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=5",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=5"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 5. The Early History of Cinnamon | Middle Ages: known as a treatment for ______ and other health problems"
+        },
+        {
+          "id": "R06",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=6",
+          "number": 6,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=6",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "6 India",
+          "answer": "India",
+          "answerKeyText": "India",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=6",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=6"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 6. The Early History of Cinnamon | Middle Ages: grown in ______"
+        },
+        {
+          "id": "R07",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=7",
+          "number": 7,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=7",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "7 camels",
+          "answer": "camels",
+          "answerKeyText": "camels",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=7",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=7"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 7. The Early History of Cinnamon | Middle Ages: merchants used ______ to bring it to the Mediterranean"
+        },
+        {
+          "id": "R08",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=8",
+          "number": 8,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=8",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "8 Alexandria",
+          "answer": "Alexandria",
+          "answerKeyText": "Alexandria",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=8",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=8"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 8. The Early History of Cinnamon | Middle Ages: arrived in the Mediterranean at ______"
+        },
+        {
+          "id": "R09",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=39;test=2;skill=READING;question=9",
+          "number": 9,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=9",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "9 Venice",
+          "answer": "Venice",
+          "answerKeyText": "Venice",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=39;test=2;skill=READING;question=9",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=9"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nComplete the notes below. Choose ONE WORD ONLY from the passage for each answer.\n\nThe Early History of Cinnamon\nQuestion 9. The Early History of Cinnamon | Middle Ages: traders took it to ______ and sold it to destinations around Europe"
+        },
+        {
+          "id": "R10",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=40;test=2;skill=READING;question=10",
+          "number": 10,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=10",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "10 TRUE",
+          "answer": "TRUE",
+          "answerKeyText": "TRUE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=40;test=2;skill=READING;question=10",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=10"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 10. The Portuguese had control over the cinnamon trade in Ceylon throughout the 16th century."
+        },
+        {
+          "id": "R11",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=40;test=2;skill=READING;question=11",
+          "number": 11,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=11",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "11 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=40;test=2;skill=READING;question=11",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=11"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 11. The Dutch took over the cinnamon trade from the Portuguese as soon as they arrived in Ceylon."
+        },
+        {
+          "id": "R12",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=40;test=2;skill=READING;question=12",
+          "number": 12,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=12",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "12 NOT GIVEN",
+          "answer": "NOT GIVEN",
+          "answerKeyText": "NOT GIVEN",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=40;test=2;skill=READING;question=12",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=12"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 12. The trees planted by the Dutch produced larger quantities of cinnamon than the wild trees."
+        },
+        {
+          "id": "R13",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=40;test=2;skill=READING;question=13",
+          "number": 13,
+          "passageLocator": "pdf-pages=37-40;test=2;reading-passage=1",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=13",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "13 FALSE",
+          "answer": "FALSE",
+          "answerKeyText": "FALSE",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=40;test=2;skill=READING;question=13",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=13"
+          },
+          "promptMarkdown": "Reading Passage 1 — Bringing cinnamon to Europe\n\nDo the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.\n\nQuestion 13. The spice trade maintained its economic importance during the 19th century."
+        }
+      ]
+    },
+    {
+      "id": "R-P2",
+      "skill": "READING",
+      "passage": 2,
+      "questionLocator": "pdf-pages=41-44;test=2;skill=READING;passage=2",
+      "passageRef": "pdf-pages=41-44;test=2;reading-passage=2",
+      "questions": [
+        {
+          "id": "R14",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=14",
+          "number": 14,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=14",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "14 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=14",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=14"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nReading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F, in boxes 14–17 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 14. reference to research showing the beneficial effects of oxytocin on people"
+        },
+        {
+          "id": "R15",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=15",
+          "number": 15,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=15",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "15 F",
+          "answer": "F",
+          "answerKeyText": "F",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=15",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=15"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nReading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F, in boxes 14–17 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 15. reasons why the effects of oxytocin are complex"
+        },
+        {
+          "id": "R16",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=16",
+          "number": 16,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=16",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "16 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=16",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=16"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nReading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F, in boxes 14–17 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 16. mention of a period in which oxytocin attracted little scientific attention"
+        },
+        {
+          "id": "R17",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=17",
+          "number": 17,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=17",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "17 E",
+          "answer": "E",
+          "answerKeyText": "E",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=17",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=17"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nReading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F, in boxes 14–17 on your answer sheet. NB You may use any letter more than once.\n\nQuestion 17. reference to people ignoring certain aspects of their research data"
+        },
+        {
+          "id": "R18",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=18",
+          "number": 18,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=18",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "18 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=18",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=18"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nLook at the following research findings (Questions 18–20) and the list of researchers below. Match each research finding with the correct researcher, A–F.\n\nList of Researchers\nA. Markus Heinrichs\nB. Simone Shamay-Tsoory\nC. Jennifer Bartz\nD. Carolyn DeClerck\nE. Carsten De Dreu\nF. Sue Carter\n\nQuestion 18. People are more trusting when affected by oxytocin."
+        },
+        {
+          "id": "R19",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=19",
+          "number": 19,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=19",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "19 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=19",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=19"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nLook at the following research findings (Questions 18–20) and the list of researchers below. Match each research finding with the correct researcher, A–F.\n\nList of Researchers\nA. Markus Heinrichs\nB. Simone Shamay-Tsoory\nC. Jennifer Bartz\nD. Carolyn DeClerck\nE. Carsten De Dreu\nF. Sue Carter\n\nQuestion 19. Oxytocin increases people’s feelings of jealousy."
+        },
+        {
+          "id": "R20",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=43;test=2;skill=READING;question=20",
+          "number": 20,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=20",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "20 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=43;test=2;skill=READING;question=20",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=20"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nLook at the following research findings (Questions 18–20) and the list of researchers below. Match each research finding with the correct researcher, A–F.\n\nList of Researchers\nA. Markus Heinrichs\nB. Simone Shamay-Tsoory\nC. Jennifer Bartz\nD. Carolyn DeClerck\nE. Carsten De Dreu\nF. Sue Carter\n\nQuestion 20. The effect of oxytocin varies from one type of person to another."
+        },
+        {
+          "id": "R21",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=21",
+          "number": 21,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=21",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "21 animals",
+          "answer": "animals",
+          "answerKeyText": "animals",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=21",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=21"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nOxytocin research\nQuestion 21. Oxytocin research | The earliest findings about oxytocin and bonding came from research involving ______."
+        },
+        {
+          "id": "R22",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=22",
+          "number": 22,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=22",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "22 childbirth",
+          "answer": "childbirth",
+          "answerKeyText": "childbirth",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=22",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=22"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nOxytocin research\nQuestion 22. Oxytocin research | It was also discovered that humans produce oxytocin during ______."
+        },
+        {
+          "id": "R23",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=23",
+          "number": 23,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=23",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "23 placebo",
+          "answer": "placebo",
+          "answerKeyText": "placebo",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=23",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=23"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nOxytocin research\nQuestion 23. Oxytocin research | An experiment in 2005, in which participants were given either oxytocin or a ______, reinforced the belief that the hormone had a positive effect."
+        },
+        {
+          "id": "R24",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=24",
+          "number": 24,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=24",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "24 game",
+          "answer": "game",
+          "answerKeyText": "game",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=24",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=24"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nOxytocin research\nQuestion 24. Oxytocin research | A study at the University of Haifa where participants took part in a ______ revealed the negative emotions which oxytocin can trigger."
+        },
+        {
+          "id": "R25",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=25",
+          "number": 25,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=25",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "25 strangers",
+          "answer": "strangers",
+          "answerKeyText": "strangers",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=25",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=25"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nOxytocin research\nQuestion 25. Oxytocin research | A study at the University of Antwerp showed people’s lack of willingness to help ______ while under the influence of oxytocin."
+        },
+        {
+          "id": "R26",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=44;test=2;skill=READING;question=26",
+          "number": 26,
+          "passageLocator": "pdf-pages=41-44;test=2;reading-passage=2",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=26",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "26 names",
+          "answer": "names",
+          "answerKeyText": "names",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=44;test=2;skill=READING;question=26",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=26"
+          },
+          "promptMarkdown": "Reading Passage 2 — Oxytocin\n\nComplete the summary below. Choose ONE WORD ONLY from the passage for each answer.\n\nOxytocin research\nQuestion 26. Oxytocin research | Research at the University of Amsterdam revealed that people who have been given oxytocin consider ______ that are familiar to them in their own country to have more positive associations than those from other cultures."
+        }
+      ]
+    },
+    {
+      "id": "R-P3",
+      "skill": "READING",
+      "passage": 3,
+      "questionLocator": "pdf-pages=45-49;test=2;skill=READING;passage=3",
+      "passageRef": "pdf-pages=45-49;test=2;reading-passage=3",
+      "questions": [
+        {
+          "id": "R27",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=27",
+          "number": 27,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=27",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "27 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=27",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=27"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nChoose the correct letter, A, B, C or D.\n\nMaking the Most of Trends\nQuestion 27. In the first paragraph, the writer says that most managers\nA. fail to spot the key consumer trends of the moment.\nB. make the mistake of focusing only on the principal consumer trends.\nC. misinterpret market research data relating to current consumer trends.\nD. are unaware of the significant impact that trends have on consumers’ lives."
+        },
+        {
+          "id": "R28",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=28",
+          "number": 28,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=28",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "28 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=28",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=28"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nChoose the correct letter, A, B, C or D.\n\nMaking the Most of Trends\nQuestion 28. According to the third paragraph, Coach was anxious to\nA. follow what some of its competitors were doing.\nB. maintain its prices throughout its range.\nC. safeguard its reputation as a manufacturer of luxury goods.\nD. modify the entire look of its brand to suit the economic climate."
+        },
+        {
+          "id": "R29",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=29",
+          "number": 29,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=29",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "29 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=29",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=29"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nChoose the correct letter, A, B, C or D.\n\nMaking the Most of Trends\nQuestion 29. What point is made about Tesco’s Greener Living programme?\nA. It did not require Tesco to modify its core business activities.\nB. It succeeded in attracting a more eco-conscious clientele.\nC. Its main aim was to raise consumers’ awareness of environmental issues.\nD. It was not the first time that Tesco had implemented such an initiative."
+        },
+        {
+          "id": "R30",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=30",
+          "number": 30,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=30",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "30 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=30",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=30"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nChoose the correct letter, A, B, C or D.\n\nMaking the Most of Trends\nQuestion 30. What does the writer suggest about Nike’s strategy?\nA. It was an extremely risky strategy at the time.\nB. It was a strategy that only a major company could afford to follow.\nC. It was the type of strategy that would not have been possible in the past.\nD. It was the kind of strategy which might appear to have few obvious benefits."
+        },
+        {
+          "id": "R31",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=47;test=2;skill=READING;question=31",
+          "number": 31,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=31",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "31 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=47;test=2;skill=READING;question=31",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=31"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nChoose the correct letter, A, B, C or D.\n\nMaking the Most of Trends\nQuestion 31. What was original about the ME2?\nA. It contained technology that had been developed for the sports industry.\nB. It appealed to young people who were keen to improve their physical fitness.\nC. It took advantage of a current trend for video games with colourful 3D graphics.\nD. It was a handheld game that addressed people’s concerns about unhealthy lifestyles."
+        },
+        {
+          "id": "R32",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=32",
+          "number": 32,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=32",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "32 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=32",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=32"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nLook at the following statements (Questions 32–37) and the list of companies below. Match each statement with the correct company, A, B, C or D. NB You may use any letter more than once.\n\nList of companies\nA. Coach\nB. Tesco\nC. Nike\nD. iToys\n\nQuestion 32. It turned the notion that its products could have harmful effects to its own advantage."
+        },
+        {
+          "id": "R33",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=33",
+          "number": 33,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=33",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "33 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=33",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=33"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nLook at the following statements (Questions 32–37) and the list of companies below. Match each statement with the correct company, A, B, C or D. NB You may use any letter more than once.\n\nList of companies\nA. Coach\nB. Tesco\nC. Nike\nD. iToys\n\nQuestion 33. It extended its offering by collaborating with another manufacturer."
+        },
+        {
+          "id": "R34",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=34",
+          "number": 34,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=34",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "34 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=34",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=34"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nLook at the following statements (Questions 32–37) and the list of companies below. Match each statement with the correct company, A, B, C or D. NB You may use any letter more than once.\n\nList of companies\nA. Coach\nB. Tesco\nC. Nike\nD. iToys\n\nQuestion 34. It implemented an incentive scheme to demonstrate its corporate social responsibility."
+        },
+        {
+          "id": "R35",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=35",
+          "number": 35,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=35",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "35 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=35",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=35"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nLook at the following statements (Questions 32–37) and the list of companies below. Match each statement with the correct company, A, B, C or D. NB You may use any letter more than once.\n\nList of companies\nA. Coach\nB. Tesco\nC. Nike\nD. iToys\n\nQuestion 35. It discovered that customers had a positive attitude towards dealing with difficult circumstances."
+        },
+        {
+          "id": "R36",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=36",
+          "number": 36,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=36",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "36 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=36",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=36"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nLook at the following statements (Questions 32–37) and the list of companies below. Match each statement with the correct company, A, B, C or D. NB You may use any letter more than once.\n\nList of companies\nA. Coach\nB. Tesco\nC. Nike\nD. iToys\n\nQuestion 36. It responded to a growing lifestyle trend in an unrelated product sector."
+        },
+        {
+          "id": "R37",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=48;test=2;skill=READING;question=37",
+          "number": 37,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=37",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "37 A",
+          "answer": "A",
+          "answerKeyText": "A",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=48;test=2;skill=READING;question=37",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=37"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nLook at the following statements (Questions 32–37) and the list of companies below. Match each statement with the correct company, A, B, C or D. NB You may use any letter more than once.\n\nList of companies\nA. Coach\nB. Tesco\nC. Nike\nD. iToys\n\nQuestion 37. It successfully avoided having to charge its customers less for its core products."
+        },
+        {
+          "id": "R38",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=38",
+          "number": 38,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=38",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "38 B",
+          "answer": "B",
+          "answerKeyText": "B",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=38",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=38"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nComplete each sentence with the correct ending, A, B, C or D below.\n\nSentence endings\nA. employ a combination of strategies to maintain your consumer base.\nB. identify the most appropriate innovation strategy to use.\nC. emphasise your brand’s traditional values with the counteract-and-affirm strategy.\nD. use the combine-and-transcend strategy to integrate the two worlds.\n\nQuestion 38. If there are any trend-related changes impacting on your category, you should"
+        },
+        {
+          "id": "R39",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=39",
+          "number": 39,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=39",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "39 C",
+          "answer": "C",
+          "answerKeyText": "C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=39",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=39"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nComplete each sentence with the correct ending, A, B, C or D below.\n\nSentence endings\nA. employ a combination of strategies to maintain your consumer base.\nB. identify the most appropriate innovation strategy to use.\nC. emphasise your brand’s traditional values with the counteract-and-affirm strategy.\nD. use the combine-and-transcend strategy to integrate the two worlds.\n\nQuestion 39. If a current trend highlights a negative aspect of your category, you should"
+        },
+        {
+          "id": "R40",
+          "skill": "READING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=49;test=2;skill=READING;question=40",
+          "number": 40,
+          "passageLocator": "pdf-pages=45-49;test=2;reading-passage=3",
+          "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=40",
+          "answerMode": "SINGLE",
+          "answerKeyRaw": "40 D",
+          "answer": "D",
+          "answerKeyText": "D",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=49;test=2;skill=READING;question=40",
+            "answerKeyLocator": "pdf-page=119;test=2;skill=READING;question=40"
+          },
+          "promptMarkdown": "Reading Passage 3 — Making the Most of Trends\n\nComplete each sentence with the correct ending, A, B, C or D below.\n\nSentence endings\nA. employ a combination of strategies to maintain your consumer base.\nB. identify the most appropriate innovation strategy to use.\nC. emphasise your brand’s traditional values with the counteract-and-affirm strategy.\nD. use the combine-and-transcend strategy to integrate the two worlds.\n\nQuestion 40. If the consumers’ new focus has an increasing lack of connection with your offering, you should"
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=50;test=2;skill=WRITING;task_1",
+      "task": "TASK_1",
+      "questions": [
+        {
+          "id": "W01",
+          "skill": "WRITING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=50;test=2;skill=WRITING;task_1",
+          "title": "Writing Task 1 — Owned and rented accommodation in England and Wales (1918–2011)",
+          "task": "TASK_1",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=50;test=2;skill=WRITING;task_1"
+          },
+          "promptMarkdown": "You should spend about 20 minutes on this task.\n\nThe chart below shows the percentage of households in owned and rented accommodation in England and Wales between 1918 and 2011.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.\n\n(Bar chart on PDF page 50: % of households in owned vs rented accommodation across 1918, 1939, 1953, 1961, 1971, 1981, 1991, 2001, 2011. Owned rises from ~23% in 1918 to ~69% in 2001 and ~65% in 2011, while rented falls from ~77% in 1918 to ~31% in 2001 and ~35% in 2011, with both at ~50% in 1971.)"
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "skill": "WRITING",
+      "questionLocator": "pdf-page=51;test=2;skill=WRITING;task_2",
+      "task": "TASK_2",
+      "questions": [
+        {
+          "id": "W02",
+          "skill": "WRITING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=51;test=2;skill=WRITING;task_2",
+          "title": "Writing Task 2 — Too many choices",
+          "task": "TASK_2",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=51;test=2;skill=WRITING;task_2"
+          },
+          "promptMarkdown": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people believe that nowadays we have too many choices.\n\nTo what extent do you agree or disagree with this statement?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_1",
+      "part": "PART_1",
+      "questions": [
+        {
+          "id": "S01",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_1",
+          "title": "Speaking Part 1 — Age",
+          "part": "PART_1",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_1"
+          },
+          "promptMarkdown": "The examiner asks the candidate about him/herself, his/her home, work or studies and other familiar topics.\n\nEXAMPLE — Age\n- Are you happy to be the age you are now? [Why/Why not?]\n- When you were a child, did you think a lot about your future? [Why/Why not?]\n- Do you think you have changed as you have got older? [Why/Why not?]\n- What will be different about your life in the future? [Why?]"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_2",
+      "part": "PART_2",
+      "questions": [
+        {
+          "id": "S02",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_2",
+          "title": "Speaking Part 2 — A new technological device",
+          "part": "PART_2",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_2"
+          },
+          "promptMarkdown": "Describe a time when you started using a new technological device (e.g. a new computer or phone).\n\nYou should say:\n- what device you started using\n- why you started using this device\n- how easy or difficult it was to use\nand explain how helpful this device was to you.\n\n(1 minute preparation, 1–2 minutes talk.)"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "skill": "SPEAKING",
+      "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_3",
+      "part": "PART_3",
+      "questions": [
+        {
+          "id": "S03",
+          "skill": "SPEAKING",
+          "sourceId": "src-4636840dbbc021d4",
+          "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+          "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+          "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_3",
+          "title": "Speaking Part 3 — Technology and education; Technology and society",
+          "part": "PART_3",
+          "provenance": {
+            "sourceId": "src-4636840dbbc021d4",
+            "sourcePath": "D:\\IELTS\\CAMBRIDGE IELTS\\CAMBRIDGE 13\\13_cambridge.pdf",
+            "sourceSha256": "96fe590ec5cd371a9ff1a8cd962552eb89cd48022cbc5c82df2e1c67e36e8259",
+            "questionLocator": "pdf-page=52;test=2;skill=SPEAKING;part_3"
+          },
+          "promptMarkdown": "Discussion topics:\n\nTechnology and education\n- What is the best age for children to start computer lessons?\n- Do you think that schools should use more technology to help children learn?\n- Do you agree or disagree that computers will replace teachers one day?\n\nTechnology and society\n- How much has technology improved how we communicate with each other?\n- Do you agree that there are still many more major technological innovations to be made?\n- Could you suggest some reasons why some people are deciding to reduce their use of technology?"
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "status": "PASS",
+    "invariants": {
+      "sourceHashes": "PASS",
+      "pdfPageCount": "PASS",
+      "answerKeyEvidence": "PASS",
+      "questionCounts": "PASS",
+      "uniqueQuestionIds": "PASS",
+      "pdfQuestionLocators": "PASS",
+      "passageRefs": "PASS",
+      "audioHashes": "PASS",
+      "pairInEitherOrderGroups": "PASS"
+    },
+    "errors": [],
+    "intentionalBlockers": [],
+    "answerKeyEvidence": "Transcribed from and visually verified against PDF pages 118-119; prompts verified against PDF OCR and rendered pages.",
+    "sourceTextPolicy": "Reading passage text remains in the source PDF; manifest stores stable PDF page/question locators."
+  },
+  "blockers": []
+}

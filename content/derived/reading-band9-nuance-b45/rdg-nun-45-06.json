@@ -1,0 +1,238 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-nun-45-06",
+  "title": "Reading Nuance: Cross-Checking Researcher Attribution Across Multi-Paragraph Passages",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Tracking who said what across multiple paragraphs in Matching Features (Researcher-to-Claim) questions without falling for proximity or pronoun traps",
+  "objectives": [
+    "Track pronoun chains ('she', 'the team', 'her critics') across paragraph boundaries so a counter-argument is not misattributed to the lead researcher.",
+    "Distinguish a researcher who merely summarizes or tests an older idea from the researcher who originated or endorsed it.",
+    "Handle multi-author passages where the same researcher appears in two non-adjacent paragraphs with different findings."
+  ],
+  "concepts": [
+    {
+      "name": "Proximity vs. Attribution",
+      "explanation": "In Matching Features, a researcher's name may appear in sentence 1 of a paragraph, while sentence 3 introduces an opposing finding by 'a rival group' or 'earlier scholars'. Never assign a claim to Researcher A merely because it sits in the same paragraph as Researcher A's name.",
+      "examples": [
+        "Text: 'Patel mapped coastal erosion across 40 estuaries. However, a 2022 audit by Okafor warned that satellite resolution inflated those loss rates.'",
+        "Claim: 'Satellite resolution may exaggerate coastal erosion.' -> Belongs to Okafor, not Patel."
+      ]
+    },
+    {
+      "name": "Pronoun and Co-Reference Resolution",
+      "explanation": "Academic passages often introduce a scholar in Paragraph B and refer to 'the Kyoto team' or 'their subsequent trial' in Paragraph D. Trace every noun-phrase back to its named antecedent.",
+      "examples": [
+        "Para B: 'Dr. Takahashi and colleagues at Kyoto University...' -> Para D: 'In a follow-up paper, the Kyoto group demonstrated...'"
+      ]
+    },
+    {
+      "name": "Distinguishing Citation from Endorsement",
+      "explanation": "If Researcher A states 'Previous models assumed X, which our data refute,' X is NOT Researcher A's claim—it is the view Researcher A disproved.",
+      "examples": [
+        "Text: 'Unlike Chen, who treated urban heat islands as uniform, Alvarez showed that street-tree canopy creates sharp microclimates.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain why scanning only for a researcher's surname can lead to misattribution when a rebuttal follows."},
+    {"type": "teach", "minutes": 6, "instruction": "Practice marking researcher names and their exact verbs ('proposed', 'replicated', 'disputed') across multi-paragraph excerpts."},
+    {"type": "guided", "minutes": 6, "instruction": "Resolve pronoun and institutional co-references ('the Zurich team', 'his detractors') before matching claims."},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs testing multi-paragraph researcher attribution."},
+    {"type": "review", "minutes": 3, "instruction": "Double-check that every matched claim has an explicit verb of endorsement or discovery tied to that researcher."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-nun-45-06-01",
+      "type": "mcq",
+      "prompt": "Paragraph A: 'Economist Elena Vance argued in 2016 that congestion pricing shifts commuter traffic onto parallel suburban roads.' Paragraph B: 'Testing Vance's prediction in Stockholm, Marcus Lind found no lasting spillover onto side streets; instead, commuters consolidated trips or switched to rail.' Who concluded that congestion pricing encouraged commuters to use rail?",
+      "options": [
+        "Marcus Lind",
+        "Elena Vance",
+        "Both Vance and Lind",
+        "Neither Vance nor Lind"
+      ],
+      "answer": "Marcus Lind",
+      "explanation": "Vance predicted traffic spillover onto suburban roads; Lind tested that prediction in Stockholm and found commuters switched to rail.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (Prediction vs. Test)",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching Features researcher-claim attribution reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Paragraph B attribution."
+        },
+        "explanation": "Vance's name appears in Paragraph B ('Vance's prediction'), but the rail-switching finding belongs to Lind."
+      }
+    },
+    {
+      "id": "rdg-nun-45-06-02",
+      "type": "mcq",
+      "prompt": "Paragraph A: 'Archaeologist Tariq Haddad excavated three granaries at Tell Brak, dating them to 3800 BCE.' Paragraph B: 'While Haddad interpreted the structures as state-controlled tax depots, bioarchaeologist Mei-Ling Zhou analyzed charred weed seeds inside the bins and concluded they were household reserves shared by extended families.' Who argued that the granaries served domestic rather than state purposes?",
+      "options": [
+        "Mei-Ling Zhou",
+        "Tariq Haddad",
+        "Both Haddad and Zhou",
+        "An unnamed 3800 BCE chronicler"
+      ],
+      "answer": "Mei-Ling Zhou",
+      "explanation": "Haddad is mentioned first in Paragraph B ('While Haddad interpreted...'), which is a classic proximity trap. Zhou is the one who concluded they were household reserves.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (Proximity Trap)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Matching Features concession-clause attribution reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'While Haddad..., Zhou concluded'."
+        },
+        "explanation": "The 'While' clause states Haddad's opposing view; Zhou's conclusion is in the main clause."
+      }
+    },
+    {
+      "id": "rdg-nun-45-06-03",
+      "type": "mcq",
+      "prompt": "Paragraph A: 'At the University of Bergen, Dr. Ingrid Solberg led a decade-long study tracking Atlantic cod migration.' Paragraph B: 'Independent oceanographer David Kroll questioned whether acoustic tags altered fish swimming speed.' Paragraph C: 'In a 2023 follow-up, the Bergen team re-analyzed un-tagged sonar counts and confirmed that the seasonal shift remained unchanged.' Who verified the migration pattern without using acoustic tags?",
+      "options": [
+        "Ingrid Solberg's research group",
+        "David Kroll",
+        "Both Solberg and Kroll",
+        "Neither Solberg nor Kroll"
+      ],
+      "answer": "Ingrid Solberg's research group",
+      "explanation": "'The Bergen team' in Paragraph C refers back to Dr. Ingrid Solberg's team at the University of Bergen in Paragraph A.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (Co-Reference Across Paragraphs)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching Features institutional co-reference tracking reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'University of Bergen' -> 'the Bergen team'."
+        },
+        "explanation": "Resolving 'the Bergen team' across Paragraphs A–C links the sonar verification to Solberg."
+      }
+    },
+    {
+      "id": "rdg-nun-45-06-04",
+      "type": "mcq",
+      "prompt": "Paragraph A: 'Psychologist Claire Beaumont noted that open-plan offices increased face-to-face chat by 15 percent in her initial 2014 survey.' Paragraph B: 'However, sociologist Kenji Sato's sensor-badge study found that open-plan layouts actually reduced verbal interaction by nearly 70 percent as workers wore headphones to shield their focus.' Paragraph C: 'Beaumont later acknowledged Sato's point, adding that self-reported surveys often overstate sociability.' Which statement accurately reflects attribution across the three paragraphs?",
+      "options": [
+        "Beaumont revised her earlier confidence in survey data after Sato's sensor study.",
+        "Sato used self-reported surveys to show a 15 percent rise in face-to-face chat.",
+        "Beaumont rejected Sato's sensor-badge study as methodologically flawed.",
+        "Both researchers agreed from 2014 onward that open-plan offices boost verbal interaction."
+      ],
+      "answer": "Beaumont revised her earlier confidence in survey data after Sato's sensor study.",
+      "explanation": "In Paragraph C, Beaumont 'acknowledged Sato's point' and noted that surveys overstate sociability—showing a shift from her 2014 survey finding.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (Evolving Stance)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Matching Features multi-paragraph stance tracking reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against Paragraph C concession."
+        },
+        "explanation": "Reading only Paragraph A would miss Beaumont's later concession in Paragraph C."
+      }
+    },
+    {
+      "id": "rdg-nun-45-06-05",
+      "type": "mcq",
+      "prompt": "Paragraph A: 'Historian Samuel Osei disputed the textbook claim that medieval West African ironworkers lacked blast-furnace temperatures.' Paragraph B: 'Replicating ancient tuyere pipes in Ghana, metallurgist Nadia Benali achieved 1,350 °C without modern bellows, proving Osei's historical critique physically feasible.' Who demonstrated the furnace temperatures experimentally?",
+      "options": [
+        "Nadia Benali",
+        "Samuel Osei",
+        "Textbook authors",
+        "Both Osei and Benali together"
+      ],
+      "answer": "Nadia Benali",
+      "explanation": "Osei made the historical critique; Benali conducted the physical replication in Ghana that proved it feasible.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (Critique vs. Experiment)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Matching Features role differentiation reference only. Excerpt and MCQ are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'Replicating... Nadia Benali achieved'."
+        },
+        "explanation": "Even though Benali's experiment supports Osei's critique, Benali is the one who performed the experimental demonstration."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; file=Hacker IELTS READING.pdf; locator=Matching Features researcher-claim attribution reference only.",
+      "sourceId=src-624fd01c786c4f12; file=Improve-Your-IELTS-Reading-Skills.pdf; locator=Matching Features multi-paragraph tracking reference only. All excerpts, explanations, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-dpt-44-01",
+  "title": "Listening Section 1: Rapid Spelling, Alphanumeric Codes & Corrected Totals",
+  "level": "IELTS Academic 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Capturing rapid letter-by-letter spelling, mixed alphanumeric reference codes, and self-corrected sums or dates in Section 1 transactional dialogues",
+  "objectives": [
+    "Track rapid dictations of proper nouns and postcodes without losing position during double letters ('double R') or phonetic clarifications.",
+    "Distinguish initial tentative figures, unit rates, and surcharges from the final confirmed total after speaker self-correction.",
+    "Prevent Band-8/9 transcription slips involving zero vs. 'oh', homophonous letters (B/P, M/N, G/J), and mixed letter-digit sequences."
+  ],
+  "concepts": [
+    {
+      "name": "Phonetic clustering and double-letter pacing in rapid spelling",
+      "explanation": "In Section 1, speakers frequently spell unfamiliar surnames, street names, or booking codes at natural conversational speed. Listen for grouping cues ('double L', 'hyphen', 'that's K as in kilo') and write each character immediately rather than waiting for the whole string to finish.",
+      "examples": [
+        "Speaker: 'It's M-A-C-P-H-E-R-S-O-N — sorry, no E after the H, just P-H-E-R-S-O-N, wait: M-A-C-P-H-E-R-S-O-N, actually with a double S at the end? No, single S.' -> MACPHERSON.",
+        "Postcode cue: 'SW14 8JQ — that's J for Juliet, Q for Quebec.'"
+      ]
+    },
+    {
+      "name": "Alphanumeric code anchors and zero/'oh' disambiguation",
+      "explanation": "Reference numbers, membership IDs, and flight or parcel codes often alternate between letters and digits. Speakers regularly say 'oh' for 0, and occasionally revise a single character mid-code ('actually, make that a 7 instead of a 1').",
+      "examples": [
+        "'Your policy starts with B-R-oh-9-4-K, no, B-R-zero-9-4-L.' -> BR094L.",
+        "'Write down 408-T-X; wait, the 8 is a 3, so 403-T-X.'"
+      ]
+    },
+    {
+      "name": "Base price vs. surcharge vs. discounted final total",
+      "explanation": "Section 1 speakers rarely state the final payable figure first. They often quote an outdated brochure rate, apply a student or early-bird discount, or add a mandatory deposit/insurance fee before confirming the final total.",
+      "examples": [
+        "'Normally it's £145, though with the £20 off-peak reduction and the £15 refundable key deposit, you'll pay £140 today.'",
+        "'Let's round that down from £86.50 to £85 flat.'"
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "List the letter pairs most frequently confused under fast dictation (e.g., B/P, D/T, G/J, M/N, A/E/I)."},
+    {"type": "teach", "minutes": 6, "instruction": "Study how speakers signal self-corrections in alphanumeric codes and multi-step price calculations."},
+    {"type": "guided", "minutes": 6, "instruction": "Trace the arithmetic path from base fee to discount and deposit in a simulated booking call."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the 5 original MCQs testing rapid spelling, alphanumeric codes, and corrected totals."},
+    {"type": "review", "minutes": 3, "instruction": "Verify that every final answer reflects the speaker's last confirmed correction rather than the first mentioned number."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-dpt-44-01-01",
+      "type": "mcq",
+      "prompt": "Read the Section 1 dialogue excerpt: 'Caller: My surname is Callaghan — C-A-L-L-A-G-H-A-N. Wait, sorry, people always add an extra L, it's actually single L, and an O instead of the second A? No, keep the second A, just drop the extra L: C-A-L-A-G-H-A-N.' What is the confirmed surname?",
+      "options": [
+        "Calaghan",
+        "Callaghan",
+        "Caloghan",
+        "Calloghan"
+      ],
+      "answer": "Calaghan",
+      "explanation": "The caller explicitly removes the second L ('just drop the extra L') while keeping the second A ('keep the second A'), confirming C-A-L-A-G-H-A-N.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 1 · rapid surname spelling & self-correction",
+        "difficulty": 3,
+        "band": 8.0,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 1 (Holidays and travel) — Section 1 form-completion spelling & self-correction principles; original dialogue and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against explicit character-by-character correction."
+        },
+        "explanation": "Track the final letter-by-letter confirmation after all rejections ('no', 'drop') are applied.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Caller: My surname is Callaghan — C-A-L-L-A-G-H-A-N. Wait, sorry, people always add an extra L, it's actually single L, and an O instead of the second A? No, keep the second A, just drop the extra L: C-A-L-A-G-H-A-N."
+        }
+      }
+    },
+    {
+      "id": "lis-dpt-44-01-02",
+      "type": "mcq",
+      "prompt": "Read the Section 1 excerpt: 'Receptionist: Your locker code is K-oh-4-7-M — hang on, that's the old winter batch. Let me issue a current one: start with P, then zero-4-7-N, N for November, not M.' Which alphanumeric code is valid?",
+      "options": [
+        "P047N",
+        "K047M",
+        "P047M",
+        "K047N"
+      ],
+      "answer": "P047N",
+      "explanation": "K047M belongs to the obsolete winter batch. The newly issued code begins with P, followed by 0-4-7, and ends with N ('N for November, not M').",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 1 · alphanumeric code replacement",
+        "difficulty": 3,
+        "band": 8.0,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 1 (Note/Form Completion) — alphanumeric code & phonetic clarification cues; original script and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against batch replacement and NATO clarification."
+        },
+        "explanation": "Discard the entire obsolete code once the speaker switches to a new batch, and confirm the phonetic clarify-letter.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Receptionist: Your locker code is K-oh-4-7-M — hang on, that's the old winter batch. Let me issue a current one: start with P, then zero-4-7-N, N for November, not M."
+        }
+      }
+    },
+    {
+      "id": "lis-dpt-44-01-03",
+      "type": "mcq",
+      "prompt": "Read the Section 1 excerpt: 'Agent: The standard weekend van hire is £160. Since you're booking online, we deduct £25, which brings it to £135, though there's a mandatory £18 mileage insurance fee unless you bring your own policy — which you mentioned you don't have. Wait, our system waives £5 of the insurance for members, so the final amount due is £148.' What is the final amount due?",
+      "options": [
+        "£148",
+        "£135",
+        "£153",
+        "£160"
+      ],
+      "answer": "£148",
+      "explanation": "£160 base - £25 online discount = £135; + £18 insurance - £5 member waiver (£13 net insurance) = £148, which the agent explicitly confirms as the final amount due.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 1 · multi-step corrected total",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 2 (Youth) — Section 1 pricing, discount, and fee adjustment patterns; original dialogue and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against arithmetic steps and explicit confirmation."
+        },
+        "explanation": "Follow each sequential adjustment (discount, mandatory fee, partial waiver) until the final confirmed total.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Agent: The standard weekend van hire is £160. Since you're booking online, we deduct £25, which brings it to £135, though there's a mandatory £18 mileage insurance fee unless you bring your own policy — which you mentioned you don't have. Wait, our system waives £5 of the insurance for members, so the final amount due is £148."
+        }
+      }
+    },
+    {
+      "id": "lis-dpt-44-01-04",
+      "type": "mcq",
+      "prompt": "Read the Section 1 excerpt: 'Clerk: Please send the signed waiver to 42B Verulam Road — spelled V-E-R-U-L-A-M. Oh, the post room moved last Monday to 42D, same street, and the postcode changed from AL3 5PJ to AL3 5PK — K for kilo.' Which address line and postcode should be written?",
+      "options": [
+        "42D Verulam Road, AL3 5PK",
+        "42B Verulam Road, AL3 5PJ",
+        "42D Verulam Road, AL3 5PJ",
+        "42B Verulam Road, AL3 5PK"
+      ],
+      "answer": "42D Verulam Road, AL3 5PK",
+      "explanation": "Both the building unit (42B -> 42D) and the final postcode letter (J -> K for kilo) were updated when the post room moved.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 1 · dual address and postcode revision",
+        "difficulty": 4,
+        "band": 8.5,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 1 (Form Completion) — address and postcode correction traps; original script and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against updated unit number and postcode."
+        },
+        "explanation": "When a relocation is announced, check whether both the street number/unit and the postcode changed.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Clerk: Please send the signed waiver to 42B Verulam Road — spelled V-E-R-U-L-A-M. Oh, the post room moved last Monday to 42D, same street, and the postcode changed from AL3 5PJ to AL3 5PK — K for kilo."
+        }
+      }
+    },
+    {
+      "id": "lis-dpt-44-01-05",
+      "type": "mcq",
+      "prompt": "Read the Section 1 excerpt: 'Coordinator: Two adults and one child under twelve? That's £32 per adult and £16 for the child, so £80 altogether. Actually, wait — your daughter turned twelve yesterday, didn't she? Then she qualifies for the teen rate of £22, making the group total £86.' What should be recorded as the total fee?",
+      "options": [
+        "£86",
+        "£80",
+        "£64",
+        "£96"
+      ],
+      "answer": "£86",
+      "explanation": "Two adults at £32 (£64) plus one teen rate at £22 equals £86, replacing the initial £80 quote after the child's age is clarified.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Section 1 · eligibility-triggered total recalculation",
+        "difficulty": 5,
+        "band": 9.0,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 4 (Family) — Section 1 age-tier pricing and mid-dialogue recalculation; original dialogue and item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against age-bracket recalculation."
+        },
+        "explanation": "A sudden eligibility detail (such as a birthday or membership status) often invalidates the first total immediately.",
+        "media": {
+          "kind": "audio-script",
+          "transcript": "Coordinator: Two adults and one child under twelve? That's £32 per adult and £16 for the child, so £80 altogether. Actually, wait — your daughter turned twelve yesterday, didn't she? Then she qualifies for the teen rate of £22, making the group total £86."
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=COACHING FLY19/Collins Listening  for IELTS + CD/Listening For IELTS (Collins).pdf; locator=Section 1 form-completion, spelling, and pricing-correction strategies used as pedagogical reference only.",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=Chapter 1 Note/Form Completion alphanumeric and address distraction patterns used as pedagogical reference only. All transcripts, items, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

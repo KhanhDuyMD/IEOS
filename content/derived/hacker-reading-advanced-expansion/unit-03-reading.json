@@ -1,0 +1,256 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "hacker-reading-adv-u03-matching-features",
+  "title": "Reading Strategy: Matching Features / People / Theories",
+  "level": "IELTS Academic 6.0–7.5",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Scanning named entities, grouping scattered mentions, and matching statements without passage-order assumptions",
+  "objectives": [
+    "Scan the entire passage for every occurrence of each listed name, theory, or category before reading statements in detail.",
+    "Recognize that Matching Features questions do NOT follow passage order and that letters may be used more than once or not at all (when NB is stated).",
+    "Distinguish what a researcher proposed from what a later critic or colleague refuted."
+  ],
+  "concepts": [
+    {
+      "name": "Name-first scanning (Out-of-order tasks)",
+      "explanation": "Unlike Multiple Choice or Sentence Completion, Matching Features statements are shuffled relative to the passage. Scanning for proper nouns, dates, or capitalized terms first builds a fast map of where each entity appears.",
+      "examples": [
+        "If Dr. Lin appears in Paragraphs B and E, circle both mentions so you do not stop reading after Paragraph B and miss her second claim in E."
+      ]
+    },
+    {
+      "name": "Pronoun and role tracking",
+      "explanation": "A researcher's second or third claim is often introduced by a pronoun ('she', 'they') or role noun ('the Edinburgh botanist'). Track these back to the nearest named antecedent.",
+      "examples": [
+        "'Varela tested coral larvae in 2018. In a follow-up paper, she warned that...' -> Both belong to Varela."
+      ]
+    },
+    {
+      "name": "Disagreement and attribution traps",
+      "explanation": "When Researcher A criticizes Researcher B's hypothesis in one sentence, both names sit close together. Check the reporting verb ('rejected', 'doubted', 'extended') to assign each idea to the right person.",
+      "examples": [
+        "'Unlike Novak, who viewed trade routes as seasonal, Chen argued they operated year-round.' -> 'year-round' belongs to Chen, not Novak."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "type": "recall",
+      "minutes": 3,
+      "instruction": "Check whether the instructions include 'NB: You may use any letter more than once' and list the proper nouns or categories to scan."
+    },
+    {
+      "type": "teach",
+      "minutes": 7,
+      "instruction": "Practice the name-first workflow: locate all mentions of each listed feature across paragraphs, summarize each entity's core claim, and then match statements."
+    },
+    {
+      "type": "guided",
+      "minutes": 6,
+      "instruction": "Disentangle a paragraph where two theorists are contrasted using 'whereas' and 'according to', assigning each statement to the correct theorist."
+    },
+    {
+      "type": "independent",
+      "minutes": 10,
+      "instruction": "Complete five original MCQs covering multi-paragraph entity mentions, contrast attribution, pronoun tracking, and NB reuse rules."
+    },
+    {
+      "type": "review",
+      "minutes": 4,
+      "instruction": "Confirm each matched statement reflects the specific entity's own stance rather than a critic's summary."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "hr-adv-u03-01",
+      "type": "mcq",
+      "prompt": "Read the extract and match the statement to the correct researcher.\n\nExtract: 'To explain why starlings form dense swirling flocks at dusk, physicist Marco Bellini modeled bird spacing as magnetic alignment, arguing that each bird reacts only to its seven nearest neighbors. Behavioral ecologist Hannah Okafor countered that local spacing rules fail to explain sudden simultaneous turns unless predators trigger an acoustic alarm wave.'\n\nStatement: Sudden collective turns in a flock depend on a sound-based warning triggered by a threat.\n\nWhich researcher is associated with this view?",
+      "options": [
+        "Hannah Okafor",
+        "Marco Bellini",
+        "Both Bellini and Okafor",
+        "Neither researcher"
+      ],
+      "answer": "Hannah Okafor",
+      "explanation": "Okafor countered Bellini by stating that sudden simultaneous turns require predators to trigger 'an acoustic alarm wave' (sound-based warning). Bellini focused on nearest-neighbor spacing.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (contrasted researchers)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 07 'Matching Features' (PDF pp. 161–183); attribution under contrast ('countered that') reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Acoustic alarm wave' triggered by predators is attributed solely to Hannah Okafor."
+      }
+    },
+    {
+      "id": "hr-adv-u03-02",
+      "type": "mcq",
+      "prompt": "Read the extract and match the feature to the correct historical system.\n\nExtract: 'In seventeenth-century Delft, guild inspectors stamped porcelain batches with coded marks to guarantee glaze quality for export. Meanwhile, Edo-period lacquer workshops in Kyoto relied on family-owned apprenticeship seals, which remained strictly private and were never inspected by municipal officials.'\n\nStatement: Quality verification was enforced by city-appointed examiners using standardized batch stamps.\n\nWhich system does this describe?",
+      "options": [
+        "Seventeenth-century Delft porcelain guilds",
+        "Edo-period Kyoto lacquer workshops",
+        "Both systems equally",
+        "Neither system"
+      ],
+      "answer": "Seventeenth-century Delft porcelain guilds",
+      "explanation": "Delft guild inspectors stamped porcelain batches with coded marks to guarantee quality, whereas Kyoto seals remained private and uninspected by municipal officials.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (historical system comparison)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 07 'Matching Features' (PDF pp. 161–183); comparing named systems across contrast markers reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "Only Delft used official inspectors and batch stamps."
+      }
+    },
+    {
+      "id": "hr-adv-u03-03",
+      "type": "mcq",
+      "prompt": "Read the two-paragraph extract and match the statement to the correct scholar.\n\nExtract: 'Paragraph A: Anthropologist Tomas Novak initially proposed that bronze-age salt miners traded exclusively along river valleys. In the same decade, metallurgist Priya Nair analyzed copper slag from highland camps.\nParagraph B: Returning to the region twenty years later, Novak revised his model after discovering highland mule trails, conceding that overland pack routes carried nearly half of the salt.'\n\nStatement: Changed an earlier theory after finding physical evidence of mountain transport routes.\n\nWhich scholar does this describe?",
+      "options": [
+        "Tomas Novak",
+        "Priya Nair",
+        "Both Novak and Nair",
+        "Neither scholar"
+      ],
+      "answer": "Tomas Novak",
+      "explanation": "Paragraph A introduces Novak's river-valley model, and Paragraph B shows Novak revising his model after discovering highland mule trails ('overland pack routes').",
+      "difficulty": 6,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (scattered multi-paragraph mentions)",
+        "difficulty": 6,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 07 'Matching Features' (PDF pp. 161–183); tracking repeated mentions across paragraphs reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "Reading only Paragraph A would miss Novak's revision in Paragraph B."
+      }
+    },
+    {
+      "id": "hr-adv-u03-04",
+      "type": "mcq",
+      "prompt": "Read the extract and match the finding to the correct study.\n\nExtract: 'Study X tracked 400 commuters using GPS wristbands and found that bicycle-lane widening cut intersection delays by 18%. Study Y surveyed shopkeepers on the same avenue; while many feared lost parking, three-quarters of respondents reported steady or rising weekend turnover.'\n\nStatement: Relied on business owners' self-reported sales rather than movement-tracking devices.\n\nWhich study does this describe?",
+      "options": [
+        "Study Y",
+        "Study X",
+        "Both Study X and Study Y",
+        "Neither Study X nor Study Y"
+      ],
+      "answer": "Study Y",
+      "explanation": "Study Y surveyed shopkeepers ('respondents reported steady or rising weekend turnover'), whereas Study X used GPS wristbands.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (study methodology matching)",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 07 'Matching Features' (PDF pp. 161–183); matching research methods to named studies reference only. Extract and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against the original extract in this item."
+        },
+        "explanation": "'Surveyed shopkeepers' matches 'business owners' self-reported sales'."
+      }
+    },
+    {
+      "id": "hr-adv-u03-05",
+      "type": "mcq",
+      "prompt": "In an IELTS Matching Features task, there are 5 statements (Q14–Q18), 4 researchers (A–D), and the note: 'NB You may use any letter more than once.' Which strategic assumption is correct?",
+      "options": [
+        "At least one researcher letter must be reused, and one or more letters might not be used at all.",
+        "Every researcher A–D is guaranteed to be used at least once.",
+        "Statements Q14–Q18 will appear in the exact order A, B, C, D in the passage.",
+        "Once you match Researcher A to Q14, you can cross out A for Q15–Q18."
+      ],
+      "answer": "At least one researcher letter must be reused, and one or more letters might not be used at all.",
+      "explanation": "With 5 questions and 4 options, at least one letter must be reused by the pigeonhole principle, and IELTS does not guarantee that every option letter in A–D is used.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · Matching Features (NB reuse & non-sequential rule)",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Chapter 07 'Matching Features' (PDF pp. 161–183); NB reuse and out-of-order rules reference only. Item is original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key checked against IELTS Matching Features task rules."
+        },
+        "explanation": "NB allows reuse, and unused options are permitted when options are fewer or greater than questions."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=Chapter 07 'Matching Features' (PDF pp. 161–183). Strategy for name-first scanning, multi-paragraph entity tracking, contrast attribution, and NB reuse rules used as pedagogical reference only; all extracts, questions, options, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

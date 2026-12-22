@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "lis-ctl-43-05",
+  "title": "Listening Control: Eliminating Near-Miss Distractors in Sentence-Completion Items",
+  "level": "IELTS Academic/General 7.5–9.0",
+  "practiceOnly": true,
+  "skills": ["LISTENING"],
+  "topic": "Using syntactic prediction, semantic scope, and paraphrase precision to reject near-miss distractors in IELTS Listening sentence-completion tasks",
+  "objectives": [
+    "Predict the exact part of speech and semantic category required by a sentence gap before the audio begins.",
+    "Reject near-miss distractors that match keywords from the stem but violate the sentence's causal, temporal, or logical relation.",
+    "Distinguish words that appear in the audio's background context from the exact word that completes the target proposition."
+  ],
+  "concepts": [
+    {
+      "name": "Syntactic and collocational fit",
+      "explanation": "A sentence-completion answer must fit grammatically into the printed stem without altering its wording. If the stem ends with 'caused a sharp drop in ___', a verb or plural-mismatched phrase cannot be right, even if you hear it nearby.",
+      "examples": [
+        "Stem: 'The new filter removes ___ from agricultural runoff.' -> Needs a noun/noun phrase (e.g., 'nitrates'), not an adjective ('toxic')."
+      ]
+    },
+    {
+      "name": "Keyword-echo distractors",
+      "explanation": "Exam writers place tempting nouns right next to synonyms of the stem's keywords—for example, mentioning what a system *used to* rely on, or what a *rival* team tested—before delivering the true target word.",
+      "examples": [
+        "Stem: 'Current prototypes store energy in ___.' Audio: 'Earlier models used lithium, whereas today's prototypes rely on compressed air.'"
+      ]
+    },
+    {
+      "name": "Parallel-role verification",
+      "explanation": "Check whether the candidate word fills the exact same role (agent, cause, obstacle, or outcome) in both the audio and the printed sentence. Reversing cause and effect is a classic Band 7-to-8 trap.",
+      "examples": [
+        "If the stem says '___ delayed the launch', do not pick the consequence ('budget overrun' if the audio says 'bad weather caused a budget overrun and delayed the launch')."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "Explain why matching a keyword from the sentence stem is not enough to confirm a gap-fill answer."},
+    {"type": "teach", "minutes": 5, "instruction": "Practice checking part of speech, tense/time-frame, and causal direction against the sentence stem."},
+    {"type": "guided", "minutes": 6, "instruction": "Evaluate four candidate words for a sentence-completion stem and eliminate the three near-miss distractors."},
+    {"type": "independent", "minutes": 8, "instruction": "Complete the five original MCQs on eliminating near-miss distractors in sentence completion."},
+    {"type": "review", "minutes": 3, "instruction": "For every distractor, note whether it failed on grammar, time-frame, or logical role."}
+  ],
+  "exercises": [
+    {
+      "id": "lis-ctl-43-05-01",
+      "type": "mcq",
+      "prompt": "Read the audio excerpt and sentence-completion stem:\nAudio: 'Originally, the bridge's suspension cables were coated in zinc to resist sea spray. However, engineers later discovered that the real threat wasn't salt—it was industrial vibration, so modern maintenance crews wrap the joints in rubber dampers.'\n\nSentence stem (ONE WORD ONLY): 'Engineers found that the primary cause of cable wear was ___.'\n\nWhich word accurately completes the sentence without falling for a near-miss distractor?",
+      "options": [
+        "vibration",
+        "salt",
+        "zinc",
+        "rubber"
+      ],
+      "answer": "vibration",
+      "explanation": "Zinc was the original coating, salt ('sea spray') was the suspected threat that engineers ruled out ('wasn't salt'), and rubber is the repair material. 'Vibration' is the actual cause of wear.",
+      "difficulty": 2,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening · Sentence completion causal distractor",
+        "difficulty": 2,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 3 (Sentence Completion — rejecting ruled-out causes); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'real threat' clause."
+        },
+        "explanation": "'Vibration' fits both the grammar ('was vibration') and the causal role ('primary cause of cable wear')."
+      }
+    },
+    {
+      "id": "lis-ctl-43-05-02",
+      "type": "mcq",
+      "prompt": "Read the audio excerpt and sentence-completion stem:\nAudio: 'During the 1920s, local printers depended heavily on imported linen rags for high-grade paper. By 1935, a trade tariff made linen unaffordable, forcing mills to switch to bleached straw.'\n\nSentence stem (ONE WORD ONLY): 'After 1935, local paper mills relied on ___ instead of linen.'\n\nWhich option is the only accurate completion?",
+      "options": [
+        "straw",
+        "rags",
+        "tariffs",
+        "cotton"
+      ],
+      "answer": "straw",
+      "explanation": "'Rags' describes the pre-1935 linen input, and 'tariffs' caused the shift rather than serving as the replacement material. After 1935, mills switched to straw.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening · Sentence completion time-frame shift",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 4 (Sentence & summary completion — temporal markers); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against post-1935 material."
+        },
+        "explanation": "Bleached straw replaced imported linen rags after 1935."
+      }
+    },
+    {
+      "id": "lis-ctl-43-05-03",
+      "type": "mcq",
+      "prompt": "Read the audio excerpt and sentence-completion stem:\nAudio: 'Volunteers expected to spend most mornings clearing invasive weeds, yet the reserve's main bottleneck turned out to be eroded footpaths, so teams dedicated three days a week to laying gravel drainage.'\n\nSentence stem (ONE WORD ONLY): 'Volunteers spent the majority of their time repairing ___.'\n\nWhich word completes the stem accurately?",
+      "options": [
+        "footpaths",
+        "weeds",
+        "drainage",
+        "mornings"
+      ],
+      "answer": "footpaths",
+      "explanation": "'Weeds' were only what volunteers *expected* to clear; 'drainage' is what they laid to fix the problem, whereas the stem asks what they repaired ('repairing footpaths').",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening · Sentence completion expectation vs. reality",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 3 (Sentence Completion — expectation vs. actual action); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against verb-object collocation."
+        },
+        "explanation": "'Footpaths' is the object that was eroded and repaired."
+      }
+    },
+    {
+      "id": "lis-ctl-43-05-04",
+      "type": "mcq",
+      "prompt": "Read the audio excerpt and sentence-completion stem:\nAudio: 'In cold-water dives, thick neoprene gloves protect the hands from numbness, although they severely limit a diver's dexterity when adjusting small camera dials.'\n\nSentence stem (ONE WORD ONLY): 'Wearing thick gloves reduces a diver's ___ underwater.'\n\nWhich word fits both the meaning and grammar of the stem?",
+      "options": [
+        "dexterity",
+        "numbness",
+        "neoprene",
+        "protect"
+      ],
+      "answer": "dexterity",
+      "explanation": "The gloves prevent numbness rather than reducing it; meanwhile, 'severely limit a diver's dexterity' paraphrases 'reduces a diver's dexterity'. 'Protect' is a verb and cannot fill the noun slot.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening · Sentence completion paraphrase & polarity",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-96d1330af7b1dce7",
+          "title": "Listening For IELTS (Collins).pdf",
+          "locator": "Unit 5 (Paraphrase matching in sentence completion); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'limit' -> 'reduces' paraphrase."
+        },
+        "explanation": "'Reduces' paraphrases 'severely limit', making 'dexterity' the exact noun required."
+      }
+    },
+    {
+      "id": "lis-ctl-43-05-05",
+      "type": "mcq",
+      "prompt": "Read the audio excerpt and sentence-completion stem:\nAudio: 'Critics worried that the congestion charge would hurt independent cafés, yet footfall actually rose by 12 percent. The real casualty was outer-ring commuter parking, which saw a steep decline in daily revenue.'\n\nSentence stem (ONE WORD ONLY): 'Contrary to predictions, the congestion charge reduced income from ___.'\n\nWhich word completes the stem accurately?",
+      "options": [
+        "parking",
+        "cafés",
+        "footfall",
+        "critics"
+      ],
+      "answer": "parking",
+      "explanation": "Independent cafés were predicted to suffer ('worried'), but footfall rose. The actual decline in revenue ('reduced income') hit outer-ring commuter parking.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "LISTENING",
+        "part": "Listening · Sentence completion multi-distractor elimination",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-b93a30224997f293",
+          "title": "Hackers-IELTS-Listening.pdf",
+          "locator": "Chapter 3 (Sentence Completion — paraphrase of 'decline in revenue'); pedagogical reference only. Excerpt and item are original."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against 'real casualty' clause."
+        },
+        "explanation": "'Parking' is the source of the declined daily revenue ('reduced income')."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-96d1330af7b1dce7", "src-b93a30224997f293"],
+    "locators": [
+      "sourceId=src-96d1330af7b1dce7; sha256=98b417059ae6c500243be20ce7749d1b00b7906fa3b3de5a062e70d2f622f4b4; file=COACHING FLY19/Collins Listening  for IELTS + CD/Listening For IELTS (Collins).pdf; locator=Units 4-5 (Sentence completion syntactic fit and paraphrase verification). Used as pedagogical reference only.",
+      "sourceId=src-b93a30224997f293; sha256=3f21f6a29b241349d8553788fe1f129d5cd8e07e87ad9707f3d115ebf37981dd; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hackers-IELTS-Listening.pdf; locator=Chapter 3 (Sentence Completion — eliminating near-miss distractors). Used as pedagogical reference only. All excerpts, MCQs, and answer keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}

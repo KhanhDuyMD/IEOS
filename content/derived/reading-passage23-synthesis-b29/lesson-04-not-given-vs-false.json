@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "derived-lesson-v1",
+  "id": "rdg-syn-29-04",
+  "title": "Reading Passage 2 & 3: Resolving Borderline Not Given vs. False Inference Traps",
+  "level": "IELTS Academic 6.5–8.0",
+  "practiceOnly": true,
+  "skills": ["READING"],
+  "topic": "Applying strict contradiction vs. silence tests to separate FALSE/NO from NOT GIVEN in high-difficulty IELTS Reading items",
+  "objectives": [
+    "Apply the direct-negation test: choose FALSE/NO only when the text makes the statement impossible or states the opposite.",
+    "Recognize comparative, quantifier, and motive traps that silently add unverified information (NOT GIVEN) rather than contradicting the text.",
+    "Distinguish 'the author does not mention X' (NOT GIVEN) from 'the author states X did not happen' (FALSE/NO)."
+  ],
+  "concepts": [
+    {
+      "name": "Contradiction (FALSE) vs. absence of evidence (NOT GIVEN)",
+      "explanation": "A statement is FALSE/NO only when the passage explicitly contradicts it—through antonyms, incompatible numbers, exclusive qualifiers ('only', 'all', 'never'), or direct negation. If the statement could still be true without violating anything written in the passage, it is NOT GIVEN.",
+      "examples": [
+        "Passage: 'The archive holds 1,200 letters from the expedition.' -> 'The archive holds fewer than 500 letters' = FALSE. 'The archive plans to digitize all 1,200 letters next year' = NOT GIVEN."
+      ]
+    },
+    {
+      "name": "Unstated comparisons and motives",
+      "explanation": "When a passage describes Group A as 'effective' or notes that a scientist 'published in 1998', a question claiming 'Group A was more effective than Group B' or 'the scientist published to win funding' is usually NOT GIVEN unless the passage actually compares A and B or states the motive.",
+      "examples": [
+        "Passage: 'The council banned single-use plastics in 2021.' -> 'The ban was introduced because of public protests' = NOT GIVEN (motive is absent, not denied)."
+      ]
+    },
+    {
+      "name": "Quantifier and scope mismatches (FALSE traps)",
+      "explanation": "Unlike unstated motives, universalizing a partial claim ('some', 'occasionally', 'in coastal areas') into an absolute claim ('all', 'always', 'nationwide') directly contradicts the passage's stated limit and is therefore FALSE.",
+      "examples": [
+        "Passage: 'Several municipalities piloted congestion pricing.' -> 'Every municipality in the country adopted congestion pricing' = FALSE."
+      ]
+    }
+  ],
+  "steps": [
+    {"type": "recall", "minutes": 3, "instruction": "State the core test that separates FALSE/NO from NOT GIVEN."},
+    {"type": "teach", "minutes": 6, "instruction": "Compare unstated comparisons/motives (NOT GIVEN) against quantifier overgeneralizations (FALSE)."},
+    {"type": "guided", "minutes": 6, "instruction": "Test borderline statements by asking: 'If I add this sentence to the passage, does it contradict anything already there?'"},
+    {"type": "independent", "minutes": 10, "instruction": "Complete the five original MCQs on borderline False vs. Not Given decisions."},
+    {"type": "review", "minutes": 3, "instruction": "For each item, write down the exact word in the statement that triggers the contradiction or the missing link."}
+  ],
+  "exercises": [
+    {
+      "id": "rdg-syn-29-04-01",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'In 1984, marine biologist S. Takahashi documented bioluminescent plankton along three inlets of Kyushu.' Statement: 'Takahashi was the first scientist to discover bioluminescent plankton in Japan.' What is the correct verdict?",
+      "options": [
+        "NOT GIVEN — documenting plankton in 1984 does not indicate whether anyone found it earlier.",
+        "FALSE — documenting is different from discovering, so she could not be first.",
+        "TRUE — she documented it in 1984, which establishes priority.",
+        "FALSE — Kyushu is only one region, not all of Japan."
+      ],
+      "answer": "NOT GIVEN — documenting plankton in 1984 does not indicate whether anyone found it earlier.",
+      "explanation": "The excerpt states what Takahashi did in 1984, but says nothing about prior research. Claiming she was 'the first' introduces an unstated comparison.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · unstated priority ('first') trap",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "TFNG Not Given vs False distinction reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against absence-of-priority rule."
+        },
+        "explanation": "Priority ('the first') is neither affirmed nor denied in the excerpt."
+      }
+    },
+    {
+      "id": "rdg-syn-29-04-02",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'While most medieval guild charters restricted night work to prevent fire hazards, weavers in Bruges were permitted to operate looms after dusk during winter fairs.' Statement: 'All medieval guild charters prohibited working after dark.' What is the correct verdict?",
+      "options": [
+        "FALSE — the Bruges weavers' exception contradicts 'All'.",
+        "NOT GIVEN — other cities besides Bruges are not listed.",
+        "TRUE — most charters restricted night work.",
+        "NOT GIVEN — winter fairs are not mentioned as permanent charters."
+      ],
+      "answer": "FALSE — the Bruges weavers' exception contradicts 'All'.",
+      "explanation": "The passage states 'most' charters restricted night work and gives a specific exception in Bruges, directly contradicting the universal quantifier 'All'.",
+      "difficulty": 3,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · universal quantifier contradiction",
+        "difficulty": 3,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Quantifier traps in TFNG reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against quantifier contradiction."
+        },
+        "explanation": "'All' is contradicted by 'most' plus an explicit exception."
+      }
+    },
+    {
+      "id": "rdg-syn-29-04-03",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'The municipal tramway operated at a financial deficit for six consecutive years before its routes were electrified in 1908.' Statement: 'The city electrified the tramway in 1908 in order to eliminate its financial deficit.' What is the correct verdict?",
+      "options": [
+        "NOT GIVEN — both the deficit and the 1908 electrification are stated, but the motive linking them is absent.",
+        "FALSE — electrification was too expensive to reduce a deficit.",
+        "TRUE — six years of deficit naturally prompted electrification.",
+        "FALSE — the tramway was electrified before the deficit began."
+      ],
+      "answer": "NOT GIVEN — both the deficit and the 1908 electrification are stated, but the motive linking them is absent.",
+      "explanation": "Temporal sequence ('before') does not establish purpose ('in order to'). The excerpt gives no reason why the routes were electrified.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · unstated motive trap",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Unstated purpose/motive in TFNG reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against sequence-vs-motive distinction."
+        },
+        "explanation": "Chronological order does not supply a causal motive."
+      }
+    },
+    {
+      "id": "rdg-syn-29-04-04",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Recent assays detected trace microplastics in bottled mineral water, yet toxicologists emphasize that current evidence is insufficient to determine whether these concentrations harm human health.' Statement: 'Toxicologists have confirmed that microplastics in bottled water pose no risk to human health.' What is the correct verdict?",
+      "options": [
+        "FALSE — 'insufficient to determine' contradicts 'confirmed ... pose no risk'.",
+        "NOT GIVEN — human health effects are still unknown.",
+        "TRUE — trace amounts are too small to be harmful.",
+        "NOT GIVEN — bottled mineral water is only one type of drink."
+      ],
+      "answer": "FALSE — 'insufficient to determine' contradicts 'confirmed ... pose no risk'.",
+      "explanation": "Be careful: the health outcome itself is unknown, but the statement claims toxicologists 'have confirmed ... pose no risk'. The passage directly contradicts this by saying current evidence is 'insufficient to determine'.",
+      "difficulty": 5,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · meta-claim contradiction ('confirmed' vs. 'insufficient')",
+        "difficulty": 5,
+        "band": null,
+        "source": {
+          "sourceId": "src-624fd01c786c4f12",
+          "title": "Improve-Your-IELTS-Reading-Skills.pdf",
+          "locator": "Yes/No/Not Given reporting-verb traps reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against reporting-verb contradiction."
+        },
+        "explanation": "Saying 'evidence is insufficient' contradicts 'have confirmed no risk'."
+      }
+    },
+    {
+      "id": "rdg-syn-29-04-05",
+      "type": "mcq",
+      "prompt": "Read the excerpt: 'Acoustic panels installed in the east wing lowered ambient reverberation by 40%, a figure comparable to the reduction measured in the central atrium.' Statement: 'The east wing achieved a larger percentage reduction in reverberation than the central atrium.' What is the correct verdict?",
+      "options": [
+        "FALSE — 'comparable to' contradicts 'a larger percentage reduction'.",
+        "NOT GIVEN — the exact percentage for the central atrium is not printed.",
+        "TRUE — 40% is a substantial reduction.",
+        "NOT GIVEN — the east wing and central atrium had different panel brands."
+      ],
+      "answer": "FALSE — 'comparable to' contradicts 'a larger percentage reduction'.",
+      "explanation": "'Comparable to' means roughly similar, which directly contradicts 'a larger percentage reduction' even without printing the atrium's exact number.",
+      "difficulty": 4,
+      "metadata": {
+        "skill": "READING",
+        "part": "Reading · comparative contradiction",
+        "difficulty": 4,
+        "band": null,
+        "source": {
+          "sourceId": "src-ffbe0be9779e3bfc",
+          "title": "Hacker IELTS READING.pdf",
+          "locator": "Comparative TFNG evaluation reference only; original item."
+        },
+        "rights": {
+          "status": "RESTRICTED",
+          "storagePolicy": "DERIVED_ONLY",
+          "licenseName": "Nguồn tham khảo theo quyền sử dụng cục bộ do người dùng cung cấp; dữ liệu và bài tập mới, không tái phân phối.",
+          "licenseUrl": null
+        },
+        "answerKey": {
+          "kind": "exact",
+          "sourceLocator": "Self-authored key verified against comparative phrasing."
+        },
+        "explanation": "'Comparable' rules out 'larger'."
+      }
+    }
+  ],
+  "provenance": {
+    "sourceIds": ["src-ffbe0be9779e3bfc", "src-624fd01c786c4f12"],
+    "locators": [
+      "sourceId=src-ffbe0be9779e3bfc; sha256=fa83109363707072401c4035cb9090b02e12f9090bde66c5a4aafa985233722e; file=Edmicro IELTS - Tài liệu học viên/4. Khóa Đột phá IELTS 5.5-6.5+/Hacker IELTS READING.pdf; locator=TFNG/YNNG borderline contradiction vs. silence reference only.",
+      "sourceId=src-624fd01c786c4f12; sha256=19f25f1938b7ee8d0f6437b1b1d18976f07f80d6afc7c2d76d6ef5aff0c0c1d6; file=Edmicro IELTS - Tài liệu học viên/Sách IELTS/Improve Your IELTS/Improve-Your-IELTS-Reading-Skills.pdf; locator=Quantifier and reporting-verb TFNG traps reference only. All excerpts, explanations, MCQs, and keys are original."
+    ],
+    "rightsStatus": "RESTRICTED",
+    "storagePolicy": "DERIVED_ONLY",
+    "method": "manual",
+    "extractorVersion": "manual-original-v1"
+  }
+}
