@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Fixed **Mock reassessment, backup coverage and test isolation**:
+  - Added `POST /api/v1/mock/sessions/:sessionId/assess` and a `Chấm lại Writing/Speaking` button, so a submitted Mock whose AI assessment failed can be assessed again from the saved answers. Objective scores, `submittedAt` and existing assessments are preserved; concurrent calls do not reach the provider twice.
+  - `exportBackup` now includes shadowing clips with attempts, agent runs and Mock section timings. `ModelProfile` stays excluded because it holds the provider key and address.
+  - Shadowing attempts keep `contentType`, `bytes` and `sha256` when transcription fails.
+  - Moved the skill pill styles to `styles.css`, so they load on `/progress` without `LessonPage`.
+  - The two Cambridge import tests build an empty SQLite database from the Prisma schema instead of copying `data/ielts.db`.
+  - Capped Vitest at 8 workers; the default overloaded the machine and timed out integration tests.
 - Completed **Product Quality & Agentic Capabilities Upgrade (Content Audit & Pagination, Acoustic Speaking Fluency, Closed-Loop Remediation Coach, Bilingual RRF Tutor Tools, Observability & Eval Harness)**:
   - **Content Quality, Tier Classification & Library Pagination**: deduplicated 2 colliding derived lesson titles (`1,141` distinct titles across `1,141` lessons), added read-only `scripts/audit_content_quality.py --fail-on-duplicate-titles` (`totalLessons: 1,141`, `distinctLessonTitles: 1,141`, `duplicateLessonTitles: []`, `totalExercises: 11,607`, `distinctPrompts: 11,552`), expanded `classifyBandTier` (`targetBand` numeric mapping + `7.5`/`8.5`/`9` patterns), and paginated `LessonPage.tsx` (`24` cards/page with auto-reset on filter change).
   - **Acoustic Speaking Fluency Metrics**: updated `scripts/local_stt.py` to emit Whisper timestamped `segments` and `durationSeconds`, added deterministic `analyzeSpeakingFluency` (`packages/core/src/speaking-fluency.ts`) for WPM, pauses `>= 1.2s`, `longestPauseSeconds`, `pauseRatio`, filler counts, and bilingual `fluencySignals`, and wired acoustic evidence into `assessment-service.ts` while keeping transcript-only numeric estimates `UNGRADED` (`band: null`).

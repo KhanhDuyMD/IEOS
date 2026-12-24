@@ -42,13 +42,6 @@
 .lesson-module-meta { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 10px; font-size: .82rem; color: var(--muted); }
 .lesson-module-meta span { display: inline-flex; align-items: center; gap: 5px; }
 
-.lesson-skill-pill, .lesson-status-pill { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-size: .74rem; font-weight: 700; letter-spacing: .01em; }
-.lesson-skill-listening { color: var(--skill-listening-ink); background: var(--skill-listening-bg); }
-.lesson-skill-reading { color: var(--skill-reading-ink); background: var(--skill-reading-bg); }
-.lesson-skill-writing { color: var(--skill-writing-ink); background: var(--skill-writing-bg); }
-.lesson-skill-speaking { color: var(--skill-speaking-ink); background: var(--skill-speaking-bg); }
-.lesson-skill-grammar { color: var(--skill-grammar-ink); background: var(--skill-grammar-bg); }
-.lesson-skill-vocabulary { color: var(--skill-vocab-ink); background: var(--skill-vocab-bg); }
 .lesson-status-pill.is-completed { color: var(--success); background: var(--success-tint); }
 .lesson-status-pill.is-in-progress { color: var(--teal-strong); background: var(--aqua-tint); }
 .lesson-status-pill.is-not-started { color: var(--muted); background: var(--mist); }

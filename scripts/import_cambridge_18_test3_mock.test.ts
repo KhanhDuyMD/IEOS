@@ -1,8 +1,8 @@
-import { copyFileSync, mkdtempSync, rmSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { rmSync } from 'node:fs';
 import path from 'node:path';
 import { PrismaClient } from '@prisma/client';
 import { afterEach, describe, expect, it } from 'vitest';
+import { createEmptyTestDatabase } from './empty-test-db';
 import { importCambridge18Test3 } from './import_cambridge_18_test3_mock';
 
 const tempDirs: string[] = [];
@@ -21,17 +21,11 @@ afterEach(() => {
 });
 
 describe('importCambridge18Test3', () => {
-  it('imports all 85 exercises for cambridge-18-test-3 into an isolated SQLite copy', async () => {
-    const tempDir = mkdtempSync(path.join(tmpdir(), 'ieos-cam18-test3-'));
-    tempDirs.push(tempDir);
+  it('imports all 85 exercises for cambridge-18-test-3 into an empty temporary SQLite database', async () => {
+    const { root, datasourceUrl } = createEmptyTestDatabase('ieos-cam18-test3-');
+    tempDirs.push(root);
 
-    const sourceDb = path.resolve(__dirname, '..', 'data', 'ielts.db');
-    const tempDb = path.join(tempDir, 'ielts.db');
-    copyFileSync(sourceDb, tempDb);
-
-    const prisma = new PrismaClient({
-      datasources: { db: { url: `file:${tempDb.replace(/\\/g, '/')}` } },
-    });
+    const prisma = new PrismaClient({ datasourceUrl });
 
     try {
       const summary = await importCambridge18Test3(prisma, path.resolve(__dirname, '..'), { dryRun: false });

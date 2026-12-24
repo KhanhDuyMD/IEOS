@@ -609,6 +609,40 @@ describe('Mock revision requests', () => {
     expect(mockPendingEntries(localStorage)).toHaveLength(2);
   });
 
+describe('Mock assessment action', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+    useAppStore.setState({ mockSession: null });
+  });
+
+  it('posts an assessment retry and updates only the current Mock session', async () => {
+    const sessionId = 'mock-assess-session';
+    const otherSessionId = 'mock-assess-other';
+    const snapshot = (id: string, status: 'SUBMITTED' | 'CREATED') => ({
+      id, revision: 4, status, options: {},
+      startedAt: '2026-10-31T00:00:00.000Z', expiresAt: '2026-11-01T00:00:00.000Z',
+      remainingSeconds: 0, durationSeconds: 100, lastSavedAt: null,
+      questions: { LISTENING: [], READING: [], WRITING: [], SPEAKING: [] },
+      response: { LISTENING: [], READING: [], WRITING: [], SPEAKING: [] }, result: null,
+    });
+    const assessed = snapshot(sessionId, 'SUBMITTED');
+    const fetchMock = vi.fn().mockResolvedValueOnce(new Response(JSON.stringify(assessed), { status: 200 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify(assessed), { status: 200 }));
+    vi.stubGlobal('fetch', fetchMock);
+    useAppStore.setState({ mockSession: snapshot(sessionId, 'SUBMITTED') as never });
+
+    await expect(useAppStore.getState().assessMockSession(sessionId)).resolves.toEqual(assessed);
+    expect(fetchMock.mock.calls[0]?.[0]).toBe(`/api/v1/mock/sessions/${sessionId}/assess`);
+    expect((fetchMock.mock.calls[0]?.[1] as RequestInit).method).toBe('POST');
+    expect((fetchMock.mock.calls[0]?.[1] as RequestInit).body).toBeUndefined();
+    expect(useAppStore.getState().mockSession).toEqual(assessed);
+
+    useAppStore.setState({ mockSession: snapshot(otherSessionId, 'CREATED') as never });
+    await useAppStore.getState().assessMockSession(sessionId);
+    expect(useAppStore.getState().mockSession?.id).toBe(otherSessionId);
+  });
+});
+
   it('does not let a delayed submit ACK replace a newer prepared Mock session', async () => {
     const sessionOne = 'mock-submit-old';
     const sessionTwo = 'mock-submit-new';

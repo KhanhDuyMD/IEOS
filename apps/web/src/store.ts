@@ -270,6 +270,11 @@ export const useAppStore = create<AppState>((set, get) => ({
       throw error;
     }
   },
+  assessMockSession: async (sessionId) => {
+    const session = await api<MockSessionSnapshot>(`/api/v1/mock/sessions/${sessionId}/assess`, { method: 'POST' });
+    if (get().mockSession?.id === sessionId) set({ mockSession: session });
+    return session;
+  },
   discardMockRecovery: (draft) => {
     const stored = readMockPendingResponses(draft.sessionId);
     if (draft.protected && (stored === undefined || (stored.some((item) => sameMockDraft(item, draft)) && !removeMockPendingResponse(draft)))) {

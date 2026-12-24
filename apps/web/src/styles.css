@@ -325,6 +325,13 @@ body { font-size: 1rem; line-height: 1.5; }
 .panel, .skill-card { background-color: var(--surface-glass); }.skill-card:hover { border-color: var(--line-strong); }.progress-track { background: var(--mist); }
 .tag { background: var(--mist); }.tag-green { color: var(--success-ink); background: var(--success-tint); }.session-icon { background: var(--aqua-tint); }.mobile-menu { background: var(--surface-strong); }.mobile-bottom-nav { background: var(--mobile-nav-bg); border-color: var(--rail-hover-border); box-shadow: var(--mobile-nav-shadow); }.mobile-nav-item { color: var(--rail-muted); }.mobile-nav-item.active { color: var(--rail); background: var(--lime); }
 .mono { font-size: 0.78rem; }.small { font-size: 0.9rem; }.breadcrumb { font-size: 0.95rem; }.topbar-kicker { font-size: 0.7rem; }.provider-status { font-size: 0.88rem; }.eyebrow, .section-label { font-size: 0.72rem; }.lede { font-size: 1.05rem; }.text-button { font-size: 0.94rem; }.hero-note { font-size: 0.9rem; }.score-ring small { font-size: 0.8rem; }.plan-row strong, .session-row strong { font-size: 0.98rem; }.plan-row p, .session-row p { font-size: 0.86rem; }.skill-meta { font-size: 0.84rem; }.tag { font-size: 0.7rem; }.error-row p, .criteria-grid span { font-size: 0.92rem; }.empty-state { font-size: 0.96rem; }.provider-pill { font-size: 0.75rem; }.prompt-note, .live-message { font-size: 0.92rem; }.result-score span, .error-stat span { font-size: 0.86rem; }.markdown-lite { font-size: 0.94rem; }.comparison p, .offline-note p { font-size: 0.88rem; }.quote { font-size: 0.84rem; }.form-panel label { font-size: 0.92rem; }
+.lesson-skill-pill, .lesson-status-pill { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-size: .74rem; font-weight: 700; letter-spacing: .01em; }
+.lesson-skill-listening { color: var(--skill-listening-ink); background: var(--skill-listening-bg); }
+.lesson-skill-reading { color: var(--skill-reading-ink); background: var(--skill-reading-bg); }
+.lesson-skill-writing { color: var(--skill-writing-ink); background: var(--skill-writing-bg); }
+.lesson-skill-speaking { color: var(--skill-speaking-ink); background: var(--skill-speaking-bg); }
+.lesson-skill-grammar { color: var(--skill-grammar-ink); background: var(--skill-grammar-bg); }
+.lesson-skill-vocabulary { color: var(--skill-vocab-ink); background: var(--skill-vocab-bg); }
 .sidebar { box-shadow: var(--rail-shadow); }.sidebar-scrim { background: var(--scrim); }
 
 @media (max-width: 800px) {

@@ -45,7 +45,7 @@ import {
 } from './tutor-service';
 import { completeDiagnostic, completeDiagnosticRetest, getLatestDiagnosticResult, startDiagnostic, startDiagnosticRetest } from './diagnostic-service';
 import { mockRecordingMaxBytes, mockRecordingMimeTypes, transcribeLocalAudio } from './stt-service';
-import { getMockReadiness, getMockRecording, getMockSession, leaveMockSession, MockServiceError, prepareMockSession, saveMockRecording, saveMockResponses, startMockSession, startPreparedMockSession, submitMockSession } from './mock-service';
+import { assessMockSession, getMockReadiness, getMockRecording, getMockSession, leaveMockSession, MockServiceError, prepareMockSession, saveMockRecording, saveMockResponses, startMockSession, startPreparedMockSession, submitMockSession } from './mock-service';
 import { createShadowingClip, getShadowingAttemptAudio, getShadowingClip, getShadowingClips, saveShadowingAttempt, ShadowingServiceError } from './shadowing-service';
 import { getVocabularyReview, submitVocabularyReview } from './vocabulary-review';
 import { VocabularyReviewConflictError, ErrorPatternReviewConflictError } from './vocabulary-review-conflict';
@@ -424,6 +424,11 @@ export function createApp(prisma: PrismaClient): express.Express {
     const input = mockResponseRequestSchema.parse(req.body);
     await ensureLocalData(prisma);
     sendMockSession(res, await submitMockSession(prisma, req.params.sessionId, input.response, input.expectedRevision));
+  });
+
+  app.post('/api/v1/mock/sessions/:sessionId/assess', async (req, res) => {
+    await ensureLocalData(prisma);
+    sendMockSession(res, await assessMockSession(prisma, req.params.sessionId));
   });
 
   app.post('/api/v1/mock/sessions/:sessionId/leave', async (req, res) => {

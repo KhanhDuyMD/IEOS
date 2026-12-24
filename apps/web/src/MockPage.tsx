@@ -261,23 +261,49 @@ function MockAnalyticsPanel() {
 }
 
 function MockResultPanel({
+  sessionId,
+  submitted,
   result,
   expired,
   questions,
   response,
   flaggedIds,
 }: {
+  sessionId: string;
+  submitted: boolean;
   result: MockResult;
   expired: boolean;
   questions: Record<MockSkill, MockQuestionSnapshot[]>;
   response: MockResponse;
   flaggedIds: Set<string>;
 }) {
+  const assessMockSession = useAppStore((state) => state.assessMockSession);
   const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect'>('all');
   const [coachById, setCoachById] = useState<Record<string, { loading: boolean; reply?: ExplainMistakeReply; error?: string }>>({});
+  const [assessmentBusy, setAssessmentBusy] = useState(false);
+  const [assessmentMessage, setAssessmentMessage] = useState('');
   const tutorFeedback = typeof (result as MockResult & { tutorFeedback?: unknown }).tutorFeedback === 'string'
     ? (result as MockResult & { tutorFeedback: string }).tutorFeedback.trim()
     : '';
+  // Recording-only answers have no text, so the server cannot assess them.
+  const ungradedSkillsWithText = (current: MockResult) => (['WRITING', 'SPEAKING'] as const).filter((skill) => current.sections[skill].status === 'UNGRADED'
+    && response[skill].some((item) => (item.transcript ?? item.answer ?? '').trim()));
+  const ungradedAssessmentSkills = ungradedSkillsWithText(result);
+  const canRetryAssessment = submitted && !expired && ungradedAssessmentSkills.length > 0;
+
+  async function retryMockAssessment() {
+    setAssessmentBusy(true);
+    setAssessmentMessage('');
+    try {
+      const session = await assessMockSession(sessionId);
+      const remaining = session.result ? ungradedSkillsWithText(session.result) : [];
+      setAssessmentMessage(remaining.length ? `${remaining.join(' và ')} vẫn chưa được chấm. Bạn có thể thử lại.` : '');
+    } catch (error) {
+      setAssessmentMessage(error instanceof Error ? `Không thể chấm lại Writing/Speaking: ${error.message}` : 'Không thể chấm lại Writing/Speaking. Vui lòng thử lại.');
+    } finally {
+      setAssessmentBusy(false);
+    }
+  }
 
   const { incorrectSet, hasDetailedIncorrectIds } = useMemo(() => {
     const ids = new Set<string>();
@@ -363,6 +389,16 @@ function MockResultPanel({
           );
         })}
       </div>
+      {assessmentMessage ? (
+        <p className="muted" role="status">{assessmentMessage}</p>
+      ) : submitted && ungradedAssessmentSkills.length > 0 ? (
+        <p className="muted" role="status">{ungradedAssessmentSkills.join(' và ')} chưa được chấm.</p>
+      ) : null}
+      {canRetryAssessment && (
+        <button className="button button-secondary" type="button" onClick={() => void retryMockAssessment()} disabled={assessmentBusy}>
+          {assessmentBusy ? 'Đang chấm lại…' : 'Chấm lại Writing/Speaking'}
+        </button>
+      )}
       <div className="mock-feedback-grid">
         <div className="mock-assessment-detail">
           <strong>Examiner estimate</strong>
@@ -1059,6 +1095,8 @@ export default function MockPage() {
           </div>
           {mockSession.result && (
             <MockResultPanel
+              sessionId={mockSession.id}
+              submitted={mockSession.status === 'SUBMITTED'}
               result={mockSession.result}
               expired={mockSession.status === 'EXPIRED'}
               questions={mockSession.questions}

@@ -105,6 +105,24 @@ async function seedResetRows(prisma: PrismaClient, root: string) {
       baseUrl: 'https://private-provider.example', apiKey: 'IEOS_RESET_TEST_PRIVATE_API_KEY', strongModel: 'test-strong', fastModel: 'test-fast',
     },
   });
+  await prisma.shadowingClip.createMany({
+    data: [
+      { id: 'shadowing-local', learnerId: 'local-learner', youtubeVideoId: 'local-video', sourceUrl: 'https://youtu.be/local-video', captionsJson: '[]' },
+      { id: 'shadowing-other', learnerId: 'other-learner', youtubeVideoId: 'other-video', sourceUrl: 'https://youtu.be/other-video', captionsJson: '[]' },
+    ],
+  });
+  await prisma.shadowingAttempt.createMany({
+    data: [
+      { id: 'shadowing-attempt-local', learnerId: 'local-learner', clipId: 'shadowing-local', captionId: 'sentence-1', targetText: 'Local shadowing attempt.' },
+      { id: 'shadowing-attempt-other', learnerId: 'other-learner', clipId: 'shadowing-other', captionId: 'sentence-1', targetText: 'Other learner private attempt.' },
+    ],
+  });
+  await prisma.agentRun.createMany({
+    data: [
+      { id: 'agent-run-local', runId: 'run-local', learnerId: 'local-learner', agentRole: 'reviewer', provider: 'fixture', model: 'fixture', promptVersion: 'v1', status: 'SUCCESS', inputSummary: 'Local run', outputSummary: 'Local result', latencyMs: 1 },
+      { id: 'agent-run-other', runId: 'run-other', learnerId: 'other-learner', agentRole: 'reviewer', provider: 'fixture', model: 'fixture', promptVersion: 'v1', status: 'SUCCESS', inputSummary: 'Other learner private run', outputSummary: 'Private result', latencyMs: 1 },
+    ],
+  });
 }
 
 async function expectResetRowsIntact(prisma: PrismaClient) {
@@ -174,15 +192,24 @@ describe('learning reset backup SQLite integration', () => {
         profile: { id: string; displayName: string };
         history: Array<{ id: string }>;
         mockSectionTimings: Array<{ id: string }>;
+        shadowingClips: Array<{ id: string; attempts: Array<{ id: string }> }>;
+        agentRuns: Array<{ id: string }>;
       };
       expect(backup.profile).toMatchObject({ id: 'local-learner', displayName: 'Local learner private name' });
       expect(backup.history.map((row) => row.id)).toEqual(expect.arrayContaining(['history-before', 'history-before-lock']));
       expect(backup.history).toHaveLength(2);
       expect(backup.mockSectionTimings.map((row) => row.id)).toEqual(['timing-local']);
+      expect(backup.shadowingClips).toMatchObject([{ id: 'shadowing-local', attempts: [{ id: 'shadowing-attempt-local' }] }]);
+      expect(backup.agentRuns.map((row) => row.id)).toEqual(['agent-run-local']);
       const backupText = readFileSync(firstPath, 'utf8');
       expect(backupText).toContain('recording-local');
       expect(backupText).not.toContain('Other learner must stay private');
       expect(backupText).not.toContain('other-learner');
+      expect(backupText).not.toContain('shadowing-other');
+      expect(backupText).not.toContain('shadowing-attempt-other');
+      expect(backupText).not.toContain('agent-run-other');
+      expect(backupText).not.toContain('Other learner private attempt.');
+      expect(backupText).not.toContain('Other learner private run');
       expect(backupText).not.toContain('IEOS_RESET_TEST_PRIVATE_API_KEY');
       expect(backupText).not.toContain('https://private-provider.example');
       expect(await resetClient!.mockSectionTiming.count()).toBe(0);

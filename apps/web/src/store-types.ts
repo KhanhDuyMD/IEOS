@@ -334,6 +334,7 @@ export type AppState = {
   loadMockSession: (sessionId: string, refreshRevision?: boolean) => Promise<MockSessionSnapshot>;
   saveMockResponses: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
   submitMockSession: (sessionId: string, response: MockResponse, keepalive?: boolean) => Promise<MockSessionSnapshot>;
+  assessMockSession: (sessionId: string) => Promise<MockSessionSnapshot>;
   discardMockRecovery: (draft: MockPendingResponse) => boolean;
   loadProgress: () => Promise<void>;
   loadProgressReport: () => Promise<ProgressReportSnapshot | null>;

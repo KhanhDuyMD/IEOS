@@ -413,6 +413,138 @@ function isSubmittedRetry(metadata: MockMetadata, response: MockResponse, expect
     && (metadata.submittedRequest.expectedRevision === expectedRevision || metadata.revision === expectedRevision));
 }
 
+const mockAssessmentsInFlight = new Set<string>();
+
+export async function assessMockSession(prisma: PrismaClient, sessionId: string): Promise<MockSessionSnapshot> {
+  if (mockAssessmentsInFlight.has(sessionId)) return getMockSession(prisma, sessionId);
+  const found = await findSession(prisma, sessionId);
+  if (found.session.status !== 'COMPLETED') throw new MockServiceError(409, 'MOCK_NOT_SUBMITTED', 'Mock session must be submitted before assessment.');
+  if (mockAssessmentsInFlight.has(sessionId)) return getMockSession(prisma, sessionId);
+  mockAssessmentsInFlight.add(sessionId);
+  try {
+    const form = await sessionForm(found.metadata);
+    const result = found.metadata.result;
+    const current = sessionSnapshot(found.session, found.metadata, form);
+    if (!result) return current;
+
+    const writing = writingSubmissionText(found.metadata.response, form.exercises.WRITING);
+    const transcript = speakingTranscript(found.metadata.response);
+    const assessWriting = result.sections.WRITING.status === 'UNGRADED' && Boolean(writing.text);
+    const assessSpeaking = result.sections.SPEAKING.status === 'UNGRADED' && Boolean(transcript);
+    if (!assessWriting && !assessSpeaking) return current;
+
+    let writingResult: Awaited<ReturnType<typeof assessMockWriting>> | undefined;
+    let speakingResult: Awaited<ReturnType<typeof assessSpeakingTranscript>> | undefined;
+    if (assessWriting) {
+      try {
+        writingResult = await assessMockWriting(prisma, { sessionId, prompt: writing.prompt, response: writing.text });
+      } catch {
+        // Optional Writing assessment failure must not discard objective answers.
+      }
+    }
+    if (assessSpeaking) {
+      try {
+        speakingResult = await assessSpeakingTranscript(prisma, { sessionId, transcript });
+      } catch {
+        // Optional Speaking assessment failure must not discard objective answers.
+      }
+    }
+    if (!writingResult && !speakingResult) return current;
+
+    const tutorSections: string[] = [];
+    if (writingResult) tutorSections.push(`### Writing\n${writingFeedback(writingResult.assessment)}`);
+    if (speakingResult) tutorSections.push(`### Speaking\n${speakingFeedback(speakingResult.assessment)}`);
+    const tutorFeedback = [result.tutorFeedback, ...tutorSections].filter(Boolean).join('\n\n');
+    const speakingSection = result.sections.SPEAKING;
+    const writingSection = result.sections.WRITING;
+    const rebuiltResult = buildMockResult(
+      form.exercises,
+      found.metadata.response,
+      new Date(result.submittedAt),
+      speakingResult?.assessment ?? (speakingSection.status === 'ASSESSED' && 'assessment' in speakingSection ? speakingSection.assessment : undefined),
+      writingResult?.assessment ?? (writingSection.status === 'ASSESSED' && 'writingAssessment' in writingSection ? writingSection.writingAssessment : undefined),
+      tutorFeedback,
+    );
+    const assessedMetadata: MockMetadata = {
+      ...found.metadata,
+      result: mockResultSchema.parse({
+        ...rebuiltResult,
+        sections: {
+          ...rebuiltResult.sections,
+          LISTENING: result.sections.LISTENING,
+          READING: result.sections.READING,
+        },
+        totals: {
+          ...rebuiltResult.totals,
+          scoredTotal: result.totals.scoredTotal,
+          correct: result.totals.correct,
+          incorrect: result.totals.incorrect,
+        },
+      }),
+    };
+    const assessedMetadataJson = JSON.stringify(assessedMetadata);
+    try {
+      await prisma.$transaction(async (tx) => {
+        const claimed = await tx.studySession.updateMany({
+          where: { id: sessionId, learnerId: config.learnerId, mode: 'MOCK', status: 'COMPLETED', metadataJson: found.session.metadataJson },
+          data: { metadataJson: assessedMetadataJson },
+        });
+        if (claimed.count !== 1) return;
+        if (writingResult) {
+          const { assessment, provider } = writingResult;
+          await tx.assessment.create({
+            data: {
+              sessionId,
+              draftNumber: 1,
+              assessmentType: 'WRITING',
+              overallBand: assessment.overallBand,
+              confidence: assessment.confidence,
+              subscoresJson: JSON.stringify({
+                taskResponse: assessment.taskResponse,
+                coherenceCohesion: assessment.coherenceCohesion,
+                lexicalResource: assessment.lexicalResource,
+                grammaticalRangeAccuracy: assessment.grammaticalRangeAccuracy,
+              }),
+              findingsJson: JSON.stringify({
+                strengths: assessment.strengths,
+                priorityProblems: assessment.priorityProblems,
+                evidence: assessment.evidence,
+              }),
+              feedbackMarkdown: writingFeedback(assessment),
+              modelProvider: provider.type,
+              modelName: provider.model,
+              promptVersion: provider.promptVersion,
+            },
+          });
+        }
+        if (speakingResult) {
+          const { assessment, provider } = speakingResult;
+          await tx.assessment.create({
+            data: {
+              sessionId,
+              draftNumber: 2,
+              assessmentType: 'SPEAKING',
+              overallBand: assessment.overallBand,
+              confidence: assessment.confidence,
+              subscoresJson: JSON.stringify({ fluencyCoherence: assessment.fluencyCoherence, lexicalResource: assessment.lexicalResource, grammaticalRangeAccuracy: assessment.grammaticalRangeAccuracy, pronunciation: assessment.pronunciation }),
+              findingsJson: JSON.stringify({ strengths: assessment.strengths, priorityProblems: assessment.priorityProblems, evidence: assessment.evidence }),
+              feedbackMarkdown: speakingFeedback(assessment),
+              modelProvider: provider.type,
+              modelName: provider.model,
+              promptVersion: provider.promptVersion,
+            },
+          });
+        }
+      });
+    } catch {
+      // Objective answers stay committed when optional assessment persistence fails.
+    }
+    return getMockSession(prisma, sessionId);
+  } finally {
+    mockAssessmentsInFlight.delete(sessionId);
+  }
+}
+
 async function save(prisma: PrismaClient, sessionId: string, incoming: MockResponse, expectedRevision: number, submit: boolean): Promise<MockSessionSnapshot> {
   while (true) {
     const found = await findSession(prisma, sessionId);
@@ -462,101 +594,7 @@ async function save(prisma: PrismaClient, sessionId: string, incoming: MockRespo
       throw new MockServiceError(409, 'MOCK_EXPIRED', 'Mock session has expired.');
     }
     if (outcome === 'changed') continue;
-    if (submit) {
-      const transcript = speakingTranscript(response);
-      const writing = writingSubmissionText(response, form.exercises.WRITING);
-      let speakingResult: Awaited<ReturnType<typeof assessSpeakingTranscript>> | undefined;
-      let writingResult: Awaited<ReturnType<typeof assessMockWriting>> | undefined;
-      if (writing.text) {
-        try {
-          writingResult = await assessMockWriting(prisma, { sessionId, prompt: writing.prompt, response: writing.text });
-        } catch {
-          // Optional Writing assessment failure must not discard objective answers.
-        }
-      }
-      if (transcript) {
-        try {
-          speakingResult = await assessSpeakingTranscript(prisma, { sessionId, transcript });
-        } catch {
-          // Optional Speaking assessment failure must not discard objective answers.
-        }
-      }
-      if (writingResult || speakingResult) {
-        const tutorSections: string[] = [];
-        if (writingResult) tutorSections.push(`### Writing\n${writingFeedback(writingResult.assessment)}`);
-        if (speakingResult) tutorSections.push(`### Speaking\n${speakingFeedback(speakingResult.assessment)}`);
-        const tutorFeedback = tutorSections.join('\n\n');
-        try {
-          const assessedMetadata: MockMetadata = {
-            ...metadata,
-            result: buildMockResult(
-              form.exercises,
-              response,
-              acceptedAt,
-              speakingResult?.assessment,
-              writingResult?.assessment,
-              tutorFeedback,
-            ),
-          };
-          const assessedMetadataJson = JSON.stringify(assessedMetadata);
-          await prisma.$transaction(async (tx) => {
-            const claimed = await tx.studySession.updateMany({
-              where: { id: sessionId, learnerId: config.learnerId, mode: 'MOCK', status: 'COMPLETED', metadataJson },
-              data: { metadataJson: assessedMetadataJson },
-            });
-            if (claimed.count !== 1) return;
-            if (writingResult) {
-              const { assessment, provider } = writingResult;
-              await tx.assessment.create({
-                data: {
-                  sessionId,
-                  draftNumber: 1,
-                  assessmentType: 'WRITING',
-                  overallBand: assessment.overallBand,
-                  confidence: assessment.confidence,
-                  subscoresJson: JSON.stringify({
-                    taskResponse: assessment.taskResponse,
-                    coherenceCohesion: assessment.coherenceCohesion,
-                    lexicalResource: assessment.lexicalResource,
-                    grammaticalRangeAccuracy: assessment.grammaticalRangeAccuracy,
-                  }),
-                  findingsJson: JSON.stringify({
-                    strengths: assessment.strengths,
-                    priorityProblems: assessment.priorityProblems,
-                    evidence: assessment.evidence,
-                  }),
-                  feedbackMarkdown: writingFeedback(assessment),
-                  modelProvider: provider.type,
-                  modelName: provider.model,
-                  promptVersion: provider.promptVersion,
-                },
-              });
-            }
-            if (speakingResult) {
-              const { assessment, provider } = speakingResult;
-              await tx.assessment.create({
-                data: {
-                  sessionId,
-                  draftNumber: 2,
-                  assessmentType: 'SPEAKING',
-                  overallBand: assessment.overallBand,
-                  confidence: assessment.confidence,
-                  subscoresJson: JSON.stringify({ fluencyCoherence: assessment.fluencyCoherence, lexicalResource: assessment.lexicalResource, grammaticalRangeAccuracy: assessment.grammaticalRangeAccuracy, pronunciation: assessment.pronunciation }),
-                  findingsJson: JSON.stringify({ strengths: assessment.strengths, priorityProblems: assessment.priorityProblems, evidence: assessment.evidence }),
-                  feedbackMarkdown: speakingFeedback(assessment),
-                  modelProvider: provider.type,
-                  modelName: provider.model,
-                  promptVersion: provider.promptVersion,
-                },
-              });
-            }
-          });
-        } catch {
-          // Objective answers stay committed when optional assessment persistence fails.
-        }
-      }
-    }
-    return getMockSession(prisma, sessionId);
+    return submit ? assessMockSession(prisma, sessionId) : getMockSession(prisma, sessionId);
   }
 }
 

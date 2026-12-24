@@ -879,7 +879,8 @@ export async function getProgress(prisma: PrismaClient) {
 }
 
 export async function exportBackup(prisma: PrismaClient | Prisma.TransactionClient) {
-  const [profile, skills, history, plans, sessions, attempts, recordings, errorEvents, errorPatterns, vocabulary, memories] = await Promise.all([
+  // ModelProfile stays out because it can hold provider API keys and private base URLs.
+  const [profile, skills, history, plans, sessions, attempts, recordings, errorEvents, errorPatterns, vocabulary, memories, shadowingClips, agentRuns, mockSectionTimings] = await Promise.all([
     prisma.learnerProfile.findUniqueOrThrow({ where: { id: config.learnerId }, select: { id: true, displayName: true, examType: true, nativeLanguage: true, targetOverallBand: true, targetListeningBand: true, targetReadingBand: true, targetWritingBand: true, targetSpeakingBand: true, targetDate: true } }),
     prisma.skillState.findMany({ where: { learnerId: config.learnerId } }),
     prisma.skillAssessmentHistory.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
@@ -891,8 +892,14 @@ export async function exportBackup(prisma: PrismaClient | Prisma.TransactionClie
     prisma.errorPattern.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
     prisma.vocabularyItem.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
     prisma.memoryItem.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
+    prisma.shadowingClip.findMany({ where: { learnerId: config.learnerId }, include: { attempts: true }, orderBy: { createdAt: 'asc' } }),
+    prisma.agentRun.findMany({ where: { learnerId: config.learnerId }, orderBy: { createdAt: 'asc' } }),
+    prisma.mockSectionTiming.findMany({
+      where: { session: { learnerId: config.learnerId } },
+      orderBy: [{ enteredAt: 'asc' }, { id: 'asc' }],
+    }),
   ]);
-  return { exportedAt: new Date().toISOString(), profile, skills, history, plans, sessions, attempts, recordings, errorEvents, errorPatterns, vocabulary, memories };
+  return { exportedAt: new Date().toISOString(), profile, skills, history, plans, sessions, attempts, recordings, errorEvents, errorPatterns, vocabulary, memories, shadowingClips, agentRuns, mockSectionTimings };
 }
 
 export async function resetLearningProgressData(tx: Prisma.TransactionClient) {
@@ -915,13 +922,7 @@ export async function resetLearningProgress(prisma: PrismaClient) {
   const { backupPath, deleted } = await prisma.$transaction(async (tx) => {
     // The no-op write takes SQLite's write lock before any backup reads.
     await tx.$executeRaw`UPDATE "LearnerProfile" SET "id" = "id" WHERE "id" = ${config.learnerId}`;
-    const backup = {
-      ...await exportBackup(tx),
-      mockSectionTimings: await tx.mockSectionTiming.findMany({
-        where: { session: { learnerId: config.learnerId } },
-        orderBy: [{ enteredAt: 'asc' }, { id: 'asc' }],
-      }),
-    };
+    const backup = await exportBackup(tx);
     const timestamp = new Date().toISOString().replaceAll(':', '-').replaceAll('.', '-');
     const backupPath = path.join('data', 'backups', `learning-reset-${timestamp}-${randomUUID()}.json`);
     const absoluteBackupPath = path.join(workspaceRoot, backupPath);

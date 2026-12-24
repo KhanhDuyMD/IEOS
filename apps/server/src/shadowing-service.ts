@@ -284,7 +284,7 @@ export async function saveShadowingAttempt(prisma: PrismaClient, input: Shadowin
       const transcript = await transcribeLocalAudio(parsed.audio, parsed.mimeType);
       row = await prisma.shadowingAttempt.update({ where: { id: attemptId }, data: { status: 'COMPLETED', transcript: transcript.text.trim() || null, durationMs: transcript.duration === null ? null : Math.round(transcript.duration * 1000), sttProvider: 'faster-whisper-local', sttModel: 'faster-whisper-base', completedAt: new Date() } });
     } catch {
-      row = await prisma.shadowingAttempt.update({ where: { id: attemptId }, data: { status: 'FAILED', metadataJson: JSON.stringify({ error: 'STT_FAILED' }) } });
+      row = await prisma.shadowingAttempt.update({ where: { id: attemptId }, data: { status: 'FAILED', metadataJson: JSON.stringify({ ...parseJson<Record<string, unknown>>(row.metadataJson, {}), error: 'STT_FAILED' }) } });
     }
   } else {
     row = await prisma.shadowingAttempt.update({ where: { id: attemptId }, data: { status: 'COMPLETED', completedAt: new Date() } });

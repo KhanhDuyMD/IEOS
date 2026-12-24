@@ -3,9 +3,9 @@ import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
-import { mockResponseSchema, mockResultSchema, mockSessionSnapshotSchema, speakingAssessmentSchema, type MockSkill } from '@ielts/shared';
+import { mockResponseSchema, mockResultSchema, mockSessionSnapshotSchema, speakingAssessmentSchema, writingAssessmentSchema, type MockSkill } from '@ielts/shared';
 import * as assessmentService from './assessment-service';
-import { buildForm, buildMockResult, getMockReadiness, getMockSession, mergeMockResponses, mockSessionExpired, orderMockCandidates, prepareMockSession, saveMockResponses, startMockSession, startPreparedMockSession, stimulusRefs, submitMockSession, type MockExercise } from './mock-service';
+import { assessMockSession, buildForm, buildMockResult, getMockReadiness, getMockSession, mergeMockResponses, mockSessionExpired, orderMockCandidates, prepareMockSession, saveMockResponses, startMockSession, startPreparedMockSession, stimulusRefs, submitMockSession, type MockExercise } from './mock-service';
 
 const audioBytes = Buffer.from('mock-session-audio');
 const changedAudioBytes = Buffer.from('changed mock session audio');
@@ -110,7 +110,7 @@ function exercisesBySkill(exercises: MockExercise[]): Record<MockSkill, MockExer
   })])) as unknown as Record<MockSkill, MockExercise[]>;
 }
 
-function sessionPrisma(session: ReturnType<typeof mockSession>, exercises: MockExercise[], onAttempt: (input?: unknown) => void = () => {}, onAssessment: () => void = () => {}) {
+function sessionPrisma(session: ReturnType<typeof mockSession>, exercises: MockExercise[], onAttempt: (input?: unknown) => void = () => {}, onAssessment: (input?: unknown) => void = () => {}) {
   const metadata = JSON.parse(session.metadataJson) as Record<string, unknown>;
   metadata.exerciseSnapshots ??= exercisesBySkill(exercises);
   session.metadataJson = JSON.stringify(metadata);
@@ -124,7 +124,7 @@ function sessionPrisma(session: ReturnType<typeof mockSession>, exercises: MockE
     $transaction: async (callback: (tx: unknown) => Promise<unknown>) => callback({
       studySession: { updateMany },
       attempt: { upsert: async (input: unknown) => { onAttempt(input); } },
-      assessment: { create: async () => { onAssessment(); } },
+      assessment: { create: async (input: unknown) => { onAssessment(input); } },
     }),
   } as never;
 }
@@ -881,6 +881,123 @@ describe('mock response lifecycle helpers', () => {
       expect(submitted.result?.sections.SPEAKING.status).toBe('UNGRADED');
       expect(session.status).toBe('COMPLETED');
       expect(attempts).toBe(2);
+    } finally {
+      provider.mockRestore();
+    }
+  });
+
+  it('reassesses a rejected section without changing committed objective results or submittedAt', async () => {
+    const session = mockSession('2099-01-01T00:00:00.000Z', mockResponseSchema.parse({}));
+    const exercises = [makeExercise('l1', 'LISTENING', 'yes'), makeExercise('r1', 'READING', 'true'), makeExercise('w1', 'WRITING', undefined, 'TASK_1'), makeExercise('s1', 'SPEAKING', undefined, 'PART_1')];
+    const response = mockResponseSchema.parse({ LISTENING: [{ exerciseId: 'l1', answer: 'yes' }], SPEAKING: [{ exerciseId: 's1', transcript: 'I enjoy reading.' }] });
+    const rows: Array<Record<string, unknown>> = [];
+    const prisma = sessionPrisma(session, exercises, () => {}, (input) => rows.push(input as Record<string, unknown>));
+    const provider = vi.spyOn(assessmentService, 'assessSpeakingTranscript')
+      .mockRejectedValueOnce(new Error('provider unavailable'))
+      .mockResolvedValueOnce({
+        assessment: speakingAssessmentSchema.parse({ overallBand: null, fluencyCoherence: null, lexicalResource: 6, grammaticalRangeAccuracy: 6, pronunciation: null, confidence: 0.8, strengths: [], priorityProblems: [], evidence: [], recommendedFocus: [] }),
+        provider: { type: 'MOCK', model: 'retry-test', promptVersion: 'test' },
+        examinerEstimate: { status: 'UNGRADED', band: null, confidence: 0.8, evidence: [], provider: 'MOCK', model: 'retry-test', promptVersion: 'test' },
+        tutorFeedback: { nextSteps: [], strengths: [] },
+      });
+
+    try {
+      const submitted = await submitMockSession(prisma, session.id, response, 0);
+      const objectiveResult = submitted.result?.sections.LISTENING;
+      const objectiveTotals = submitted.result?.totals;
+      const submittedAt = submitted.result?.submittedAt;
+      expect(submitted.result?.sections.SPEAKING.status).toBe('UNGRADED');
+
+      const assessed = await assessMockSession(prisma, session.id);
+      expect(assessed.result?.sections.SPEAKING.status).toBe('ASSESSED');
+      expect(assessed.result?.sections.LISTENING).toEqual(objectiveResult);
+      expect(assessed.result?.totals).toEqual(objectiveTotals);
+      expect(assessed.result?.submittedAt).toBe(submittedAt);
+      expect(assessed.revision).toBe(submitted.revision);
+      expect(rows).toHaveLength(1);
+      expect(rows[0]).toMatchObject({ data: { draftNumber: 2, assessmentType: 'SPEAKING' } });
+
+      expect(await assessMockSession(prisma, session.id)).toEqual(assessed);
+      expect(provider).toHaveBeenCalledTimes(2);
+      expect(rows).toHaveLength(1);
+    } finally {
+      provider.mockRestore();
+    }
+  });
+
+  it('assesses only the missing section and preserves prior assessment feedback', async () => {
+    const session = mockSession('2099-01-01T00:00:00.000Z', mockResponseSchema.parse({}));
+    const exercises = [makeExercise('l1', 'LISTENING', 'yes'), makeExercise('r1', 'READING', 'true'), makeExercise('w1', 'WRITING', undefined, 'TASK_1'), makeExercise('s1', 'SPEAKING', undefined, 'PART_1')];
+    const response = mockResponseSchema.parse({
+      WRITING: [{ exerciseId: 'w1', answer: 'A clear response about the task.' }],
+      SPEAKING: [{ exerciseId: 's1', transcript: 'I enjoy reading.' }],
+    });
+    const writingAssessment = writingAssessmentSchema.parse({ overallBand: 6, taskResponse: 6, coherenceCohesion: 6, lexicalResource: 6, grammaticalRangeAccuracy: 6, confidence: 0.8, strengths: [], priorityProblems: [], evidence: [], recommendedFocus: [] });
+    const speakingAssessment = speakingAssessmentSchema.parse({ overallBand: null, fluencyCoherence: null, lexicalResource: 5, grammaticalRangeAccuracy: 5, pronunciation: null, confidence: 0.7, strengths: [], priorityProblems: [], evidence: [], recommendedFocus: [] });
+    const rows: Array<Record<string, unknown>> = [];
+    const prisma = sessionPrisma(session, exercises, () => {}, (input) => rows.push(input as Record<string, unknown>));
+    const writingProvider = vi.spyOn(assessmentService, 'assessMockWriting').mockResolvedValue({ assessment: writingAssessment, wordCount: 7, provider: { type: 'MOCK', model: 'writing-test', promptVersion: 'test' } });
+    const speakingProvider = vi.spyOn(assessmentService, 'assessSpeakingTranscript')
+      .mockRejectedValueOnce(new Error('provider unavailable'))
+      .mockResolvedValueOnce({
+        assessment: speakingAssessment,
+        provider: { type: 'MOCK', model: 'speaking-test', promptVersion: 'test' },
+        examinerEstimate: { status: 'UNGRADED', band: null, confidence: 0.7, evidence: [], provider: 'MOCK', model: 'speaking-test', promptVersion: 'test' },
+        tutorFeedback: { nextSteps: [], strengths: [] },
+      });
+
+    try {
+      const submitted = await submitMockSession(prisma, session.id, response, 0);
+      const writingResult = submitted.result?.sections.WRITING;
+      const priorFeedback = submitted.result?.tutorFeedback;
+      expect(writingResult?.status).toBe('ASSESSED');
+      expect(submitted.result?.sections.SPEAKING.status).toBe('UNGRADED');
+
+      const assessed = await assessMockSession(prisma, session.id);
+      expect(assessed.result?.sections.WRITING).toEqual(writingResult);
+      expect(assessed.result?.sections.SPEAKING.status).toBe('ASSESSED');
+      expect(assessed.result?.tutorFeedback).toContain(priorFeedback);
+      expect(assessed.result?.tutorFeedback).toContain('### Speaking');
+      expect(writingProvider).toHaveBeenCalledTimes(1);
+      expect(speakingProvider).toHaveBeenCalledTimes(2);
+      expect(rows.map((row) => (row.data as Record<string, unknown>).draftNumber)).toEqual([1, 2]);
+    } finally {
+      writingProvider.mockRestore();
+      speakingProvider.mockRestore();
+    }
+  });
+
+  it('rejects assessment for a session that is not submitted', async () => {
+    const session = mockSession('2099-01-01T00:00:00.000Z', mockResponseSchema.parse({}));
+    const prisma = sessionPrisma(session, [makeExercise('w1', 'WRITING', undefined, 'TASK_1')]);
+
+    await expect(assessMockSession(prisma, session.id)).rejects.toMatchObject({ status: 409, code: 'MOCK_NOT_SUBMITTED' });
+  });
+
+  it('does not call a provider again while the initial assessment is in flight', async () => {
+    const session = mockSession('2099-01-01T00:00:00.000Z', mockResponseSchema.parse({}));
+    const exercises = [makeExercise('l1', 'LISTENING', 'yes'), makeExercise('r1', 'READING', 'true'), makeExercise('w1', 'WRITING', undefined, 'TASK_1'), makeExercise('s1', 'SPEAKING', undefined, 'PART_1')];
+    const response = mockResponseSchema.parse({ SPEAKING: [{ exerciseId: 's1', transcript: 'I enjoy reading.' }] });
+    let resolveProvider!: (value: Awaited<ReturnType<typeof assessmentService.assessSpeakingTranscript>>) => void;
+    let markStarted!: () => void;
+    const pendingProvider = new Promise<Awaited<ReturnType<typeof assessmentService.assessSpeakingTranscript>>>((resolve) => { resolveProvider = resolve; });
+    const providerStarted = new Promise<void>((resolve) => { markStarted = resolve; });
+    const prisma = sessionPrisma(session, exercises);
+    const provider = vi.spyOn(assessmentService, 'assessSpeakingTranscript').mockImplementation(() => { markStarted(); return pendingProvider; });
+
+    try {
+      const submission = submitMockSession(prisma, session.id, response, 0);
+      await providerStarted;
+      const concurrent = await assessMockSession(prisma, session.id);
+      expect(concurrent.result?.sections.SPEAKING.status).toBe('UNGRADED');
+      expect(provider).toHaveBeenCalledTimes(1);
+
+      resolveProvider({
+        assessment: speakingAssessmentSchema.parse({ overallBand: null, fluencyCoherence: null, lexicalResource: 6, grammaticalRangeAccuracy: 6, pronunciation: null, confidence: 0.8, strengths: [], priorityProblems: [], evidence: [], recommendedFocus: [] }),
+        provider: { type: 'MOCK', model: 'deferred-test', promptVersion: 'test' },
+      } as Awaited<ReturnType<typeof assessmentService.assessSpeakingTranscript>>);
+      await expect(submission).resolves.toMatchObject({ result: { sections: { SPEAKING: { status: 'ASSESSED' } } } });
+      expect(provider).toHaveBeenCalledTimes(1);
     } finally {
       provider.mockRestore();
     }
