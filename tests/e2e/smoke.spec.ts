@@ -283,4 +283,31 @@ test.describe('IEOS E2E smoke suite', () => {
     await saveVocabButton.click();
     await expect(page.getByText(/Đã lưu .* vào Vocabulary SRS\./)).toBeVisible();
   });
+
+  test('remediation coach deep-links to lesson library and pagination works without overflow', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto('/progress');
+    await expect(page.locator('#remediation-coach-title')).toHaveText('Trợ lý vá lỗ hổng');
+    await expect(page.locator('#agent-activity-title')).toHaveText('Hoạt động Agent (AgentRun)');
+
+    await page.getByRole('button', { name: 'Phân tích lỗi & gợi ý bài học' }).click();
+    const firstLessonLink = page.locator('.agent-lesson-card').first();
+    await expect(firstLessonLink).toBeVisible();
+    await firstLessonLink.click();
+
+    await expect(page).toHaveURL(/\/lessons\?view=library&lesson=/);
+    await expect(page.locator('#lesson-title')).toBeVisible();
+
+    await page.goto('/lessons?view=library');
+    const pagination = page.locator('[data-testid="library-pagination"]');
+    await expect(pagination).toBeVisible();
+    await expect(pagination).toContainText(/Trang 1 \//);
+    await pagination.getByRole('button', { name: 'Trang sau' }).click();
+    await expect(pagination).toContainText(/Trang 2 \//);
+
+    await page.evaluate(() => { document.documentElement.dataset.theme = 'dark'; });
+    await page.setViewportSize({ width: 390, height: 844 });
+    const overflowMobile = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    expect(overflowMobile).toBe(false);
+  });
 });

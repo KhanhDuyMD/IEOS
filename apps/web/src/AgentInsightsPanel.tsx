@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { ArrowRight, RefreshCw, Sparkles } from 'lucide-react';
 import type { Skill } from '@ielts/shared';
 import {
   useAppStore,
   type AgentRunsSummary,
   type RemediationPlanResult,
 } from './store';
+import './AgentInsightsPanel.css';
 
 const SKILLS: readonly Skill[] = [
   'LISTENING',
@@ -24,6 +26,12 @@ const SKILL_LABELS: Record<Skill, string> = {
   GRAMMAR: 'Grammar',
   VOCABULARY: 'Vocabulary',
 };
+
+function runStatusTagClass(status: string): string {
+  if (status === 'SUCCESS') return 'tag tag-green';
+  if (status === 'FAILED') return 'tag tag-coral';
+  return 'tag tag-amber';
+}
 
 export function AgentInsightsPanel() {
   const requestRemediationPlan = useAppStore((state) => state.requestRemediationPlan);
@@ -80,7 +88,7 @@ export function AgentInsightsPanel() {
   const recentItems = runsSummary?.recentRuns.items ?? [];
 
   return (
-    <div style={{ display: 'grid', gap: '14px', minWidth: 0 }}>
+    <div className="agent-insights-grid">
       <section className="panel progress-report" aria-labelledby="remediation-coach-title">
         <div className="panel-heading">
           <div>
@@ -94,19 +102,16 @@ export function AgentInsightsPanel() {
           )}
         </div>
 
-        <div
-          className="form-actions"
-          style={{ alignItems: 'center', flexWrap: 'wrap', gap: '10px', marginBottom: '12px' }}
-        >
+        <div className="agent-toolbar">
           <label className="sr-only" htmlFor="remediation-skill-select">
             Chọn kỹ năng cần phân tích
           </label>
           <select
             id="remediation-skill-select"
+            className="agent-select"
             value={selectedSkill}
             onChange={(event) => setSelectedSkill(event.target.value as 'ALL' | Skill)}
             disabled={planLoading}
-            style={{ maxWidth: '220px' }}
           >
             <option value="ALL">Tất cả kỹ năng</option>
             {SKILLS.map((skill) => (
@@ -121,6 +126,7 @@ export function AgentInsightsPanel() {
             onClick={() => void handleAnalyze()}
             disabled={planLoading}
           >
+            <Sparkles size={15} />
             {planLoading ? 'Đang phân tích…' : 'Phân tích lỗi & gợi ý bài học'}
           </button>
         </div>
@@ -131,17 +137,17 @@ export function AgentInsightsPanel() {
           </p>
         )}
 
-        {plan && (
-          <div style={{ display: 'grid', gap: '12px', minWidth: 0 }}>
-            <div className="progress-report-card" style={{ overflowWrap: 'anywhere' }}>
+        {plan ? (
+          <div className="agent-plan-body">
+            <div className="agent-detail-card">
               <span className="section-label">Chẩn đoán</span>
-              <p style={{ margin: '6px 0 0' }}>{plan.diagnosis}</p>
+              <p>{plan.diagnosis}</p>
             </div>
 
             {plan.actionSteps.length > 0 && (
-              <div className="progress-report-card" style={{ overflowWrap: 'anywhere' }}>
+              <div className="agent-detail-card">
                 <span className="section-label">Bước hành động</span>
-                <ul style={{ margin: '8px 0 0', paddingLeft: '18px', display: 'grid', gap: '6px' }}>
+                <ul className="agent-action-list">
                   {plan.actionSteps.map((step, index) => (
                     <li key={index}>{step}</li>
                   ))}
@@ -150,31 +156,35 @@ export function AgentInsightsPanel() {
             )}
 
             {plan.recommendedLessons.length > 0 && (
-              <div style={{ display: 'grid', gap: '8px', minWidth: 0 }}>
+              <div className="agent-lesson-list">
                 <span className="section-label">Bài học gợi ý</span>
                 {plan.recommendedLessons.map((lesson) => (
                   <Link
                     key={lesson.id}
-                    to={`/learn?lesson=${encodeURIComponent(lesson.id)}`}
-                    className="recommendation-row"
-                    style={{
-                      display: 'block',
-                      textDecoration: 'none',
-                      color: 'inherit',
-                      overflowWrap: 'anywhere',
-                    }}
+                    to={`/lessons?view=library&lesson=${encodeURIComponent(lesson.id)}`}
+                    className="agent-lesson-card"
                   >
-                    <div className="panel-heading" style={{ marginBottom: '4px' }}>
+                    <div className="agent-lesson-card-head">
                       <strong>{lesson.title}</strong>
-                      <span className="tag">{SKILL_LABELS[lesson.skill]}</span>
+                      <span className={`lesson-skill-pill lesson-skill-${lesson.skill.toLowerCase()}`}>
+                        {SKILL_LABELS[lesson.skill]}
+                      </span>
                     </div>
-                    <p style={{ margin: 0 }}>{lesson.reason}</p>
-                    <small className="muted">{lesson.exerciseCount} bài tập · Mở bài học →</small>
+                    <p>{lesson.reason}</p>
+                    <span className="agent-lesson-card-meta">
+                      {lesson.exerciseCount} bài tập · Mở bài học <ArrowRight size={14} />
+                    </span>
                   </Link>
                 ))}
               </div>
             )}
           </div>
+        ) : (
+          !planError && (
+            <p className="agent-empty-hint">
+              Chọn kỹ năng và nhấn <strong>Phân tích lỗi &amp; gợi ý bài học</strong> để Agent quét câu sai gần đây và đề xuất bài học đích từ thư viện.
+            </p>
+          )
         )}
       </section>
 
@@ -190,6 +200,7 @@ export function AgentInsightsPanel() {
             onClick={() => void loadRunsSummary()}
             disabled={runsLoading}
           >
+            <RefreshCw size={14} />
             {runsLoading ? 'Đang tải…' : 'Làm mới'}
           </button>
         </div>
@@ -199,23 +210,23 @@ export function AgentInsightsPanel() {
             {runsError}
           </p>
         ) : runsSummary ? (
-          <div style={{ display: 'grid', gap: '12px', minWidth: 0 }}>
-            <div className="progress-report-grid">
-              <div className="progress-report-card">
+          <div className="agent-plan-body">
+            <div className="agent-metrics-grid">
+              <div className="agent-metric-card">
                 <span className="section-label">Tổng lượt chạy</span>
-                <strong className="progress-report-number">{totalRuns}</strong>
+                <strong className="agent-metric-value">{totalRuns}</strong>
                 <p className="muted small">Thành công: {successCount}</p>
               </div>
-              <div className="progress-report-card">
+              <div className="agent-metric-card">
                 <span className="section-label">Tỷ lệ thành công</span>
-                <strong className="progress-report-number">{successRate}%</strong>
+                <strong className="agent-metric-value">{successRate}%</strong>
                 <p className="muted small">
                   Fallback: {runsSummary.aggregates.fallbacks.count} · Retry: {runsSummary.aggregates.retries.count}
                 </p>
               </div>
-              <div className="progress-report-card">
+              <div className="agent-metric-card">
                 <span className="section-label">Độ trễ trung bình</span>
-                <strong className="progress-report-number">
+                <strong className="agent-metric-value">
                   {avgLatency != null ? `${avgLatency} ms` : '—'}
                 </strong>
                 <p className="muted small">
@@ -225,29 +236,28 @@ export function AgentInsightsPanel() {
             </div>
 
             {recentItems.length > 0 ? (
-              <div style={{ display: 'grid', gap: '8px', minWidth: 0 }}>
+              <div className="agent-run-list">
                 {recentItems.slice(0, 6).map((item) => (
-                  <div className="recommendation-row" key={item.id} style={{ overflowWrap: 'anywhere' }}>
-                    <div className="panel-heading" style={{ marginBottom: '2px' }}>
+                  <div className="agent-run-row" key={item.id}>
+                    <div className="agent-run-row-head">
                       <strong>{item.agentRole}</strong>
-                      <span className={item.status === 'SUCCESS' ? 'tag tag-green' : 'tag'}>
-                        {item.status}
-                      </span>
+                      <span className={runStatusTagClass(item.status)}>{item.status}</span>
                     </div>
-                    <p className="muted small" style={{ margin: 0 }}>
+                    <p className="muted small">
                       {item.provider}/{item.model} · {item.latencyMs} ms
                     </p>
                   </div>
                 ))}
               </div>
             ) : (
-              <p className="muted small">Chưa có AgentRun nào được ghi nhận.</p>
+              <p className="agent-empty-hint">Chưa có AgentRun nào được ghi nhận.</p>
             )}
           </div>
         ) : (
-          <p className="muted small" role="status">
-            Đang tải dữ liệu AgentRun…
-          </p>
+          <div className="agent-skeleton-stack" role="status" aria-label="Đang tải dữ liệu AgentRun">
+            <div className="skeleton agent-skeleton-block" />
+            <div className="skeleton agent-skeleton-block" />
+          </div>
         )}
       </section>
     </div>

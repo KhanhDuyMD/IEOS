@@ -23,14 +23,37 @@
 .mock-review-section { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 12px; }
 .mock-review-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .mock-review-filters { display: inline-flex; gap: 6px; padding: 3px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; }
-.mock-review-filters button { min-height: 32px; padding: 4px 12px; font-size: 0.82rem; font-weight: 600; color: var(--ink-soft); background: transparent; border: 0; border-radius: 999px; cursor: pointer; }
+.mock-review-filters button { min-height: 32px; padding: 4px 12px; font-size: 0.82rem; font-weight: 600; color: var(--ink-soft); background: transparent; border: 0; border-radius: 999px; cursor: pointer; transition: background-color 160ms ease, color 160ms ease; }
+.mock-review-filters button:hover { color: var(--ink); background: var(--surface-hover); }
 .mock-review-filters button.is-active { color: var(--ink); background: var(--aqua-tint); }
 
 .mock-review-list { display: grid; gap: 10px; }
-.mock-review-item { padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); display: grid; gap: 8px; }
+.mock-review-item { padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); display: grid; gap: 8px; transition: border-color 160ms ease, box-shadow 160ms ease; }
+.mock-review-item:hover { border-color: var(--line-strong); box-shadow: var(--shadow-sm); }
 .mock-review-item-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .mock-review-item-prompt { margin: 0; color: var(--ink); font-size: 0.92rem; line-height: 1.5; }
 .mock-review-item-answer { margin: 0; color: var(--ink-soft); font-size: 0.86rem; }
 
 .mock-mistake-coach { padding: 12px 14px; background: var(--aqua-tint); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); display: grid; gap: 6px; font-size: 0.88rem; line-height: 1.5; color: var(--ink); }
 .mock-mistake-coach p { margin: 0; }
+
+:root[data-theme="dark"] .mock-flag-button,
+:root[data-theme="dark"] .mock-review-filters,
+:root[data-theme="dark"] .mock-review-item {
+  background: var(--surface-tint);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .mock-flag-button:hover,
+:root[data-theme="dark"] .mock-review-item:hover {
+  border-color: var(--teal);
+}
+:root[data-theme="dark"] .mock-flag-button.is-flagged {
+  background: var(--warn-tint);
+  border-color: var(--amber);
+  color: var(--warn-ink);
+}
+:root[data-theme="dark"] .mock-mistake-coach {
+  background: var(--aqua-tint);
+  border-color: var(--line-strong);
+  color: var(--ink);
+}

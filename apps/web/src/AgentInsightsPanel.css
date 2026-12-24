@@ -1,0 +1,232 @@
+.agent-insights-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  min-width: 0;
+}
+
+@media (min-width: 1080px) {
+  .agent-insights-grid {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  }
+}
+
+.agent-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.agent-select {
+  min-width: 0;
+  min-height: 42px;
+  max-width: 220px;
+  padding: 8px 12px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line-input);
+  border-radius: var(--radius-sm);
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.agent-select:focus-visible {
+  border-color: var(--teal);
+}
+
+.agent-plan-body {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.agent-detail-card {
+  padding: 14px 16px;
+  background: var(--surface-tint);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
+}
+
+.agent-detail-card p {
+  margin: 6px 0 0;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.agent-action-list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.agent-lesson-list {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.agent-lesson-card {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  color: inherit;
+  text-decoration: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
+  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.agent-lesson-card:hover {
+  border-color: var(--teal);
+  background: var(--surface-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.agent-lesson-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.agent-lesson-card-head strong {
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.agent-lesson-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.agent-lesson-card-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--teal-strong);
+}
+
+.agent-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 560px) {
+  .agent-metrics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .agent-toolbar .agent-select,
+  .agent-toolbar .button {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.agent-metric-card {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  background: var(--surface-tint);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.agent-metric-card p {
+  margin: 0;
+}
+
+.agent-metric-value {
+  font-family: var(--mono);
+  font-size: 1.45rem;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.agent-run-list {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.agent-run-row {
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  overflow-wrap: anywhere;
+}
+
+.agent-run-row-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.agent-run-row p {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.agent-skeleton-stack {
+  display: grid;
+  gap: 10px;
+}
+
+.agent-skeleton-block {
+  height: 64px;
+  border-radius: var(--radius-sm);
+}
+
+.agent-empty-hint {
+  margin: 0;
+  padding: 14px;
+  background: var(--surface-tint);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+:root[data-theme="dark"] .agent-select {
+  color: var(--ink);
+  background: var(--surface);
+  border-color: var(--line-strong);
+}
+
+:root[data-theme="dark"] .agent-detail-card,
+:root[data-theme="dark"] .agent-metric-card,
+:root[data-theme="dark"] .agent-empty-hint {
+  background: var(--surface-tint);
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] .agent-lesson-card,
+:root[data-theme="dark"] .agent-run-row {
+  background: var(--surface);
+  border-color: var(--line);
+}
+
+:root[data-theme="dark"] .agent-lesson-card:hover {
+  background: var(--surface-hover);
+  border-color: var(--teal);
+}

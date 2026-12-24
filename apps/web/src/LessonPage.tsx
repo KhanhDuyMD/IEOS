@@ -175,6 +175,7 @@ export default function LessonPage() {
   const view = params.get('view') === 'library' ? 'library' : 'roadmap';
   const currentLessonId = useRef(selectedId);
   const readerRef = useRef<HTMLElement | null>(null);
+  const libraryTopRef = useRef<HTMLElement | null>(null);
   useLayoutEffect(() => { currentLessonId.current = selectedId; }, [selectedId]);
   const stage = [1, 2, 3].includes(Number(params.get('stage'))) ? Number(params.get('stage')) : 1;
 
@@ -288,6 +289,20 @@ export default function LessonPage() {
       }
       return next;
     });
+  }
+
+  function resetLibraryFilters() {
+    setSkill('ALL');
+    setBandTierFilter('ALL');
+    setQuestionTypeFilter('ALL');
+    setStatusFilter('ALL');
+    setSearch('');
+    setLibraryPage(1);
+  }
+
+  function changeLibraryPage(nextPage: number) {
+    setLibraryPage(nextPage);
+    libraryTopRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function switchPhase(nextPhase: LessonPhase) {
@@ -459,45 +474,58 @@ export default function LessonPage() {
             </>
           ) : (
             <>
-              <section className="lesson-stage-intro">
+              <section className="lesson-stage-intro" ref={libraryTopRef}>
                 <h2>Thư viện bài học chuyên sâu</h2>
                 <p>Tổng hợp {libraryLessons.length} bài học kỹ năng và bài tập tự luyện từ kho tài liệu IELTS Academic.</p>
               </section>
-              <div className="lesson-filters">
-                <label>
-                  Kỹ năng
-                  <select value={skill} onChange={(event) => setSkill(event.target.value)}>
-                    <option value="ALL">Tất cả kỹ năng</option>
-                    {Object.entries(skillNames).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-                  </select>
-                </label>
-                <label>
-                  Trình độ (Band Tier)
-                  <select value={bandTierFilter} onChange={(event) => setBandTierFilter(event.target.value as 'ALL' | LessonBandTier)}>
-                    <option value="ALL">Tất cả trình độ</option>
-                    {Object.entries(bandTierLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-                  </select>
-                </label>
-                <label>
-                  Dạng bài (Question Type)
-                  <select value={questionTypeFilter} onChange={(event) => setQuestionTypeFilter(event.target.value as 'ALL' | LessonQuestionType)}>
-                    <option value="ALL">Tất cả dạng bài</option>
-                    {Object.entries(questionTypeLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
-                  </select>
-                </label>
-                <label>
-                  Trạng thái
-                  <select value={statusFilter} onChange={(event) => setStatusFilter(event.target.value)}>
-                    <option value="ALL">Tất cả trạng thái</option>
-                    <option value="NOT_STARTED">Chưa bắt đầu</option>
-                    <option value="IN_PROGRESS">Đang học</option>
-                    <option value="COMPLETED">Đã học</option>
-                  </select>
-                </label>
-                <label>
-                  Tìm bài
-                  <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Chủ đề, nguồn sách hoặc mục tiêu…" type="search" />
-                </label>
+              <div className="lesson-filters-library">
+                <div className="lesson-search-row">
+                  <label className="lesson-search-field">
+                    Tìm bài
+                    <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Chủ đề, nguồn sách hoặc mục tiêu…" type="search" />
+                  </label>
+                  {(skill !== 'ALL' || bandTierFilter !== 'ALL' || questionTypeFilter !== 'ALL' || statusFilter !== 'ALL' || search.trim() !== '') && (
+                    <button
+                      type="button"
+                      className="button button-secondary lesson-filter-reset"
+                      onClick={resetLibraryFilters}
+                    >
+                      Xóa bộ lọc
+                    </button>
+                  )}
+                </div>
+                <div className="lesson-select-row">
+                  <label>
+                    Kỹ năng
+                    <select value={skill} onChange={(event) => setSkill(event.target.value)}>
+                      <option value="ALL">Tất cả kỹ năng</option>
+                      {Object.entries(skillNames).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                    </select>
+                  </label>
+                  <label>
+                    Trình độ (Band Tier)
+                    <select value={bandTierFilter} onChange={(event) => setBandTierFilter(event.target.value as 'ALL' | LessonBandTier)}>
+                      <option value="ALL">Tất cả trình độ</option>
+                      {Object.entries(bandTierLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                    </select>
+                  </label>
+                  <label>
+                    Dạng bài (Question Type)
+                    <select value={questionTypeFilter} onChange={(event) => setQuestionTypeFilter(event.target.value as 'ALL' | LessonQuestionType)}>
+                      <option value="ALL">Tất cả dạng bài</option>
+                      {Object.entries(questionTypeLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                    </select>
+                  </label>
+                  <label>
+                    Trạng thái
+                    <select value={statusFilter} onChange={(event) => setStatusFilter(event.target.value)}>
+                      <option value="ALL">Tất cả trạng thái</option>
+                      <option value="NOT_STARTED">Chưa bắt đầu</option>
+                      <option value="IN_PROGRESS">Đang học</option>
+                      <option value="COMPLETED">Đã học</option>
+                    </select>
+                  </label>
+                </div>
               </div>
               <div className="lesson-module-list">
                 {pagedLibrary.map((lesson, index) => (
@@ -507,7 +535,8 @@ export default function LessonPage() {
                       <div className="lesson-module-badges">
                         <span className={`lesson-skill-pill lesson-skill-${lesson.skill.toLowerCase()}`}>{skillNames[lesson.skill]}</span>
                         <span className="tag">{bandTierLabels[lesson.bandTier]}</span>
-                        {lesson.questionTypes.map((qt) => <span key={qt} className="tag">{questionTypeLabels[qt]}</span>)}
+                        {lesson.questionTypes.slice(0, 2).map((qt) => <span key={qt} className="tag">{questionTypeLabels[qt]}</span>)}
+                        {lesson.questionTypes.length > 2 && <span className="tag">+{lesson.questionTypes.length - 2}</span>}
                         <span className={`lesson-status-pill ${statusClass(lesson.status)}`}>{statusLabel(lesson.status)}</span>
                       </div>
                       <h3>{lesson.title}</h3>
@@ -526,25 +555,25 @@ export default function LessonPage() {
                 ))}
               </div>
               {visibleLibrary.length > 0 && (
-                <div className="lesson-pagination" data-testid="library-pagination" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', marginTop: '1rem' }}>
+                <nav className="lesson-pagination" data-testid="library-pagination" aria-label="Phân trang thư viện bài học">
                   <button
                     type="button"
                     className="button button-secondary"
                     disabled={safeLibraryPage <= 1}
-                    onClick={() => setLibraryPage((p) => Math.max(1, p - 1))}
+                    onClick={() => changeLibraryPage(Math.max(1, safeLibraryPage - 1))}
                   >
-                    Trang trước
+                    <ArrowLeft size={16} /> Trang trước
                   </button>
-                  <span>Trang {safeLibraryPage} / {libraryTotalPages} · {visibleLibrary.length} bài học</span>
+                  <span className="lesson-pagination-info">Trang {safeLibraryPage} / {libraryTotalPages} · {visibleLibrary.length} bài học</span>
                   <button
                     type="button"
                     className="button button-secondary"
                     disabled={safeLibraryPage >= libraryTotalPages}
-                    onClick={() => setLibraryPage((p) => Math.min(libraryTotalPages, p + 1))}
+                    onClick={() => changeLibraryPage(Math.min(libraryTotalPages, safeLibraryPage + 1))}
                   >
-                    Trang sau
+                    Trang sau <ArrowRight size={16} />
                   </button>
-                </div>
+                </nav>
               )}
               {visibleLibrary.length === 0 && (
                 <p className="empty-state">Không có bài học nào khớp với bộ lọc hiện tại.</p>

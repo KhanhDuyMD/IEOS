@@ -225,7 +225,7 @@ h3 { margin-bottom: 8px; font-size: 1.02rem; line-height: 1.35; font-weight: 600
 .hero-number { color: var(--lime); font-family: var(--mono); font-size: 3.4rem; line-height: 0.98; font-variant-numeric: tabular-nums; }
 .hero-note { margin: 12px 0 0; color: var(--hero-note); font-size: 0.84rem; overflow-wrap: anywhere; }
 .score-ring { display: grid; width: 104px; height: 104px; place-content: center; text-align: center; border: 1px solid var(--score-ring-border); border-radius: 50%; }
-.score-ring span { font-family: var(--mono); font-size: 1.5rem; }.score-ring small { color: var(--hero-note); font-size: 0.72rem; }
+.score-ring span { font-family: var(--mono); font-size: 1.5rem; font-variant-numeric: tabular-nums; }.score-ring small { color: var(--hero-note); font-size: 0.72rem; }
 .panel { min-width: 0; padding: 22px; background: var(--surface-glass); border: 1px solid var(--line); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
 .panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }.panel-heading .section-label { margin-bottom: 0; }
 .bottleneck { display: flex; min-height: 274px; grid-column: span 3; flex-direction: column; background: var(--warn-tint); border-color: var(--warn-border); }.bottleneck .panel-heading svg { color: var(--coral); }.bottleneck h2 { margin-top: auto; color: var(--ink); font-size: 2rem; }.bottleneck p { max-width: 230px; color: var(--ink-soft); line-height: 1.45; }.bottleneck .text-button { margin-top: 8px; }
@@ -602,3 +602,4 @@ body { font-size: 1rem; line-height: 1.5; }
 .word-count-meter-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-variant-numeric: tabular-nums; }
 .word-count-meter-track, .word-count-track { height: 6px; border-radius: 999px; background: var(--line); overflow: hidden; }
 .word-count-meter-track span, .word-count-fill { display: block; height: 100%; background: var(--teal); border-radius: 999px; }
+.progress-report-number, .mock-exam-clock strong, .mock-question-number { font-variant-numeric: tabular-nums; }
